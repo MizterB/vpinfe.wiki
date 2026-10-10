@@ -1,0 +1,410 @@
+# Troubleshooting
+
+This page is for when something is not working and you want to fix it.  It is organized by what you see, so find the sentence that matches your screen, read the likely causes in the order to check them, and follow the steps.  Each entry links to the page that covers the thing in full, and every page has a "When something looks wrong" list of its own that goes further than the summary here.
+
+<!-- SCREENSHOT troubleshooting-about-copy.png | the About page with the Copy, What's New and Refresh buttons and the Locations group showing the Log file path -->
+
+## Start here
+
+Three things answer most problems before you read any further.
+
+1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Reopen needed**, and a line over the page reads "Waiting for a restart: {names}" or "Waiting for the windows to reopen: {names}" when something is queued.  The change has not happened yet.  Restart VPinFE, or press **Reopen Windows**, and look again.  [Settings](Settings) explains each wait.
+2. _Read the log._  Open **Logs** under **System** in the rail, choose **Warning** or **Error** under **All levels**, and read from the top.  Most failures name themselves there.  [Reading the logs](#reading-the-logs) below shows how.
+3. _Check which VPinFE you are looking at._  Open **About** under **System**.  It names the version, the folder VPinFE reads its settings from, and the log file it writes.  Half of what looks like a bug is VPinFE reading a different folder than the one you edited.
+
+## Starting VPinFE
+
+### The Console is not at the address you expected
+
+1. Read the line the terminal printed when VPinFE started.  It reads like "NiceGUI ready to go on http://localhost:8001" and lists every address the Console answers on.
+2. If you changed **HTTP Port** or **HTTP Address** under **Settings > VPinFE > Network**, the Console moved with them, and any bookmark or open tab needs the new address.
+3. If nothing prints an address, VPinFE did not finish starting.  Read the terminal for the last thing it said, and then read the log.
+
+[Installation](Installation) and [Settings-Network](Settings-Network) cover the ports.
+
+### Another computer cannot open the Console
+
+1. On the computer running VPinFE, allow port 8001 through its firewall.  It is the only port a browser on another computer needs.  A cabinet that reads its library from this computer also needs port 8000 (see [A cabinet shows no games, or games without pictures](#a-cabinet-shows-no-games-or-games-without-pictures)), and port 8002 stays on this computer.
+2. Check that **HTTP Address** under **Settings > VPinFE > Network** is not 127.0.0.1.  That value makes the Console answer the computer it runs on and nothing else.
+3. Use the computer's own address, not `localhost`, on the other computer.
+
+### The Console says "Could not load the Console"
+
+The page loaded but VPinFE did not answer its first question.  The reason sits under the title.  "VPinFE took too long to answer" means VPinFE is busy or restarting.
+
+1. Press **Try Again**.
+2. If it fails again, check that VPinFE is still running in its terminal.  A VPinFE that is starting up, restoring a backup or reading a very large library can be slow to answer for a while.
+3. If it keeps failing, read the log for the lines near the time you pressed it.
+
+[The-Console](The-Console) covers the Console.
+
+### A port is refused, or the Console does not open after a restart
+
+Each of the three ports must be free and different from the others.
+
+- A port that says it is in use is held by another program, or by an old copy of VPinFE that is still running.  Pick another number, or close the other program.
+- A port that says another setting already uses it names the setting.  Choose a different number for one of them.
+- If you changed **HTTP Port** or **HTTP Address**, the Console is at the new address now.
+
+See [Settings-Network](Settings-Network).
+
+### On Windows, the frontend's windows lose focus
+
+Start VPinFE from `vpinfe.bat` and not from the program directly.  Starting it any other way causes window focus problems.  See [Installation](Installation).
+
+### On macOS, VPinFE will not open
+
+Apple has not notarized the app, so macOS asks you to allow it before it will open.  [Installation](Installation) links a written guide and a video that walk through it.  Allow it, and open the app again.
+
+### Setup reopens, or never opens
+
+- Setup resumes at the first step you have not pressed Next on, so a step you thought you finished can come back.
+- A step missing from the row does not apply to your answers.  **Screens** and the playfield page appear only on a cabinet.
+- Setup never opens on an upgraded install, which has nothing to ask.  Use the Setup section on **Settings > VPinFE > This Device** whenever you like.
+
+See [Setup](Setup).
+
+### The first start after an upgrade is slow
+
+The first start writes one file for every game, once.  Wait for it to finish.  [Upgrading](Upgrading) describes what it does to your files.
+
+### A change did nothing
+
+Look for **Restart needed** or **Reopen needed** beside the setting, and for the "Waiting for a restart" or "Waiting for the windows to reopen" line over the page.  **Undo Changes** there puts the waiting settings back to what VPinFE is running with.  Restart VPinFE from that line, or press **Reopen Windows** when only the windows wait.  See [Settings](Settings).
+
+## The library and games
+
+### A game is missing from the list
+
+Check in this order.
+
+1. Clear the search and the filters.  The count above the grid says how many games there are.
+2. Press **Reload from Disk** on [Games](Games).  A game you copied in by hand is not seen until the library is read again.
+3. Check the library folders under **Settings > Library > Folders**.  A folder that shows **Not connected** or **Not answering** is a drive or a share that dropped, and its games return when it does.
+4. A game folder whose name begins with a dot is not read.  Rename it.
+5. If a folder you meant to add is not in the folder picker, tick **Show hidden**.  A folder whose name begins with a dot is left out until you do, and the picker never shows folders that hold passwords, keys or browser profiles.  It says so beside the checkbox.
+
+See [Games](Games) and [Settings-Library](Settings-Library).
+
+### The wheel is empty and says "Waiting for your tables"
+
+The library folders are on a drive or a share that is not connected.  The wheel fills when they appear.  Mount the share, or plug the drive in, and check the folder's chip under **Settings > Library > Folders**.
+
+### Adding a table does not work
+
+- "There is nowhere to put a new game" means no library folder can take one.  Press **Add a Folder** under **Settings > Library > Folders**.
+- "This game already has a file by that name" means the game has a table with that filename.  Rename the file you are adding, or leave it out of the plan.
+- A rar will not open.  The Console names the tool it needs and the setting that points at one.  A zip or 7z needs nothing.  See [Settings-Tools](Settings-Tools).
+- A file sits under "Not imported".  Its reason is beside it.
+- The dialog asks **Where should this game go?** every time.  Tick **Always use this one, do not ask again**.
+
+See [Adding-Tables](Adding-Tables).
+
+### Importing a library finds nothing
+
+- **Import a Library** is missing.  The Library Importer extension is not running, or the install has no Library feature.  See [Extensions](Extensions).
+- "Nothing this build can read is in that folder" means the folder is not one a supported frontend uses.  Pick the one holding `Databases` or `PUPDatabase.db`.
+- Tables came across with no media.  The folder for media on the second page is empty or wrong.
+- "Needs {size}, but only {free} is free on {where}".  Choose a **Library Folder** with room.
+- A table came across without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
+
+See [Importing-a-Library](Importing-a-Library).
+
+### The year or maker is blank, or games stay unmatched
+
+1. The game is probably unmatched.  Open it and use **Match to VPS...** to search by name.
+2. The picker saying "VPS has not been downloaded yet" means there is nothing to match against until the spreadsheet is downloaded.  Press **Check Now** under **Settings > Library**, and if it says "Could not check", the spreadsheet host cannot be reached from this computer.
+3. **Auto-Match** saying games were skipped means their folders cannot be written to, so VPinFE could not record a match there.  Fix the folder's permissions.
+
+See [Games](Games) and [Settings-Library](Settings-Library).
+
+### A table is Blocked, or Select does nothing
+
+- **Blocked** with a ROM named means the ROM is not installed.  Use **Add** beside it, or open **Assets**, and it becomes **Ready** once the file is there.
+- **Unknown** on **ROM State** means VPinFE cannot look for ROMs.  Choose a Visual Pinball X under [Setup](Setup).
+- **Program Missing** on a launcher means the file is not at that path.  Change **Program** to where it is now.  See [Launchers](Launchers).
+
+### A table starts and misbehaves, or does not start
+
+1. Check which launcher the table names on [Tables](Tables), and which **Settings File** that launcher has.  A table can also override a setting for itself.
+2. Open **Logs**, pick **Visual Pinball**, and read the end of the file.  What the program said about a missing font or a script error is there and not in the VPinFE log.
+3. If a message says a command did not work, **A Failure Stops the Launch** is on and a start command failed.  The log line "A command before the table failed, so it will not start:" names it.  See [Settings-Commands](Settings-Commands).
+
+### Scores or table settings are not kept
+
+The game's folder is **Read-only**.  Mount it writable.  Two machines playing two copies of one game keep two histories.  See [Several-Machines](Several-Machines).
+
+### A collection, tag or table list looks wrong
+
+- A game is missing from a smart collection.  Every rule must match, and a game you removed by hand stays out.  See [Collections](Collections).
+- A tag rename or delete says "Could not do that" with "Nothing was changed".  A game it would touch sits in a folder that cannot be written to.  Fix the folder's permissions, or reconnect the drive, and try again.  See [Tags](Tags).
+- **Make Default** is not offered.  The table is hidden or its file is gone, and the panel says which.  See [Tables](Tables).
+
+## Media
+
+### A game has no pictures or videos
+
+1. Check whether the game is **Unmatched**.  The online sources need the game's VPS ID, so match it on [Games](Games) first.
+2. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither fetched nor counted.
+3. Check **Match New Games** if the game is new.  A game with no match and no backglass file has nothing to look up.
+4. Press **Get Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Search another game** tries another.
+5. A source that "could not be reached" means the computer may be offline.  The fill reports it and fills the rest.
+
+See [Filling-Media](Filling-Media) and [Media](Media).
+
+### A file is there and the table shows another picture
+
+A file named for a table beats the game's own.  On [Media](Media), look for a row with **Scope** **Table** for the same kind.  The one that loses reads **Unused**, with a **Used by** of 0.  A file you copied in by hand does not appear until you press the refresh button, and its name must follow the pattern in [Your-Game-Library](Your-Game-Library).
+
+### A video does not play
+
+This is nearly always the browser the frontend runs in.  See [Videos do not play in the frontend](#videos-do-not-play-in-the-frontend) below.  If the video plays in the frontend and is wrong in the Console's workbench, a chip "Won't play on {device}" on [Media](Media) names the device whose browser cannot play it.
+
+### Recording fails or Record is disabled
+
+- Hover **Record** for the reason.  Usually FFmpeg is missing, or a table is running.
+- A message under "Couldn't record" names the reason.  [Filling-Media](Filling-Media) lists each one.
+- "FFmpeg here can't write" with a format means this FFmpeg has no encoder for it.  Choose another **Video Format**, or point **FFmpeg Path** at another FFmpeg.
+- Run **Test** on the Recording page to check the commands.
+- Turning a video does nothing when FFmpeg is not available, and the Console says so.  See [Settings-Tools](Settings-Tools).
+
+## The frontend and its windows
+
+### The frontend does not start, or a window is blank
+
+1. If you changed **Settings > Frontend > Browser** just before, put it back.  Clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend, then add your changes back one at a time.
+2. Read **Effective Options** for a flag you added, or the "Unmatched quote" line.  A quote that is never closed is logged as "Ignoring invalid chromium.options value: No closing quotation", where `chromium.options` is the setting behind **Additional Options**.  A flag that changes how Chrome draws can leave a window blank, black or not shown.
+3. Check **Browser Program** points at a program that is there.  A path that does not exist is logged as "Chromium binary not found:", the status block shows "No browser", and VPinFE does not look elsewhere.  Press the button after the path, or clear the field, to go back to the automatic choice, which the field then shows.
+4. A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
+5. On Linux with Wayland, see [Windows go to the wrong screen on Wayland](#windows-go-to-the-wrong-screen-on-wayland).
+
+See [Settings-Browser](Settings-Browser).
+
+### Videos do not play in the frontend
+
+Most shared videos are H.264, and a Chromium without it cannot play them.  The **Browser** page says which case you have.
+
+1. Open **Settings > Frontend > Browser** and open the frontend once.  "Not checked yet" means the frontend has not opened since the browser changed.
+2. If the browser's chip says "No H.264", Google Chrome is the fix.  If the page says "Google Chrome is installed on this device, and plays them", press **Use Google Chrome**, and reopen the windows.  "Using Google Chrome" appears with **Undo** for eight seconds.
+3. If Chrome is not installed, install it, and check that VPinFE will pick it.  On macOS, Chrome in Applications is used before VPinFE's own browser.  On Windows, a slim build finds Chrome in its usual folders, and a full build uses its own Chromium until you set **Browser Program** to Chrome.  On Linux, the first of `chromium`, `chromium-browser`, `google-chrome` and `google-chrome-stable` found on the search path wins, so installing Chrome changes nothing while a Chromium from your distribution is there.  In that case, and anywhere else the wrong browser keeps opening, set **Browser Program** to the Chrome you want.
+4. The other fix is to record this device's media as VP9, which the browser plays.  The page links to Recording.
+5. "Can't play video" means the browser plays neither H.264 nor VP9.  Use a different browser.
+6. "No browser" means VPinFE found nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.
+7. "Could not read what the browser plays" means the Console could not get the report.  Read the log.
+
+A slim build has no browser of its own and needs Google Chrome installed.  A full build carries a Chromium without H.264.  **Devices** shows the same state in its **Browser** column for each machine.  See [Settings-Browser](Settings-Browser), [Installation](Installation) and [Devices](Devices).
+
+### The frontend opens on the wrong collection, or the wrong game
+
+- It opens on **All Games**.  The collection was deleted.  Choose another under **Open On**.
+- The wheel opens on the first game, not the last one played.  **Restore Last Table** may be off, or that table is not in the collection the wheel opens on.
+- **Open On** takes effect when VPinFE restarts.
+
+See [Settings-Frontend](Settings-Frontend) and [The-Frontend](The-Frontend).
+
+### A screen shows a picture and not a video
+
+Its media priority is **Image**, or the game has no video, or that kind of media is off under **Media** in [Settings-Library](Settings-Library).
+
+### A theme did not change, or broke something
+
+- A new theme did nothing.  **Make Active** applies from the next time the frontend starts.
+- **Uninstall** is missing.  The theme is active.
+- An update broke something.  Restore the earlier version from the panel's **Backups**.
+- The list is empty.  There are no sources, or none answered.  Press **Add the VPinFE Theme List**.
+
+See [Themes](Themes).
+
+### There is no sound from the backglass, or the Main Menu has no Quit
+
+Only the main window makes sound.  If that window is silent too, **Mute Frontend Audio** under **Settings > Frontend > Behaviors** is on.  It silences the frontend and takes effect when the windows reopen.  **Quit** is hidden when **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.  See [Shutdown-and-Reboot](Shutdown-and-Reboot).
+
+## Screens and input
+
+### Windows go to the wrong screen
+
+1. Open **Settings > Hardware > Displays** and press **Show Numbers**.  The numbers are the computer's order, and a screen can take another number when the cabling changes.
+2. A part that says **Not connected** names a screen the computer does not report now.
+3. A change to the backglass takes effect after VPinFE restarts.
+4. If Visual Pinball shows its windows elsewhere, open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
+5. Look at **Browser** for "Replaces what places each window".  An option you added can do that.  Remove the option it names.
+
+See [Screens](Screens).
+
+### The playfield is on its side, or there are no arrows
+
+Pick the arrow that matches how the top of the picture points, with **Cabinet Mode** on.  The arrows show only with **Cabinet Mode** on.
+
+### Windows go to the wrong screen on Wayland
+
+A Wayland desktop decides where windows go, not the application.  Under **Window Placement** on the Displays page, what you can do depends on the desktop.
+
+- Sway and Hyprland: VPinFE writes a rules file, shown as **Rules file**.  **Your config** names the file it belongs in.  Press **Add It** to put the one line it needs in your config and reload the desktop, or **I'll Add It Myself** to see the line.  "None found" means there is no config to add to.
+- GNOME and KDE Plasma: the desktop does not let VPinFE place windows.  Press **Use XWayland**, which adds `--ozone-platform=x11` to the Chromium options.  Reopen the windows.  To undo it, remove the option from **Browser** under Frontend in Settings.
+
+See [Screens](Screens).
+
+### A key or button does nothing
+
+1. Check the row it is on with "Press anything", and check the windows have reopened since you changed it.
+2. A press that does two things is on two rows.  Hover the chip to see which.
+3. The wheel moving one game at a time means a key that is a hold on another row is also **Previous** or **Next**.
+4. A controller button is missing.  VPinFE names buttons by position, so look for **South** and **East** rather than A and B.
+5. **Take Picture** does nothing in play.  Read the note under its row.
+6. Nothing saves, and the page says "Read-only on this device".  The file cannot be written.
+
+For a cabinet's buttons, open the Console on the cabinet and try them there.  See [Controls](Controls).
+
+## Feedback devices and DOF
+
+### Test is dimmed on the DOF page
+
+The reason is beside it.
+
+| It says | Do this |
+|---|---|
+| "Turn on Enable DOF first" | Switch on **Enable DOF**. |
+| "A table is playing" | Exit the table.  Visual Pinball holds the boards. |
+| "Download the DOF config first" | Press **Check Now** on the Output page. |
+| "DOF is installed but would not load here" | DOF is present and did not load on this computer.  The log has the reason. |
+
+### A notice says "Could not turn the event on"
+
+- With "DOF is not installed here" under it, this copy of VPinFE has no DOF.  Release builds include it.  A copy run from source needs it fetched.
+- With "DOF did not answer", turn **Enable DOF** off and on, and read the log.
+- With a sentence after it, DOF was asked and said why.  The words after the full stop are DOF's own.
+- "Use a letter and a number, like E905" means the event is not a letter followed by digits.
+
+### Check Now says "Could not check"
+
+| It says | Do this |
+|---|---|
+| "The DOF Config Tool did not accept your API key" | The key is wrong or was changed.  Copy it again from "Cabinets" in the tool. |
+| "Could not reach the DOF Config Tool" | There is no network, or it did not answer within two minutes.  Press again. |
+| "Could not write to the DOF config folder" | The folder is read-only, full or not allowed. |
+| "Could not download the DOF config" | A line of detail follows. |
+| "The DOF config is being downloaded already" | A download is running.  See [Jobs](Jobs). |
+
+**Check Now** is dimmed when there is no key.  Enter one in **DOF Config Tool API Key**.
+
+### The config came down and the lights do not change
+
+"DOF config updated" restarts DOF so it reads the files, but not while a table plays.  Turn **Enable DOF** off and on, or let the next table start.  If a scheduled check seems not to run, look at "Last Checked".  If it never moves, the key is empty or **Download Config** is **Never**.
+
+### The Real DMD panel stays dark or shows the logo
+
+- Dark: **Enable Real DMD** is off, or the panel software could not start.  VPinFE says nothing on a page when that happens, so read the log.
+- The VPinFE logo for every game: the games have no files of the four kinds, or the panel's software does not see the art.  Check the game's `medias` folder.
+- A video does not play and the picture shows.  See the log.
+- Visual Pinball shows nothing on the panel.  Choose the panel again under **Which panel** and open the launcher's Plugins page.  On Windows VPinFE does not write this.
+
+See [DOF-and-Real-DMD](DOF-and-Real-DMD).
+
+## Several machines
+
+### A machine is missing from Devices
+
+1. Press the refresh button once the machine is on and running VPinFE.
+2. A machine with **Device Management** off does not record others.
+3. A network that blocks multicast hides it, so add it by address.  A mobile device is always added by hand.
+
+### A device is Not answering, or Cannot be asked
+
+- **Not answering** means its VPinFE is stopped, the computer is asleep or off, or a firewall blocks its web port.  Its row stays.  **Try Again** on its panel asks once more, and **Forget** removes it.
+- **Cannot be asked** means the entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
+
+See [Devices](Devices).
+
+### A cabinet shows no games, or games without pictures
+
+- The cabinet's **Library** list is empty.  No install with **Library** on has been heard from.  Type its address.
+- No pictures: **Theme Server Address** on the library machine is still 127.0.0.1.  Set it to 0.0.0.0 there, restart that machine, and let port 8000 through its firewall.  This shares read access to the library with the network, so do it on a network you trust.
+- "No library chosen, and this device holds none of its own".  Choose a library, or turn **Library** on and add folders.
+- One game will not start, with "This game is not in any of this device's library folders".  The game is not on the cabinet's disk.  Add the folder that holds it, mount the share, or copy the game.
+
+### A cabinet does not follow a change made on the computer
+
+Settings, launchers and players are per install.  A change reaches the cabinet only as a copy you make, or by changing the cabinet's own Console.
+
+See [Several-Machines](Several-Machines) and [Settings-Network](Settings-Network).
+
+### Sending to a mobile device fails
+
+"Could not send to" a device means it slept or left the network.  Wake it and send again.  On weak wifi, lower **Chunk Size**.  See [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device).
+
+## Backups and upgrades
+
+### A restore or backup does not go through
+
+- No copies: the page says VPinFE keeps one when it upgrades, restores or resets something, and **Back Up Now...** keeps one on request.
+- **Restore...** is greyed out when the original is gone, or a table is playing.
+- A restore that asks to restart includes VPinFE's records, and puts them back as VPinFE closes.
+- "There is nothing to put in a backup" means the choice held nothing, such as a launcher with no settings file yet.  "Could not back up" gives its reason under it.
+- Backups are missing after you changed the folder.  You chose **Leave them**.  Change **Backups Folder** back to see them again.
+
+See [Backups](Backups) and [Backing-Up-and-Moving](Backing-Up-and-Moving).
+
+### VPinFE is reading the wrong folder
+
+Compare the folder with **Configuration** on **About**.  A run started with `--configdir` or `VPINFE_CONFIG_DIR` uses that folder and none of the system ones.  See [File-Locations](File-Locations).
+
+### A copied setup shows things as Not found
+
+Paths on the old computer do not exist on the new one.  Point each library folder at its place with **Change Folder...**.  Launchers show **Program Missing** until you do the same.  The state folder carries the identity of the install it came from, so close VPinFE on the copy and delete `devices.json` in its state folder.  VPinFE makes an identity of its own when it starts.  That file also holds the other installs this one has seen and which Setup steps it has answered, and they start empty.  Leave the rest of the state folder alone unless you mean to lose it: it also holds `watching.json`, the saved job reports and, on Linux, the logs.  [File-Locations](File-Locations) lists where each folder is.
+
+### A collection shows nothing after an upgrade
+
+A collection that matched games by their first letter shows none for a game whose title starts with a digit or symbol.  Save its filter again against `#`.  See [Upgrading](Upgrading).
+
+## Tools and downloads
+
+### A tool says Not found
+
+A row says "Not found" for a program you installed when it is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  `which` or `where` in a terminal gives it.  A warning mark saying "Doesn't work - using {path} instead" means the path you typed is not working.  Fix it, or clear the field.  See [Settings-Tools](Settings-Tools).
+
+### Get FFmpeg fails
+
+"The download wasn't the FFmpeg VPinFE expects" means something between you and the download changed it, or the connection was cut.  Nothing was kept.  Try again later, or install FFmpeg yourself and name it in **FFmpeg Path**.  The dialog and block are macOS and Windows only.
+
+### A start or exit command does nothing
+
+Open the log and look for "Command failed and was allowed to:" or "Ignoring a command that could not be read:".  The second means the whole box was skipped.  Look for a quote that opens and never closes, or a name in braces that is misspelled.
+
+- Exit commands run only when at least one start command did.
+- A pipe or redirect is passed as text.  Put the pipeline in a script.
+- A backslash path on Windows: use forward slashes or put it in double quotes.
+- "still running after" means it ran longer than **Give Each Command** allows.
+- A command that works in a terminal and not here may not be on the path VPinFE has.  Write the full path.
+
+See [Settings-Commands](Settings-Commands).
+
+### A job is stuck
+
+Open **Jobs** and read its detail.  A send to a mobile device or a fetch from the network waits on the other side, so check the device is awake and the network is up.  **Stop** beside it ends it if it can be stopped.  "That is already running" means the same kind of work is in progress.  See [Jobs](Jobs).
+
+### Readings are missing
+
+On the Metrics page, "Could not read this device" means VPinFE could not ask the computer for its figures.  An NVIDIA card needs nvidia-smi.  See [Metrics](Metrics).
+
+## Reading the logs
+
+**Logs** under **System** holds one file for each run, and the current one is called **VPinFE**.  A run that writes 2 MB sets its file aside and starts another, and VPinFE keeps the current file and the three before it.
+
+1. Pick **VPinFE**, and choose **Digest** with **Warning** or **Error** under **All levels**.  The worst and most frequent problems are at the top.
+2. Switch to **Stream** and type part of a row's first line into **Find** to see the whole record with its traceback.
+3. If the problem happened before the last restart, pick **VPinFE previous**.
+4. If the page is empty or an error is missing, check **Log Verbosity** under **Settings > VPinFE > Logging**.  A higher level writes fewer records, and the page shows only the last 512 KB, so **Download** the file.
+5. For a table that did not start, pick **Visual Pinball** and read the end of the file.
+
+See [Logs](Logs).
+
+## Before you ask for help
+
+Collect these, so the answer does not start with questions.
+
+1. _The version._  Open **About** and press **Copy**.  It puts everything a bug report asks for on the clipboard in one block: the version, the build, the operating system, the windowing system, the graphics, the browser and the folders.  It holds your host name and folder paths, which can carry your account name, so read it before you post it.
+2. _The log._  On **Logs**, pick **VPinFE**, open the menu with the tooltip **More**, and choose **Download**.  If the problem happened before the last restart, download **VPinFE previous** too.  To get a run in more detail, set **Log Verbosity** back to Debug, restart VPinFE, repeat what went wrong and download the new file.
+3. _What you did._  What you pressed, what you expected, and what happened, including the exact words on the screen.
+4. _A table's log._  For a table that did not start, download the **Visual Pinball** log as well.
+
+Ask on the [VPC Discord](https://discord.gg/SFBfA6Te2A) in the `vpinfe` channel, or open an [issue](https://github.com/superhac/vpinfe/issues).  See [About](About) and [Logs](Logs).

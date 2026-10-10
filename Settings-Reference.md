@@ -1,0 +1,243 @@
+# Settings Reference
+
+Every setting the Console offers, grouped the way **Settings** groups them. Each table is one page of the group named above it; the key is the name the setting has in the configuration file.
+
+## VPinFE
+
+### VPinFE > Network
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Theme Server Port** | `network.theme_assets_port` | `8000` |  |
+| **Theme Server Address** | `network.theme_assets_bind` | `127.0.0.1` | Which address to serve theme packages and table media on. The default answers this device only. Opening it wider shares read access to your table library. |
+| **WebSocket Bridge Port** | `network.ws_port` | `8002` | Port the frontend windows and the theme use to talk to VPinFE. Reachable from this device only. |
+| **HTTP Port** | `network.http_port` | `8001` | Port this device answers on: the HTTP API, the Console, and the remote and mobile pages. |
+| **Library** | `network.library_url` | empty | Which device this one reads its library from. Empty means it holds its own. Devices on your network are offered; type an address for one that is not. |
+| **Verify Shared Library** | `network.verify_shared_library` | `false` | On startup, check that the library this device reads is the one on disk here, by comparing file hashes. Reports what does not match, and changes nothing. |
+| **HTTP Address** | `network.http_bind` | `0.0.0.0` | Which address to serve on. The default answers every interface - set 127.0.0.1 to reach it only from this device. |
+
+### VPinFE > Logging
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Log Verbosity** | `logger.level` | `debug` | Choices: `debug` (Debug), `info` (Info), `warning` (Warning), `error` (Error). |
+| **Log to Terminal** | `logger.terminal` | `true` |  |
+
+### VPinFE > Backups
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Backups Folder** | `backups.folder` | empty | Where Back up now keeps its backups. Changing it asks whether to move the backups already taken. |
+
+### VPinFE > Console
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Look** | `console.appearance` | `synthwave` | How the Console and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
+| **Show** | `console.thumbnail` | `wheel` | The picture beside a game, table or collection's name in the Console's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
+| **Shape** | `console.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
+| **Height** | `console.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
+| **Frame** | `console.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
+| **Date Format** | `console.dates` | `language` | How a day is written, wherever the Console shows one. Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
+| **Time Format** | `console.times` | `24h` | How a time of day is written, where the Console shows one. Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
+| **Relative Dates** | `console.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
+| **Units** | `console.units` | `region` | How the Console writes a length. By default this computer's country decides. Choices: `region` (By region), `cm` (Centimeters (cm)), `in` (Inches (in)). |
+| **Rows to Hide** | `console.hidden_overview` | empty | Overview rows that stay quiet. A row left on reports whatever it finds. |
+
+### VPinFE > Commands
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Give Each Command** | `commands.timeout` | `15` | Seconds to wait for a command before giving up. |
+| **When VPinFE Starts** | `commands.on_vpinfe_start` | empty | One command per line, run as VPinFE starts and before its services do. Arguments split the way a shell splits them; for a pipe, point at a script. |
+| **When VPinFE Exits** | `commands.on_vpinfe_exit` | empty | Run last. These run even if VPinFE is stopping because something went wrong. |
+
+### VPinFE > Tools
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **RAR Tool Path** | `tools.rar_path` | empty | Needed to import RAR archives: unar, unrar, 7-Zip or bsdtar. |
+| **FFmpeg Path** | `tools.ffmpeg_path` | empty | Needed to record media. |
+| **grim Path** | `tools.grim_path` | empty | Needed to record pictures of the screens. |
+| **wf-recorder Path** | `tools.wf_recorder_path` | empty | Needed to record video of the screens. |
+| **GStreamer Path** | `tools.gstreamer_path` | empty | Needed to record on KDE Plasma and GNOME. |
+| **wtype Path** | `tools.wtype_path` | empty | Needed on Wayland to press a table's keys. |
+| **ydotool Path** | `tools.ydotool_path` | empty | Needed on Wayland to press a table's keys. |
+| **nvidia-smi Path** | `tools.nvidia_smi_path` | empty | Needed to read NVIDIA graphics cards. |
+| **nvtop Path** | `tools.nvtop_path` | empty | Needed to read graphics cards VPinFE cannot read itself. |
+
+## Hardware
+
+### Hardware > Displays
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Screen** | `windows.playfield.screen_id` | `0` |  |
+| **Mounting** | `windows.playfield.orientation` | `landscape` | How the playfield screen is physically mounted in the cabinet. This rotates nothing by itself - it tells themes what shape to lay out for. Choices: `landscape` (Landscape), `portrait` (Portrait). |
+| **Rotation** | `windows.playfield.rotation` | `0` | How far VPinFE turns its own display so it faces the player, on top of any turn your operating system already makes. Choices: `0` (0°), `90` (90°), `180` (180°), `270` (270°). |
+| **Screen** | `windows.backglass.screen_id` | empty |  |
+| **Window Override** | `windows.backglass.override` | empty | Position and size for this window, as x,y,width,height. Empty means no override. |
+| **Screen** | `windows.scoreview.screen_id` | empty |  |
+| **Window Override** | `windows.scoreview.override` | empty | Position and size for this window, as x,y,width,height. Empty means no override. |
+| **Screen** | `windows.topper.screen_id` | empty |  |
+| **Enable Real DMD** | `real_dmd.enabled` | `false` |  |
+| **Enable PIN2DMD** | `real_dmd.pin2dmd_enabled` | `false` |  |
+| **Pixelcade Serial Port** | `real_dmd.pixelcade_serial_port` | empty |  |
+| **ZeDMD Serial Port** | `real_dmd.zedmd_serial_port` | empty |  |
+| **ZeDMD Wi-Fi Address** | `real_dmd.zedmd_wifi_address` | empty |  |
+
+### Hardware > Input
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Previous** | `input.previous` | `key:ArrowLeft,key:ShiftLeft,pad:standard/button:14,pad:standard/button:6` |  |
+| **Next** | `input.next` | `key:ArrowRight,key:ShiftRight,pad:standard/button:15,pad:standard/button:7` |  |
+| **Page Previous** | `input.page_previous` | `key:PageUp,key:ArrowUp,pad:standard/button:12,pad:standard/button:4` |  |
+| **Page Next** | `input.page_next` | `key:PageDown,key:ArrowDown,pad:standard/button:13,pad:standard/button:5` |  |
+| **Select** | `input.select` | `key:Enter,pad:standard/button:0` |  |
+| **Back** | `input.back` | `key:Escape,key:KeyB,pad:standard/button:1` |  |
+| **Menu** | `input.menu` | `key:KeyM,pad:standard/button:9` |  |
+| **Collection Menu** | `input.collection_menu` | `key:KeyC,pad:standard/button:8` |  |
+| **Tutorial** | `input.tutorial` | `key:KeyT` |  |
+| **Quit** | `input.exit` | `key:Escape@hold:1500,key:KeyQ,pad:standard/button:1@hold:1500` |  |
+| **Take Picture** | `input.take_picture` | empty | Pauses the game. Press again to take a picture of the screens; Back resumes. |
+
+### Hardware > Output
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Enable DOF** | `dof.enabled` | `false` |  |
+| **DOF Config Tool API Key** | `dof.config_tool_api_key` | empty | Downloads your DOF config. Sign in to the tool and copy the key from Cabinets. |
+| **Download Config** | `dof.download_config` | `weekly` | How often to ask the DOF Config Tool for newer config. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+
+### Hardware > Recording
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Length** | `capture.length` | `20` | Seconds of each screen to record. |
+| **Wait** | `capture.wait` | `15` | Seconds after the table has started before recording begins. |
+| **Picture At** | `capture.picture_at` | `5` | Seconds into the recording that each picture is taken. |
+| **Frame Rate** | `capture.fps` | `30` | Choices: `30`, `60`. |
+| **Size** | `capture.size` | `1920` | Choices: `1920` (1920 on the Long Side), `screen` (Screen's Own). |
+| **Video Format** | `capture.video_codec` | `auto` | Automatic records a format this device's frontend can play. Choices: `auto` (Automatic), `h264` (H.264), `vp9` (VP9). |
+| **Quality** | `capture.quality` | `standard` | High is sharper, in larger files. Choices: `standard` (Standard), `high` (High). |
+| **Playfield Orientation** | `capture.playfield_orientation` | `bottom_right` | Which way round the playfield is stored. Choices: `bottom_right` (Bottom at Right), `bottom_left` (Bottom at Left), `upright` (Upright). |
+| **Sound** | `capture.sound` | `false` | Record the table's sound as a file of its own. |
+| **Sound From** | `capture.sound_source` | empty | A sound source by name. |
+| **Record Command** | `capture.record_command` | empty | The command that records each screen. |
+| **Encode Command** | `capture.encode_command` | empty | Turns each recording into the stored file. |
+
+## Library
+
+### Library > Folders
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Ask Where a New Game Goes** | `updates.ask_where_new_games_go` | `true` | On, adding a game asks which folder it goes to. Off, it goes to the folder marked for them. |
+| **New Games Folder** | `updates.new_games_location` | empty | The folder a new game is created in. Set from the library's folders. |
+| **Manufacturer Logos Folder** | `media.manufacturer_logos_dir` | empty | Put one image per manufacturer here, named for the manufacturer. |
+
+### Library > Media
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Playfield Media** | `media.playfield_variant` | `table` | Which playfield media this library holds: table.png, or fss.png for captures made in Visual Pinball's Full Single Screen mode. Choices: `table` (Standard), `fss` (Full Single Screen). |
+| **Playfield Resolution** | `media.playfield_resolution` | `4k` | Choices: `4k` (4K), `1k` (1K). |
+| **Playfield Video Resolution** | `media.playfield_video_resolution` | `1k` | Choices: `4k` (4K), `1k` (1K). |
+| **Wheel Set** | `media.wheelset` | empty | An alternate wheel style, kept in a folder under medias/wheels/ in the game's folder. A game without it keeps its own wheel. A theme can override this. |
+| **Thumbnail Cache Max (MB)** | `media.thumb_cache_max_mb` | `500` |  |
+
+### Library > Automatic
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Match New Games** | `updates.match_new_games` | `true` | When VPinFE finds a new game, match it to the spreadsheet from its folder name. |
+| **Get Media for New Games** | `updates.get_media_for_new_games` | `true` | Gets the media a new game is missing, online once matched or from its backglass file, and never replaces any. For games already here, use Get missing media. |
+| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | When VPinMediaDB replaces media VPinFE downloaded for you. Media you added or changed is never touched. |
+| **Update Game Details** | `updates.update_game_details` | `never` | How often to copy name, year, type, themes and guides from the spreadsheet onto matched games. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Re-Read the Library Every** | `updates.refresh_minutes` | `0` | How often to re-read the library from disk. It picks up media and assets, not just tables. A read walks every game folder, so it is slow over a network share. |
+| **Download Spreadsheet** | `updates.download_spreadsheet` | `daily` | How often to fetch the spreadsheet. Matching and release lists read this copy. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+
+## Frontend
+
+### Frontend > Presentation
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Cabinet Mode** | `presentation.cab_mode` | `false` | Presents VPinFE for playing standing at a cabinet: larger text and targets, and no controls that need a mouse. It does not rotate anything. |
+| **Playfield Media Rotation** | `presentation.playfield_media_rotation` | `auto` | How far to turn playfield media so it fills the screen. Choices: `auto` (Auto), `0` (0°), `90` (90°), `180` (180°), `270` (270°). |
+| **Playfield Media Priority** | `presentation.playfield_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
+| **Backglass Media Priority** | `presentation.backglass_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
+| **Score View Media Priority** | `presentation.scoreview_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
+| **Real DMD Media Priority** | `presentation.real_dmd_media_priority` | `color` | Choices: `color` (Color), `standard` (Standard). |
+
+### Frontend > Behaviors
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Page By** | `behavior.paging_group` | `sort` | Choices: `sort` (Sort Order), `count` (Fixed Count). |
+| **Paging Size** | `behavior.paging_size` | `10` |  |
+| **Open On** | `behavior.startup_collection` | empty | The collection shown first, or Last Collection for the one shown last. |
+| **Restore Last Table** | `behavior.restore_last_table` | `true` |  |
+| **Enable Splash Screen** | `behavior.splashscreen` | `false` |  |
+| **Confirm Before Exit** | `behavior.confirm` | `false` | Ask before quitting VPinFE or powering off this device. Closing the frontend never asks. |
+| **Hide Quit from the Main Menu** | `behavior.hide_quit_button` | `false` |  |
+| **Mute Frontend Audio** | `behavior.mute_audio` | `false` |  |
+
+### Frontend > Themes
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Active Theme** | `themes.active` | `Revolution` |  |
+| **Theme Lists** | `themes.registries` | `https://raw.githubusercontent.com/superhac/vpinfe-themes/master/themes.json` | Theme Lists, most trusted first. Only themes from the VPinFE Theme List are installed on their own. |
+| **Single Themes** | `themes.repositories` | empty | Single Themes, one repository each. They come before the Theme Lists. None is installed on its own. |
+| **Check Sources** | `themes.refresh` | `daily` | How often to check for new themes and updates. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+
+### Frontend > Commands
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **When Any Table Starts** | `table_commands.on_start` | empty | Run before every table, whichever launcher plays it, and before that launcher's own commands. |
+| **When Any Table Exits** | `table_commands.on_exit` | empty | Run after every table. They run whenever the ones above ran, even if the table never started. |
+| **A Failure Stops the Launch** | `table_commands.start_required` | `false` | On, a command that fails before a table starts stops it launching. Off, the failure is noted and the table starts anyway. |
+
+### Frontend > Browser
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Browser Program** | `chromium.path` | empty | The browser the frontend's windows open in. |
+| **Default Options** | `chromium.defaults` | `true` | Full screen, autoplay, no Chrome prompts. Off leaves only what positions a window. |
+| **Leave Out** | `chromium.options_exclude` | empty | Built-in options to drop, named without their value. |
+| **Additional Options** | `chromium.options` | empty | Added after the defaults. Where one sets the same option, yours is used. For example, --ozone-platform=x11. |
+
+## Settings no page offers
+
+These are read from the configuration file, or set by a feature that draws them itself.
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Media Kinds to Hide** | `library.hidden_media_kinds` | empty | Kinds of media this library does not collect. VPinFE stops showing and counting them; the files stay where they are. |
+| **Asset Kinds to Hide** | `library.hidden_asset_kinds` | empty | Kinds of supporting file this library does not collect - an all-EM library has no ROMs. A table that will not launch still says so. |
+| **Online Sources to Hide** | `library.hidden_sources` | empty | Online sources VPinFE does not search for media. |
+| **Checks to Hide** | `library.hidden_checks` | empty | Library checks that stay quiet. A check left on reports every table it finds a gap in. |
+| **Switched-Off Extensions** | `extensions.switched_off` | empty | Extensions that stay unloaded. One installed later starts switched on. |
+| **Device Name** | `device.name` | empty | What to call this device where one is listed. Defaults to its hostname. |
+| **Features** | `device.features` | `library,frontend,devices,overview` | What this device is for. Each one you add appears in the Console. |
+| **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |
+| **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
+| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file goes to the device in place of its own settings. |
+| **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device. Copy a table's settings file, add the word before .ini, and the device gets that copy. |
+
+## Kept by VPinFE
+
+VPinFE writes these itself; they are listed so a configuration file that holds them is not a surprise.
+
+| Key | Default |
+|---|---|
+| `general.game_root_dir` | empty |
+| `device.setup_pending` | `false` |
+| `vpinplay.sync_on_exit` | `false` |
+| `vpinplay.api_endpoint` | `https://api.vpinplay.com:8888` |
+| `vpinplay.user_id` | empty |
+| `vpinplay.initials` | empty |
+| `vpinplay.machine_id` | empty |
