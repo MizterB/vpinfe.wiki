@@ -34,8 +34,6 @@ On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.ar
 | Windows | Unpack the release and double-click `vpinfe.bat`.  From a terminal, run `vpinfe.bat` in the folder.  Always use the batch file; starting it any other way causes window focus problems. |
 | macOS | The zip holds a disk image.  Open it and drag VPinFE to Applications.  Apple has not notarized the app, so macOS asks you to allow it before it will open.  A community [written guide](https://www.majorfrenchy.com/blog/2026/03/05/vpinfe-macos/) and a [video](https://www.youtube.com/watch?v=YD4eZIqHypw) walk through it. |
 
-<!-- SCREENSHOT installation-mac-allow.png | the macOS prompt that asks to allow the unsigned app -->
-
 ## The Console
 
 The first time VPinFE starts, it opens the Console on [Setup](Setup).  Setup asks how you play, how the Console should look, which screen is which on a cabinet, your controls, which Visual Pinball to run and where your games are.  It takes a few minutes, and everything it sets can be changed later under [Settings](Settings).
