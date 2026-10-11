@@ -4,7 +4,7 @@ VPinFE can close itself, restart itself, or ask the operating system to power th
 
 You come here to power off or restart the cabinet from the frontend, or from the Console on another computer when the cabinet is across the room.  [The-Frontend](The-Frontend) shows the menu this starts from, and [Controls](Controls) shows the keys that open it.
 
-<!-- SCREENSHOT shutdown-power-menu.png | the Console's power menu open at the foot of the rail, with Reboot and Power off in red -->
+![the Console's power menu open at the foot of the rail, with Reboot and Power off in red](images/shutdown-power-menu.png)
 
 ## What can be asked for
 

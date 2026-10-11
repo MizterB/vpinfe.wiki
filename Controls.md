@@ -4,7 +4,7 @@ The frontend is driven by a short list of actions: move along the wheel, jump a 
 
 You come here when you set up a new cabinet, when a button does the wrong thing, or when you want the wheel to move on keys that suit your hands.
 
-<!-- SCREENSHOT controls-input.png | Settings > Hardware > Input with a row being changed -->
+![Settings > Hardware > Input with a row being changed](images/controls-input.png)
 
 These keys move around VPinFE.  The keys a table uses while you play it belong to Visual Pinball, and live on [Launchers](Launchers) under its **Input** page.
 

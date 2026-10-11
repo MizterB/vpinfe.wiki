@@ -4,7 +4,7 @@ The **Library** group in [Settings](Settings) is where you say what your library
 
 Come here when a count on [Overview](Overview) reports something you do not keep, such as ROMs in an all-EM library, when you want VPinFE to stop fetching media or to start, or when you want it to re-read a library that changes on disk.  Each page is below, with every control on it.
 
-<!-- SCREENSHOT settings-library-media.png | Settings > Library > Media with the Kinds switches and the Online Sources list -->
+![Settings > Library > Media with the Kinds switches and the Online Sources list](images/settings-library-media.png)
 
 The pages are there when this device curates a library, and **Folders** is also there on a device that plays games.  If **Library** is missing from the left of Settings, turn on the feature of that name under **Features** on **This Device**, as [Settings-This-Device](Settings-This-Device) describes.
 

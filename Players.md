@@ -2,7 +2,7 @@
 
 _Players_ are the people who play on this install.  Each has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players-and-High-Scores](Players-and-High-Scores) explains how a play or a score reaches a player.  This page is about keeping the list of them.
 
-<!-- SCREENSHOT players-page.png | the Players page with a player open on its Details section -->
+![the Players page with a player open on its Details section](images/players-page.png)
 
 There are three kinds.
 

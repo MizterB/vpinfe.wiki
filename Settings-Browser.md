@@ -4,7 +4,7 @@ The frontend is a web page, and it is shown in a web browser that VPinFE opens f
 
 Most devices never need this page.  You come here for one of three reasons: the page tells you the browser cannot play your videos, the frontend's windows misbehave and you want to see exactly how they are started, or you need one extra flag for your graphics setup.
 
-<!-- SCREENSHOT settings-browser.png | Settings > Frontend > Browser with the status block and Effective Options in Breakdown view -->
+![Settings > Frontend > Browser with the status block and Effective Options in Breakdown view](images/settings-browser.png)
 
 The note at the top reads "The frontend's browser and its starting flags. Wrong flags stop it starting. Changes take effect when the windows reopen."  Nothing on this page applies to a window that is already open.  Close the frontend and open it again, or restart VPinFE.
 

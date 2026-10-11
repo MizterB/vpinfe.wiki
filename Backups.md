@@ -4,7 +4,7 @@
 
 You do not have to do anything for the automatic ones.  They exist so that the answer to "can I get that back?" is nearly always yes.  Most of what you do here is look, and restore when something went wrong.
 
-<!-- SCREENSHOT backups-page.png | the Backups page on Everything with a copy open in the panel -->
+![the Backups page on Everything with a copy open in the panel](images/backups-page.png)
 
 ## The list
 

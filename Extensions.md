@@ -2,7 +2,7 @@
 
 An _extension_ adds a feature to VPinFE without being part of it.  Each has a page of its own under **Extensions** on [Settings](Settings), named for it.  The Console draws the page, so every extension looks and behaves the same way, and you read it once to know them all.  There you switch an extension on or off, set the options it offers, run the actions it provides, see what it is holding and read what it is allowed to do.
 
-<!-- SCREENSHOT extensions-page.png | the VPinPlay page under Settings > Extensions -->
+![the VPinPlay page under Settings > Extensions](images/extensions-page.png)
 
 ## What comes with VPinFE
 

@@ -2,7 +2,7 @@
 
 A cabinet is rarely played by one person.  VPinFE keeps the people who play as **Players**, so a game you play counts for you, a game a friend plays counts for them, and a score goes to whoever earned it.  An install with one player never meets any of this.  The owner is there from the start and everything counts for the owner.
 
-<!-- SCREENSHOT players-and-scores-flow.png | the Main Menu with Who's Up open beside a game's High Scores -->
+![the Main Menu with Who's Up open beside a game's High Scores](images/players-and-scores-flow.png)
 
 ## Two rules
 

@@ -4,7 +4,7 @@
 
 Most people come here with one of three questions: "is this machine struggling?", "what is eating the processor?" or "where did my disk space go?"  Each is answered below.
 
-<!-- SCREENSHOT metrics-page.png | the Metrics page -->
+![the Metrics page](images/metrics-page.png)
 
 ## The page
 

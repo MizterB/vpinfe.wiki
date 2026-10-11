@@ -4,7 +4,7 @@ A _theme_ is how the frontend looks and what it shows.  **Themes** lists every t
 
 Most people open it for one of three reasons: to try another look, to take an update, or to add a theme from somewhere else.  Each is a few clicks, and each is below.
 
-<!-- SCREENSHOT themes-page.png | the Themes page with an installed theme open in the panel -->
+![the Themes page with an installed theme open in the panel](images/themes-page.png)
 
 ## The grid
 

@@ -4,7 +4,7 @@ This is where you decide which ports and addresses VPinFE answers on, who can re
 
 Most people come here with one of four questions: "how do I reach the Console from another computer?", "how do I keep it to this computer?", "why does it say a port is in use?" and "how do I make this cabinet play a library held on another computer?"  Each is answered below.
 
-<!-- SCREENSHOT settings-network.png | Settings > VPinFE > Network with Local Services and Remote Services -->
+![Settings > VPinFE > Network with Local Services and Remote Services](images/settings-network.png)
 
 The page head reads "Changes take effect after VPinFE restarts."  Every setting here is read once, when VPinFE starts, so none of them changes anything until then.  After you change one, a chip reading "Restart needed" appears beside it, and the Console keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you put the setting back.  [The-Console](The-Console) covers that line.
 

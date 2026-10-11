@@ -4,7 +4,7 @@
 
 You come here with a question about a machine, not a file: "Which of my games have no match on the spreadsheet?", "What is this one rated?", "Which have I never played?", "Which are missing a backglass?"  The page answers each with a view, and every view is the same list with different columns.  Select a game and the panel on the right holds everything about it: its match, its details, what is yours, how it plays, its high scores, its collections, its media, its supporting files and its guides.
 
-<!-- SCREENSHOT games-page.png | the Games page with a game selected and its panel open -->
+![the Games page with a game selected and its panel open](images/games-page.png)
 
 The page has three parts: the grid on the left, the panel on the right for the row you select, and a foot under the grid with a count, the selection's menu and **Reload from Disk**.  When the library has no games yet, the page says "Games show up here once a folder of them is added under Settings › Library › Folders", with a **Reload from Disk** button beside it.
 

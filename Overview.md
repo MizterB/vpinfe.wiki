@@ -2,7 +2,7 @@
 
 Overview is the front page of the Console.  It shows the game you played last, or the one that is running, the games before it, what needs you, how big the library is and what media it holds, and the latest jobs.  It is the page the Console opens on when it has no page of yours to go back to, and the page to open after a change to the library, because what stops a game running or looking right is listed here as a row with a count, and a click on the row opens the games it counted.
 
-<!-- SCREENSHOT overview.png | the Overview page with the Last Played card on top, Recently Played under it, Needs You and Library Metadata on the left and Library and Recent Jobs on the right -->
+![the Overview page with the Last Played card on top, Recently Played under it, Needs You and Library Metadata on the left and Library and Recent Jobs on the right](images/overview.png)
 
 The page reads top to bottom: the card for the game last played or playing now, a card for each job that is running, the **Recently Played** strip, then two columns.  The left column holds **Needs You** and **Library Metadata**.  The right column holds **Library** and **Recent Jobs**.  Where the page has room the columns sit side by side, and where it does not - a narrow window, or the page squeezed by an open panel - the right column sits below the left.  The subtitle under the title reads "What needs you, and what has been happening".
 

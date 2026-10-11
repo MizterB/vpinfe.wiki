@@ -4,7 +4,7 @@ If your tables are in PinballX, PinballY or PinUP Popper, VPinFE can read that l
 
 You come here once, when you move to VPinFE, or again when you want to bring over a second library.  The import asks a few questions, shows you exactly what it will do, and only then starts.  Most of the questions have an answer already chosen from what it found, so a first import is mostly a matter of reading each page and pressing the forward button.
 
-<!-- SCREENSHOT importing-start.png | the first page, Import a Library, with Coming From and Folder -->
+![the first page, Import a Library, with Coming From and Folder](images/importing-start.png)
 
 ## Where to start it
 
@@ -36,7 +36,7 @@ Each page opens with what the import found already chosen.  A page with nothing 
 
 A step that takes longer than a second, such as reading a large source or matching games to the spreadsheet, shows a bar and a line about what it is doing just above the buttons.  The line says "Working" until the step reports more, and then says what it is on, with "({done} of {total})" after it when it knows the total.  The forward button is dimmed until the step is done.  **Back** and **Cancel** stay available.
 
-<!-- SCREENSHOT importing-tables.png | the Tables page with the chips and a filter -->
+![the Tables page with the chips and a filter](images/importing-tables.png)
 
 ## The summary
 
@@ -54,7 +54,7 @@ Under the rows are notes on what the import found while reading, such as a file 
 
 The button says what it will do: **Copy N tables**, **Move N tables**, **Put N tables in folders**, **Use this folder** or **Import N games**.  When there is nothing left to import it says "Nothing left to import" and the button cannot be pressed.
 
-<!-- SCREENSHOT importing-summary.png | the This is what will happen page -->
+![the This is what will happen page](images/importing-summary.png)
 
 ## After you press the button
 

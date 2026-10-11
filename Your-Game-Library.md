@@ -32,7 +32,7 @@ Each row says what the disk says every time the page draws: **Ready**, **Read-on
 
 Below the folders, **Manufacturer Logos Folder** is where you put one image per manufacturer, named for the manufacturer.  It takes effect after VPinFE restarts.
 
-<!-- SCREENSHOT library-folders.png | Settings > Library > Folders with two folders and a New games go here marker -->
+![Settings > Library > Folders with two folders and a New games go here marker](images/library-folders.png)
 
 ## Inside a game folder
 
@@ -84,6 +84,6 @@ VPinFE writes a `.info` file in each game folder and keeps it current.  It holds
 
 Each game is matched to its [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) entry from the folder name.  **Auto-Match**, in the menu on the **Games** page, matches the games you select again from their folder names, and a match you picked yourself stays.  A game it could not match is listed as **Unmatched**.  Open it and use **Match to VPS...**.
 
-<!-- SCREENSHOT library-unmatched.png | the Games page with the Unmatched filter and Match to VPS... in a game -->
+![the Games page filtered to a game that is not matched, with its panel open on Match to VPS...](images/library-unmatched.png)
 
 [Adding-Tables](Adding-Tables) covers bringing a new table in, and [Games](Games) and [Tables](Tables) cover managing them in the Console.

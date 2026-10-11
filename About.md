@@ -2,7 +2,7 @@
 
 **About** says which VPinFE this is and what it runs on.  It is the page to copy from when you report a bug, because half of what looks like a bug is VPinFE reading a different folder than the one you edited.
 
-<!-- SCREENSHOT about-page.png | the About page -->
+![the About page](images/about-page.png)
 
 Most people come here with one of three questions: "which version is this?", "what do I paste into a bug report?" or "which folder is VPinFE reading?"  Each is answered below.
 

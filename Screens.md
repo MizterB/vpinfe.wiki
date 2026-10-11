@@ -4,7 +4,7 @@ VPinFE shows the frontend on up to four screens: the **Playfield**, the **Backgl
 
 You come here when you build or change a cabinet, when you add a screen, or when a window turns up on the wrong one.  The picture is the whole job: it draws your cabinet as its parts, draws the screens the computer has, and lets you put one on the other.
 
-<!-- SCREENSHOT screens-displays.png | Settings > Hardware > Displays on a cabinet with four screens -->
+![Settings > Hardware > Displays on a cabinet with four screens](images/screens-displays.png)
 
 You set them in two places, which are the same controls: the **Screens** step of [Setup](Setup), asked as "Which screen is which?", and **Settings > Hardware > Displays**.  A change is saved as you make it.  The playfield's takes effect when the windows reopen, and the others after VPinFE restarts, and the page says so beside the setting.
 
@@ -35,7 +35,7 @@ With **Cabinet Mode** on, the playfield's box carries four arrows, and **Show Nu
 
 What this writes is two settings of the playfield window.  **Rotation** is how far VPinFE turns its own display so it faces the player, on top of any turn the operating system already makes.  **Mounting** says whether the screen is landscape or portrait in the cabinet, and tells themes what shape to lay out for.  It rotates nothing by itself.  The page works Mounting out from the arrow and the screen's shape, and again whenever you move a different screen onto the playfield.  They are not drawn as settings of their own, since the arrows are the way to set them.
 
-<!-- SCREENSHOT screens-show-numbers.png | the numbers and the arrow on the playfield screen of a cabinet -->
+![the numbers and the arrow on the playfield screen of a cabinet](images/screens-show-numbers.png)
 
 Without **Cabinet Mode** the arrows are not shown, because a computer on a desk has no cabinet to point anywhere in.
 

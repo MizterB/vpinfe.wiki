@@ -4,7 +4,7 @@ Two kinds of hardware on a cabinet answer to the game: feedback devices such as 
 
 You come here when you have feedback devices or a real DMD and want VPinFE to drive them.  The settings are on **Settings > Hardware > Output** for DOF and in the **Real DMD** section of **Settings > Hardware > Displays** for the panel, and [Settings](Settings) says how those pages work.  This page covers what each control does, what VPinFE does with the hardware around a game, and what it says when something does not answer.
 
-<!-- SCREENSHOT dof-output.png | Settings > Hardware > Output with a key entered and a test event ready -->
+![Settings > Hardware > Output with a key entered and a test event ready](images/dof-output.png)
 
 ## What DOF is
 

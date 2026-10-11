@@ -4,7 +4,7 @@ A _collection_ is a named group of games that the frontend offers as a list to b
 
 You come here to give your library shapes that suit how you play: the games from one maker, the ones your family likes, the ones you have not tried yet.  Each collection is a list in the frontend, and which ones appear, in what order and with what first is yours to say.
 
-<!-- SCREENSHOT collections-page.png | the Collections page with a smart collection open on its Games section -->
+![the Collections page with a smart collection open on its Games section](images/collections-page.png)
 
 ## Two kinds
 

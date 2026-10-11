@@ -4,7 +4,7 @@ _Media_ is what a game looks and sounds like in the frontend: its playfield, bac
 
 You come here with a question about files: "Which of my games have no wheel?", "Which pictures were left behind when I replaced a table?", "Where did this backglass come from?", "Which games still need a playfield video?"  Each is a view, and each ends in an action you can run on a whole selection.
 
-<!-- SCREENSHOT media-page.png | the Media page on the Have view with a media file open in the panel -->
+![the Media page on the Have view with a media file open in the panel](images/media-page.png)
 
 The page has three parts: the grid on the left, the panel on the right for the row you select, and a foot under the grid with a count, the selection's menu and a refresh button.
 

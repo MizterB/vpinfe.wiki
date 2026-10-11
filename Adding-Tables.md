@@ -4,7 +4,7 @@ A downloaded table is usually a `.vpx` alone, or a zip with the table and its ex
 
 You come here with a table you have just downloaded, or one that someone sent you, and you want it in the library.  There are four ways in: drop it on the Console, use **Add Table…** on a game, put the folder in yourself, or point VPinFE at a folder it should leave where it is.  All of them end in the same place, a game you can see in [Games](Games) and [Tables](Tables).
 
-<!-- SCREENSHOT adding-drop.png | a zip being dragged over the Games page -->
+![a zip dragged over a game in the Games list, with that game lit as the place it will go](images/adding-drop.png)
 
 ## Drop it on the Console
 
@@ -32,7 +32,7 @@ Untick a row to leave that file out.  A line over the buttons counts what is lef
 
 Files that cannot come across are listed under "Not imported ({count})", each as its kind and the reason,.  They do not stop the rest.
 
-<!-- SCREENSHOT adding-import-plan.png | the import dialog for a dropped zip, with the folder name field and a row for each file -->
+![the import dialog for a dropped zip, with the folder name field and a row for each file](images/adding-import-plan.png)
 
 If you cancel, the files you dropped are thrown away and nothing changes.  If you press **Import** and nothing is ticked, the Console says "Nothing was selected, so nothing was imported".  When it finishes it says "Imported {count} item(s)", and the grid reads the library again so the new game is there.
 
@@ -52,7 +52,7 @@ It does not ask when there is nothing to choose.  If the folder it would use can
 
 Use this when you have the table file but want to say which game it belongs to, or when the file is somewhere other than the computer you are using.  Select a game and press **Add Table…** in its panel, under the tables.  The dialog is titled "Add a Table to “{name}”".
 
-<!-- SCREENSHOT adding-add-table.png | the Add a Table dialog with its three tabs -->
+![the Add a Table dialog with its three tabs](images/adding-add-table.png)
 
 - **Upload** takes a table dropped on it, or **Choose Files** or **Choose a Folder** on the computer you are using.  Its extras can come along: the dialog says so, "Its backglass, INI, script and point of view can come along".  What you send goes through the same plan as a drop.
 - The tab named for the machine VPinFE runs on browses that machine's folders.  Use it when the table is already on the cabinet, or on a share it can see.  It has two ways to take the file, and the choice is made on what each one does:

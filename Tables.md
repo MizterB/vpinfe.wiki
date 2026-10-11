@@ -4,7 +4,7 @@
 
 You come here with a question about a file, not a game: "Which of these is the one that plays?", "Which tables have a newer version?", "Which ones run on FlexDMD?", "Which launcher is this on?"  The page answers each with a view, and every view is the same list with different columns.
 
-<!-- SCREENSHOT tables-page.png | the Tables page with a table selected and its Table section open -->
+![the Tables page with a table selected and its Table section open](images/tables-page.png)
 
 The page has three parts: the grid on the left, the panel on the right for the row you select, and a foot under the grid with a count, the selection's menu and **Reload from Disk**.  When the library has no tables yet, the page says that tables will show up once a folder is added and links to the Folders page, which [Your-Game-Library](Your-Game-Library) covers.
 

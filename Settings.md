@@ -4,7 +4,7 @@
 
 Only the groups for what this install does are shown.  A device that only plays games has no **Library** pages to curate, and a device that only manages one has no **Hardware** pages.  **Features** under **VPinFE > This Device** decides which, and [Setup](Setup) asks the first time.  Every setting, with its key and its default, is in [Settings-Reference](Settings-Reference).  This page says what each page is for and how to read it.
 
-<!-- SCREENSHOT settings-page.png | Settings with the groups listed on the left and a page open -->
+![Settings with the groups listed on the left and a page open](images/settings-page.png)
 
 ## When a change takes effect
 

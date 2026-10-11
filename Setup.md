@@ -6,7 +6,7 @@ Press **Finish later** to leave.  The Console then keeps a line above every page
 
 If the first run is on a cabinet with no mouse, the first page says "From another computer, open" and the address.  Open that address in a browser on any computer on your network and finish Setup there.
 
-<!-- SCREENSHOT setup-welcome.png | the Welcome to VPinFE step with Desktop and Cabinet -->
+![the Welcome to VPinFE step with Desktop and Cabinet](images/setup-welcome.png)
 
 ## The steps
 
@@ -33,7 +33,7 @@ Pick the look of the Console from four miniatures: **System**, which follows thi
 
 On a cabinet, say which screen is the playfield, the backglass, the DMD and the topper.  The step shows the screens VPinFE found, and below them the DMD and where the windows go.  The same controls are on **Settings > Hardware > Displays**, and [Screens](Screens) explains each part.  If you chose **Desktop**, this step is left out.
 
-<!-- SCREENSHOT setup-screens.png | the Which screen is which? step on a three-screen machine -->
+![the Which screen is which? step on a three-screen machine](images/setup-screens.png)
 
 ### Controls
 
@@ -55,7 +55,7 @@ Say where your games are:
 - **In another frontend**: import from PinUP Popper, PinballX or PinballY.  [Importing-a-Library](Importing-a-Library) walks through it.
 - **None yet**: pick or make a folder where new tables will go.  The picker can create the folder for you.
 
-<!-- SCREENSHOT setup-tables.png | the Where are your tables? step with the three answers -->
+![the Where are your tables? step with the three answers](images/setup-tables.png)
 
 When an import is needed, Setup closes once it has started and the import carries on in **Jobs**, where you can watch it.
 

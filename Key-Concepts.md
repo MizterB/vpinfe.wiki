@@ -4,7 +4,7 @@ This page is the short list of words VPinFE uses, read before you set it up.  Ea
 
 If you only want one answer: _a game is the machine, and a table is one way to play it._  Medieval Madness is a game.  A desktop build of it and a VR build of it are two tables of that one game.
 
-<!-- SCREENSHOT key-concepts-games-and-tables.png | the Games page with a game that has two tables open, its Tables block listing both -->
+![the Games page with a game that has two tables open, its Tables block listing both](images/key-concepts-games-and-tables.png)
 
 ## The Console and the frontend
 

@@ -4,7 +4,7 @@
 
 You come here when you run more than one machine, such as a cabinet and a desktop, and want to see them side by side: what is on, which version each runs, what one has written in its log, and whether it has a newer release waiting.  From here you can also update a machine, close the table it is playing, or restart it, without walking over to it.
 
-<!-- SCREENSHOT devices-page.png | the Devices page with a device open on its Details section -->
+![the Devices page with a device open on its Details section](images/devices-page.png)
 
 Devices needs the **Device Management** feature, which is switched on under **Features** on **Settings > VPinFE > This Device**.  [Several-Machines](Several-Machines) explains how machines are meant to work together.
 

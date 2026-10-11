@@ -4,7 +4,7 @@ The Console is where you run VPinFE: your library, your settings and everything 
 
 You come here at a computer, with a mouse and a keyboard, to set VPinFE up and to look after the library.  The cabinet's own screens are the frontend, and a phone has the [Remote](The-Remote).  This page is the tour of the parts every Console page shares, so the pages for each place can stick to what is particular to them.
 
-<!-- SCREENSHOT console-tour.png | the Games page with numbered marks on the rail (1), the grid (2), the panel (3) and the panel sections (4) -->
+![the Games page with numbered marks on the rail (1), the grid (2), the panel (3) and the panel sections (4)](images/console-tour.png)
 
 In the picture, 1 is the rail, 2 the grid, 3 the panel and 4 the sections of the panel.
 

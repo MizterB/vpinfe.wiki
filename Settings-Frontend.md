@@ -4,7 +4,7 @@ The **Frontend** group in [Settings](Settings) is how the frontend, the part of 
 
 Come here when the frontend opens on the wrong collection, when a screen should show a picture where it shows a video, when the quit option should not be there, or when you want a new theme source.  [The-Frontend](The-Frontend) shows what each of these changes on screen.
 
-<!-- SCREENSHOT settings-frontend-behaviors.png | Settings > Frontend > Behaviors with its four groups of settings -->
+![Settings > Frontend > Behaviors with its four groups of settings](images/settings-frontend-behaviors.png)
 
 Every setting on these pages saves as you change it.  Several take effect only when the frontend windows reopen or VPinFE restarts, and each says which beside it, with the tag **Reopen needed** or **Restart needed** once you have changed it.  [Settings](Settings) describes the tags.  A page that this device will not let you change says "Read-only on this device" at the top.
 

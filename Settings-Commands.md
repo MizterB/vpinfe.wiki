@@ -7,7 +7,7 @@ A _command_ is a program VPinFE runs for you at a set moment, so the room can be
 
 A single launcher can add its own commands as well, on its page in [Launchers](Launchers).  Those are described further down.
 
-<!-- SCREENSHOT settings-commands.png | Settings > Frontend > Commands with the "Names you can use" list open -->
+![Settings > Frontend > Commands with the "Names you can use" list open](images/settings-commands.png)
 
 ## What a command is
 

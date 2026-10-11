@@ -2,7 +2,7 @@
 
 VPX Mobile plays Visual Pinball tables on a mobile device.  VPinFE does not run the game there.  It keeps your library and sends the tables you choose across your network.
 
-<!-- SCREENSHOT mobile-add-device.png | the Add VPX Mobile dialog with a name, an address and the port 2112 -->
+![the Add VPX Mobile dialog with a name, an address and the port 2112](images/mobile-add-device.png)
 
 ## Turn on VPX Mobile's web server
 
@@ -32,7 +32,7 @@ Either way VPinFE first asks each mobile device whether it is listening.  One th
 
 Then it confirms with a line like "Send 3 games to “VPX Mobile”?" and says what goes across: "The table, its backglass and ROM go across. Settings and media stay here."
 
-<!-- SCREENSHOT mobile-send-confirm.png | the confirm dialog for sending three games to a mobile device, with Send and Send with Settings -->
+![the confirm dialog for sending three games to a mobile device, with Send and Send with Settings](images/mobile-send-confirm.png)
 
 ### What goes across
 

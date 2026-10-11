@@ -4,7 +4,7 @@ This is where you say what this computer is called, what language VPinFE speaks 
 
 Most people come here for one of three things: to turn on a part of VPinFE this install does not show yet, to rename the device so it is easy to pick out on another computer, or to run the first-run questions again.  Each is answered below.
 
-<!-- SCREENSHOT settings-this-device.png | Settings > VPinFE > This Device with Identity, Features and Setup -->
+![Settings > VPinFE > This Device with Identity, Features and Setup](images/settings-this-device.png)
 
 This page covers three pages of Settings that sit together in the rail: **This Device**, **Logging** and **Backups**.  The records the logging page produces are on [Logs](Logs), and the copies the backups page keeps are on [Backups](Backups).  Neither is repeated here.
 

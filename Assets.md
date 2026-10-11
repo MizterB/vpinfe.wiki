@@ -4,7 +4,7 @@ _Assets_ are the supporting files a table needs to play as its author intended: 
 
 Most people come here with one of three questions: "does this game have everything it needs?", "what is this stray file?" or "how do I change the script this table runs?"  Each is answered below.
 
-<!-- SCREENSHOT assets-page.png | the Assets page on the Have view with a backglass open in the panel -->
+![the Assets page on the Have view with a backglass open in the panel](images/assets-page.png)
 
 ## The kinds
 

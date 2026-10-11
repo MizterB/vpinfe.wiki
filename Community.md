@@ -2,7 +2,7 @@
 
 An extension can bring a list from a community service into the Console.  VPinFE ships one, VPinPlay, whose list shows what its players rate, play and install.  It appears under **Community** in the rail, named for the extension.  With no extension that offers a list, the group is not there.
 
-<!-- SCREENSHOT community-page.png | the VPinPlay list on the Top Rated view with a game open in the panel -->
+![the VPinPlay list on the Top Rated view with a game open in the panel](images/community-page.png)
 
 ## The list
 

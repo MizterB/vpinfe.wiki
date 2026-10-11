@@ -66,7 +66,7 @@ By default VPinFE keeps what you set in the folder the operating system gives th
 
 Most shared videos are H.264, and a Chromium without it cannot play them.  Open **Settings > Frontend > Browser** to see what the browser VPinFE uses can play.  **Browser Program** on that page shows which browser it is.  If it cannot play H.264, install Google Chrome and press **Use Google Chrome**, or set **Browser Program** to the one you want.  [Troubleshooting](Troubleshooting) has the other fixes.
 
-<!-- SCREENSHOT installation-browser-page.png | Settings > Frontend > Browser showing Plays and Doesn't play -->
+![Settings > Frontend > Browser showing Plays and Doesn't play](images/installation-browser-page.png)
 
 ## Jobs people do here
 

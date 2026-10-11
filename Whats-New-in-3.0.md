@@ -4,7 +4,7 @@ VPinFE already plays Visual Pinball tables across a playfield, a backglass, a sc
 
 This page lists what 3.0 gives you, grouped by where you meet it.  Each line says what you can do and links the page that covers it.  If you are moving an install across, [Upgrading](Upgrading) covers the move itself, and [Release-Notes](Release-Notes) lists each release.
 
-<!-- SCREENSHOT whats-new-console.png | the Games page in the Console with a game selected, the rail on the left and the panel on the right -->
+![the Games page in the Console with a game selected, the rail on the left and the panel on the right](images/whats-new-console.png)
 
 ## The Console
 

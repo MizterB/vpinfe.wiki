@@ -56,7 +56,7 @@ These are the places where VPinFE now behaves in a way you could see, and each i
 
 Every copy VPinFE keeps is on **System > Backups**, with the reason it was taken.  The copies made by the upgrade have the reason **Upgrade**, and the page says **Taken before VPinFE upgraded this file from 2.x**.  Their **Kept** line says **Until this file is upgraded from 2.x again**.  Pick copies and press **Restore...** to put them back.  [Backups](Backups) covers everything else on the page.
 
-<!-- SCREENSHOT upgrading-backups.png | System > Backups with the old copies and the Go back to 2.x... button -->
+![System > Backups with the old copies and the button that goes back](images/upgrading-backups.png)
 
 ## Going back
 

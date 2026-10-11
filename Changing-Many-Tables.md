@@ -4,7 +4,7 @@ Some tables come in set the way an old cabinet had them: the wrong launcher, no 
 
 You come here when the same change is owed to a lot of rows: giving a hundred tables a tag, moving a batch to another launcher, hiding the tables you never play, or setting a launcher's option on everything that uses it.  Doing that one table at a time is the job this page saves you.
 
-<!-- SCREENSHOT changing-selection-panel.png | the Tables page with several rows ticked and the panel headed "12 tables" -->
+![the Tables page with several rows ticked and the panel headed "12 tables"](images/changing-selection-panel.png)
 
 ## Select
 

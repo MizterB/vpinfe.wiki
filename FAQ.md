@@ -2,7 +2,7 @@
 
 Quick answers to the questions people ask in their first week with VPinFE, each with a link to the page that covers it in full.  If your question is about something that stopped working, [Troubleshooting](Troubleshooting) is the place to start, and if it is about a particular switch or field, [Settings](Settings) says what every page of settings is for.
 
-<!-- SCREENSHOT faq-console-home.png | the Console on a desktop install, showing the rail of pages the answers below refer to -->
+![the Console on a desktop install, showing the rail of pages the answers below refer to](images/faq-console-home.png)
 
 ## About VPinFE
 

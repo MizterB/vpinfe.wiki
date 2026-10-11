@@ -2,7 +2,7 @@
 
 **Logs** shows what VPinFE has been doing, in order.  Open it when something did not work and you want to know why, or when a bug report asks for the log.
 
-<!-- SCREENSHOT logs-page.png | the Logs page on Stream with a warning in view -->
+![the Logs page on Stream with a warning in view](images/logs-page.png)
 
 Most people come here with one of three questions: "what went wrong?", "what did Visual Pinball say?" or "what do I attach to a report?"  Each is answered below.
 

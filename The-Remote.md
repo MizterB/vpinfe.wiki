@@ -4,7 +4,7 @@ The **Remote** is a page for your phone.  It shows what is playing, finds a game
 
 You come here when you are across the room from the cabinet, or on the sofa with a table half chosen: to pick the next game without getting up, to end a table that is stuck, to rate what you just played, or to let a visitor join in.  It is a page of its own, made to be used with a thumb, and not a narrow copy of the Console.
 
-<!-- SCREENSHOT remote-now.png | the Remote's Now screen on a phone, with the game on the wheel, who is up and the last game played -->
+![the Remote's Now screen on a phone, with the game on the wheel, who is up and the last game played](images/remote-now.png)
 
 ## Opening it
 
@@ -82,7 +82,7 @@ Control says what stops it rather than showing buttons that do nothing:
 - "{name} plays tables but does not run VPinFE, so there is nothing here to drive", for a machine that only plays tables for VPX Mobile.
 - "Nothing to drive from here", on an install with no frontend feature, with no pad at all.
 
-<!-- SCREENSHOT remote-control.png | the Control screen with the D-pad -->
+![the Control screen with the D-pad](images/remote-control.png)
 
 ## Who is playing
 

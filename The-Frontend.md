@@ -2,7 +2,7 @@
 
 The frontend is what you see on the cabinet or the desktop while you choose a game: a wheel of your games on the playfield screen, with the backglass and the other screens following it.  This page covers picking a game and starting it, and the two menus you reach from the wheel.  Everything on it can be done from the keyboard or the cabinet's buttons, and [Controls](Controls) says which key is which.
 
-<!-- SCREENSHOT frontend-wheel.png | the playfield window on the wheel, with the backglass beside it -->
+![the playfield window on the wheel, with the backglass beside it](images/frontend-wheel.png)
 
 The frontend needs the **Frontend** feature, which is switched on under **Features** on **Settings > VPinFE > This Device**.  A theme draws the wheel, so how it looks and moves depends on the theme you chose under **Themes**.  The menus below are VPinFE's own and most themes use them.
 
@@ -61,7 +61,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 Beside the menu there are two QR codes.  **Remote** opens [The-Remote](The-Remote) on a mobile device.  **Join** opens the Remote on its Join screen, for a visitor to play as a guest.
 
-<!-- SCREENSHOT frontend-main-menu.png | the Main Menu with the Remote and Join codes -->
+![the Main Menu with the Remote and Join codes](images/frontend-main-menu.png)
 
 ## The Collection Menu
 

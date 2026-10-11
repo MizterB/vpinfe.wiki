@@ -4,7 +4,7 @@ This is where you choose how the Console looks and how it writes things down: th
 
 Most people come here for one of three things: to switch to a light or dark Console, to make the pictures in the lists bigger or turn them off, or to get dates in the order they read them.  Each is answered below.
 
-<!-- SCREENSHOT settings-console.png | Settings > VPinFE > Console with Look, Thumbnails, Dates and Times, Measurements and Overview -->
+![Settings > VPinFE > Console with Look, Thumbnails, Dates and Times, Measurements and Overview](images/settings-console.png)
 
 The page note reads "How the Console looks on this device".  A change is saved as you make it and takes effect at once.  Nothing here waits for a restart, so the page has no "Restart needed" chip and no line about one.
 

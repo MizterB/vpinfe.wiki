@@ -2,11 +2,11 @@
 
 VPinFE is a frontend for Visual Pinball and a Console for looking after the library behind it.  You pick a game and play it in the frontend.  You match games to the Virtual Pinball Spreadsheet, fill in artwork, build collections and set the machine up in the Console, which opens in a browser.
 
-<!-- SCREENSHOT hero-desktop.png | the frontend on a desktop, showing the wheel of games -->
+![the frontend on a desktop, showing the wheel of games](images/hero-desktop.png)
 
 It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard is enough to start, and a cabinet is the same install with the hardware attached - more screens, flipper buttons, feedback devices - and **Cabinet** chosen in [Setup](Setup).  What VPinFE is for, and the rules it keeps while it does that, are on [Why-VPinFE](Why-VPinFE).
 
-<!-- SCREENSHOT hero-cabinet.png | the frontend across a cabinet's playfield, backglass and DMD screens -->
+![the frontend across a cabinet's playfield, backglass and DMD screens](images/hero-cabinet.png)
 
 ## Where to start
 

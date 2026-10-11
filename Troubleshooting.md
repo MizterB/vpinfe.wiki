@@ -2,7 +2,7 @@
 
 This page is for when something is not working and you want to fix it.  It is organized by what you see, so find the sentence that matches your screen, read the likely causes in the order to check them, and follow the steps.  Each entry links to the page that covers the thing in full, and every page has a "When something looks wrong" list of its own that goes further than the summary here.
 
-<!-- SCREENSHOT troubleshooting-about-copy.png | the About page with the Copy, What's New and Refresh buttons and the Locations group showing the Log file path -->
+![the About page with the Copy, What's New and Refresh buttons and the Locations group showing the Log file path](images/troubleshooting-about-copy.png)
 
 ## Start here
 

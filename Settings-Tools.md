@@ -4,7 +4,7 @@ A _tool_ is a program VPinFE runs to do a job it cannot do itself: unpack a RAR 
 
 You come here for one of three reasons: something told you a tool is missing, a tool was found but the wrong copy is in use, or you want to know what a feature needs before you rely on it.
 
-<!-- SCREENSHOT settings-tools.png | Settings > VPinFE > Tools with a found program and the Get FFmpeg block -->
+![Settings > VPinFE > Tools with a found program and the Get FFmpeg block](images/settings-tools.png)
 
 ## How a tool is found
 

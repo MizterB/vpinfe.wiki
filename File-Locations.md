@@ -2,7 +2,7 @@
 
 VPinFE keeps what it holds about itself in four folders, each in the place your operating system gives that kind of file.  This page lists where they are on Linux, macOS and Windows, what is in each, and which ones you copy when you move to another computer.  Your games are not in any of them.
 
-<!-- SCREENSHOT about-locations.png | the Locations group on About, with Configuration, Log file and one Library Folder -->
+![the Locations group on About, with Configuration, Log file and one Library Folder](images/about-locations.png)
 
 Most people come here with one of three questions: "where is my config?", "what can I copy to another computer?" or "what can I delete?"  Each is answered below.
 

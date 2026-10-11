@@ -4,7 +4,7 @@ A _launcher_ is the program that plays a table, together with the settings it st
 
 You come here when you want some tables to play differently from the rest: a build of Visual Pinball that handles one set of tables better, a second settings file with a 4K display, or a different program altogether.  Make a second launcher, point it at what you want, and then tell the tables that need it to use it on [Tables](Tables).  Every other table carries on with the default.
 
-<!-- SCREENSHOT launchers-page.png | the Launchers page with a launcher open on its Details section -->
+![the Launchers page with a launcher open on its Details section](images/launchers-page.png)
 
 ## How a table finds its launcher
 

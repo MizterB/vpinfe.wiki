@@ -2,7 +2,7 @@
 
 A _job_ is work VPinFE does in the background and that can take a while: an import, a media fill, a library scan.  **Jobs** lists what has run on this device and how each went, and opens the report of any job that kept one.  Open it when you started something and want to know whether it finished, when something looks half done and you want to know what happened, or when you want to read what an import did.
 
-<!-- SCREENSHOT jobs-page.png | the Jobs page with an import job open -->
+![the Jobs page with an import job open](images/jobs-page.png)
 
 The page reads the list again every two seconds, so a running job updates while you watch.  It has two parts: a bar across the top, and a grid under it.
 

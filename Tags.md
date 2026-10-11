@@ -6,7 +6,7 @@ Most people come here with one of three questions: "why are there two of these?"
 
 Tag a game from its **Yours** group, in the **Game** section on [Games](Games), or a table from [Tables](Tables).  A smart collection can match on tags with the **Tags** rule, and [Collections](Collections) covers it.  Tags and collections differ in that a tag is a label on a game, and a collection is a list you browse.
 
-<!-- SCREENSHOT tags-page.png | the Tags page with a tag open in the panel -->
+![the Tags page with a tag open in the panel](images/tags-page.png)
 
 ## Why a page for them
 

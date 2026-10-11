@@ -2,7 +2,7 @@
 
 This page is for running VPinFE on more than one machine and having them work together: a cabinet that plays and a computer that manages, or two cabinets that share one library.  Each machine runs its own copy of VPinFE, and the copies find each other on the network.  The settings behind it are on [Settings](Settings), mostly [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network).
 
-<!-- SCREENSHOT several-machines-devices.png | Devices listing a cabinet and a computer, both Answering, with the computer marked as the device in use -->
+![Devices listing this computer, a cabinet and a VPX Mobile device, all Answering, with this computer marked as the device in use](images/several-machines-devices.png)
 
 ## What a machine is for
 

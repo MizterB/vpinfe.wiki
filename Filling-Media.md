@@ -40,7 +40,7 @@ Below the rows, quiet lines say what will not happen:
 - "1 is not matched to VPS, so nothing can be looked up for it", or with a count, "so nothing can be looked up for those".  For one game it reads "This game is not matched to VPS, so nothing can be looked up for it".  Match them first, as [Games](Games) describes, and ask again.
 - A source name followed by "could not be reached" when an online source did not answer.
 
-<!-- SCREENSHOT filling-get-missing.png | the Get Missing Media dialog with a count missing and available for each kind -->
+![the Get Missing Media dialog with a count missing and available for each kind](images/filling-get-missing.png)
 
 ### What it does
 
@@ -121,7 +121,7 @@ The machine tab says "Nothing here to use as Wheel" for a folder with nothing th
 
 **Online** is headed "Found online" or "Found online for {game}".  Each row shows a picture, the source and the size.  Click one and the Console says "Fetching from VPinMediaDB..." and then "Wheel saved from VPinMediaDB".  Below, **Search another game** opens holding the game's name.  Type another and press Enter to find any game VPS knows, which fixes a wrong match or borrows art from a mod's parent.  If it finds nothing it says "No game by that name in VPSdb".  A game without a VPS ID has nothing to look up, and the tab says "This game has no VPS ID, so there is nothing to look up. Search above to take media from a game that has one."  When no source is on, it says "No online sources are switched on", and when a source has nothing for the game, "Nothing in VPinMediaDB".
 
-<!-- SCREENSHOT filling-source-picker.png | the source picker on a wheel slot, with the Online tab showing files from VPinMediaDB -->
+![the source picker on a wheel slot, with the Online tab showing files from VPinMediaDB](images/filling-source-picker.png)
 
 ### When it saves
 
