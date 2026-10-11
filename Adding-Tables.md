@@ -4,7 +4,7 @@ A downloaded table is usually a `.vpx` alone, or a zip with the table and its ex
 
 You come here with a table you have just downloaded, or one that someone sent you, and you want it in the library.  There are four ways in: drop it on the Console, use **Add Table…** on a game, put the folder in yourself, or point VPinFE at a folder it should leave where it is.  All of them end in the same place, a game you can see in [Games](Games) and [Tables](Tables).
 
-![a zip dragged over a game in the Games list, with that game lit as the place it will go](images/adding-drop.png)
+![a game lit in the Games list as the place a dragged zip will go](images/adding-drop.png)
 
 ## Drop it on the Console
 
