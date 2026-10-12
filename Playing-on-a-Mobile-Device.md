@@ -22,13 +22,13 @@ A router can hand a device a new address.  Its panel lets you edit **Address** a
 
 ## Send tables to it
 
-There are two doors, and they do the same thing.
+Send from Games, or from the device's own panel.
 
 **From the library**, select games on [Games](Games) and choose **Send to Device...** from the menu.  It is also on one game's own row menu and panel menu.  If no mobile device is added yet, the dialog says "No mobile devices yet" and offers **Add VPX Mobile** in place.
 
-**From the device**, open it on [Devices](Devices), find **Carrying**, and use **Send a game**.  Type to find a game, pick it, and it goes at once.  Games already on the device are ticked and cannot be picked again.
+**From the device**, open it on [Devices](Devices), find **Carrying**, and use **Send a game**.  Type to find a game, pick it, and it goes at once.  Games already on the device are marked and cannot be picked again.
 
-Either way VPinFE first asks each mobile device whether it is listening.  One that does not answer stays in the "Send to which device?" list, dimmed, with its reason and **Try Again**.  With one device and it answering, the question is skipped.
+Either way VPinFE first asks each mobile device whether it is listening.  One that does not answer stays in the "Send to which device?" list, in gray, with its reason and **Try Again**.  With one device and it answering, the question is skipped.
 
 Then it confirms with a line like "Send 3 games to “VPX Mobile”?" and says what goes across: "The table, its backglass and ROM go across. Settings and media stay here."
 
@@ -38,11 +38,11 @@ Then it confirms with a line like "Send 3 games to “VPX Mobile”?" and says w
 
 A send is a job, so [Jobs](Jobs) shows its progress.  The table, its backglass and its ROM go, which is enough to play.  Pictures, videos and the game's settings do not, so the device's list may show a name without its wheel.
 
-A table's settings file holds what should travel, such as script options and difficulty, beside what belongs to the machine that saved it, such as the point of view, screen outputs, sound devices and plugins.  Visual Pinball does not mark which is which, so a plain **Send** leaves the device's settings alone.  A view you tuned on the device survives a resend.
+A table's settings file holds what should travel, such as script options and difficulty, beside what belongs to the machine that saved it, such as the point of view, screen outputs, sound devices and plugins.  Visual Pinball does not mark which is which, so a plain **Send** leaves the device's settings alone.  A view you tuned on the device survives a resend, so try a plain **Send** first.
 
 Choose **Send with Settings** to send the settings file Visual Pinball would read at home.  It replaces the device's copy.
 
-A game can carry a copy made for mobile devices: copy its settings file in the game's folder and put a word before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm says "1 of them send a mobile settings file, replacing the device's" or the count for several.
+A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm says "1 of them send a mobile settings file, replacing the device's" or the count for several.
 
 ## What it holds
 

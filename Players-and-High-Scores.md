@@ -1,21 +1,17 @@
 # Players and High Scores
 
-A cabinet is rarely played by one person.  VPinFE keeps the people who play as **Players**, so a game you play counts for you, a game a friend plays counts for them, and a score goes to whoever earned it.  An install with one player never meets any of this.  The owner is there from the start and everything counts for the owner.
+Pinball is better with company.  VPinFE keeps the people who play as **Players**, so a game you play counts for you, a game a friend plays counts for them, and a score goes to whoever earned it.  An install with one player never meets any of this.  The owner is there from the start and everything counts for the owner.
 
 ![the Main Menu with Who's Up open beside a game's High Scores](images/players-and-scores-flow.png)
 
-## Two rules
-
-Everything below follows from two sentences.
+## Who a game and a score count for
 
 - The next game counts for whoever is up.  A play, how long it lasted and when it was last played go to the player who was up when it started.
 - A score goes to the player whose initials it has.  The machine asks for initials at the end of a game, and VPinFE matches those to a player.  It makes no difference who was up.  Someone who forgot to switch still gets their score.
 
-A third is for visitors: a guest is forgotten when VPinFE closes.
-
 ## Add the people who play
 
-On [Players](Players), the plus button adds a **Player**, with a **Name**, **Initials** and a **Picture**.  A kept player stays until you remove them.  The initials are the part that matters.  They are what a score finds a player by, so use the three letters that player types on a machine.  Two players with the same initials are warned, because a score with those initials goes to neither.
+On [Players](Players), the plus button adds a **Player** with a **Name** and **Initials**, and the picture is set afterward in the panel.  A kept player stays until you remove them.  The initials are the part that matters.  They are what a score finds a player by, so use the three letters that player types on a machine.  A second kept player with the same initials is refused, because a score with those initials would go to neither.  A guest can share them, and both rows then carry a **Same initials** mark.
 
 The owner is the first player and cannot be removed.  The owner's plays and ratings are kept with the library itself.  Other players have a record of their own: their plays, how long, when they last played and their best scores.  Select a player on [Players](Players) and the panel's **Plays** lists the games they have played, with their best score on each.
 

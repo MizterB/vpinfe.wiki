@@ -1,6 +1,6 @@
 # Key Concepts
 
-This page is the short list of words VPinFE uses, read before you set it up.  Each one gets a paragraph in plain words, the label you will see for it on screen and the page that covers it in full.  A table of every term is at the end.
+VPinFE uses a handful of words that mean something specific, and the rest of the wiki leans on them.  Read this before you set it up.
 
 If you only want one answer: _a game is the machine, and a table is one way to play it._  Medieval Madness is a game.  A desktop build of it and a VR build of it are two tables of that one game.
 
@@ -10,7 +10,7 @@ If you only want one answer: _a game is the machine, and a table is one way to p
 
 VPinFE has two faces.  The _frontend_ is what you play in: a wheel of your games, with the backglass and the other screens following it.  The _Console_ is where you look after everything behind it: your library, your players, your settings.  It is a web page that VPinFE serves, so you open it in a browser on this computer or any other on your network.
 
-The Console is the one you meet first, and the places in its rail are named in the rest of this page.  [The-Console](The-Console) is the tour of it and [The-Frontend](The-Frontend) is the tour of the frontend.
+The Console is the one you meet first, and the places in its rail are named in the rest of this page.  [The-Console](The-Console) is the tour of it and [The-Frontend](The-Frontend) is the tour of the frontend.  Most of its pages are a grid with a panel beside it, and [Grids-and-Panels](Grids-and-Panels) shows how those work.
 
 ## Game and table
 
@@ -32,7 +32,7 @@ A game lives in one folder, named the way the Visual Pinball file layout standar
 
 ### The .info file
 
-VPinFE keeps a file named for the game, ending in `.info`, in each game folder.  It is plain JSON.  It holds the game's match to the Virtual Pinball Spreadsheet, what VPinFE read from each table, your rating, tags and play history, and which media you added.  It travels with the folder, so moving the folder moves what VPinFE knows.  [Your-Game-Library](Your-Game-Library) covers it.
+VPinFE keeps a file named for the game, ending in `.info`, in each game folder.  It holds the game's match to the Virtual Pinball Spreadsheet, what VPinFE read from each table, your rating, tags and play history, and which media you added.  It travels with the folder, so moving the folder moves what VPinFE knows.  [Your-Game-Library](Your-Game-Library) covers it.
 
 ### The match
 
@@ -43,8 +43,6 @@ Each game can be matched to its entry on the Virtual Pinball Spreadsheet, which 
 _Media_ is what a game looks and sounds like in the frontend: its playfield, backglass, wheel, DMD, videos, flyers and the rest.  Each of those is a _kind_, and a game needs none of them.  **Media** in the rail lists one row for each file.  [Media](Media) covers it, and [Filling-Media](Filling-Media) covers getting it.
 
 _Assets_ are the supporting files a table needs to play as its author intended: its backglass file, settings file, script and point of view, a score view layout, and the folders that hold a PUP-Pack, colorized DMD files, sounds and music.  **Assets** in the rail lists them.  [Assets](Assets) covers it.
-
-Media and assets are told apart by what they are for.  Media is what you see and hear in the frontend.  Assets are what makes the table itself run.
 
 Every media slot has an owner, and four words say whose it is.  They are the same on [Games](Games), [Tables](Tables), [Media](Media) and [Assets](Assets).
 
@@ -86,15 +84,14 @@ What a device is for is its _features_.  There are four, and they are switches u
 
 An install that has chosen its own features keeps exactly those.  Each feature you turn on adds its pages to the Console, and one you turn off takes them away, so the Console on a machine shows only what that machine does.  A cabinet is the same install with the hardware attached - more screens, flipper buttons, feedback devices - and **Cabinet** chosen in Setup, an answer of its own that the features do not set.  [Setup](Setup) asks it, and [Settings-This-Device](Settings-This-Device) covers the switches, and [Overview](Overview) covers the front page.
 
-## The two ids
+## The ids
 
-VPinFE gives each game, and each table, an id of its own, and each install one too.  You rarely type one, and the Console does not label them as ids, but they are what holds things together, so it helps to know what each one is.
+A game, a table, a spreadsheet entry and an install each have an id.  You rarely type one.
 
-- The _game's id_ is a short code of ten letters and digits that VPinFE makes when it first reads the game, and writes into the game's `.info` file.  Collections, players' histories, backups and the address of a Console page all point at it.  It stays the same through a rename, a new match and a table update.  If you copy a game folder, the copy carries the same id.  VPinFE uses the folder in the higher library folder and lists the other as a duplicate under **Settings > Library > Folders**, where **Make It Its Own Game** gives that copy an id of its own.
+- The _game's id_ is a short code of ten letters and digits that VPinFE makes when it first reads the game and keeps with the game.  Collections, players' histories, backups and the address of a Console page all point at it.  It stays the same through a rename, a new match and a table update.  If you copy a game folder, the copy carries the same id.  VPinFE uses the copy in the library folder higher in the list and lists the other as a duplicate under **Settings > Library > Folders**, where **Make It Its Own Game** gives that copy an id of its own.
 - The _table's id_ is the same kind of code, one for each table of the game.  The Console address carries it when a table is selected, and it is how one table is told from another inside the game.
 - The _VPS id_ belongs to the spreadsheet, not to VPinFE.  It names the game's entry there, and it is what a match records.  It can be empty, for a game that is not matched, and two folders can share one.  That is why VPinFE does not use it to tell games apart.
-
-The _install id_ is the third.  It names this install of VPinFE and is the same every time it starts.  The Console does not show it.  A program asking `GET /api/v1` sees it as `install_id`, and [For-Integrators](For-Integrators) covers that.  A backup restored on a new computer makes a new install with an id of its own.
+- The _install id_ names this install of VPinFE and is the same every time it starts.  The Console does not show it.  A backup restored on a new computer makes a new install with an id of its own.
 
 The ids are why a game can be found again after it moves.  [Backing-Up-and-Moving](Backing-Up-and-Moving) and [Several-Machines](Several-Machines) cover what happens when a game folder goes to another disk or another machine.
 
@@ -126,4 +123,4 @@ The ids are why a game can be found again after it moves.  [Backing-Up-and-Movin
 | Game id | The code VPinFE gives a game, kept in its `.info` file. | [Your-Game-Library](Your-Game-Library) |
 | Table id | The code VPinFE gives each table of a game. | [Tables](Tables) |
 | VPS id | The spreadsheet's own id for a game's entry. | [Games](Games) |
-| Install id | The code that names this install of VPinFE. | [For-Integrators](For-Integrators) |
+| Install id | The code that names this install of VPinFE. | [Devices](Devices) |

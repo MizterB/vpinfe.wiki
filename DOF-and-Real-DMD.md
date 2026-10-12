@@ -1,122 +1,77 @@
 # DOF and Real DMD
 
-Two kinds of hardware on a cabinet answer to the game: feedback devices such as solenoids, shakers and lights, which are driven through _DOF_ (the Direct Output Framework), and an LED panel that shows the game's DMD picture, called a _real DMD_.  VPinFE can drive both.  None of this matters on a computer without that hardware, and nothing here needs doing until it is there.  Both are off until you switch them on.
-
-You come here when you have feedback devices or a real DMD and want VPinFE to drive them.  The settings are on **Settings > Hardware > Output** for DOF and in the **Real DMD** section of **Settings > Hardware > Displays** for the panel, and [Settings](Settings) says how those pages work.  This page covers what each control does, what VPinFE does with the hardware around a game, and what it says when something does not answer.
+You have feedback hardware on the cabinet (solenoids, a shaker, lights on a LedWiz, a Pinscape or a similar board), or an LED panel such as a ZeDMD for the DMD, and you want VPinFE to drive it.  If you have neither, skip this page.  Both are off until you switch them on.
 
 ![Settings > Hardware > Output with a key entered and a test event ready](images/dof-output.png)
 
-## What DOF is
+_DOF_ (the Direct Output Framework) turns what a table does, such as a flipper firing or the ball hitting a bumper, into solenoid pulses, shaker motion and light patterns, using a config that describes your cabinet.  A _real DMD_ is the LED panel that shows the game's DMD picture.  The settings are on **Settings > Hardware > Output** for DOF and in the **Real DMD** section of **Settings > Hardware > Displays** for the panel.  [Settings](Settings) says how those pages work.
 
-Visual Pinball's DOF plugin drives the feedback devices while a table plays.  A table says "a flipper fired" or "the ball hit a bumper", and DOF turns that into solenoid pulses, shaker motion and light patterns on whatever your cabinet has, using a config that describes the cabinet.
+## What you need for DOF
 
-VPinFE uses DOF for one more thing.  While you scroll the wheel, the frontend turns on an event for the game you are on, so the cabinet's lights answer the selection.  Each game can name its own event, and one without a name gets a random one, as the section on a game's DOF event below sets out.  That is the whole of VPinFE's own use of DOF.  The table's effects during play are Visual Pinball's.
+- A board that DOF drives, plugged in by USB.  LedWiz, Pinscape, Pinscape Pico, DudesCab and the PacLed boards are recognized.
+- A DOF config for your cabinet, made on the DOF Config Tool's website.  You sign in there, describe the cabinet, and copy its API key from the Cabinets page.
+- DOF itself.  Release builds of VPinFE include it, and a copy run from source needs it fetched first.
 
-## Where the config lives
+VPinFE only uses DOF for one thing of its own.  While you scroll the wheel, it turns on an event for the game you are on so the cabinet's lights answer the selection.  Everything the table does while it plays is Visual Pinball's work, through the same config.
 
-Both Visual Pinball's plugin and VPinFE read the same folder, `directoutputconfig`, inside Visual Pinball's preferences folder.  VPinFE uses the newest version folder there is, such as 10.8, and 10.8 where Visual Pinball has never run.
+## The first time
 
-| System | The folder |
-|---|---|
-| Windows | `%APPDATA%\VPinballX\<version>\directoutputconfig` |
-| macOS | `~/Library/Application Support/VPinballX/<version>/directoutputconfig` |
-| Linux | `$XDG_DATA_HOME/VPinballX/<version>/directoutputconfig`, or `~/.local/share/VPinballX/<version>/directoutputconfig` when that is not set |
+1. Open **Settings > Hardware > Output** and switch on **Enable DOF**.
+2. Paste the key into **DOF Config Tool API Key**.  The **DOF Config Tool** link beside it opens the site.  The key saves as you leave the field, and VPinFE never shows it back.
+3. Press **Check Now** beside **Last checked**.  It cannot be pressed until a key is entered.  When it finishes you get a notice that the DOF config was updated.
+4. In **Test Event**, enter an event such as E905 and press **Test**.  The button becomes **Stop**.  Watch the cabinet answer, then press **Stop**.
 
-**Download Config** and **Check Now** below write into this folder, so the files you fetch are the ones the table reads.
+A first test that worked looks like this: **Stop** is showing, nothing says "No boards connected", and something on the cabinet lights or moves.
 
-## What happens when a table starts
+If **Test** cannot be pressed, the reason is under it:
 
-Visual Pinball holds the same boards DOF drives, and a real DMD panel too, so VPinFE gives them up before a table opens and takes them back afterwards.
+- **Enable DOF** is off.
+- A table is playing, because Visual Pinball holds the boards.
+- The config has not been downloaded yet.  Press **Check Now**.
+- DOF is installed but would not load on this computer.  [Logs](Logs) has the reason.
 
-- When a table starts, VPinFE stops its own DOF and lets go of the panel.  A video playing on the panel stops, and the picture on it stays as it was.
-- When the table exits, VPinFE starts DOF again if **Enable DOF** is on, and puts the last game's art back on the panel.
-- While a table plays, changing **Enable DOF** or a panel setting does not restart anything.  The new setting is used when the table has exited.
+If **Stop** shows and the page says "No boards connected", DOF started and found no board to drive.  Check the cable and that the board is the one the config names.  On the game's own **Test** the message comes with a **DOF Setup** link back to this page.  On Linux the likely cause is that the account VPinFE runs as is not allowed to open the USB device, so check its permissions.
 
-This is also why **Test Event** is dimmed while a table plays.
+## The Output page, control by control
 
-## The Output page
+**Enable DOF** is off by default.  On, VPinFE starts DOF at once and again each time a table has exited.  Off, it stops DOF.  Nothing needs a restart.
 
-The page is titled "Output", and the line under the title says it is for solenoids, shakers and lights driven by what the table is doing.  Its one group is **DOF**.  The controls are in this order.
+**Download Config** is how often VPinFE asks the DOF Config Tool for newer config.  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  It only fetches files when the tool has a newer version, and a check that fails is written to [Logs](Logs) and tried again later.  Most people leave it alone.  Pasting a different key makes a check due on the next round.
 
-### Enable DOF
+**Last checked** shows when the tool was last asked, or "Never".  Hover it for the exact time.  **Check Now** is different from the schedule.  It always downloads and shows in [Jobs](Jobs) as a **DOF config** job.  It ends one of two ways:
 
-A switch, off by default.  On, VPinFE starts DOF in a process of its own right away, and again each time the table it was waiting for has exited.  Off, it stops DOF.  Nothing needs a restart.
+- "DOF config updated", when a file is different afterwards.  A running DOF starts over to read the new files, unless a table is playing, in which case Visual Pinball reads them at its next start.
+- "Already up to date", the usual answer when nothing changed.
 
-DOF has to be installed with VPinFE.  Release builds include it, and a copy run from source needs it fetched first.  Where it is missing, a test says "DOF is not installed here".
+If VPinFE cannot read when the config was last downloaded, the row says so, with the reason under it.
 
-### DOF Config Tool API Key
-
-The key that lets VPinFE download your cabinet's config.  The line under it reads "Downloads your DOF config. Sign in to the tool and copy the key from Cabinets", and the **DOF Config Tool** link beside it opens the tool's site.
-
-To get a key, sign in to the DOF Config Tool, open "Cabinets" and copy the key shown there into this field.  It is saved as you leave the field.  VPinFE keeps the key and never shows it back, not even to the API.
-
-Pasting a different key makes a download due, and the next hourly check fetches the config with it, as long as **Download Config** is not **Never**.  **Check Now** does not wait for that.
-
-### Download Config
-
-How often VPinFE asks the DOF Config Tool for newer config.  The line under it reads "How often to ask the DOF Config Tool for newer config".  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  Daily is every day, Weekly every 7 days and Monthly every 30.
-
-VPinFE wakes once an hour while it runs and asks whether a check is due.  It is due when it has never been done, when the key is not the one last tried, or when the time since the last one is up.  With no key, or with **Never**, a check is never due.
-
-A scheduled check asks the tool which version it holds and fetches the files only when it is newer.  If it fails, nothing is shown on a page, VPinFE writes the reason in [Logs](Logs) and tries again at the next hour.  A check is counted when it is made, answered or not, so a tool that cannot be reached is asked again when the schedule comes round, not every hour.  A scheduled check does not appear in [Jobs](Jobs).
-
-### Last Checked
-
-A row showing when the tool was last asked, in plain terms such as how long ago, or "Never" before the first time.  Hover it for the exact time.  Beside it is **Check Now**, with the hint "Reads it again now, instead of waiting for the next automatic check".
-
-A press is a different thing from a scheduled check.  It always downloads, whatever version the tool is at, and it appears in [Jobs](Jobs) as a **DOF config** job.  While it runs a notice says "Downloading the DOF config".  It ends one of two ways.
-
-- "DOF config updated", when a file in the config folder is different afterwards.  If DOF is running, it is started over so it reads the new files.  This is not done while a table plays, and Visual Pinball reads the files when its next table starts.
-- "Already up to date", when the download left the folder as it was.  This is the usual outcome, since the folder is compared with what it held before, and not with the tool's word for it.
-
-A failure says "Could not check" with the reason under it.  The reasons are in the last section of this page.
-
-**Check Now** is dimmed while no key is entered, and its hint then reads "Enter your API key first".
-
-If VPinFE cannot read when the config was last downloaded, the row is replaced by "Could not read when the DOF config was last downloaded", with the reason under it.
-
-### Test Event
-
-Fires one DOF event so you can see the cabinet answer.  The field takes an event as a letter and a number, such as E905.  It starts at E900.  The case does not matter, so e905 is E905, and leading zeros are dropped.  What you last typed is kept until VPinFE restarts.
-
-The line under the field reads "Turns the event on until you stop it, as the wheel does for a game".  The button beside it is **Test**, with the hint "Turn this event on until you press Stop".
-
-- Press **Test** and the event turns on and stays on.  The button then reads **Stop**, with the hint "Turn the event off".  Press **Stop** and it turns off.
-- Change the field to another event and the button reads **Test** again.  Pressing it turns that event on in place of the first.
-- Something that is not a letter and a number shows "Use a letter and a number, like E905" under the field, and **Test** is dimmed.  An empty field dims it too, since an empty one means a random event only for a game, and there is no random test.
-
-**Test** is also dimmed, with the reason under it, in four cases.
-
-- "Turn on Enable DOF first", while **Enable DOF** is off.
-- "A table is playing", while a table is open.
-- "Download the DOF config first", until the config has been downloaded once.
-- "DOF is installed but would not load here", when DOF is present but cannot start on this computer.
-
-If a press is refused anyway, a notice says "Could not turn the event on" with the reason under it, and **Stop** that fails says "Could not stop the event".  Testing does not need a game selected, and it does not change a game's own event.
+**Test Event** takes a letter and a number such as E905, starting at E900.  Case does not matter and leading zeros are dropped.  **Test** turns the event on and leaves it on until you press **Stop**, as the wheel does for a game.  Change the field and the button reads **Test** again, and pressing it switches to the new event.  Anything that is not a letter and a number shows "Use a letter and a number, like E905" and **Test** cannot be pressed.  Testing does not need a game selected and changes nothing on any game.
 
 ## A game's DOF event
 
-Each game can name the event that fires when the frontend is on it.  Open the game in [Games](Games) and find the row "DOF Event" under **Frontend**.  Its line reads "E900 to E990, from your DOF config".
+Each game can name the event that fires when the frontend is on it.  Open the game in [Games](Games) and find **DOF event** under **Frontend**.  Its line gives the range, E900 to E990, from your DOF config.
 
-Empty, the field shows "Random" as its placeholder.  A random game gets a fresh event from E900 to E990 each time it is selected, so the cabinet shows a different pattern every time.  Type an event and that one is used every time.  Clear the field and it is random again.
+Empty, the field reads "Random", and the game gets a fresh event from that range each time it is selected, so the cabinet shows a different pattern each time.  Type an event and that one is used every time.  Clear the field and it is random again.  It saves when you leave the field or press Enter, and Escape puts back what it held.  A **Test** beside the field works as it does on the Output page.
 
-The field saves when you leave it or press Enter, and Escape puts back what it held.  It takes a letter and a number as on the Output page, and writes it in capitals.  Anything else is refused, with a notice reading "Could not save" and "Use a letter and a number, like E905" under it.
+An event only does something if your DOF config has it.
 
-Where this device runs a frontend, a **Test** sits beside the field and works as it does on the Output page, using whatever the field holds.  It is dimmed with the same reasons, and when the field is empty or not a letter and a number.
+## What happens when a table starts
 
-An event only does something if your DOF config has it, which is why the hint says "from your DOF config".
-
-## For integrators
-
-The Output page is a face on routes that other tools can call.  `GET /api/v1/dof/event` says which event is on and why one could not be turned on, `POST /api/v1/dof/event` turns one on, `DELETE /api/v1/dof/event` turns it off, `GET /api/v1/dof/config` says when the config was last downloaded and whether a key is stored, and `POST /api/v1/dof/config` starts the download as a job.  They act on the device they are sent to.  Scopes and replies are in [For-Integrators](For-Integrators).  The API is marked unstable, so these routes may change.
+Visual Pinball uses the same boards DOF drives, and the real DMD panel too, so VPinFE lets them go before a table opens and takes them back after.  A video on the panel stops with the picture left as it was.  When the table exits, DOF starts again if **Enable DOF** is on and the last game's art returns to the panel.  A setting changed while a table plays takes effect after the table exits, which is also why **Test** cannot be pressed then.
 
 ## Real DMD
 
-A real DMD is an LED panel on the cabinet that shows a picture or video for the game you have selected.  VPinFE sends each selected game's own art to it, and a logo of its own when the game has none.  It is separate from the **Score View**, the screen that shows the DMD on a monitor, which [Screens](Screens) covers.
+A real DMD panel shows a picture or video for the selected game, and a VPinFE logo for a game with none.  It is separate from the **Score View**, the screen that shows the DMD on a monitor, which [Screens](Screens) covers.
+
+### Choosing the panel
+
+[Setup](Setup) asks on its Screens step.  Turn on **DMD panel**, described as an LED panel of its own, rather than a screen.  **Which panel** then offers **PIN2DMD**, **Pixelcade** and **ZeDMD**.  It writes the settings below and tells Visual Pinball's launchers which kind to look for.  [Launchers](Launchers) covers that page.  On Windows VPinFE does not write that part, so set the launcher's DMDUtil plugin yourself.
+
+If FFmpeg is not found, Setup warns that videos need it.  FFmpeg is on [Settings-Tools](Settings-Tools).
 
 ### The settings
 
-All five are on **Settings > Hardware > Displays**, in the **Real DMD** section.  None has a hint or a restart tag.  A change takes effect at once, by connecting to the panel again, unless a table is playing.
+These are on **Settings > Hardware > Displays**, in the **Real DMD** section.  A change takes effect at once unless a table is playing.
 
 | Setting | What it does |
 |---|---|
@@ -124,21 +79,13 @@ All five are on **Settings > Hardware > Displays**, in the **Real DMD** section.
 | **ZeDMD Serial Port** | The port a ZeDMD is plugged into.  Fill it for a ZeDMD on a cable |
 | **ZeDMD Wi-Fi Address** | The address of a ZeDMD on the network.  Fill it for a ZeDMD over Wi-Fi |
 | **Enable PIN2DMD** | Says the panel is a PIN2DMD.  Setup writes it |
-| **Pixelcade Serial Port** | Kept for the panel's software.  VPinFE does not read it |
+| **Pixelcade Serial Port** | Not used by VPinFE.  Leave it empty |
 
-If both ZeDMD settings are filled, the serial port is used and the address is ignored.  If both are empty, VPinFE leaves the panel software to look for a device on its own.  VPinFE itself reads only the two ZeDMD fields.  **Enable PIN2DMD** is read by Setup, which uses it to show which panel is chosen.
+If both ZeDMD settings are filled, the serial port wins.  If both are empty, VPinFE leaves the panel software to look for a device itself, which is how most people start.
 
-### Choosing the panel in Setup
+### Which picture or video plays
 
-[Setup](Setup) asks it on its Screens step.  **DMD panel** is a switch, described as "An LED panel of its own, rather than a screen".  Turn it on and **Which panel** appears, with **PIN2DMD**, **Pixelcade** and **ZeDMD**.
-
-Setup writes the switch to **Enable Real DMD**, and the choice to **Enable PIN2DMD**, which is on for PIN2DMD and off for the other two.  Turning the switch off writes only **Enable Real DMD**.
-
-When **DMD panel** is on and FFmpeg is not found, Setup warns "Videos need FFmpeg, which was not found".  FFmpeg is on [Settings-Tools](Settings-Tools).
-
-### The four media kinds
-
-A game can carry up to four files for the panel, kept in its `medias` folder.  The kinds are listed in [Media](Media), and each can be switched off under **Settings > Library > Media**.
+A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling-Media](Filling-Media) can fetch the two pictures.  The videos are only ever files you add.
 
 | Kind | File |
 |---|---|
@@ -147,74 +94,40 @@ A game can carry up to four files for the panel, kept in its `medias` folder.  T
 | **Real DMD Video** | `realdmd.mp4` |
 | **Real DMD Color Video** | `realdmd-color.mp4` |
 
-[Filling-Media](Filling-Media) can fetch the two pictures from the online sources.  The videos are only ever files you add yourself.
+A video beats a picture.  Between a color and a standard one, **Real DMD Media Priority** on **Settings > Frontend > Presentation** decides, and **Color** is the default.  It chooses within the videos and within the pictures, and a standard video still plays ahead of a color picture.  A picture shows where a video cannot play, and a game with nothing shows the VPinFE logo.  A video plays from the first frame and starts over until another game is selected or a table starts.
 
-### Which one plays
+Playing a video needs FFmpeg.  Without it every game falls back to its picture.  A video that cannot play is not an error on screen.  The picture shows and [Logs](Logs) gets one line for that file saying why, once per run.
 
-When you select a game, VPinFE picks one thing for the panel.
+## Fixes and common jobs
 
-1. A video beats a picture.  If the game has one, it plays.
-2. Between a color and a standard one, **Real DMD Media Priority** decides.  It is on **Settings > Frontend > Presentation**, with the choices **Color** and **Standard**, and **Color** is the default.  It chooses within the videos and within the pictures, and the other one is used when the first is missing.  A standard video still plays ahead of a color picture.
-3. A picture shows where the video cannot play.
-4. A game with nothing for the panel shows a logo that comes with VPinFE.
+To get the config after changing the cabinet in the DOF Config Tool, open **Output** and press **Check Now**.  A scheduled check finds it too, but the next one may be days away.
 
-A video plays from the first frame and starts over each time it ends, until another game is selected, a table starts, or you turn the panel off.
+To find out why one toy does not answer, test an event that should reach it with **Test Event**.  If it answers, the config has the event wired and the problem is the table or its own event.  If nothing happens, read the notice and the list below, then the config in the tool.
 
-### Videos
+To give a game its own lights, enter an event in **DOF event** on the game, such as E905, and press **Test** beside it.
 
-Playing a video needs FFmpeg, which VPinFE runs to turn the video into frames the panel's size.  Without it every game falls back to its picture.  Get FFmpeg from [Settings-Tools](Settings-Tools).
-
-A video that cannot play is not an error on screen.  The picture shows, and VPinFE writes one line in [Logs](Logs) for that file, in the form "Real DMD video {file} is not played, so the picture shows: {reason}".  It says so once for a file for as long as VPinFE runs.  The reasons it gives are:
-
-- "FFmpeg was not found".
-- "The video has no picture to play", when FFmpeg gave no frame.  If FFmpeg said why, its own last line is given in place.
-- "The panel's size is not known", when the panel did not report one.
-- "It was stopped", when the video was ended while it was opening, for example by a table starting or another game being selected.
-
-### How the choice reaches Visual Pinball
-
-Visual Pinball shows nothing on a panel until its DMDUtil plugin is on and told which kind to look for.  When you choose a panel in Setup, VPinFE turns on **DMDUtil** and the kind you picked on each Visual Pinball launcher's Plugins page.  [Launchers](Launchers) covers that page.  A launcher that already has a kind set keeps it when Setup is filling a new launcher in, and a choice made in Setup afterwards is written to all of them.
-
-This is done on Linux and macOS.  On Windows VPinFE writes nothing to the launcher's DMDUtil.
-
-## Jobs people do here
-
-To turn on DOF for the first time, open **Settings > Hardware > Output**, switch on **Enable DOF**, paste your key into **DOF Config Tool API Key** and press **Check Now**.  When it reads "DOF config updated", enter E900 in **Test Event** and press **Test**.  Press **Stop** when you have seen it.
-
-To get the config after changing the cabinet in the tool, open **Output** and press **Check Now**.  A scheduled check also finds it, but the next one may be days away.
-
-To find out why one toy does not answer, test an event that should reach it with **Test Event**.  If it answers, the config has the event wired and the problem is with the table or its own event.  If nothing happens, read the notice and the cases below, then the config in the tool.
-
-To give a game its own lights, enter an event in "DOF Event" on its game, such as E905, and press **Test** beside it.
-
-To point the frontend at a ZeDMD over Wi-Fi, open **Settings > Hardware > Displays**, switch on **Enable Real DMD**, empty **ZeDMD Serial Port** and enter the panel's address in **ZeDMD Wi-Fi Address**.  Then choose **ZeDMD** in Setup under **Which panel**, so that Visual Pinball knows the kind.
+To point the frontend at a ZeDMD over Wi-Fi, open **Settings > Hardware > Displays**, switch on **Enable Real DMD**, empty **ZeDMD Serial Port** and enter the panel's address in **ZeDMD Wi-Fi Address**.  Then choose **ZeDMD** in Setup under **Which panel**, so Visual Pinball knows the kind.
 
 To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.png` in its `medias` folder, or fetch it with [Filling-Media](Filling-Media).
 
-## When something looks wrong
+## When it does not answer
 
-- **Test** is dimmed and says "Turn on Enable DOF first".  Switch on **Enable DOF**.
-- **Test** is dimmed and says "A table is playing".  Visual Pinball holds the boards.  Exit the table.
-- **Test** is dimmed, or a notice appears, saying "Download the DOF config first".  There is no config in the folder yet.  Press **Check Now** on the Output page.
-- **Test** is dimmed, or a notice appears, saying "DOF is installed but would not load here".  DOF is present but did not load on this computer.  [Logs](Logs) has the reason.
-- A notice says "Could not turn the event on" with "DOF is not installed here" under it.  This copy of VPinFE has no DOF.  Release builds include it, and a copy run from source needs it fetched.
-- The same notice with "DOF did not answer".  DOF did not reply in time, or its process is not running.  Turn **Enable DOF** off and on, and read [Logs](Logs).
-- The same notice with a sentence after it, "Could not turn the event on. {detail}".  DOF was asked and said why it could not.  The words after the full stop are DOF's own.
-- "Use a letter and a number, like E905".  The event is not a letter followed by digits.  Enter one such as E905.
-- **Check Now** is dimmed.  There is no key.  Enter one in **DOF Config Tool API Key**.
-- **Check Now** says "Could not check" and gives one of these.
-  - "The DOF Config Tool did not accept your API key".  The key is wrong or has been changed in the tool.  Copy it again from "Cabinets" in the tool.
-  - "Could not reach the DOF Config Tool".  There is no network, or it did not answer within two minutes.  Press again.
-  - "Could not write to the DOF config folder".  The folder is read-only, full or not allowed.  It is the folder named in the table above.
-  - "Could not download the DOF config".  Something else went wrong.  A line of detail follows it.
-  - "Enter your API key first", when the key was removed after the page was drawn.
-  - "This device has no DOF config downloader".  The downloader that comes with release builds is missing.
-  - "This computer has no folder for the DOF config".  The system names no Visual Pinball preferences folder.
-  - "The DOF config is being downloaded already".  A download is running.  See [Jobs](Jobs).
-- The config came down but the lights do not change.  "DOF config updated" restarts DOF so it reads the files, but not while a table plays.  Turn **Enable DOF** off and on, or let the next table start.
-- A scheduled check seems not to run.  Look at "Last Checked".  If it never moves, the key is empty or **Download Config** is **Never**.
-- The panel stays dark.  **Enable Real DMD** is off, or the panel software could not start.  VPinFE says nothing on a page when that happens.  [Logs](Logs) has the reason.
+- **Test** cannot be pressed.  The reason is under it, and the first section lists them.
+- A notice says "Could not turn the event on" with "DOF is not installed here" under it.  This copy of VPinFE has no DOF.  Release builds include it.
+- The same notice with "DOF did not answer".  Turn **Enable DOF** off and on, and read [Logs](Logs).
+- The same notice with a sentence after it.  DOF was asked and said why it could not, and the words are its own.
+- **Check Now** cannot be pressed.  There is no key.
+- **Check Now** says "Could not check" and gives a reason.
+  - The DOF Config Tool did not accept your API key.  Copy it again from the Cabinets page in the tool.
+  - It could not reach the tool.  There is no network, or it did not answer within two minutes.  Press again.
+  - It could not write to the DOF config folder.  The folder is read-only, full or not allowed.
+  - The DOF config is being downloaded already.  See [Jobs](Jobs).
+  - The downloader that comes with release builds is missing.
+- The config came down but the lights do not change.  DOF reads the new files when it starts, and it is not restarted while a table plays.  Turn **Enable DOF** off and on, or let the next table start.
+- A scheduled check seems not to run.  Look at **Last checked**.  If it never moves, the key is empty or **Download Config** is **Never**.
+- The panel stays dark.  **Enable Real DMD** is off, or the panel software could not start.  Nothing is said on a page, and [Logs](Logs) has the reason.
 - The panel shows the VPinFE logo for every game.  The games have no files of the four kinds, or the panel's software does not see the art.  Check the game's `medias` folder.
-- A video does not play and the picture shows.  See the reasons above, and the line in [Logs](Logs).
 - The wrong one of color and standard plays.  Change **Real DMD Media Priority**.  A video beats a picture whatever it is set to.
-- Visual Pinball shows nothing on the panel.  Setup has not told its launcher the kind, or the system is Windows, where VPinFE does not write it.  Choose the panel again under **Which panel** and open the launcher's Plugins page.
+- Visual Pinball shows nothing on the panel.  Setup has not told its launcher the kind, or the system is Windows.  Choose the panel again under **Which panel** and open the launcher's Plugins page.
+
+Programs that want to fire an event or fetch the config themselves will find the routes in [For-Integrators](For-Integrators#dof).

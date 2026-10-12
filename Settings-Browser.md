@@ -1,66 +1,60 @@
 # Browser
 
-The frontend is a web page, and it is shown in a web browser that VPinFE opens for you, one window per screen.  **Browser** is where you choose which browser that is, see whether it can play the videos your tables use, and change the flags it is started with.  It is on Settings under Frontend.  Back to [Settings](Settings).
+Open this page when the frontend's videos are black, when its windows misbehave on Linux (function keys that do nothing, odd focus, full screen that will not let go), or when you want to see exactly how the windows are started.
 
-Most devices never need this page.  You come here for one of three reasons: the page tells you the browser cannot play your videos, the frontend's windows misbehave and you want to see exactly how they are started, or you need one extra flag for your graphics setup.
+The frontend is a web page, and VPinFE shows it in a web browser it opens for you, one window per screen.  **Browser** is where you choose that browser, see whether it can play your tables' videos, and change the flags it starts with.  It is on Settings under Frontend.  Back to [Settings](Settings).
 
 ![Settings > Frontend > Browser with the status block and Effective Options in Breakdown view](images/settings-browser.png)
 
-The note at the top reads "The frontend's browser and its starting flags. Wrong flags stop it starting. Changes take effect when the windows reopen."  Nothing on this page applies to a window that is already open.  Close the frontend and open it again, or restart VPinFE.
+Most cabs never touch it.  The note at the top says that wrong flags stop the frontend starting, and that changes take effect when the windows reopen.  Nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
 
-## The status block
+## Do the videos play
 
-The first thing on the page is the **Browser** row.  It says what the frontend's browser is and what it can play.  The browser reports this itself, from inside the controller window, when the frontend opens.  Until a frontend has opened with the browser now chosen, there is nothing to report.
+The **Browser** row at the top says what the frontend's browser is and what it can play.  The browser reports this itself when the frontend opens, so until a frontend has opened with the browser now chosen, the row says "Not checked yet".  Open the frontend once and come back.
 
-| What the row shows | Meaning |
+Nearly every shared table video is H.264.  That is the thing to look for.
+
+| What the row shows | What it means |
 |---|---|
-| A chip "Not checked yet" | No frontend has opened with this browser.  Hover: "Checked when its frontend next opens". |
-| The browser's name | It played H.264 video, which is what nearly every shared table video uses.  Three more rows follow. |
-| A chip "No H.264" | It cannot play H.264 but can play VP9.  Hover: "Most shared videos won't play in this browser". |
-| A chip "Can't play video" | It plays neither.  Hover: "This browser can't play video". |
-| A chip "No browser" | VPinFE found no browser to start.  Hover: "VPinFE found no browser". |
+| The browser's name | It plays H.264.  You are done. |
+| A chip "No H.264" | It plays VP9 but not H.264, so most shared videos will not play. |
+| A chip "Can't play video" | It plays neither. |
+| A chip "No browser" | VPinFE found no browser to start. |
+| A chip "Not checked yet" | No frontend has opened with this browser. |
 
-Once the browser has reported, three more rows appear under the name.
+Once the browser has reported, three more rows appear.  **Plays** lists the formats it handles, out of H.264, HEVC, VP9, AV1, AAC, MP3, Vorbis and Opus.  **Doesn't play** lists the ones it does not.  **Checked** says how long ago it looked.  A report belongs to one browser, so choosing another sends the row back to "Not checked yet".
 
-- **Plays** lists the formats it plays, out of H.264, HEVC, VP9, AV1, AAC, MP3, Vorbis and Opus, or "None".
-- **Doesn't play** lists the ones it does not, when there are any.
-- **Checked** says how long ago it looked, such as "5 minutes ago".  Hover for the exact time.
+The same chips show for each device on [Devices](Devices).
 
-A report belongs to one browser.  If you choose another browser the old report is set aside and the row goes back to "Not checked yet" until the frontend opens again.
+### If the row says No H.264
 
-### When there is a problem
-
-A chip other than "Not checked yet" is followed by what is wrong and what to do.
-
-**No H.264**.  The line says what is missing.  If Google Chrome is installed on this device and is not the one in use, the next line reads "Google Chrome is installed on this device, and plays them" and a button, **Use Google Chrome**, sits beside it.  Hover: "Uses Chrome the next time the frontend windows open. You can undo this after."  Pressing it sets **Browser Program** to Chrome and shows a toast, "Using Google Chrome", with **Undo** on it for eight seconds.  Undo puts back what **Browser Program** held before, blank or a path.  The change applies when the windows next open.  Chrome is then the browser in use, so the problem line and the button go, and the row reads "Not checked yet" until the frontend opens with it.  If saving fails, a message reads "Could not change the browser" with the reason beneath it.
+Google Chrome is the fix.  If Chrome is installed on this device and is not the one in use, a button **Use Google Chrome** sits beside the problem.  Press it, then reopen the frontend.  A toast says "Using Google Chrome" with **Undo** on it for eight seconds, and Undo puts back what **Browser Program** held before.  If saving fails, you get "Could not change the browser" and the reason.
 
 If Chrome is not installed, the line says how to get it.
 
-- On macOS: "Install Google Chrome in Applications, and VPinFE uses it from then on"
-- On Linux, where VPinFE has a browser of its own: "Install Google Chrome, and VPinFE uses it from then on"
-- Anywhere else: "Install Google Chrome, then set Browser Program to it"
+- On macOS, install Google Chrome in Applications, and VPinFE uses it from then on.
+- On Linux, where VPinFE has a browser of its own, install Google Chrome and VPinFE uses it from then on.
+- Anywhere else, install Google Chrome, then set **Browser Program** to it.
 
-Under any of these, a No H.264 browser also gets the line "Or record this device's media as VP9, which it plays", with a link to Recording.  That is the other fix: record the media again in a format the browser can play, instead of changing the browser.
+The other fix is to record this device's media as VP9, which the browser does play.  A link to Recording sits under the problem for that.  Use it when you would rather keep the browser you have.
 
-**Can't play video**.  This browser plays neither H.264 nor VP9, so the frontend cannot play video.  The fix is a different browser, and Google Chrome is the one the page offers.
+On Linux, a Chromium that came from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  Set **Browser Program** to the Chrome you want.
 
-**No browser**.  "Install Google Chrome, or set Browser Program to the browser you want".
+### If the row says Can't play video, or No browser
 
-**Could not read what the browser plays**.  The Console could not get the report from VPinFE.  Look in [Logs](Logs).
+"Can't play video" means the frontend cannot play any video with this browser.  The fix is a different browser, and Google Chrome is the one the page offers.  "No browser" says to install Google Chrome, or set **Browser Program** to the browser you want.
 
-The same chips are shown for each device on [Devices](Devices).
+If the row says "Could not read what the browser plays", the Console could not get the report from VPinFE.  Look in [Logs](Logs).
 
-## Program
+## Browser Program
 
-### Browser Program
+**Browser Program** is the browser the frontend's windows open in.  Press the folder button to browse for a program, or type a full path.
 
-"The browser the frontend's windows open in".  Press the folder button to browse for a program, or type a full path.
+Until you set one, the field shows the browser VPinFE would use, in a quieter ink than a path you typed.  Hover it and the second line says whose it is: "Bundled with VPinFE" for the browser that comes with VPinFE, or "Found on this device" for one it found installed.  Nothing is saved while the field shows it, and VPinFE chooses again each time the windows open.
 
-Until you set one, the field shows the browser VPinFE would use, in a quieter ink than a path you typed.  Hover it and the second line says whose it is: "Bundled with VPinFE" for the browser that comes with VPinFE, or "Found on this device" for one it found installed.  Nothing is saved while the field shows it, and VPinFE chooses again each time the windows open.  How it chooses is below.
+A path of your own shows in the full ink, with a dot before it and a button after it that puts the choice back.  Hover the path and its second line reads "Changed from" and the browser VPinFE would use.  Pressing that button, or typing that browser's path, clears the setting, so VPinFE goes on choosing for you.
 
-A path of your own shows in the full ink, with a dot before it and a button after it that puts the choice back.  Hover the path and its second line reads "Changed from" and the browser VPinFE would use, with whose it is.  Hover the button for "Back to" and the same.  Typing that browser's path, or pressing the button, clears the setting rather than saving the path, so VPinFE goes on choosing for you.
-
-When VPinFE finds no browser, the field is empty and reads "Not found".  Hover it for what to do, which is the same line the status block gives, or "A slim build, with no browser of its own" on a slim build.
+When VPinFE finds no browser, the field reads "Not found".  Hover it for what to do.  A slim build has no browser of its own.
 
 What VPinFE chooses when you have not set one:
 
@@ -68,144 +62,114 @@ What VPinFE chooses when you have not set one:
 - **macOS**: Google Chrome and then Chromium in Applications, then the same two in your own Applications folder, then the browser that comes with VPinFE.
 - **Linux**: `chromium`, `chromium-browser`, `google-chrome` and `google-chrome-stable`, in that order, from the search path, then the browser that comes with VPinFE.
 
-A path you type is used as written, with `~` expanded and, on macOS, a `.app` bundle taken to be the program inside it.  If nothing is there, VPinFE does not look elsewhere: the status block shows "No browser", and the log says "Chromium binary not found:" with the path.  Press the button after the path, or clear the field, to go back to the automatic choice.
+A path you type is used as written.  `~` works, and on macOS a `.app` is taken to be the program inside it.  If nothing is there, VPinFE does not look elsewhere: the row shows "No browser" and the log says the path was not found.  Clear the field to go back to the automatic choice.
 
 ## Chrome options
 
-Chrome is started with a list of flags, written `--name` or `--name=value`.  The frontend has a list of its own, and you can leave some out and add some of your own.  **Effective Options** at the foot shows what comes of it.
+Chrome is started with a list of flags, each written `--name` or `--name=value`.  The frontend has a list of its own.  You can leave some out and add some of your own, and **Effective Options** at the foot shows what comes of it.  If you have never needed a flag, you do not need this section.
 
 ### Default Options
 
-On by default.  "Full screen, autoplay, no Chrome prompts. Off leaves only what places a window."  These are the flags that make the frontend a full-screen display instead of a browser window.
+On by default.  These flags make the frontend a full-screen display with autoplay and no Chrome prompts, instead of a browser window.
 
 | Flag | What it does |
 |---|---|
-| `--kiosk` | Full screen, with no address bar or window frame |
-| `--start-maximized` | The window fills its screen when it opens |
-| `--no-first-run` | Skips the first-run welcome |
-| `--noerrdialogs` | Hides Chrome's error dialogs |
-| `--disable-infobars` | Hides the information bars across the top of a page |
-| `--disable-session-crashed-bubble` | Hides the restore bubble Chrome shows after a crash |
-| `--disable-restore-session-state` | Does not reopen what was open last time |
-| `--disable-background-networking` | Set so Chrome does not start its own updater |
-| `--disable-component-update` | Set with the one above, for the same reason |
-| `--disable-default-apps` | Set with the two above, for the same reason |
-| `--log-level=3` | Quietens Chrome's own log |
-| `--disable-background-timer-throttling` | Stops Chrome throttling or freezing the frontend when its window is not focused |
-| `--disable-backgrounding-occluded-windows` | Same, for a covered window |
-| `--disable-renderer-backgrounding` | Same |
-| `--disable-background-media-suspend` | Set with the covered-window flags above |
-| `--disable-features=CalculateNativeWindowOcclusion,PreloadMediaEngagementData,MediaEngagementBypassAutoplayPolicies` | Turns off window occlusion detection, and the two Media Engagement features that can block a page's audio |
-| `--disable-hang-monitor` | Turns off Chrome's hang monitor |
-| `--disable-ipc-flooding-protection` | Turns off Chrome's IPC flooding protection |
-| `--disable-gpu-process-crash-limit` | Removes Chrome's limit on graphics process crashes |
-| `--ignore-gpu-blocklist` | Set so GL is enabled for the frontend's windows |
-| `--no-sandbox` | Runs without Chrome's sandbox.  Set so the Gamepad API keeps its connection to the input devices after focus moves to another window on Linux |
-| `--disable-gpu-sandbox` | Same, for the graphics process |
-| `--autoplay-policy=no-user-gesture-required` | Video and sound start without anyone pressing anything |
-| `--test-type` | Hides the warning bar Chrome shows when started with an unsupported flag |
+| `--kiosk` | Kiosk mode: full screen, with no address bar or window frame.  See Leave Out below for its cost on Linux. |
+| `--start-maximized` | The window fills its screen when it opens. |
+| `--no-first-run` | Skips Chrome's first-run welcome. |
+| `--noerrdialogs` | Hides Chrome's error dialogs. |
+| `--disable-infobars` | Hides the information bars across the top of a page. |
+| `--disable-session-crashed-bubble` | Hides the restore bubble Chrome shows after a crash. |
+| `--disable-restore-session-state` | Does not reopen what was open last time. |
+| `--disable-background-networking`, `--disable-component-update`, `--disable-default-apps` | Together they stop Chrome starting its own updater. |
+| `--log-level=3` | Quiets Chrome's own log. |
+| `--disable-background-timer-throttling`, `--disable-backgrounding-occluded-windows`, `--disable-renderer-backgrounding`, `--disable-background-media-suspend` | Stop Chrome slowing or freezing the frontend when another program's window takes focus and covers it. |
+| `--disable-features=CalculateNativeWindowOcclusion,PreloadMediaEngagementData,MediaEngagementBypassAutoplayPolicies` | Turns off Chrome's check for a covered window, and two features that can block a page's audio. |
+| `--disable-hang-monitor` | Turns off Chrome's hang monitor, the one that offers to kill a page that stops answering. |
+| `--disable-ipc-flooding-protection` | Turns off the limit on how fast the page may send messages to the rest of Chrome, which a busy frontend can hit. |
+| `--disable-gpu-process-crash-limit` | Removes Chrome's limit on graphics process crashes. |
+| `--ignore-gpu-blocklist` | Lets Chrome use hardware graphics (GL) for the frontend even on a card it distrusts. |
+| `--no-sandbox`, `--disable-gpu-sandbox` | Run without Chrome's security sandbox.  Set so a gamepad keeps its connection to the page (the Gamepad API) after focus moves to another window on Linux. |
+| `--autoplay-policy=no-user-gesture-required` | Video and sound start without anyone pressing anything. |
+| `--test-type` | Hides the warning bar Chrome shows when started with an unsupported flag. |
 
-On Linux the list ends with one more, `--password-store=basic`, which stops Chrome asking GNOME's keyring for a password.  A cabinet that signs in by itself has no one to answer it.
+On Linux the list ends with `--password-store=basic`, which stops Chrome asking GNOME's keyring for a password.  A cab that signs in by itself has no one to answer it.
 
-The first three covered-window flags are set so the frontend is not throttled or frozen when another program's window takes focus and covers it.
-
-With **Default Options** off, none of the above is used.  What remains is the placement list below, so each window still opens in the right place, and the frontend is an ordinary windowed page.  Choose that to hand the whole list to **Additional Options**.
+Turn **Default Options** off to hand the whole list to **Additional Options**.  Only the flags that position each window remain, so every window still opens in the right place, but the frontend is an ordinary windowed page.
 
 ### Always present
 
-Whether defaults are on or off, each window is started with the flags that place it.  They are not on the list above and cannot be left out.
+Whether defaults are on or off, each window is started with the flags that put it where it belongs.  They are not on the list above and cannot be left out.
 
-- `--app=` with the address of the page, so the window has no tabs
-- `--window-name=` and `--class=`, each `vpinfe-` followed by the window's name
-- `--window-position=` and `--window-size=`, for the screen the window is for
-- `--user-data-dir=` a fresh temporary profile each launch, so nothing from an earlier run carries over
-- `--lang=` the language the frontend is in
-- `--mute-audio` on every window except the controller, so only one window makes sound
+- `--app=` with the address of the page, so the window has no tabs.
+- `--window-name=` and `--class=`, each `vpinfe-` followed by the window's name.
+- `--window-position=` and `--window-size=`, for the screen the window is for.
+- `--user-data-dir=`, a fresh temporary profile each launch, so nothing from an earlier run carries over.
+- `--lang=`, the language the frontend is in.
+- `--mute-audio` on every window except the controller, so only one window makes sound.
 
 ### Leave Out
 
-"Built-in options to drop, named without their value".  It is a multi-select list of the defaults above.  Pick a flag to stop it being used.  The placeholder reads "Nothing left out".  It is dimmed while **Default Options** is off, because there is nothing to leave out.
+**Leave Out** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
 
-A flag is left out by its name, the part before `=`.  Leaving out `--disable-features` removes the whole long line, not one of the three features in it.  To drop one feature, leave the line out and add your own with the features you want.
+When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not it, put the flag back by removing it from the list.
 
-Leave Out cannot remove the placement flags.
+The other reason is a flag that does not suit your hardware, such as `--ignore-gpu-blocklist` on a card that misbehaves with it.  Leave out the one you suspect and leave everything else alone.
 
-If the saved list holds a flag VPinFE does not have, the picker keeps it, labeled "{option} (not a VPinFE option)", so you can see it and remove it.
+Two things to know:
+
+- A flag is left out by its name, the part before `=`.  Leaving out `--disable-features` removes the whole long line, not one of the three features in it.  To drop one feature, leave the line out and add your own with the features you want.
+- Leave Out cannot remove the always-present flags above.
+
+If the saved list holds a flag VPinFE does not have, the picker keeps it labeled "{option} (not a VPinFE option)", so you can see it and remove it.
 
 ### Additional Options
 
-"Added after the defaults. Where one sets the same option, yours is used. For example, --ozone-platform=x11."
+Flags added after the defaults.  Where one sets the same option, yours is used.  For example, `--ozone-platform=x11` makes Chrome use X11 on a Linux desktop that runs Wayland, which lets VPinFE place the windows on GNOME and KDE Plasma.  The **Use XWayland** button on [Screens](Screens) adds it for you.
 
-Type flags separated by spaces or on separate lines.  They are read the way a shell reads them, so a value with a space in it goes in quotes: `--user-agent="Cabinet Frontend"`.  A `#` is part of the text, not the start of a comment, and a line break counts as a space.
+Type flags separated by spaces or on separate lines.  A value with a space in it goes in quotes: `--user-agent="Cabinet Frontend"`.  A `#` is part of the text, not a comment, and a line break counts as a space.
 
 What happens to what you add:
 
-- It goes after the defaults.  Where an option has the same name as one before it, Chrome is given both and the later one is used, so yours wins.
-- `--disable-features` is the exception.  Chrome keeps only the last of them, so an added one would wipe out the defaults' list.  VPinFE instead adds your features to its own line, and marks them "Yours" in the breakdown.  If **Default Options** is off, or `--disable-features` is left out, your line is used as you wrote it.  An added `--enable-features` is a plain added option.
-- An added option that has the same name as a placement flag replaces it, and the page says so: "Replaces what places each window: {options}".  A window with a position or size of your choosing instead of the one in the setup is a way to break the layout, so this line is a prompt to check.
-- A quote that is never closed makes none of the added options usable.  The page says "Unmatched quote - none of these are used".  The defaults are unaffected, and the frontend logs a warning that reads "Ignoring invalid chromium.options value: No closing quotation", and starts anyway.  The warning names the setting the value came from, `chromium.options` for **Additional Options** and `chromium.options_exclude` for **Leave Out**.
+- It goes after the defaults.  Where an option has the same name as one before it, Chrome is given both and uses the later one, so yours wins.
+- `--disable-features` is the exception.  Chrome keeps only the last of them, so an added one would wipe out the defaults' list.  VPinFE adds your features to its own line instead, and marks them "Yours" in the breakdown.  If **Default Options** is off, or `--disable-features` is left out, your line is used as written.  An added `--enable-features` is a plain added option.
+- An added option with the same name as a flag that positions a window replaces it, and the page says so: "Replaces what positions each window: {options}".  A window in a place of your choosing instead of the one set up in Displays can break the layout, so treat that line as a prompt to check.
+- A quote that is never closed makes none of the added options usable.  The page says "Unmatched quote - none of these are used".  The defaults are unaffected, and the frontend starts anyway.  The message in the log names which setting the bad value came from, **Additional Options** or **Leave Out**.
 
 ### Effective Options
 
-What Chrome is started with, as it will be on the next start.  The help reads "What the main window starts with. The others also mute their sound."  It is the controller window's list, and the other windows differ in position, size, name and the muting.  The values that differ for each window show as placeholders, such as `<url>` and `<x>,<y>`.
+**Effective Options** is what Chrome is started with, as it will be on the next start.  It is the main window's list.  The others differ in position, size, name and the muting, and the values that differ show as placeholders such as `<url>` and `<x>,<y>`.
 
 Choose **Result** or **Breakdown**.  The choice is remembered.
 
 - **Result** is the list of flags.
 - **Breakdown** is the same list with a mark on the lines that are not a plain default.
 
-The marks:
-
 | Mark | Meaning |
 |---|---|
-| "Set for each window" | A placement flag or `--lang`, which VPinFE sets for each window itself.  Hover repeats it. |
+| "Set for each window" | A flag that positions or names the window, or `--lang`, which VPinFE sets itself. |
 | "Yours" | You added it.  Inside the `--disable-features` line it marks the features you added. |
-| "Replaced by yours" | A default, or a placement flag, that an option of yours with the same name follows.  Chrome still receives it; yours comes later and wins.  Hover repeats it. |
+| "Replaced by yours" | A default, or a window flag, that an option of yours with the same name follows.  Chrome still receives it, and yours comes later and wins. |
 
-The marks are explained again at the foot of the Breakdown.
+**Copy** puts the options on the clipboard.  Use it to paste the list into a bug report or to compare with another device.
 
-**Copy** puts the options on the clipboard.  Hover: "Put the options on the clipboard".  Use it to paste the list into a bug report or to compare with another device.
+## When a flag goes wrong
 
-## What wrong flags do
+The page checks the quoting and the window flags.  Chrome decides the rest, and it does not tell the page when it ignores a flag.
 
-A flag Chrome does not recognize is not the page's problem to catch: the page checks the quoting and the placement, and Chrome decides the rest.  The consequences are the ones the note warns about.
-
-- A flag that changes how Chrome draws, such as a graphics or platform option, can leave a window blank, black or not shown.
+- A flag that changes how Chrome shows graphics, such as a graphics or platform option, can leave a window blank, black or not shown.
 - A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
-- A path that does not exist is logged as "Chromium binary not found:" and the status block shows "No browser".
+- A path that does not exist is logged as "Chromium binary not found:", and the status row shows "No browser".
 
-When a window will not come up, put the page back to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.
-
-The frontend logs "Frontend browser:" at info level once per browser and state, and a warning as well when there is a problem.  See [Logs](Logs).
-
-## Jobs people do here
-
-### Make sure the videos play
-
-Look at the **Browser** row after the frontend has opened.  If it names a browser and **Plays** lists H.264, you are done.  If it shows "No H.264", press **Use Google Chrome** when it is offered.  If you do not like the result, press **Undo** on the toast within eight seconds, or put **Browser Program** back later with the button after it.  Restart the frontend.
-
-### Use a browser of your own
-
-Press the folder button on **Browser Program**, pick the program, save, and reopen the frontend.  The status block reports on the new browser the first time it opens.
-
-### Choose the display server on Linux
-
-Put `--ozone-platform=x11` in **Additional Options**.  Read **Effective Options** afterwards to see that it is there and spelled right.
-
-### See exactly how a window is started
-
-Open **Effective Options**, choose **Breakdown**, and press **Copy**.  The list is what the main window receives, and the other windows differ in position, size, name and the muting.
-
-### Try the browser without VPinFE's defaults
-
-Turn **Default Options** off, reopen the frontend, and see what changes.  Turn it back on to return.  Individual flags can be dropped with **Leave Out** instead, which is more useful when one flag is the suspect.
+When a window will not come up, put the page back to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.  The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
 
 ## When something looks wrong
 
-- The frontend does not start after you changed anything here.  Read **Effective Options** for a flag you added or the "Unmatched quote" line, and remove it.  Then check **Browser Program** points at a program that is there.
-- The status block says "Not checked yet" for a long time.  The frontend has not opened since the browser changed, or it opened and could not report.  Open the frontend.
+- The frontend does not start after you changed anything here.  Read **Effective Options** for a flag you added, and remove it.  Then check **Browser Program** points at a program that is there.
+- The status row says "Not checked yet" for a long time.  The frontend has not opened since the browser changed, or it opened and could not report.  Open the frontend.
 - The row says "No H.264".  The videos on your tables cannot play.  Use Chrome, or record in VP9.
-- A flag you added does nothing.  Check for "Replaced by yours" and "Yours" in the breakdown.  If yours is `--disable-features`, it is folded into the VPinFE line.  If Chrome ignores it, that is Chrome's decision and the page cannot see it.
-- A flag you left out is still there.  **Leave Out** removes defaults by name and does not touch the placement flags or flags you added.
-- **Leave Out** is dimmed.  **Default Options** is off.
-- The window opens on the wrong screen or at the wrong size.  Look for "Replaces what places each window".  Remove the option it names.
+- A flag you added does nothing.  Look for "Replaced by yours" and "Yours" in the breakdown.  If yours is `--disable-features`, it is folded into the VPinFE line.  If Chrome ignores it, the page cannot see that.
+- A flag you left out is still there.  **Leave Out** removes defaults by name and does not touch the always-present flags or flags you added.
+- **Leave Out** will not take a choice.  **Default Options** is off.
+- A window opens on the wrong screen or at the wrong size.  Look for "Replaces what positions each window" and remove the option it names.
+- Function keys or focus act strangely on Linux.  See **Leave Out** above, and [Troubleshooting](Troubleshooting).

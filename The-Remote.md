@@ -12,7 +12,7 @@ There are three ways to the address, and they open the same page:
 
 - On the frontend's Main Menu, the **Remote** QR code.  Point the phone's camera at it.  The code appears when the frontend has an address a phone can reach.
 - In the Console, the **On your phone** entry in the side drawer shows the same address as a code, headed "VPinFE on your phone", with the address written under it for when a camera is not the way.
-- By typing the Console's address followed by `/remote`.  The address is the one other computers use for the Console, not `localhost`.  Its port is **HTTP Port** under **VPinFE > Network**, 8001 unless you changed it.
+- By typing the Console's address followed by `/remote`.  The address is the one other computers use for the Console, not `localhost`.  Its port is **HTTP Port** under **Settings > VPinFE > Network**, 8001 unless you changed it.
 
 The Remote is separate from the VPX Mobile pages in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device).
 
@@ -30,7 +30,7 @@ While the frontend is up on the machine you are driving, the phone and the scree
 
 - The Remote opens on the collection the frontend is showing, and a collection picked on the phone switches the frontend to it.
 - Move the wheel at the cabinet and the phone follows, and the other way round.
-- Under the header, on every screen, a strip headed "On the wheel" names the game on the wheel, with **Launch** beside it.  Tap the name to open the game's sheet.  The strip is not drawn while a table is up, since the screen is showing the game then.
+- Under the header, on every screen, a strip headed "On the wheel" names the game on the wheel, with **Launch** beside it.  Tap the name to open the game's sheet.  The strip is hidden while a table is up, since the screen is showing the game then.
 
 With the frontend closed, **Now** and **Control** say "The frontend is closed", since a press has no window to reach.  **Play** still lists the library, and a tap on a game opens its sheet.
 
@@ -52,20 +52,20 @@ When more than one player is kept, **Now** also shows who is up, a switch each, 
 
 - **Find a game** searches as you type.  It lists forty at a time and then says how many more, "{left} more - keep typing", since two more letters reach one game faster than paging does.
 - A select above the list switches collection, starting with **All Games**.  On a machine with a frontend it is the collection the frontend is showing, in both directions.
-- Tap a game and the wheel on the cabinet moves to it.  Tap the game already there and its sheet opens.  A game never launches from a tap on its row, because a mis-tap that opens a sheet costs one tap to undo, and one that starts a table takes the machine away from whoever is on it.
+- Tap a game and the wheel on the cabinet moves to it.  Tap the game already there and its sheet opens.  A game never launches from a tap on its row.
 - With no frontend to move, a tap opens the sheet straight away.
 
 A game's sheet comes up from the bottom of the screen:
 
 - The rating, in stars.
 - **Favorite**, or **Remove Favorite**, for the owner.
-- **Add to Collection**, which lists the collections you keep by hand.  Without any it is greyed with "No hand-picked collections yet".
+- **Add to Collection**, which lists the collections you keep by hand.  Without any it cannot be pressed and says there are no hand-picked collections yet.
 - **Record Media**, on a machine that records, with **Missing Only** and **Replace**.  See Recording below.
 - **Launch**, the main button.  It starts the table and the phone moves to **Now**.
 
 ## Recording
 
-The phone can start a recording of a game's media on the machine, and judge the result.  The sheet names what the game lacks, and the machine offers only the kinds it can record.  **Missing Only** records the kinds the game does not have, and **Replace** records them again and keeps each result for a decision rather than deleting what it replaces.  Where the machine cannot record, **Record Media** is greyed with the reason beneath it.
+The phone can start a recording of a game's media on the machine, and judge the result.  The sheet names what the game lacks, and the machine offers only the kinds it can record.  **Missing Only** records the kinds the game does not have, and **Replace** records them again and keeps each result for a decision rather than deleting what it replaces.  Where the machine cannot record, **Record Media** cannot be pressed and has the reason beneath it.
 
 When a run has results waiting, **Now** says how many and offers **Review**.  The recording plays on the frontend, on the screen it belongs to, and the phone is the controller: **Before** and **After** switch between the file there now and the recording, and **Use This**, **Discard**, **Skip** and **Stop** decide.  Nothing asks for confirmation, since you choose while watching.  **Skip** leaves a recording waiting, and **Stop** ends the review and leaves the rest waiting.  [Filling-Media](Filling-Media) covers recording from the Console.
 
@@ -99,9 +99,9 @@ This is who the phone answers for, and it changes what is offered:
 | A kept player | Their own record | Not offered | Offered |
 | A guest | Their own record | Not offered | Not offered |
 
-Favorite is the owner's alone, and collections are the household's, which is why a guest, who is gone at shutdown, cannot add to one.  Nothing here is a lock: on a network with no sign-in, anyone can say they are anyone.  It keeps each person's phone about them.
+Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing here is a lock: on a network with no sign-in, anyone can say they are anyone.
 
-## Jobs people do here
+## Things you will want to do
 
 To start a game from the sofa, open **Play**, type a few letters, tap the game so the wheel moves to it, and tap it again for its sheet and **Launch**.
 
@@ -117,13 +117,13 @@ To let a visitor play, show them the **Join** code on the Main Menu, or open the
 
 To judge new recordings, press **Review** on **Now** and watch them on the cabinet.
 
-## When something looks wrong
+## When the Remote misbehaves
 
-- The Remote will not load.  The phone has to be on the same network as VPinFE, and the address has to be the machine's, not `localhost`.  Check the port under **VPinFE > Network**.
+- The Remote will not load.  The phone has to be on the same network as VPinFE, and the address has to be the machine's, not `localhost`.  Check the port under **Settings > VPinFE > Network**.
 - "{name} is not answering".  The machine you are driving is off or unreachable.  **Try Again** asks once more.
 - The buttons do nothing.  Read the line on **Control**.  The frontend may be closed, or a table may be up.
 - A tap on a game does not move the wheel.  The theme did not act on the move, so the sheet opens in its place.
 - A rating went to the wrong place.  Check who the phone is: the person icon shows it.
-- **Add to Collection** is greyed.  Make a collection by hand first, or the phone is a guest's.
-- **Record Media** is greyed.  The reason is under it.
-- No picture on **Now**.  **Take Picture** is drawn only while a table is up and the frontend is running.
+- **Add to Collection** cannot be pressed.  Make a collection by hand first, or the phone is a guest's.
+- **Record Media** cannot be pressed.  The reason is under it.
+- No picture on **Now**.  **Take Picture** shows only while a table is up and the frontend is running.

@@ -1,10 +1,8 @@
 # File Locations
 
-VPinFE keeps what it holds about itself in four folders, each in the place your operating system gives that kind of file.  This page lists where they are on Linux, macOS and Windows, what is in each, and which ones you copy when you move to another computer.  Your games are not in any of them.
+Read this page when you want to know where VPinFE keeps its settings, which folder to copy to a new computer, or what you can safely delete.  VPinFE keeps what it holds about itself in four folders, each in the place your operating system gives that kind of file.  Your games are not in any of them.
 
 ![the Locations group on About, with Configuration, Log file and one Library Folder](images/about-locations.png)
-
-Most people come here with one of three questions: "where is my config?", "what can I copy to another computer?" or "what can I delete?"  Each is answered below.
 
 ## The four folders
 
@@ -15,9 +13,9 @@ Most people come here with one of three questions: "where is my config?", "what 
 | Logs | `~/.local/state/vpinfe/log` | `~/Library/Logs/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Logs` |
 | Cache | `~/.cache/vpinfe` | `~/Library/Caches/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Cache` |
 
-`~` is your home folder.  `%LOCALAPPDATA%` is the per-user application folder on Windows, usually `C:\Users\<you>\AppData\Local`.  The Windows config folder has the name twice, `vpinfe\vpinfe`.  On Linux, `XDG_CONFIG_HOME`, `XDG_STATE_HOME` and `XDG_CACHE_HOME`, when set, replace `~/.config`, `~/.local/state` and `~/.cache`, and the logs follow the state variable.
+`~` is your home folder.  `%LOCALAPPDATA%` is the per-user application folder on Windows, usually `C:\Users\<you>\AppData\Local`, and the config folder there has the name twice, `vpinfe\vpinfe`.  On Linux, `XDG_CONFIG_HOME`, `XDG_STATE_HOME` and `XDG_CACHE_HOME`, when set, replace `~/.config`, `~/.local/state` and `~/.cache`, and the logs follow the state variable.
 
-The state folder sits inside the config folder on macOS and Windows, because those systems give state no folder of its own.  It is a subfolder with a name of its own, so the config folder still holds only the setup at its top.
+macOS and Windows give state no folder of its own, so there it is a subfolder of the config folder.  The config folder still holds only the setup at its top.
 
 To keep all four in one folder of your choice, start VPinFE with `--configdir DIR` or set `VPINFE_CONFIG_DIR` to `DIR`.  The config folder is then `DIR`, and the others are `DIR/state`, `DIR/logs` and `DIR/cache`.  If you set both, the environment variable wins.  [Command-Line-Options](Command-Line-Options) lists the other options.
 
@@ -47,24 +45,19 @@ A folder can also hold files VPinFE keeps while it works, such as a restore wait
 
 ### State
 
-The state folder is this install.  It holds what VPinFE knows about this copy of itself:
-
-- `devices.json` names this install and holds the other installs it has seen on the network and whether each mobile device answered.  It also holds what this install last did: the game and collection it last showed, which Setup steps it has answered, and the release it last ran as.
-- `watching.json` holds what you have dismissed and since when a finding counts as new.
-- `jobs/` holds the report of each job that asked to be kept, which [Jobs](Jobs) opens.
-- `capture/`, `updates/` and `.nicegui/` hold a recording in progress, a downloaded release waiting to be swapped in, and the Console's own per-browser files.
+The state folder is this install.  It holds what VPinFE knows about this copy of itself: its identity, the other installs it has seen on the network and whether each mobile device answered, what it last showed, which Setup steps it has answered, what you have dismissed, and the report of each job that asked to be kept, which [Jobs](Jobs) opens.  It also holds a recording in progress and a downloaded release waiting to be swapped in.
 
 ### Logs
 
-The logs folder holds `vpinfe.log`, the file [Logs](Logs) reads, and the three earlier ones, `vpinfe.log.1` to `vpinfe.log.3`.  After an update it also holds `last_update.log`.
+The logs folder holds the file [Logs](Logs) reads and the three earlier ones.  After an update it also holds a log of the update.
 
 ### Cache
 
-The cache holds what VPinFE downloaded or worked out and can do again: the Virtual Pinball Spreadsheet catalog, the theme list, the ROM list, the result of the last check for a new release, community lists, tags worked out from them, the downloaded DOF config, and resized pictures and backglass images.  Delete it and VPinFE fetches it again.
+The cache holds what VPinFE downloaded or worked out and can do again: the Virtual Pinball Spreadsheet catalog, the theme list, the ROM list, the result of the last check for a new release, community lists, the downloaded DOF config, and resized pictures and backglass images.  Delete it and VPinFE fetches it again.
 
 ## Where your games are
 
-Not in these folders.  Your games stay in the library folders you added under **Settings > Library > Folders**, listed under **Library Folders**, with each game's `.info`, tables, pictures and videos in its own folder.  VPinFE reads them where they are, and does not copy or move the folders themselves.  [Your-Game-Library](Your-Game-Library) describes a game folder.
+Not in these folders.  Your games stay in the library folders you added under **Settings > Library > Folders**, with each game's pictures, videos and tables in its own folder.  VPinFE reads them where they are and does not copy or move them.  [Your-Game-Library](Your-Game-Library) describes a game folder.
 
 ## Where backups go
 
@@ -85,17 +78,13 @@ Two kinds of entry in the config folder name a place on this computer, so a copy
 
 `tools/ffmpeg/` holds the FFmpeg build for the computer it was downloaded on, so do not carry it to another operating system.  Press **Get FFmpeg** on **Settings > VPinFE > Tools** there instead.
 
-## Jobs people do here
+## Finding things
 
-_Move to a new computer._  Install VPinFE there and start it once.  Copy your library folders.  Then bring the setup across with a backup, or by copying the config folder when both computers run the same operating system.  A backup carries your settings, collections, tags, players, launcher settings, game `.info` files and device list, but not themes, extensions or player pictures, so copy the config folder if you want those.  [Backing-Up-and-Moving](Backing-Up-and-Moving) takes it step by step.
-
-_Back up the setup._  Take a backup with **Back Up Now...** on [Backups](Backups) and choose **Everything**, or copy the config folder to a drive or a share.  On macOS and Windows the state folder is a subfolder of the config folder, so leave `state` out of a copy.
-
-_Find the file a bug report asks for._  Open [Logs](Logs) and download the log.  The file itself is in the logs folder in the table above.
-
-_Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder.  Delete the folder afterward.
-
-_Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up...** on [Backups](Backups).
+- _Move to a new computer._  Install VPinFE there and start it once.  Copy your library folders.  Then bring the setup across with a backup, or by copying the config folder when both computers run the same operating system.  A backup carries your settings, collections, tags, players, launcher settings, game information and device list, but not themes, extensions or player pictures, so copy the config folder if you want those.  [Backing-Up-and-Moving](Backing-Up-and-Moving) takes it step by step.
+- _Back up the setup._  Take a backup with **Back Up Now...** on [Backups](Backups) and choose **Everything**, or copy the config folder to a drive or a share.  On macOS and Windows the state folder is a subfolder of the config folder, so leave `state` out of a copy.
+- _Find the file a bug report asks for._  Open [Logs](Logs) and download the log.
+- _Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder, and delete the folder afterward.
+- _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up...** on [Backups](Backups).
 
 ## When something looks wrong
 

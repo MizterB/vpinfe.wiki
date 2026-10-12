@@ -1,128 +1,112 @@
 # What's New in 3.0
 
-VPinFE already plays Visual Pinball tables across a playfield, a backglass, a score view and a topper.  It matches your games to the Virtual Pinball Spreadsheet, fills in artwork from VPinMediaDB, drives DOF feedback devices and a real DMD, and leaves the look of the frontend to themes.  3.0 builds on all of that.
+You know VPinFE and want to know what 3.0 gives you.  It plays Visual Pinball tables across a playfield, a backglass, a score view and a topper, matches your games to the Virtual Pinball Spreadsheet, fills in artwork from VPinMediaDB, drives DOF and a real DMD, and leaves the look of the frontend to themes.
 
-This page lists what 3.0 gives you, grouped by where you meet it.  Each line says what you can do and links the page that covers it.  If you are moving an install across, [Upgrading](Upgrading) covers the move itself, and [Release-Notes](Release-Notes) lists each release.
+If you are moving an install across, [Upgrading](Upgrading) covers the move.  [Release-Notes](Release-Notes) lists each release.
 
 ![the Games page in the Console with a game selected, the rail on the left and the panel on the right](images/whats-new-console.png)
 
 ## The Console
 
-- Run your library, media, devices and settings from one place, a web page served by VPinFE that any browser on your network can open.  [The-Console](The-Console)
-- Bookmark a game, or send its address to someone, and it opens on the same game with the same part of its panel showing.  [The-Console](The-Console)
-- Work in grids you can sort, filter and search, with a picture beside each name, and save the arrangement of columns as a view of your own.  [The-Console](The-Console)
-- Pick the look of the Console from System, Synthwave, Dark or Light, and choose how dates, times and lengths are written.  [Settings-Console](Settings-Console)
-- Select a row and its panel answers for it, and select several to change them together, with one **Undo** for the lot.  [Changing-Many-Tables](Changing-Many-Tables)
-- Drop a file, a zip or a folder on the Console to make a game, or on a game to add to it, and read the plan before anything is written.  [Adding-Tables](Adding-Tables)
-- See the game last played, what needs you ordered by what leaving it costs, the library's size and media, and the latest jobs on **Overview**, the page the Console opens on.  [Overview](Overview)
-- Start a long piece of work, leave the page, and read how it went later in **Jobs**.  [Jobs](Jobs)
-- Answer the first-run questions in **Setup**, as a desktop or as a cabinet.  [Setup](Setup)
-- Read what changed for you in the **What's New** window on the first start, and open it again from **About**.  [About](About)
-- Restart VPinFE, reopen the frontend windows or power the machine off from the foot of the rail.  [The-Console](The-Console)
+- One place for everything.  The library, media, devices and settings are all in a web page VPinFE serves, which any browser on your network can open.  [The-Console](The-Console)
+- Addresses that mean something.  Bookmark a game, or send its address to someone, and it opens on the same game with the same part of its panel showing.  [The-Console](The-Console)
+- Grids.  Sort, filter and search, with a picture beside each name, and save the arrangement of columns as a view of your own.  Each grid opens on the view that answers its first question.  [The-Console](The-Console)
+- A look of your own.  The Console comes in System, Synthwave, Dark or Light, and dates, times and lengths are written the way you choose.  [Settings-Console](Settings-Console)
+- A panel for the selection.  Select a row and its panel answers for it.  Select several and you change them together, with one **Undo** for the lot.  [Changing-Many-Tables](Changing-Many-Tables)
+- Drop files in.  Drop a file, a zip or a folder on the Console to make a game, or on a game to add to it, and read the plan before anything is written.  [Adding-Tables](Adding-Tables)
+- **Overview.**  The page the Console opens on shows the game last played or playing now, the games before it, what needs you in the order of what leaving it costs, the library's size and the latest jobs.  [Overview](Overview)
+- **Jobs.**  A long piece of work keeps going when you leave the page, and you read how it went later.  [Jobs](Jobs)
 
 ## Games and tables
 
-- Keep one folder for each game, with one or more tables in it, such as a desktop table, a VR table and a patched variant.  Each launches on its own.  [Your-Game-Library](Your-Game-Library)
-- Look at the library one row per game on **Games**, or one row per `.vpx` file on **Tables**.  [Games](Games), [Tables](Tables)
-- Choose which table a game plays, lock the choice, or hide a table so the frontend stops offering it.  [Tables](Tables)
-- Match a game to the Virtual Pinball Spreadsheet from a picker, see how the match was made, and go back to the earlier one.  [Games](Games)
-- Take a game's details from the spreadsheet, type your own over any of them, and revert one field with a click.  [Games](Games)
-- Say which release of a game a table is, and see which tables have a newer version on the spreadsheet.  [Tables](Tables)
-- See which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
-- Give a launcher's settings to all tables, to one game or to one table, and see which layer each value comes from.  [Tables](Tables)
-- Extract a table's script to a `.vbs` beside it so you can patch it, and fetch the community's published script fixes.  [Tables](Tables)
-- Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder, writes the result as a new table beside it and records which table the patch was made from.
-- See whether the ROM a table names is installed before you launch it.  [Tables](Tables)
-- Keep tutorials, rule sheets and manuals for a game in one list, hide the ones you do not want and add your own links.  [Games](Games)
-- Rate a game or a table, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)
-- Bring a library over from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, after reading what the import will do.  [Importing-a-Library](Importing-a-Library)
-- Choose which checks the library is held to, and which jobs run on their own.  [Settings-Library](Settings-Library)
+- A folder for each game.  One game holds one or more tables, such as a desktop table, a VR table and a patched variant, and each launches on its own.  [Your-Game-Library](Your-Game-Library)
+- Two ways to look.  **Games** shows one row per game and **Tables** one row per `.vpx` file.  [Games](Games), [Tables](Tables)
+- Which table plays.  Pick the table a game plays, lock the choice, or hide a table so the frontend stops offering it.  [Tables](Tables)
+- Matching.  Pick a game's match to the Virtual Pinball Spreadsheet from a list, see how it was made, and go back to the earlier one.  [Games](Games)
+- Details.  A game takes its details from the spreadsheet, you can type your own over any of them, and one click puts a field back.  [Games](Games)
+- Releases.  Say which release of a game a table is, and see which tables have a newer version on the spreadsheet.  [Tables](Tables)
+- What a script uses.  The Tables page shows which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
+- Layered launcher settings.  A launcher's settings can apply to all tables, one game or one table, and the Console shows which layer each value comes from.  [Tables](Tables)
+- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it, and fetch the script fixes the community publishes.  [Tables](Tables)
+- Patches.  Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder and writes the result as a new table beside it.  [Release-Notes](Release-Notes)
+- ROM check.  The Console shows whether the ROM a table names is installed before you launch it.  [Tables](Tables)
+- Ratings and plays.  Rate a game or a table, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)
+- **Discovery.**  A page lists every game the Virtual Pinball Spreadsheet knows against your library, shows what you have and what is missing for each kind of file, and adds a game from its entry.  It sits in the rail after **Tags**.
+- Importing.  Bring a library over from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, after reading what the import will do.  A finished import shows its games in the list without a reload, and its report opens with a strip of figures and a section for each kind of thing to look at.  [Importing-a-Library](Importing-a-Library)
+- Library checks.  Choose which checks the library is held to, which jobs run on their own, and see whether every game's metadata can be read and is on the current format under **Metadata**.  [Settings-Library](Settings-Library)
 
 ## Media and assets
 
-- Collect any of 22 kinds of media, including instruction cards, toppers and topper videos, loading videos, launch audio, rule sheets and logos.  [Media](Media)
-- See whose file each one is: this table's, all the game's tables', a stand-in, or missing.  [Media](Media)
-- Open the files that are here, the ones that are missing, the ones left behind and the ones nothing loads, each as a view of its own.  [Media](Media)
-- Read a game's media as tiles laid out like the machine, from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
-- Keep several pages of a flyer or an instruction card and put them in order.  [Media](Media)
-- Turn pictures and videos a quarter or a half turn, and keep a copy of the original.  [Media](Media)
-- Fill the gaps from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling-Media](Filling-Media)
-- Choose a wheel set, or show logos where the wheel would be, and keep a folder of manufacturer logos.  [Settings-Library](Settings-Library)
-- See each supporting file a table needs, such as its backglass, settings, script, point of view and score view layout, and what is missing or left over.  [Assets](Assets)
-- Edit a table's INI, script, point of view or score view layout in the Console, with a copy kept in Backups each time you save.  [Assets](Assets)
+- 22 kinds of media.  Instruction cards, toppers and topper videos, loading videos, launch audio, rule sheets and logos are among them.  [Media](Media)
+- Whose file it is.  Each file is this table's, all the game's tables', a stand-in, or missing.  [Media](Media)
+- Views of the gaps.  The files that are here, the ones that are missing, the ones left behind and the ones nothing loads each have a view of their own.  [Media](Media)
+- Laid out like the machine.  A game's media shows as tiles from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
+- Filling the gaps.  Gaps fill from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling-Media](Filling-Media)
+- Wheels and logos.  Choose a wheel set, or show logos where the wheel would be, and keep a folder of manufacturer logos.  [Settings-Library](Settings-Library)
+- Supporting files.  The backglass, settings, script, point of view and score view layout a table needs are listed, with what is missing or left over.  [Assets](Assets)
+- Editing in the Console.  A table's INI, script, point of view or score view layout can be edited there, with a copy kept in Backups each time you save.  [Assets](Assets)
 
 ## Collections and tags
 
-- Make a smart collection that fills itself from rules on letter, theme, type, manufacturer, year, rating, tags, favorite and played, or a hand-picked one that holds what you add.  [Collections](Collections)
-- Adjust a smart collection by hand, and put back a game you took out.  [Collections](Collections)
-- Start from a ready-made rule such as recently played, favorites, never played or top rated.  [Collections](Collections)
-- Order a collection by title, year, rating, date added, last played, play count or play time, cap it at a number of games, or drag a hand-picked one into your own order.  [Collections](Collections)
-- Choose which collection the frontend opens on.  [Collections](Collections)
-- Hold a game in its collections by its id, so a table update or a renamed folder leaves it where it was.  [Upgrading](Upgrading)
-- Save the narrowing you did on the wheel as a smart collection, from the frontend.  [The-Frontend](The-Frontend)
-- Tag games and tables with your own words, then rename a tag everywhere, merge two spellings of one word, and give a tag a color and a description.  [Tags](Tags)
-- Find the tags nobody uses and clear them out.  [Tags](Tags)
+- Smart and hand-picked.  A smart collection fills itself from rules on letter, theme, type, manufacturer, year, rating, tags, favorite and played.  A hand-picked one holds what you add.  [Collections](Collections)
+- By hand on top of a rule.  Adjust a smart collection by hand and put back a game you took out.  [Collections](Collections)
+- Ready-made rules.  Start from recently played, favorites, never played or top rated.  [Collections](Collections)
+- Order and size.  Order by title, year, rating, date added, last played, play count or play time, cap the number of games, or drag a hand-picked collection into your own order.  [Collections](Collections)
+- The collection the frontend opens on is one you choose.  [Collections](Collections)
+- Collections that hold.  A game stays in its collections when you rename its folder or update its table.  [Key-Concepts](Key-Concepts)
+- From the wheel.  Save the narrowing you did on the wheel as a smart collection, from the frontend.  [The-Frontend](The-Frontend)
+- **Tags.**  Tag games and tables with your own words, rename a tag everywhere, merge two spellings of one word, and give a tag a color and a description.  Unused tags are easy to find and clear.  [Tags](Tags)
 
 ## Players
 
-- Keep a list of the people who play, each with a name, initials and a picture.  [Players](Players)
-- Say who is up, and the next game counts for them: its plays, its time and its last-played date.  [Players-and-High-Scores](Players-and-High-Scores)
-- Have a high score find its player by the initials entered at the machine, whoever was up.  [Players-and-High-Scores](Players-and-High-Scores)
-- Let a visitor join as a guest, for a session, with a card or just their initials.  [Players](Players)
-- Read each player's plays, time and best scores, game by game.  [Players](Players)
-- Give a player an account on a community service and choose whether to share.  [Players](Players)
+- A list of the people who play, each with a name, initials and a picture.  [Players](Players)
+- Who is up.  The next game counts for them: its plays, its time and its last-played date.  [Players-and-High-Scores](Players-and-High-Scores)
+- High scores find their player by the initials entered at the machine, whoever was up.  [Players-and-High-Scores](Players-and-High-Scores)
+- Guests.  A visitor joins for a session, with a card or just their initials.  [Players](Players)
 
 ## The frontend
 
-- Move through the wheel by page, by the next letter or year under the order it is sorted by, or by a fixed number.  [The-Frontend](The-Frontend)
-- Narrow the wheel by letter, theme, type, manufacturer, year and rating, and sort it from the collection menu.  [The-Frontend](The-Frontend)
-- Be asked before VPinFE quits or powers off the machine, if you want to be.  [Shutdown-and-Reboot](Shutdown-and-Reboot)
-- Rate the game on the wheel, choose who is up and record media from the Main Menu.  [The-Frontend](The-Frontend)
-- Place the playfield, backglass, score view and topper by dragging a screen onto the part of your cabinet it belongs to.  [Screens](Screens)
-- Bind any key or controller button to an action, make chords and holds, and bind a key to take a picture of the screens during play.  [Controls](Controls)
-- Drive the cabinet from a mobile device with the Remote: follow the wheel, find a game and start it, rate it, end it and let a visitor join.  [The-Remote](The-Remote)
-- Wait for a library on a drive or share that is not connected yet, and see the wheel fill when it is.  [The-Frontend](The-Frontend)
+- Moving through the wheel by page, by the next letter or year under the order it is sorted by, or by a fixed number.  [The-Frontend](The-Frontend)
+- Narrowing the wheel by letter, theme, type, manufacturer, year and rating, and sorting it from the collection menu.  [The-Frontend](The-Frontend)
+- A confirmation before quitting, if you want one, before VPinFE quits or powers off the machine.  [Shutdown-and-Reboot](Shutdown-and-Reboot)
+- The Main Menu rates the game on the wheel, chooses who is up and records media.  [The-Frontend](The-Frontend)
+- Screens by dragging.  Drag a screen onto the part of your cabinet it belongs to to place the playfield, backglass, score view and topper.  [Screens](Screens)
+- **Controls.**  Bind any key or controller button to an action, make chords and holds, and bind a key to take a picture of the screens during play.  [Controls](Controls)
+- The Remote.  A mobile device follows the wheel, finds a game and starts it, rates it, ends it and lets a visitor join.  [The-Remote](The-Remote)
+- A library that is not connected yet is waited for, and the wheel fills when it is.  [The-Frontend](The-Frontend)
 
 ## Devices and several machines
 
-- Run more than one install of VPinFE and have them find each other on the network.  [Several-Machines](Several-Machines)
-- Choose what each machine is for: holding the library, playing, managing the others, or showing Overview.  [Several-Machines](Several-Machines)
-- See every machine side by side on **Devices**: its version, what it can do, and what its log says.  [Devices](Devices)
-- Update a machine, close the table it is playing, restart it or power it off from another computer.  [Devices](Devices)
-- Add several mobile devices running VPX Mobile, and send them tables.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device)
-- Have a cabinet play a library held on another machine.  [Settings-Network](Settings-Network)
-- Drive DOF effects and a real DMD from your cabinet, name a DOF event for a game and test it from the Console.  [DOF-and-Real-DMD](DOF-and-Real-DMD)
+- More than one install, finding each other on the network.  [Several-Machines](Several-Machines)
+- What each machine is for: holding the library, playing, managing the others, or showing Overview.  [Several-Machines](Several-Machines)
+- **Devices.**  Every machine side by side: its version, what it can do, and what its log says.  [Devices](Devices)
+- From another computer, update a machine, close the table it is playing, restart it or power it off.  [Devices](Devices)
+- VPX Mobile.  Several mobile devices at once, each sent tables.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device)
+- A library on another machine that a cabinet plays.  [Settings-Network](Settings-Network)
+- DOF and a real DMD from your cabinet, with a DOF event named for a game and a test for it in the Console.  [DOF-and-Real-DMD](DOF-and-Real-DMD)
 
 ## Settings and backups
 
-- Change a setting and have it saved as you make it, with a tag on the ones that wait for a restart or a reopen.  [Settings](Settings)
-- Read every setting, its key and its default, one table for each page of Settings.  [Settings-Reference](Settings-Reference)
-- Run commands when VPinFE starts and exits, and around each table.  [Settings-Commands](Settings-Commands)
-- See which tools VPinFE found, point it at a different copy, and get FFmpeg from the Console.  [Settings-Tools](Settings-Tools)
-- Choose the browser the frontend runs in, check that it plays your videos, and change its flags.  [Settings-Browser](Settings-Browser)
-- Choose the ports and addresses VPinFE answers on, and keep the Console to the machine itself.  [Settings-Network](Settings-Network)
-- Have VPinFE keep a copy before it changes something it cannot easily undo, then list, restore or clear them on **Backups**.  [Backups](Backups)
-- Take a backup of your setup whenever you like, and carry it to another computer.  [Backing-Up-and-Moving](Backing-Up-and-Moving)
-- Read what VPinFE has been doing, as a stream or as a digest that collapses repeats, and download the log for a report.  [Logs](Logs)
-- Watch the processor, memory, graphics card and disks of a machine as it works.  [Metrics](Metrics)
-- Copy everything a bug report asks for from **About**.  [About](About)
+- Saved as you go.  A change is saved as you make it, with a tag on the ones that wait for a restart or a reopen.  [Settings](Settings)
+- Every setting and its default, one table for each page of Settings.  [Settings-Reference](Settings-Reference)
+- The browser the frontend runs in, with a check that it plays your videos and a place for its flags.  [Settings-Browser](Settings-Browser)
+- Ports and addresses, including keeping the Console to the machine itself.  [Settings-Network](Settings-Network)
+- Copies before changes.  VPinFE keeps a copy before it changes something it cannot easily undo, and **Backups** lists, restores or clears them.  [Backups](Backups)
+- Your own backups, taken whenever you like and carried to another computer.  [Backing-Up-and-Moving](Backing-Up-and-Moving)
 
 ## Extensions and themes
 
-- Add a feature without changing VPinFE, with a page of its own under **Extensions** in Settings.  [Extensions](Extensions)
-- Use the Library Importer extension to bring in a library, and VPinPlay to see community ratings and top lists.  [Extensions](Extensions)
-- Browse the community's lists in the Console, and make a collection from one that follows the service's ranking.  [Community](Community)
-- Install a theme, make it the one playing, take its updates and set its options, all from **Themes**.  [Themes](Themes)
-- Add a theme source of your own, and order your sources so you choose which one wins.  [Themes](Themes)
-- Run launchers beside each other, each with its own program and settings, and choose one for a table.  [Launchers](Launchers)
+- **Extensions** add a feature without changing VPinFE, with a page of their own under **Extensions** in Settings.  [Extensions](Extensions)
+- Two ship with it: the Library Importer, and VPinPlay for community ratings and top lists.  [Extensions](Extensions)
+- Community lists in the Console, and a collection that follows the service's ranking.  [Community](Community)
+- **Themes.**  Install one, make it the one playing, take its updates and set its options, all from **Themes**.  [Themes](Themes)
+- Your own sources for themes, in an order you choose, so you decide which one wins.  [Themes](Themes)
+- **Launchers** run beside each other, each with its own program and settings, and you choose one for a table.  [Launchers](Launchers)
 
 ## For developers
 
-- Build against an HTTP API at `/api/v1`, with a written contract, one error format and a permission scope on every endpoint.  [For-Integrators](For-Integrators)
-- Listen to a live event stream at `GET /api/v1/events`, filtered to the events you want.  [For-Integrators](For-Integrators)
-- Key your own records on a game's id, which a rename, a new match or a table update leaves as it is.  [For-Integrators](For-Integrators)
-- Write a theme that declares the oldest VPinFE it runs on, and read the `vpin.*` calls it is handed.  [For-Theme-Authors](For-Theme-Authors)
-- Write an extension that declares what it needs and reaches VPinFE through a context it is handed.  [For-Extension-Authors](For-Extension-Authors)
+- An HTTP API with a written contract, one error format and a permission scope on every endpoint, and a live event stream you can filter to the events you want.  [For-Integrators](For-Integrators)
+- A game's id that your own records can key on, which a rename, a new match or a table update leaves as it is.  [For-Integrators](For-Integrators)
 
 ## Where to go next
 

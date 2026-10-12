@@ -1,6 +1,6 @@
 # Setup
 
-The first time a new install starts, the Console opens on **Setup**.  An upgraded install skips it, and [Upgrading](Upgrading) covers that.  It takes a few minutes, and a bare Console address opens it by itself until you finish.  Every answer is saved as you give it and you can change any of them later.
+The first time a new install starts, the Console opens on **Setup**.  A new install is the only one that opens on it.  It takes a few minutes, and a bare Console address opens it by itself until you finish.  Every answer is saved as you give it and you can change any of them later.
 
 Press **Finish later** to leave.  The Console then keeps a line above every page, **Setup isn't finished**, with **Continue**, and Setup reopens on the first question you have not answered.  The last page says **Finish** where the others say Next.
 
@@ -23,7 +23,7 @@ The row of steps along the top shows where you are, with a mark on each one done
 
 ### How you play
 
-Choose **Desktop** for one screen with a keyboard and mouse, or **Cabinet** for two or more screens and flipper buttons.  VPinFE starts on **Cabinet** when it finds two or more screens.  Your answer sets how the frontend places its windows, and VPinFE writes the matching backglass setting, `Player.BGSet`, into Visual Pinball's settings file.  It is the one answer that changes what the rest of Setup asks: Desktop leaves out **Screens** and the playfield screen page.  Changing it later through Setup writes it again, and the same answer writes nothing.
+Choose **Desktop** for one screen with a keyboard and mouse, or **Cabinet** for two or more screens and flipper buttons.  VPinFE starts on **Cabinet** when it finds two or more screens.  Your answer sets how the frontend places its windows, and VPinFE sets Visual Pinball's backglass option to match.  It is the one answer that changes what the rest of Setup asks: Desktop leaves out **Screens** and the playfield screen page.  Changing it later through Setup sets it again, and giving the same answer changes nothing.
 
 ### Appearance
 
@@ -44,7 +44,7 @@ Click a row, then press the key or gamepad button that should do it.  Two presse
 This step has up to three pages:
 
 1. **Which Visual Pinball?** when VPinFE finds several, **Where is Visual Pinball?** for one or none.  VPinFE looks in the usual places for your system and says where it looked.  On macOS that is Applications and the PATH, on Linux `/opt/vpinball` and the PATH, and on Windows PinballX, Popper, `C:\Visual Pinball`, `\vPinball` on each drive and the PATH.  It also reads the settings of PinballX and PinUP Popper if they are installed.  Each program it finds is listed with where it was found, such as **In Applications**, **On the PATH** or **From PinballX's settings**, and with the date it was last updated.  Pick one, choose **Somewhere else** to browse for it, or **Not installed yet** if you have none.  Nothing plays until you have it, and **Where to Get It** opens the download.  The rest of this step waits for it.  You can finish it later on the **Launchers** page, under Visual Pinball X.
-2. **Your playfield screen**: on a cabinet, give the size of the lit picture and its angle.  Visual Pinball draws each table to scale from these.  If VPinFE can read the size from the screen, it offers it as "From the screen" with **Use It**, and otherwise offers a typical cabinet size to measure yours against.  A size already kept from Visual Pinball is shown as kept.  Measure the lit picture, not the bezel.  For the angle, put a phone's level app on the screen, not on the glass.
+2. **Your playfield screen**: on a cabinet, give the size of the lit picture and its angle.  Visual Pinball sizes each table to the screen from these.  If VPinFE can read the size from the screen, it offers it as "From the screen" with **Use It**, and otherwise offers a typical cabinet size to measure yours against.  A size already kept from Visual Pinball is shown as kept.  Measure the lit picture, not the bezel.  For the angle, put a phone's level app on the screen, not on the glass.
 3. **Playing a table**: the keys Visual Pinball uses while a table plays.  They are on **Launchers** under Visual Pinball X.
 
 ### Tables
@@ -55,17 +55,19 @@ Say where your games are:
 - **In another frontend**: import from PinUP Popper, PinballX or PinballY.  [Importing-a-Library](Importing-a-Library) walks through it.
 - **None yet**: pick or make a folder where new tables will go.  The picker can create the folder for you.
 
+[Your-Game-Library](Your-Game-Library) explains what VPinFE does with the folder you chose.
+
 ![the Where are your tables? step with the three answers](images/setup-tables.png)
 
 When an import is needed, Setup closes once it has started and the import carries on in **Jobs**, where you can watch it.
 
 ## Go through it again
 
-**Settings > VPinFE > This Device** has a Setup section with **Open**.  It asks the same questions starting from your current answers, and only the ones you change are saved.  [Your-Game-Library](Your-Game-Library) explains what VPinFE does with the folder you chose.
+**Settings > VPinFE > This Device** has a Setup section with **Open**.  It asks the same questions starting from your current answers, and only the ones you change are saved.
 
 ## When Setup does not behave
 
 - It reopens at a step you thought you finished.  A step counts as answered only once you press Next on it, and Setup resumes at the first one that is not.
 - **Cabinet** is chosen and you meant Desktop, or the reverse.  Open Setup again from **This Device**, choose the other, and carry on.  Only the changed answer is written.
 - A step is missing from the row.  It does not apply to your answers.  **Screens** and the playfield page appear only on a cabinet, and the last two Visual Pinball pages are left out once you have answered **Not installed yet**.
-- Setup never opens.  An upgraded install has nothing to ask.  Use **Setup** on **Settings > VPinFE > This Device** whenever you like.
+- Setup never opens.  It opens by itself only on a new install.  Use **Setup** on **Settings > VPinFE > This Device** whenever you like.

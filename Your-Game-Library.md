@@ -1,6 +1,6 @@
 # Your Game Library
 
-VPinFE keeps a library of _games_.  A game is one real machine, such as Medieval Madness, and it lives in one folder.  A _table_ is one way to play a game, most often a `.vpx` file that Visual Pinball plays.  One game can hold several tables, such as a desktop build, a VR build and a patched variant.  Each is a launchable table in its own right.  Everything else in the folder belongs to the game: its ROM, sounds, pictures and the `.info` file VPinFE keeps about it.
+VPinFE keeps a library of _games_, and each game lives in one folder.  A game can hold several tables, and [Key-Concepts](Key-Concepts) says what each word means.  Everything in the folder that is not a table belongs to the game: its ROM, sounds, pictures and the `.info` file VPinFE keeps about it.
 
 ## The library folder
 
@@ -26,7 +26,7 @@ You can have more than one library folder.  **Settings > Library > Folders** lis
 - When two folders hold the same game, the higher one in the list is used.  Drag a row, or use **Move Up** and **Move Down** in its menu, to change the order.
 - A folder that repeats a game from one above it shows a count of duplicates.  Open it to see them, and use **Make It Its Own Game** to keep a copy as a game of its own.  Its collections and plays stay with the other copy.
 
-Each row says what the disk says every time the page draws: **Ready**, **Read-only**, **Not connected**, **Not found** or **Not answering**.  A read-only folder warns that scores and table settings may not be kept.  A folder on a share that has dropped says so, and while it cannot be reached, adding a game asks where it goes.
+Each row says what the disk says each time you open the page: **Ready**, **Read-only**, **Not connected**, **Not found** or **Not answering**.  A read-only folder warns that scores and table settings may not be kept.  A folder on a share that has dropped says so, and while it cannot be reached, adding a game asks where it goes.
 
 **Remove** takes a folder out of the library.  Its games leave the library, and nothing on disk is touched.  VPinFE uses your folders where they are.  It does not copy or move your games.
 
@@ -36,7 +36,7 @@ Below the folders, **Manufacturer Logos Folder** is where you put one image per 
 
 ## Inside a game folder
 
-Here is a game folder with most of what VPinFE understands.  None of it is required beyond a `.vpx`, and a game folder with one table and nothing else works too:
+Only the `.vpx` is required, and a game folder with one table and nothing else works.  A full one looks like this:
 
 ```
 Medieval Madness (Williams 1997)/
@@ -74,11 +74,11 @@ Medieval Madness (Williams 1997)/
 - _Files named for a table_ go with that table: the backglass, settings, script and point of view above each follow the `.vpx` they sit beside.  A backglass, settings file or script named for the game folder serves any table in it that has none of its own.
 - _Media_ is looked for in `medias/` first and then in the game folder itself.  A file named for a table is used for that table.  It beats one named for the game, which beats the plain `wheel.png`.  [Filling-Media](Filling-Media) covers getting it.
 - _ROMs, sounds and packs_ live inside the game, and `altsound/`, `pupvideos/`, `music/` and a `serum/` or `vni/` folder are recognized by their names.
-- _Hidden tables._  A table you hide stays on disk and is left out of the frontend, which suits a patch base that a patched variant needs.
+- _Hidden tables._  A table you hide stays on disk and is left out of the frontend.  Hide the original when a patched variant is built from it and you only want the variant offered.
 
 ## The .info file
 
-VPinFE writes a `.info` file in each game folder and keeps it current.  It holds the match to the spreadsheet, the details it read from each table, your ratings and play history, and which media you added.  It is safe to leave alone, and it travels with the folder.
+VPinFE writes a `.info` file in each game folder and keeps it current.  It holds the match to the spreadsheet, the details it read from each table, your ratings and play history, and which media you added.  Leave it alone.  It travels with the folder.
 
 ## Matching
 

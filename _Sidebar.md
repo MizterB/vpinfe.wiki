@@ -25,6 +25,7 @@
 ### The Console
 
 - [The Console](The-Console)
+- [Grids and Panels](Grids-and-Panels)
 - [Overview](Overview)
 - [Games](Games)
 - [Tables](Tables)
@@ -32,6 +33,7 @@
 - [Assets](Assets)
 - [Collections](Collections)
 - [Tags](Tags)
+- [Discovery](Discovery)
 - [Players](Players)
 - [Launchers](Launchers)
 - [Themes](Themes)

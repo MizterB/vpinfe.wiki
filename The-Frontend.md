@@ -1,10 +1,10 @@
 # The Frontend
 
-The frontend is what you see on the cabinet or the desktop while you choose a game: a wheel of your games on the playfield screen, with the backglass and the other screens following it.  This page covers picking a game and starting it, and the two menus you reach from the wheel.  Everything on it can be done from the keyboard or the cabinet's buttons, and [Controls](Controls) says which key is which.
+The frontend is what you see on a desktop or a cabinet while you choose a game: a wheel of your games on the playfield screen, with the backglass and the other screens following it.  Everything on it can be done from the keyboard or the cabinet's buttons, and [Controls](Controls) says which key is which.
 
 ![the playfield window on the wheel, with the backglass beside it](images/frontend-wheel.png)
 
-The frontend needs the **Frontend** feature, which is switched on under **Features** on **Settings > VPinFE > This Device**.  A theme draws the wheel, so how it looks and moves depends on the theme you chose under **Themes**.  The menus below are VPinFE's own and most themes use them.
+The frontend needs the **Frontend** feature, which is switched on under **Features** on **Settings > VPinFE > This Device**.  A theme makes the wheel, so how it looks and moves depends on the theme you chose under **Themes**.  The menus below are VPinFE's own and most themes use them.
 
 ## Picking a game
 
@@ -28,18 +28,15 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 ## Behaviors
 
-**Settings > Frontend > Behaviors** holds the choices in four groups.  Each one says when it takes effect, and a change shows on the cabinet once the frontend windows reopen, as the last section says.
+**Settings > Frontend > Behaviors** holds the choices, and [Settings-Reference](Settings-Reference) lists each with its default.  Each one says when it takes effect, and a change shows on the cabinet once the frontend windows reopen, as the last section says.  Startup and Exit:
 
 | Group | Setting | At first |
 |---|---|---|
-| Navigation | **Page By** | **Sort Order** |
-| Navigation | **Paging Size** | 10 |
 | Startup | **Open On** | **All Games** |
 | Startup | **Restore Last Table** | On |
 | Startup | **Enable Splash Screen** | Off |
 | Exit | **Confirm Before Exit** | Off |
 | Exit | **Hide Quit from the Main Menu** | Off |
-| Audio | **Mute Frontend Audio** | Off |
 
 **Enable Splash Screen** plays a short video as the windows open.  Only the main window, the playfield on most themes, makes sound.  The others are muted, so a video on the backglass never plays over it.
 
@@ -99,4 +96,4 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 
 ## Windows come and go
 
-Changes to a screen, the theme or the browser flags take effect when the frontend windows reopen, and the Console says so beside each one.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window by hand ends VPinFE, and it never asks first.
+Changes to the playfield screen, the theme or the browser flags take effect when the frontend windows reopen, and the Console says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window by hand ends VPinFE, and it never asks first.
