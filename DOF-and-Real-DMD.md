@@ -30,7 +30,7 @@ If **Test** cannot be pressed, the reason is under it:
 - The config has not been downloaded yet.  Press **Check Now**.
 - DOF is installed but would not load on this computer.  [Logs](Logs) has the reason.
 
-If **Stop** shows and the page says "No boards connected", DOF started and found no board to drive.  Check the cable and that the board is the one the config names.  On the game's own **Test** the message comes with a **DOF Setup** link back to this page.  On Linux the likely cause is that the account VPinFE runs as is not allowed to open the USB device, so check its permissions.
+If **Stop** shows and the page says "No boards connected", DOF started and found no board to drive.  Check the cable and that the board is the one the config names.  On the game's own **Test** the message comes with a **DOF Setup** link back to this page.  On Linux the likely cause is that the account VPinFE runs as is not allowed to open the USB device.  [Device Permissions](Device-Permissions) has the rule to add and where it goes.
 
 ## The Output page, control by control
 

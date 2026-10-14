@@ -87,7 +87,7 @@ Check **What It Can Reach** at the bottom before you switch an extension on.  It
 | "keep its own settings" | Save its own options |
 | "reach the internet" | Talk to servers outside your network |
 | "run other programs" | Start other programs on this computer |
-| "talk to USB devices" | Use USB hardware |
+| "talk to USB devices" | Use USB hardware.  If it cannot open a device, [Device Permissions](Device-Permissions) says what the computer needs |
 | "read files" | Read files on this computer |
 | "write files" | Write files on this computer |
 

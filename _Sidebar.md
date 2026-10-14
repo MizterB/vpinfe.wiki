@@ -65,6 +65,7 @@
 ### The cabinet
 
 - [DOF and Real DMD](DOF-and-Real-DMD)
+- [Device Permissions](Device-Permissions)
 - [Several Machines](Several-Machines)
 - [Shutdown and Reboot](Shutdown-and-Reboot)
 
