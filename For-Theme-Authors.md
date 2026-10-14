@@ -4,7 +4,7 @@ A _theme_ is the frontend's look: the wheel, the playfield art, the details of t
 
 You need VPinFE 3.0 or later, a few tables in your library with some art and video, a text editor, and some HTML, CSS and JavaScript.  There is no build step and nothing to install.  A theme is plain files.
 
-Two other pages sit beside this one.  [Themes](Themes) is the page people use to install and switch themes, and it is worth reading once so you know what your users see.  [Media](Media) explains where the pictures and videos a theme shows come from.  The full reference for everything below is [docs/theme.md](https://github.com/superhac/vpinfe/blob/master/docs/theme.md), and the publishing reference is [docs/theme-publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme-publishing.md).
+Two other pages sit beside this one.  [Themes](Themes) is the page people use to install and switch themes, and it is worth reading once so you know what your users see.  [Media](Media) explains where the pictures and videos a theme shows come from.  The full reference for everything below is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md), and the publishing reference is [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme-publishing.md).
 
 ## How a theme runs
 
@@ -637,7 +637,7 @@ _1. Make the repository._  Put the theme's files at the root of a repository on 
 
 _2. Make it findable._  There are two ways to do it, and a theme can use both.
 
-- _A theme list._  A list is a `themes.json` file.  The **VPinFE Theme List** is the one VPinFE ships with, and the file is in the `superhac/vpinfe-themes` repository.  Add an entry for your theme, keyed by its name, with `url` set to your repository's address.  An entry may give `theme_base_url` and `theme_manifest_url` in place of `url`, and both forms are read.  You register once, and every release after that is a change in your own repository.
+- _A theme list._  A list is a `themes.json` file.  The **VPinFE Theme List** is the one VPinFE ships with, and the file is in the `vpinfe/themes` repository.  Add an entry for your theme, keyed by its name, with `url` set to your repository's address.  An entry may give `theme_base_url` and `theme_manifest_url` in place of `url`, and both forms are read.  You register once, and every release after that is a change in your own repository.
 - _A single theme._  Anyone can add your repository's address on the Themes page with **Add Theme**, and VPinFE treats it as a theme in its own right.  A theme added this way is called whatever its manifest says its `name` is.  This is also how you share a theme you have not registered, and how someone holds a published theme at one version.
 
 _3. Release._  VPinFE reads `manifest.json` from your repository's default branch, compares its `version` with the installed one, and downloads that branch as the update.  A release is therefore a push with a higher `version` and a `change_log` that says what changed.  Without a `vpinfe-theme.json`, the default branch is the release, whatever its name is, `master` or `main`.
@@ -680,7 +680,7 @@ A single theme's address can end in `#<ref>` to hold it at a branch or tag, such
 
 ## Where to look next
 
-- [docs/theme.md](https://github.com/superhac/vpinfe/blob/master/docs/theme.md) is the full reference: every `vpin` method, every event field and every capability.
-- [docs/theme-publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme-publishing.md) covers the registry and the install flow in detail.
+- [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md) is the full reference: every `vpin` method, every event field and every capability.
+- [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme-publishing.md) covers the registry and the install flow in detail.
 - [Themes](Themes) is what your players see.
 - [Controls](Controls) is what their buttons do.

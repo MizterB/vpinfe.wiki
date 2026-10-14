@@ -33,7 +33,7 @@ On Ubuntu, a Chromium installed from the Snap store is sandboxed, which gets in 
 
 ## Download
 
-Take the release for your platform from [Releases](https://github.com/superhac/vpinfe/releases) and unpack the zip anywhere you can write to.  The folder you unpack is the program, so put it somewhere it can stay.
+Take the release for your platform from [Releases](https://github.com/vpinfe/vpinfe/releases) and unpack the zip anywhere you can write to.  The folder you unpack is the program, so put it somewhere it can stay.
 
 On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.archlinux.org/packages/vpinfe).  That package adds the desktop entries, so it starts from your application menu and updates with the system.
 

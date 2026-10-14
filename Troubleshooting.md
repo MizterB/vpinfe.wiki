@@ -418,4 +418,4 @@ Collect these, so the answer does not start with questions.
 3. _What you did._  What you pressed, what you expected, and what happened, including the exact words on the screen.
 4. _A table's log._  For a table that did not start, download the **Visual Pinball** log as well.
 
-Ask on the [VPC Discord](https://discord.gg/SFBfA6Te2A) in the `vpinfe` channel, or open an [issue](https://github.com/superhac/vpinfe/issues).
+Ask on the [VPC Discord](https://discord.gg/SFBfA6Te2A) in the `vpinfe` channel, or open an [issue](https://github.com/vpinfe/vpinfe/issues).

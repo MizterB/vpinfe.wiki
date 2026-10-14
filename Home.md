@@ -65,4 +65,4 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 
 ## Getting help
 
-Questions, or something here is wrong?  Find us on the [VPC Discord](https://discord.gg/SFBfA6Te2A) in the `vpinfe` channel, or open an [issue](https://github.com/superhac/vpinfe/issues).  [Troubleshooting](Troubleshooting#before-you-ask-for-help) says what to collect first.
+Questions, or something here is wrong?  Find us on the [VPC Discord](https://discord.gg/SFBfA6Te2A) in the `vpinfe` channel, or open an [issue](https://github.com/vpinfe/vpinfe/issues).  [Troubleshooting](Troubleshooting#before-you-ask-for-help) says what to collect first.
