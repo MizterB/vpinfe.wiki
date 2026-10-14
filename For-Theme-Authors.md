@@ -4,7 +4,7 @@ A _theme_ is the frontend's look: the wheel, the playfield art, the details of t
 
 You need VPinFE 3.0 or later, a few tables in your library with some art and video, a text editor, and some HTML, CSS and JavaScript.  There is no build step and nothing to install.  A theme is plain files.
 
-Two other pages sit beside this one.  [Themes](Themes) is the page people use to install and switch themes, and it is worth reading once so you know what your users see.  [Media](Media) explains where the pictures and videos a theme shows come from.  The full reference for everything below is [docs/theme.md](https://github.com/superhac/vpinfe/blob/master/docs/theme.md), and the publishing reference is [docs/theme_publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme_publishing.md).
+Two other pages sit beside this one.  [Themes](Themes) is the page people use to install and switch themes, and it is worth reading once so you know what your users see.  [Media](Media) explains where the pictures and videos a theme shows come from.  The full reference for everything below is [docs/theme.md](https://github.com/superhac/vpinfe/blob/master/docs/theme.md), and the publishing reference is [docs/theme-publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme-publishing.md).
 
 ## How a theme runs
 
@@ -681,6 +681,6 @@ A single theme's address can end in `#<ref>` to hold it at a branch or tag, such
 ## Where to look next
 
 - [docs/theme.md](https://github.com/superhac/vpinfe/blob/master/docs/theme.md) is the full reference: every `vpin` method, every event field and every capability.
-- [docs/theme_publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme_publishing.md) covers the registry and the install flow in detail.
+- [docs/theme-publishing.md](https://github.com/superhac/vpinfe/blob/master/docs/theme-publishing.md) covers the registry and the install flow in detail.
 - [Themes](Themes) is what your players see.
 - [Controls](Controls) is what their buttons do.

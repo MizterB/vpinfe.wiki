@@ -1,6 +1,6 @@
 # For Integrators
 
-VPinFE serves an HTTP API at `/api/v1`, on the same port as the Console.  The Console and the Remote both use it, so what they do, your program can do.  The reference is [docs/http_api.md](https://github.com/superhac/vpinfe/blob/master/docs/http_api.md).
+VPinFE serves an HTTP API at `/api/v1`, on the same port as the Console.  The Console and the Remote both use it, so what they do, your program can do.  The reference is [docs/http-api.md](https://github.com/superhac/vpinfe/blob/master/docs/http-api.md).
 
 The API is marked unstable and may change without notice, so pin to a release.
 
