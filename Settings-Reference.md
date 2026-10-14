@@ -189,7 +189,7 @@ Every setting the Console offers, grouped the way **Settings** groups them. Each
 | Setting | Key | Default | What it does |
 |---|---|---|---|
 | **Active Theme** | `themes.active` | `Revolution` |  |
-| **Theme Lists** | `themes.registries` | `https://raw.githubusercontent.com/superhac/vpinfe-themes/master/themes.json` | Theme Lists, most trusted first. Only themes from the VPinFE Theme List are installed on their own. |
+| **Theme Lists** | `themes.registries` | `https://raw.githubusercontent.com/vpinfe/themes/main/themes.json` | Theme Lists, most trusted first. Only themes from the VPinFE Theme List are installed on their own. |
 | **Single Themes** | `themes.repositories` | empty | Single Themes, one repository each. They come before the Theme Lists. None is installed on its own. |
 | **Check Sources** | `themes.refresh` | `daily` | How often to check for new themes and updates. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
 
