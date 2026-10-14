@@ -1,6 +1,6 @@
 # For Extension Authors
 
-You want to add a feature to VPinFE without patching it: a page of ratings, a way to import another format, a list under Community.  That is an extension.  It is a folder with a manifest and a Python entry point, and it reaches everything through a context VPinFE hands it, never the application itself.  The full reference, with every call on the context, is [docs/extensions.md](https://github.com/superhac/vpinfe/blob/master/docs/extensions.md).  This page covers the parts you meet first, and the messages your users will quote back to you.
+You want to add a feature to VPinFE without patching it: a page of ratings, a way to import another format, a list under Community.  That is an extension.  It is a folder with a manifest and a Python entry point, and it reaches everything through a context VPinFE hands it, never the application itself.  The full reference, with every call on the context, is [docs/extensions/README.md](https://github.com/superhac/vpinfe/blob/master/docs/extensions/README.md).  This page covers the parts you meet first, and the messages your users will quote back to you.
 
 ## What one looks like
 
