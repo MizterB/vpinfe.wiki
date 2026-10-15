@@ -47,6 +47,7 @@
   - [Library Settings](Settings-Library)
   - [Frontend Settings](Settings-Frontend)
   - [Browser](Settings-Browser)
+  - [Security](Security)
 - [Extensions](Extensions)
 - [Devices](Devices)
 - [Metrics](Metrics)
@@ -67,6 +68,8 @@
 - [DOF and Real DMD](DOF-and-Real-DMD)
 - [Device Permissions](Device-Permissions)
 - [Several Machines](Several-Machines)
+- [Away From Home](Away-From-Home)
+- [HTTPS](HTTPS)
 - [Shutdown and Reboot](Shutdown-and-Reboot)
 
 ### Reference
@@ -81,5 +84,6 @@
 ### Developers
 
 - [For Theme Authors](For-Theme-Authors)
+- [Scripts and Other Programs](Scripts-and-Other-Programs)
 - [For Integrators](For-Integrators)
 - [For Extension Authors](For-Extension-Authors)

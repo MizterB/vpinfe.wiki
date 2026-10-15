@@ -10,13 +10,12 @@ Most cabs run on the defaults for **Network**, **Tools** and **Browser** and nev
 
 ## When a change takes effect
 
-Most settings apply the moment you change them.  A few cannot, and the page tells you which.
+Most settings apply the moment you change them.  A few cannot, and a chip beside the setting says which wait for what:
 
-- _Takes effect after VPinFE restarts_ is for ports, addresses and the like.
-- _Takes effect the next time a table starts_ is for commands and for settings a table reads as it opens.
-- _Takes effect when the windows reopen_ is for the browser, the screens and the keys the frontend listens for.
+- **Restart needed** is for ports, addresses and the like.  It waits for VPinFE to restart.
+- **Reopen needed** is for the browser, the screens and the keys the frontend listens for.  It waits for the frontend windows to reopen.
 
-When every setting on a page waits for the same thing, the page says so once under its name.  Where they differ, each setting says its own.  After you change one that waits, a tag appears beside it: **Restart needed** or **Reopen needed**.  The tag stays until the change has taken effect, and goes away if you put the setting back.  That tag is how you tell a setting that has not applied yet from one that did nothing.
+A bar over the page asks for the restart or the reopen.  The chip stays until the change has taken effect, and goes away if you put the setting back.  That chip is how you tell a setting that has not applied yet from one that did nothing.  A command, and a setting a table reads as it opens, take effect the next time a table starts and show neither chip nor bar, because the setting's label already says when it runs.
 
 A setting you have changed shows its default underneath, such as "Default: 8001".  A few, such as the recording ones, say **Community standard**, which means the default is the one the virtual pinball community usually uses.
 
@@ -28,6 +27,7 @@ The install itself.
 |---|---|
 | **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [Settings-This-Device](Settings-This-Device) also covers **Logging** and **Backups**. |
 | **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
+| **Security** | Who is signed in, the authenticator app, tokens for scripts, the networks and proxies whose traffic is encrypted, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
 | **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already taken.  See also [Backups](Backups). |
 | **Console** | How the Console looks here.  [Settings-Console](Settings-Console) |
@@ -75,7 +75,7 @@ Each extension has a page of its own.  See [Extensions](Extensions).
 ## Quick answers
 
 - To keep the Console to this device, set **HTTP Address** to 127.0.0.1 on **Network** and restart.
-- To stop the frontend asking before it quits, turn off **Confirm Before Exit** under **Frontend > Behaviors**.
+- To stop the frontend asking before it quits, turn off **Ask Before Quitting or Powering Off** under **Frontend > Behaviors**.
 - To fetch media for new games in the background, turn on **Get Media for New Games** under **Library > Automatic**.
 - To stop hearing about a check you do not care about, turn it off under **Library > Audit**.
 

@@ -8,7 +8,7 @@ Come here to turn on a part of VPinFE this install does not show yet, to rename 
 
 A change is saved as you make it.  There is no Save button.  A text field is written when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-A setting that cannot take effect at once says so.  When every setting on a page waits for the same thing, the page head says it once, as "Changes take effect after VPinFE restarts."  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Console also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you put the setting back.  [The-Console](The-Console) covers that line.
+A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Console also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you put the setting back.  [The-Console](The-Console) covers that line.
 
 ## This Device
 

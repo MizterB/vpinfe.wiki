@@ -18,7 +18,7 @@ Three things follow from that.
 
 ## The folder
 
-A theme is a folder under `themes` in your config folder ([File-Locations](File-Locations) says where that is).  The folder's name is the theme's name.
+A theme is a folder under `frontend_themes` in your config folder ([File-Locations](File-Locations) says where that is).  The folder's name is the theme's name.
 
 ```
 Sample/
@@ -621,7 +621,7 @@ Add a `preview.png` that is a screenshot of this running, and the theme is compl
 
 ## Try it
 
-Put the folder under `themes` in your config folder, and open **Themes** in the Console.  The theme is there under its folder name, marked **Installed**.  A theme that no source offers says "No source offers this theme, so it gets no updates", which is right for one you are building.  Press **Make Active**, then restart VPinFE.  The frontend reads the theme when it opens, so a change to a file shows after the next restart.
+Put the folder under `frontend_themes` in your config folder, and open **Themes** in the Console.  The theme is there under its folder name, marked **Installed**.  A theme that no source offers says "No source offers this theme, so it gets no updates", which is right for one you are building.  Press **Make Active**, then restart VPinFE.  The frontend reads the theme when it opens, so a change to a file shows after the next restart.
 
 Keep a short loop going: edit, restart the frontend, look.
 

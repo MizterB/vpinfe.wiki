@@ -33,7 +33,7 @@ The config folder is the setup.  It holds what you set, what you made and what y
 | `collections.json`, `collection_icons/` | Your collections, and the pictures you gave them |
 | `tags.json` | Your tags, with their colors and descriptions |
 | `players.json`, `player_records/`, `player_pictures/` | Players, what each has done with each game, and their pictures |
-| `themes/` | Installed themes |
+| `frontend_themes/` | Installed themes |
 | `extensions/`, `extension_settings/` | Installed extensions, and a settings file for each |
 | `backups/` | Backups, until **Backups Folder** names another place |
 | `ui-preferences.json` | How you arranged the Console, such as column layouts |

@@ -9,13 +9,13 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 ## Picking a game
 
 - **Previous** and **Next** move one game along the wheel.  Keep one down and the wheel keeps going.
-- **Page Previous** and **Page Next** jump.  **Behaviors** under **Frontend** in Settings decides how far, with **Page By** and **Paging Size**.
+- **Page Previous** and **Page Next** jump.  **Behaviors** under **Frontend** in Settings decides how far, with **Page By** and **Games per Page**.
 - **Select** starts the game on the wheel.
 - **Back** closes a menu, and **Quit** closes VPinFE.
 
-**Page By** has two answers.  **Sort Order** jumps to the next letter, year or rating, following however the wheel is sorted.  **Fixed Count** moves by **Paging Size** games.  A wheel sorted by Date Added, Last Played, Play Count, Play Time or a collection's own order has no groups to jump to, so it moves by **Paging Size** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
+**Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  A wheel sorted by Date Added, Last Played, Play Count, Play Time or a collection's own order has no groups to jump to, so it moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
 
-**Open On** and **Restore Last Table** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Restore Last Table** is on at first and puts the wheel back on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
+**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel back on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
 
 ## Starting a game
 
@@ -33,12 +33,12 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 | Group | Setting | At first |
 |---|---|---|
 | Startup | **Open On** | **All Games** |
-| Startup | **Restore Last Table** | On |
-| Startup | **Enable Splash Screen** | Off |
-| Exit | **Confirm Before Exit** | Off |
+| Startup | **Select the Last Table Played** | On |
+| Startup | **Splash Screen** | Off |
+| Exit | **Ask Before Quitting or Powering Off** | Off |
 | Exit | **Hide Quit from the Main Menu** | Off |
 
-**Enable Splash Screen** plays a short video as the windows open.  Only the main window, the playfield on most themes, makes sound.  The others are muted, so a video on the backglass never plays over it.
+**Splash Screen** plays a short video as the windows open.  Only the main window, the playfield on most themes, makes sound.  The others are muted, so a video on the backglass never plays over it.
 
 ## The Main Menu
 
@@ -54,7 +54,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 | **Shutdown** | Powers off this machine.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers it |
 | **Quit** | Closes VPinFE |
 
-**Confirm Before Exit** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
+**Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
 
 Beside the menu there are two QR codes.  **Remote** opens [The-Remote](The-Remote) on a mobile device.  **Join** opens the Remote on its Join screen, for a visitor to play as a guest.
 
@@ -90,7 +90,7 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 ## When something looks wrong
 
 - Select does nothing.  The table may be blocked, with a missing file or a ROM that is not installed.  [Tables](Tables) says which.
-- The wheel opens on the first game, not the last one played.  **Restore Last Table** may be off, or that table is not in the collection the wheel opens on.
+- The wheel opens on the first game, not the last one played.  **Select the Last Table Played** may be off, or that table is not in the collection the wheel opens on.
 - **Quit** is not on the Main Menu.  **Hide Quit from the Main Menu** is on.
 - There is no sound from the backglass.  Only the main window makes sound.
 

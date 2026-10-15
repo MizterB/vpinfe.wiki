@@ -214,7 +214,7 @@ On Ubuntu, the Chromium you get from the software store is a snap, and a snap is
 ### The frontend opens on the wrong collection, or the wrong game
 
 - It opens on **All Games**.  The collection was deleted.  Choose another under **Open On**.
-- The wheel opens on the first game, not the last one played.  **Restore Last Table** may be off, or that table is not in the collection the wheel opens on.
+- The wheel opens on the first game, not the last one played.  **Select the Last Table Played** may be off, or that table is not in the collection the wheel opens on.
 - **Open On** takes effect when VPinFE restarts.
 
 ### A screen shows a picture and not a video
@@ -230,7 +230,7 @@ Its media priority is **Image**, or the game has no video, or that kind of media
 
 ### There is no sound from the backglass, or the Main Menu has no Quit
 
-Only the main window makes sound.  If that window is silent too, **Mute Frontend Audio** under **Settings > Frontend > Behaviors** is on.  It silences the frontend and takes effect when the windows reopen.  **Quit** is hidden when **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way to close VPinFE.
+Only the main window makes sound.  If that window is silent too, **Mute Frontend Audio** under **Settings > Frontend > Behaviors** is on.  It silences the frontend and takes effect at once.  **Quit** is hidden when **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way to close VPinFE.
 
 ## Screens and input
 

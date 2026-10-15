@@ -61,7 +61,7 @@ Launching a game is its own permission, `launch:invoke`, and `games:write` does 
 
 ## What your users read about permissions
 
-The **What It Can Reach** section of your extension's page turns each scope and capability into plain words.  A name VPinFE has no words for is shown exactly as you wrote it.
+The **What It Says It Uses** section of your extension's page turns each scope and capability into plain words.  A name VPinFE has no words for is shown exactly as you wrote it.
 
 | Declared | Shown as |
 |---|---|

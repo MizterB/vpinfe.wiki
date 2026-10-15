@@ -71,7 +71,7 @@ Select a collection to open it in the panel.  The header names it and says wheth
 
 - **Show in Menu** puts it in the frontend's list of collections.  Off keeps it out of that menu, and the collection still exists.
 - **Open On** says whether the frontend opens on this collection.  **Use This Collection** makes this one the opening collection and **Use All Games** puts it back.  The same setting is in Settings, where it can also be **Last Collection**, and a change takes effect when VPinFE restarts.
-- **Page By** overrides the paging setting for this collection only.  It follows the setting until you choose.  **Sort Order** jumps to the next letter, year or rating, and **Fixed Count** moves by **Paging Size**.
+- **Page By** overrides the paging setting for this collection only.  It follows the setting until you choose.  **Letter, Year or Rating** jumps to the next letter, year or rating, and **Number of Games** moves by **Games per Page**.
 
 **Wheel** is the picture the frontend shows when it offers the collection.  With none of its own, it is made from the wheels of the games in it and says **From its games**.  **Add** puts a picture of your own in its place.
 

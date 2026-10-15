@@ -18,7 +18,7 @@ The list is headed **Library Folders**.  Under each path a line says what it hol
 
 - "{count} games", "One game" for a single game folder, or "No games" for an empty one.  A folder that cannot be reached shows no count, because zero would say its games are gone when they are only away.
 - "on {server}" when the folder is on another device's share.
-- "{count} duplicates" when it repeats games from a folder above it.  Select the count to open "Duplicates in " followed by the path, which lists each repeat.  **Make It Its Own Game** in that dialog keeps a copy as a game of its own.
+- "{count} duplicates" when it repeats games from a folder above it.  Select the count to open "Duplicates in " followed by the path, which lists each repeat.  **Make It Its Own Game** in that dialog keeps a copy as a game of its own. 
 
 A row that is not **Ready** carries a chip, and hovering it gives the reason.  **Read-only** warns that scores and table settings may not be kept.  **Not connected**, **Not found** and **Not answering** give what the disk reported.  Open the page again after you plug a drive in or remount a share.
 

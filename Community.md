@@ -6,7 +6,7 @@ Open **Community** to see what other players rate, play and keep installed, and 
 
 ## The list
 
-One row per game the service knows, with its **Game** (the manufacturer and year under it), **Rating**, **Ratings**, **Plays**, **Hours Played**, **Players** and **Last Played**.  The service calls a game a table.  Here it is a game, the same as everywhere else in the Console.  The column menu can also show **Manufacturer**, **Year** and **VPS ID**.
+One row per game the service knows, with its **Game** (the manufacturer and year under it), **Rating**, **Ratings**, **Plays**, **Hours Played**, **Players** and **Last Played**.  The service calls a game a table.  Here it is a game, the same as everywhere else in the Console.  The column menu can also show **Manufacturer** and **Year**.
 
 The **View** menu holds the lists:
 

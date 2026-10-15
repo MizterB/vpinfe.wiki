@@ -40,7 +40,7 @@ Yes.  Start it with `--headless` and it runs the Console and its services only, 
 
 ### Does the Console ask me to sign in?
 
-No.  Anyone who can open its address can use it, so keep it on a network you trust.  To make it answer only the computer it runs on, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.
+Not on the computer VPinFE runs on.  Another computer signs in once, with a code that shows on that computer's screen, and there is no password to set.  To make it answer only the computer it runs on, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Security](Security) has the whole picture.
 
 ### Can it play something other than Visual Pinball tables?
 

@@ -6,9 +6,10 @@ Options you can add when you start VPinFE. Most are for one-off jobs: they do th
 |---|---|
 | `--version` | Show the app version. |
 | `--listres` | ID and list your screens. |
+| `--check-extension DIR` | Load the extension in DIR as VPinFE would and say what it declares, what it reads and any word it is missing. Sends and changes nothing. |
 | `--listmissing` | List the games from VPSdb. |
 | `--listunknown` | List the games we can't match in VPSdb. |
-| `--configdir DIR` | Use DIR as the config directory (vpinfe.json, themes) instead of the OS default, with the caches in DIR/cache, the state in DIR/state and the logs in DIR/logs. Same as the VPINFE_CONFIG_DIR env var; applied at startup in main.py. |
+| `--configdir DIR` | Use DIR as the config directory (vpinfe.json, frontend_themes) instead of the OS default, with the caches in DIR/cache, the state in DIR/state and the logs in DIR/logs. Same as the VPINFE_CONFIG_DIR env var; applied at startup in main.py. |
 | `--buildmeta` | Builds the .info file in each game dir. |
 | `--vpxpatch` | Attempt to apply patches automatically. |
 | `--gamepadtest` | Test and map your gamepad via JS API. |

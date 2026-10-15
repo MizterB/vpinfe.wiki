@@ -6,6 +6,8 @@ Open **Devices** when you run more than one machine, such as a cabinet and a des
 
 Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.  [Several-Machines](Several-Machines) explains how machines are meant to work together.
 
+The first time you act on another machine, it asks for a pairing code.  That machine shows six digits on its screen, and you type them under **Pair**.  For a machine with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Security](Security) covers both.
+
 ## The grid
 
 Each device is a row with its **Name**, **Kind** (VPinFE, or a mobile device), **State** and **Version**.  **Search devices** filters as you type.  The count reads "N devices", or "X of N devices" while a search hides some, and "N devices, M not answering" when some are away.

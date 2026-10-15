@@ -17,27 +17,37 @@ These settings choose what the frontend shows on each screen.  A theme can ignor
 
 ## Behaviors
 
-The settings are in four groups.
+The settings are in five groups.
 
 ### Navigation
 
-- **Page By** is what a page jump moves by, **Sort Order** or **Fixed Count**.  With **Sort Order**, a page jump goes to the next letter or year, whichever the list is sorted by, and falls back to a count for an order with no groups.  With **Fixed Count**, it jumps **Paging Size** games.  Paging wraps around from the end to the start, and a collection can set its own paging.
-- **Paging Size** is how many games a **Fixed Count** jump moves.  The default is 10.  It never moves more than half the list.
+- **Page By** is what a page jump moves by, **Letter, Year or Rating** or **Number of Games**.  With **Letter, Year or Rating**, a page jump goes to the next letter, year or rating, whichever the list is sorted by, and falls back to a count for an order with no groups.  With **Number of Games**, it jumps **Games per Page** games whatever the sort.  Paging wraps around from the end to the start, and a collection can set its own paging.
+- **Games per Page** is how many games a **Number of Games** jump moves.  The default is 10.  It never moves more than half the list.
 
 ### Startup
 
 - **Open On** is the collection shown first.  Its choices are **Last Collection**, **All Games** and each collection by name.  It takes effect after VPinFE restarts.  Until a collection has been shown, **Last Collection** opens on the whole library.  If the collection is renamed, **Open On** follows the new name.  If it is deleted, **Open On** goes back to **All Games**.
-- **Restore Last Table** reopens on the table you last launched.  It is on by default, and it takes effect when the windows reopen.  Each device remembers its own, so a cabinet and a laptop do not share.  If the setting is off, nothing has been saved, or the table is not in the collection it opens on, the frontend opens on the first game.
-- **Enable Splash Screen** shows a splash screen while the frontend starts.  It is off by default and takes effect when the windows reopen.
+- **Select the Last Table Played** reopens on the table you last launched.  It is on by default, and it takes effect when the windows reopen.  Each device remembers its own, so a cabinet and a laptop do not share.  If the setting is off, nothing has been saved, or the table is not in the collection it opens on, the frontend opens on the first game.
+- **Splash Screen** plays the VPinFE intro while the theme loads.  It is off by default and takes effect when the windows reopen.
 
 ### Exit
 
-- **Confirm Before Exit** asks before it quits VPinFE or powers off this device.  Closing the frontend never asks.  It is off by default.
+- **Ask Before Quitting or Powering Off** asks before it quits VPinFE or powers off this device.  Closing the frontend never asks.  It is off by default.
 - **Hide Quit from the Main Menu** removes **Quit** from the main menu.  It is off by default.
 
 ### Audio
 
-- **Mute Frontend Audio** silences the frontend's own sound.  It is off by default and takes effect when the windows reopen.  Only the main window plays sound, and the others are always muted, so this switch silences the one that remains.  A theme can mute and unmute while it runs.  It does not touch the sound of a table, which is Visual Pinball's.
+- **Mute Frontend Audio** silences the frontend's own sound.  It is off by default and takes effect at once, on a frontend that is running.  Only the main window plays sound, and the others are always muted, so this switch silences the one that remains.  A theme can mute and unmute while it runs.  It does not touch the sound of a table, which is Visual Pinball's.
+
+### Attract Mode
+
+With nobody playing, the wheel moves on its own, and the first button press only stops it.  A theme that runs its own attract mode, or one made for an older VPinFE, leaves these settings alone, and the page says so above them.
+
+- **Start After** is how long the buttons must be idle before attract mode begins: **Never**, **30 Seconds**, **1 Minute**, **2 Minutes**, **5 Minutes**, **10 Minutes**, or a number of seconds you type.  The default is 1 Minute.  **Never** turns attract mode off, and the four settings below do nothing while it is chosen.
+- **Show Each Game For** is how many seconds the wheel stays on one game before it moves.  The default is 8.
+- **Order** is **Random** or **In Order**.  **Random** shows every game once before any repeats, and it is the default.
+- **When a Button Is Pressed** is where the wheel goes when attract mode stops: **Return to the Selected Game**, the one selected before it began, or **Stay on the Game Showing**.  The default is **Return to the Selected Game**.
+- **Play Game Sound** plays each game's sound as attract mode moves through them.  It is off by default, and it does nothing while **Mute Frontend Audio** is on.
 
 ## Themes
 
@@ -79,9 +89,9 @@ If you removed the stock list, **Add the VPinFE Theme List** puts it back.
 ## Quick answers
 
 - To open on the whole library every time, set **Open On** to **All Games**, then restart.
-- To start where you left off, set **Open On** to **Last Collection**, and leave **Restore Last Table** on.
+- To start where you left off, set **Open On** to **Last Collection**, and leave **Select the Last Table Played** on.
 - To take **Quit** off the main menu, turn on **Hide Quit from the Main Menu**.
-- To stop being asked before you quit, turn off **Confirm Before Exit**.
+- To stop being asked before you quit, turn off **Ask Before Quitting or Powering Off**.
 - To make a slow device play less video, set the media priorities to **Image**.
 - To use a theme from somewhere else, add its address with **Add Source**, then install it on [Themes](Themes).
 - To look for a new release of a theme now, press **Check Now**.

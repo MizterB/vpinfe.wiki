@@ -56,7 +56,7 @@ The first time VPinFE starts, it opens the Console on [Setup](Setup).  Setup ask
 After that you reach the Console from a browser.  The terminal prints the address as VPinFE starts:
 
 ```
-NiceGUI ready to go on http://localhost:8001, and http://192.168.1.228:8001
+NiceGUI ready to go on http://localhost:8001, and http://192.168.1.50:8001
 ```
 
 Open that address on this computer (`http://localhost:8001` by default), or on any other computer or mobile device on your network.  [The-Console](The-Console) is the tour.
@@ -73,7 +73,7 @@ VPinFE listens on three ports:
 
 A cabinet that reads its library from another computer also needs the theme server reachable.  Set **Theme Server Address** to 0.0.0.0 and allow port 8000.  [Several-Machines](Several-Machines) explains the whole setup.
 
-The Console has no sign-in, so keep it on a network you trust.  To make it answer this computer alone, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.
+Another computer signs in to the Console once, with a code that shows on this one, so keep it on a network you trust.  To make it answer this computer alone, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Security](Security) covers the rest.
 
 If VPinFE will not start, a copy that never closed may still be holding port 8000.  Close that one first.
 

@@ -59,7 +59,7 @@ VPinFE looks after what it did not make:
 
 - You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.
 - The frontend's windows open in Google Chrome.  The full build carries a Chromium for computers with no Chrome, and that Chromium cannot play H.264 video, so most people take the slim build.  [Installation](Installation) helps you choose.
-- The Console has no sign-in, so anyone on your network who can reach port 8001 can use it.  Run it on a network you trust.
+- Another computer signs in to the Console once, with a code that shows on the VPinFE computer's screen.  Run it on a network you trust.  [Security](Security) has the details.
 - The screens are in English for now.  Every word comes from a translation catalog, so another language is a file added to the catalog.
 - The HTTP API is marked unstable and can change between releases.  If you build on it, pin to a release.
 - On macOS the first start asks you to allow VPinFE, because it is not notarized yet.

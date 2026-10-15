@@ -12,7 +12,7 @@ Most cabs run on the defaults and never open this page.
 
 The web server's **HTTP Port** serves the Console, the remote and the mobile pages.  The theme server and the WebSocket bridge are for the frontend's own windows.
 
-The web server has no sign-in.  Anyone who can reach its address can use the Console, so keep it on a network you trust, or keep it to this device with **HTTP Address**, below.
+Another computer signs in to the Console once, with a code that shows on this computer's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to this device with **HTTP Address**, below.  [Security](Security) covers who can do what.
 
 ## The settings
 

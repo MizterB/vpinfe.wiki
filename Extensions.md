@@ -58,15 +58,9 @@ A running extension that offers buttons shows them under **Actions**.  **Import 
 
 [Importing-a-Library](Importing-a-Library) goes through every step of the import.
 
-### Held
+### What It Says It Uses
 
-Some extensions keep a list of their own.  It shows under a heading the extension picks, or **Held** if it picks none.  Each row has a name, a small tag on any row that differs from the rest, a line of detail and up to two buttons.  An empty list says what the extension says, or "Nothing yet".  If the rows cannot be read you see "Could not read it" with the reason, and a button that fails answers "Could not do that" with the reason.
-
-Neither extension that comes with VPinFE keeps a list, so you will not see this section on their pages.
-
-### What It Can Reach
-
-Check **What It Can Reach** at the bottom before you switch an extension on.  It is the list of permissions the author wrote into the extension, in two groups.  An extension can do only what is listed here.
+Check **What It Says It Uses** at the bottom before you switch an extension on.  It is the list of permissions the author wrote into the extension, in two groups.  The author declares it and VPinFE does not enforce it, so it tells you what the author says the extension needs, not what stops it.  What an extension says it uses may not be what it does, and VPinFE cannot check.  Run only extensions you trust.
 
 **Library** is what it may do with your games and your install:
 
@@ -91,12 +85,23 @@ Check **What It Can Reach** at the bottom before you switch an extension on.  It
 | "read files" | Read files on this computer |
 | "write files" | Write files on this computer |
 
-A permission VPinFE has no plain word for shows as the extension wrote it.  An empty group is left out, and an extension that asks for nothing has no **What It Can Reach** at all.
+A permission VPinFE has no plain word for shows as the extension wrote it.  An empty group is left out, and an extension that asks for nothing has no **What It Says It Uses** at all.
 
 Here is what the two that come with VPinFE ask for:
 
 - Library Importer: under **Library**, "read your library", "add and change games", "read folders you point it at", "see where your games are kept" and "add library folders".  Under **This Device**, "add a page to the Console", "keep its own settings", "read files" and "write files".
 - VPinPlay: under **Library**, "read your library" and "see who plays here".  Under **This Device**, "reach the internet", "keep its own settings" and "add a page to the Console".
+
+## What an extension adds to other pages
+
+The page described above is where you switch an extension on and off and set it up.  An extension can also put things in other parts of the Console.  They appear only while it is running, and they go when you switch it off.
+
+- Menu entries on games and tables.  They sit at the end of the menu, under the extension's name.  You find them in the row menu, in the selection menu, and in the menu at the top of a game's or table's panel.  If an entry could do harm, VPinFE asks you to confirm first.
+- A group on a game's or table's panel.  It is either a section of its own after the ones VPinFE draws, headed with the extension's name and a small icon, or it ends one of the panel's sections (**Details**, **Play**, **Collections** or **Guides**).  The panel draws first and the group fills in a moment later.  If the extension has nothing to show for that game, the group is left out.  If it cannot be read, it says "Could not read {name}" with the reason.  A Private game shows only the groups made for Private games.
+- A list in the rail down the left ([The-Console](The-Console)), in the place the extension names: **Library**, **Frontend**, **Community** or **System**.  Until you open a row, the pane beside the list says "Select a row".  The row's details open in that pane, and a field there saves when you leave it.
+- A page in the rail, shown as one panel with no list.
+
+Neither extension that comes with VPinFE adds a group or a page.  VPinPlay's list is described in [Community](Community).
 
 ## When an extension does not run
 
@@ -121,7 +126,21 @@ A broken extension takes only itself out.  The others and VPinFE keep running.
 
 ## Adding an extension
 
-The Console has no button for this.  Put the extension's folder in the `extensions` folder inside your config folder ([File-Locations](File-Locations)) and restart VPinFE.  Its page then appears under **Extensions**.  A folder you add that shares a name with one that comes with VPinFE replaces it.  [For-Extension-Authors](For-Extension-Authors) explains what a folder has to hold.
+The Console has no button for this.  Put the extension's folder in the `extensions` folder inside your config folder ([File-Locations](File-Locations)) and restart VPinFE.  Its page then appears under **Extensions**.  [For-Extension-Authors](For-Extension-Authors) explains what a folder has to hold.
+
+An extension you add does not run until you accept it.  VPinFE cannot check what it does, and an extension can run programs and read or change files on this computer.
+
+1. Open its page.  The **Found In** row under **Enabled** shows the folder it came from and a **Not Accepted** chip.  A block under the header reads "Waiting for you to accept it".
+2. Read **What It Says It Uses** at the bottom of the page.  It is what the author says, not something VPinFE has checked, so accept only an extension you trust.
+3. Press **Accept**.  A window titled "Run an Unofficial Extension?" lists the same permissions.  Confirm it and the extension starts.  Some need a restart first, and then the note under **Enabled** reads "Starts at the next restart".
+
+After that **Found In** shows an **Unofficial** chip.  It stays there as a reminder that the extension did not come with VPinFE.
+
+A small grey shield marks the same thing wherever an extension's name stands for something it added: beside its entry in the navigation rail, on its menu entries, on a group it added to a panel, and on its rows under **Needs You**.  Point at the shield and it reads "Unofficial, from" and the extension's name.  Extensions that come with VPinFE carry no shield.
+
+If an update to an extension asks for something it did not ask for before, it stops again.  The same block returns and **Accept** opens a window titled "Accept New Access for" the extension, with the new permissions listed.
+
+If your folder has the same name as one that comes with VPinFE, the one that comes with VPinFE keeps running until you accept yours.  The block reads "A replacement is waiting for you to accept it".  Once you accept, yours takes over at the next restart.
 
 ## When something looks wrong
 

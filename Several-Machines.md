@@ -68,7 +68,7 @@ Each install announces itself on the local network: its name, which features are
 
 Two lists are fed in different ways.  The **Library** list on [Settings-Network](Settings-Network) is what the network is announcing now.  [Devices](Devices), the machine picker in the Remote and the targets for **Copy to Devices** read what **Device Management** has recorded, so without it they hold only this machine and any mobile device added by hand.
 
-Every install serves its Console and API on **HTTP Port** 8001, on every interface by default.  There is no sign-in, so whoever can open a machine's address can use it, including its settings and what it will do to the other machines.  Keep these machines on a network you trust.  A folder picker in the Console shows the folders of the machine VPinFE runs on, not of the one holding the browser, so use the Console of the machine whose disk you want.
+Every install serves its Console and API on **HTTP Port** 8001, on every interface by default.  A computer signs in to each machine once, with a code that shows on that machine's screen, and a machine you manage from another is paired with a code the same way.  [Security](Security) covers both.  Anyone who can open a machine's address can ask for that code, so keep these machines on a network you trust.  A folder picker in the Console shows the folders of the machine VPinFE runs on, not of the one holding the browser, so use the Console of the machine whose disk you want.
 
 ## Managing a machine from another
 

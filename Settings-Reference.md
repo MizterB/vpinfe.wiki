@@ -175,14 +175,20 @@ Every setting the Console offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Page By** | `behavior.paging_group` | `sort` | Choices: `sort` (Sort Order), `count` (Fixed Count). |
-| **Paging Size** | `behavior.paging_size` | `10` |  |
-| **Open On** | `behavior.startup_collection` | empty | The collection shown first, or Last Collection for the one shown last. |
-| **Restore Last Table** | `behavior.restore_last_table` | `true` |  |
-| **Enable Splash Screen** | `behavior.splashscreen` | `false` |  |
-| **Confirm Before Exit** | `behavior.confirm` | `false` | Ask before quitting VPinFE or powering off this device. Closing the frontend never asks. |
+| **Page By** | `behavior.paging_group` | `sort` | A collection can set its own. Choices: `sort` (Letter, Year or Rating), `count` (Number of Games). |
+| **Games per Page** | `behavior.paging_size` | `10` |  |
+| **Open On** | `behavior.startup_collection` | empty |  |
+| **Select the Last Table Played** | `behavior.restore_last_table` | `true` |  |
+| **Splash Screen** | `behavior.splashscreen` | `false` | The VPinFE intro, played while the theme loads. |
+| **Ask Before Quitting or Powering Off** | `behavior.confirm` | `false` | Closing the frontend never asks. |
 | **Hide Quit from the Main Menu** | `behavior.hide_quit_button` | `false` |  |
-| **Mute Frontend Audio** | `behavior.mute_audio` | `false` |  |
+| **Mute Frontend Audio** | `behavior.mute_audio` | `false` | Tables still play their own sound. |
+| **Run When Idle** | `behavior.attract_enabled` | `true` | Move through the games on its own while nobody is pressing buttons. |
+| **Start After** | `behavior.attract_idle` | `60` |  |
+| **Show Each Game For** | `behavior.attract_step_time` | `8` |  |
+| **Order** | `behavior.attract_order` | `random` | Random shows every game once before any repeats. Choices: `random` (Random), `in_order` (In Order). |
+| **When a Button Is Pressed** | `behavior.attract_on_return` | `restore` | Choices: `restore` (Return to the Selected Game), `stay` (Stay on the Game Showing). |
+| **Play Game Sound** | `behavior.attract_audio` | `false` |  |
 
 ### Frontend > Themes
 

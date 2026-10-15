@@ -48,7 +48,7 @@ build and it changes how your library is stored - read the next section first.
   `Ähre` files under A instead of after Z, `Ölçek` under O, and a library of Japanese tables
   gets one letter group in the picker instead of one per kanji.
 - **Core** - VPinFE can ask before it quits or powers off the machine.  Off by default,
-  which is how it has always behaved; tick Confirm Before Exit on the Frontend settings
+  which is how it has always behaved; tick Ask Before Quitting or Powering Off on the Frontend settings
   page, or set `[frontend] confirm`.  Closing the frontend never asks - those windows reopen
   from the Manager UI, so there is nothing to lose.  The question appears on whatever you
   used to ask - the cabinet asks on the cabinet, the remote page asks on your phone - and
@@ -160,7 +160,7 @@ These are deliberate.  `docs/compatibility-3.0.md` has the full list with the re
   Swap the two values under `[input]` if you prefer the old feel.  If you ran a 3.0
   development build and customized a paging binding, set it again - `page_up` and
   `page_down` are no longer read as config keys.
-- **Manager UI** - Paging and Confirm Before Exit sit on the Frontend settings page now,
+- **Manager UI** - Paging and Ask Before Quitting or Powering Off sit on the Frontend settings page now,
   rather than under General and Additional Input Settings.  They say what the frontend does
   when a button is pressed, which is a different question from which button does what.  The
   ini keys you already have are still read.

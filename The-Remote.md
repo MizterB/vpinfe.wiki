@@ -16,7 +16,7 @@ There are three ways to the address, and they open the same page:
 
 The Remote is separate from the VPX Mobile pages in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device).
 
-Anyone on your network who opens it can drive VPinFE.  It asks for no sign-in, and neither does the rest of VPinFE's local interface.  Keep it on a network you trust.
+The code carries a pass that lets a phone browse, launch, stop and rate, and nothing more, so a phone cannot change the library or anything that asks for a second code.  Anyone who can see the code can scan it, which is how a visitor joins.  **New Remote Code**, on the same sheet, makes the old one stop working and signs out the phones that used it.  [Security](Security) covers the rest.
 
 A phone that locks its screen is not a problem: the page waits several minutes for the phone to come back and carries on where it was.
 
@@ -99,7 +99,7 @@ This is who the phone answers for, and it changes what is offered:
 | A kept player | Their own record | Not offered | Offered |
 | A guest | Their own record | Not offered | Not offered |
 
-Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing here is a lock: on a network with no sign-in, anyone can say they are anyone.
+Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing here is a lock: the Remote code holds Play, which lets anyone who holds it say they are anyone.
 
 ## Things you will want to do
 

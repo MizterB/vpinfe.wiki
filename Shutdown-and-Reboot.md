@@ -41,11 +41,11 @@ The Console asks first before all of these except reopening the windows, with a 
 
 The Console always asks before **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off**.  The cabinet's own menu only asks if you tell it to.
 
-**Confirm Before Exit**, under **Settings > Frontend > Behaviors**, makes the cabinet ask before **Shutdown** or **Quit** in the Main Menu, and before the **Quit** keys and the Remote's button.  It is off by default, so **Shutdown** powers the machine off at once.  If you share the cabinet with people who press things, turn it on.  When it asks, **Select** says yes and **Back** says no, on the cabinet's buttons and on the Remote.
+**Ask Before Quitting or Powering Off**, under **Settings > Frontend > Behaviors**, makes the cabinet ask before **Shutdown** or **Quit** in the Main Menu, and before the **Quit** keys and the Remote's button.  It is off by default, so **Shutdown** powers the machine off at once.  If you share the cabinet with people who press things, turn it on.  When it asks, **Select** says yes and **Back** says no, on the cabinet's buttons and on the Remote.
 
 **Hide Quit from the Main Menu**, in the same place, takes **Quit** out of the menu.  **Shutdown** stays, and the Esc, Q and controller bindings for **Quit** still work.  It keeps a visitor from closing VPinFE, not from powering the machine off.
 
-While a media recording run is going, **Quit** asks "Stop recording?" whatever **Confirm Before Exit** says, because leaving would end the run.
+While a media recording run is going, **Quit** asks "Stop recording?" whatever **Ask Before Quitting or Powering Off** says, because leaving would end the run.
 
 ## Switching things off with the cabinet
 
@@ -55,7 +55,7 @@ To turn off the room lights or another device with the cabinet, put a command in
 
 - **Power off** closed VPinFE and the machine stayed on.  The system refused the request, and VPinFE does not hear the answer or show it.  On Linux the account VPinFE runs as needs permission to power off and reboot.  [For-Integrators](For-Integrators#power-and-lifecycle) has a rule to try.  Until it is sorted, power off from the system itself.
 - **Reboot** works and **Power off** does not, or the other way round.  The system treats them as separate permissions.
-- **Shutdown** powered off with no question.  **Confirm Before Exit** is off.
+- **Shutdown** powered off with no question.  **Ask Before Quitting or Powering Off** is off.
 - The Main Menu has no **Quit**.  **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.
 - The Remote has no **Quit VPinFE** button.  While a table is up, **Control** shows the playing card with **Quit Table** instead, and while the frontend windows are closed it says the frontend is closed.  Close the table, or reopen the windows from [Devices](Devices), and the button is back.
 - The Remote's **Quit VPinFE** seems to do nothing.  The question is on the cabinet's screen, waiting for **Select** or **Back**, which work on the Remote too.
@@ -69,4 +69,4 @@ If VPinFE itself will not close, ending it from the system works too, and it shu
 
 ## Keep the doors shut
 
-The web server on **HTTP Port** has no sign-in and listens on every interface by default, which is what lets the Remote and the Console on other computers reach it.  Anyone on the network can power the machine off through it.  On a network you do not trust, set **HTTP Address** to 127.0.0.1 and restart, and the Remote and other computers lose it too.  [Settings-Network](Settings-Network) lists both.
+The web server on **HTTP Port** listens on every interface by default, which is what lets the Remote and the Console on other computers reach it.  A computer that has signed in can power the machine off through it, after a second code.  A phone with the Remote code cannot, and a token can only if **Can Shut Down and Restart** is switched on for it.  [Security](Security) has the details.  On a network you do not trust, set **HTTP Address** to 127.0.0.1 and restart, and the Remote and other computers lose it too.  [Settings-Network](Settings-Network) lists both.
