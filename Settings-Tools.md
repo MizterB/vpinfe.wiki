@@ -1,6 +1,6 @@
 # Tools
 
-Open **Tools** when something tells you a program is missing, when a feature picks the wrong copy of one, or when you want to know what a feature needs before you rely on it.  A _tool_ is a program VPinFE runs to do a job it cannot do itself, such as unpacking a RAR archive, recording the screen or reading a graphics card.  Back to [Settings](Settings).
+VPinFE leans on a few other programs for jobs it cannot do itself, such as unpacking a RAR archive, recording the screen or reading a graphics card.  Each is a _tool_.  When a program is reported missing, a feature picks the wrong copy of one, or you want to know what a feature needs before you rely on it, **Settings > VPinFE > Tools** shows each one and lets you point VPinFE at another copy.
 
 ![Settings > VPinFE > Tools with a found program and the Get FFmpeg block](images/settings-tools.png)
 
@@ -44,7 +44,7 @@ What the field shows tells you where you stand.
 
 _Found._  The field is empty and shows the path VPinFE found, in quiet gray.  Hover it for "Found on this device", with the version when the program reports one.  **Copy Path** puts the path on the clipboard.  The folder button opens a picker so you can browse to a different copy instead of typing it.
 
-_Not found._  The field reads "Not found" in the same gray.  Hover it for what to do, which depends on the system.  On Linux it says to install the tool from your package manager.  On macOS it names `brew install unar` for RAR, and on Windows it suggests WinRAR or 7-Zip.  On macOS and Windows, FFmpeg's hint points at **Get FFmpeg** below.  On VPinOS, some tools are not shipped yet, and the hint says to set the path to your own.
+_Not found._  The field reads "Not found" in the same gray.  Hover it for what to do, which depends on the system.  On Linux it says to install the tool from your package manager.  On macOS it names `brew install unar` for RAR, and on Windows it suggests WinRAR or 7-Zip.  On macOS and Windows, FFmpeg's hint points at **Get FFmpeg** below.
 
 _Found but unusable._  A program can be there and still not work.  The row marks it, and the hover says why.
 
@@ -57,7 +57,7 @@ _Found but unusable._  A program can be there and still not work.  The row marks
 
 _Doesn't work - using a different one._  If you typed a path that does not work and VPinFE found another that does, the field shows a warning mark, and the hover names the program in use instead.  Your typed path is kept, so a fixed or reinstalled program takes over again without you typing it a second time.
 
-_A typed path that is wrong._  The field says what it finds: nothing is at that path, it is a folder and this wants a program, or the file is not executable.  Two more are for paths on a network drive.  "Its share is not mounted on this device" means the drive is not connected.  "No answer in time. Check that the server or drive holding it is on." means it is mounted and not responding.  A path that exists and runs raises nothing.
+_A typed path that is wrong._  The field says what it finds: nothing is at that path, it is a folder and this wants a program, or the file is not executable.  A path that exists and runs raises nothing.
 
 ## Choosing a path
 
@@ -82,9 +82,9 @@ What happens then:
 1. The download runs as a job, "Tool download", on the [Jobs](Jobs) page.  Starting it twice at once says "FFmpeg is being downloaded already".
 2. VPinFE checks the download against the size and checksum it expects.  If they differ, nothing is kept.
 3. It unpacks the file, then runs the program once.  If that fails, nothing is kept.
-4. A toast says FFmpeg is ready, and the block disappears.
+4. A notice says FFmpeg is ready, and the block disappears.
 
-On a failure the toast reads "Couldn't get FFmpeg" with the reason beneath it.  FFmpeg is kept in a folder of its own under VPinFE's configuration folder, in a place it looks on every scan, so there is nothing to set afterwards.  Nothing is installed system-wide.
+On a failure, a notice gives the reason.  FFmpeg is kept in a folder of its own under VPinFE's configuration folder, in a place it looks on every scan, so there is nothing to set afterwards.  Nothing is installed system-wide.
 
 ## Common jobs
 
@@ -106,9 +106,14 @@ Clear the field.  The quiet path VPinFE found comes back.
 
 ## When something looks wrong
 
-- A row says "Not found" for a program you installed.  The program is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  If the program came from a package manager and sits somewhere unusual, `which` (macOS and Linux) or `where` (Windows) in a terminal gives the path.
-- The Console says the tool is found and the feature still fails.  Read [Logs](Logs).  A feature that needs a tool names it when it cannot run.
+- A row says "Not found" for a program you installed.  The program is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  If the program came from a package manager and sits somewhere VPinFE does not look, `which` (macOS and Linux) or `where` (Windows) in a terminal gives the path.
+- The Manager says the tool is found and the feature still fails.  Read [Logs](Logs).  A feature that needs a tool names it when it cannot run.
 - A warning mark says "Doesn't work - using {path} instead".  The path you typed is not working.  Fix it, or clear the field to use the automatic one.
 - A tool you expect has no row.  Rows appear only for tools that apply to this system and, for graphics cards, to a card that is listed.
 - **Get FFmpeg** fails with "The download wasn't the FFmpeg VPinFE expects".  Something between you and the download changed it, or the connection was cut.  Nothing was kept.  Try again later, or install FFmpeg yourself and name it in **FFmpeg Path**.
 - The **Get FFmpeg** block is missing on Linux.  It is for macOS and Windows only.
+
+## Less common cases
+
+- A typed path on a network drive can also say "Its share is not mounted on this device", which means the drive is not connected, or "No answer in time. Check that the server or drive holding it is on.", which means it is mounted and not responding.
+- On VPinOS, some tools are not shipped yet, and the "Not found" hint says to set the path to your own.

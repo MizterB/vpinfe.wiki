@@ -1,6 +1,6 @@
 # Players and High Scores
 
-Pinball is better with company.  VPinFE keeps the people who play as **Players**, so a game you play counts for you, a game a friend plays counts for them, and a score goes to whoever earned it.  An install with one player never meets any of this.  The owner is there from the start and everything counts for the owner.
+Pinball is better with company.  VPinFE keeps the people who play as **Players**, so a game you play counts for you, a game a friend plays counts for them, and a score goes to whoever earned it.  An install with one player never meets any of this.  The owner is there from the start and everything counts for the owner.  You add the others on [Players](Players), under **Frontend** in the left menu, the menu down the left of the [Manager](The-Manager).
 
 ![the Main Menu with Who's Up open beside a game's High Scores](images/players-and-scores-flow.png)
 
@@ -17,7 +17,7 @@ The owner is the first player and cannot be removed.  The owner's plays and rati
 
 ## Say who is up
 
-At the cabinet, **Who's Up** on the Main Menu picks the player, and appears once there is more than one.  The menu shows "Player: " and the name, or "Players: " and the names when more than one is up, so you can see who the next game will count for.  See [The-Frontend](The-Frontend).
+In the frontend, **Who's Up** on the Main Menu picks the player, and appears once there is more than one.  The menu shows "Player: " and the name, or "Players: " and the names when more than one is up, so you can see who the next game will count for.  See [The-Frontend](The-Frontend).
 
 From a phone, the Remote's header opens a sheet that asks **Who is this?**  A kept player taps their name and then **I'm Up** on a game.  Someone who isn't a kept player uses **Join as a guest**.  [The-Remote](The-Remote) shows both.
 
@@ -29,18 +29,18 @@ Joining makes the newcomer the only one up, not an addition to the owner.  A vis
 
 A guest is for a visitor.  **Add Guest** on [Players](Players) has two ways in:
 
-- **Use a Card** brings in a guest from a card saved on another device, so a friend's own account follows them to your cabinet.
+- **Use a Card** imports a guest from a card saved on another device, so a friend's own account follows them to your device.
 - **Just Initials** opens a spot for initials and joins under them.
 
-A guest is never written to disk.  Their plays stay in memory for the session, and **Sign Out** or closing VPinFE forgets them.  A guest's plays do not touch the owner's numbers.
+VPinFE does not keep a guest.  Their plays last for the session, and **Sign Out** or closing VPinFE forgets them.  A guest's plays do not touch the owner's numbers.
 
 ## Where scores come from
 
-When a table with a ROM ends, VPinFE reads the machine's high score table from its NVRAM file, using a community map of where each machine keeps its scores.  It reads before the game and again after it, so it knows which entries are new.  A new entry goes to the player whose initials it carries.
+When a table with a ROM ends, VPinFE reads the machine's saved high scores before the game and again after it, so it knows which entries are new.  A new entry goes to the player whose initials it carries.
 
 Where the machine keeps no initials, or an entry shows only question marks, the entry goes to the one player who was up.  With several up it goes to nobody, because crediting the wrong person is worse than leaving it out.
 
-A table can be set to clear its NVRAM when it exits (**Clear NVRAM on Exit** on its [Tables](Tables) panel).  Its scores are then read at the end of each game and cleared with it, and the panel says "Cleared when the table exits".
+A table can be set to wipe its saved scores when it exits (**Clear NVRAM on Exit** on its [Tables](Tables) panel).  Its scores are then read at the end of each game and cleared with it, and the panel says so.
 
 ## Reading them
 

@@ -1,12 +1,12 @@
 # Device Permissions
 
-An extension or DOF says it cannot open a USB board or a serial adapter, or its author gave you a line to add to your computer, and you want to know where it goes.  On Windows and macOS you usually do nothing.  On Linux and VPinOS it is a one-time step.
+DOF, the lights and shakers that react to a game, and some extensions talk to hardware plugged into the VPinFE device, such as a USB board or a serial adapter, and the system has to let VPinFE use it.  If one of them says it cannot open the board, or its author gave you a line to add, this is where it goes.  On Windows and macOS you usually do nothing.  On Linux and VPinOS it is a one-time step.
 
 ## Linux and VPinOS
 
 The steps are the same on both, and they apply to the account VPinFE runs as.
 
-A board VPinFE drives directly over USB needs a udev rule, because the device is a file that only root may open.  The extension's author gives you the line.  For DOF boards, `lsusb` prints one line per device that ends in the board's two ids, vendor then product, such as `1209:eaea`.  Put the line in `/etc/udev/rules.d/60-vpinfe-board.rules`, with your ids:
+A board VPinFE drives directly over USB needs a udev rule, a line that tells Linux who may open it, because the device is a file that only root may open.  The extension's author gives you the line.  For DOF boards, `lsusb` prints one line per device that ends in the board's two ids, vendor then product, such as `1209:eaea`.  Put the line in `/etc/udev/rules.d/60-vpinfe-board.rules`, with your ids:
 
 ```
 SUBSYSTEM=="usb", ATTR{idVendor}=="1209", ATTR{idProduct}=="eaea", MODE="0660", TAG+="uaccess"

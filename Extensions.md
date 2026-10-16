@@ -1,154 +1,193 @@
 # Extensions
 
-Open **Extensions** in [Settings](Settings) when you want to switch an extension off, set the options it offers, press a button it provides, or see what it is allowed to do.  An extension adds a feature to VPinFE without being part of it.
+An extension is an add-on for VPinFE: a feature someone wrote that plugs in, so it can be there for the players who want it and out of the way for everyone else.  Rating games alongside other players, for example, needs an online service, and not everyone wants that.  Importing your tables from the program you used before is something most people do once, if at all.
 
-![the VPinPlay page under Settings > Extensions](images/extensions-page.png)
+Two come with VPinFE.  Both are on from the start, and neither needs setting up.
 
-## What comes with VPinFE
+- VPinPlay shows the games other players rate and play, under **Community** in the Manager, VPinFE's library and settings pages, so you can find something good to play next.  When you turn **Share** on for a player, VPinPlay sends that player's plays, ratings and high scores to its online service, and until then it sends nothing.  [Community](Community) and [Players](Players) cover it.
+- Library Importer imports your library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, and shows you what it will do before it does anything.  [Importing-a-Library](Importing-a-Library) walks through it.
 
-| Extension | What it does | What it adds elsewhere |
+Those are the two so far.  You switch each one on or off on its own page, under **Extensions** in [Settings](Settings), and everything it added goes when you switch it off.
+
+The catch is that an extension runs inside VPinFE with the same access VPinFE has.  It can read and change files, start other programs and reach the internet.  So VPinFE asks first.  The two that come with VPinFE are part of the project, so they just run.  Any other extension stays off until you accept it, and before you do, VPinFE shows you what its author says it needs.  VPinFE cannot check that the extension sticks to that list, so add one only if you trust where it came from.
+
+## What you will notice
+
+| When you | You see | More |
 |---|---|---|
-| Library Importer | Converts another frontend's library, or a folder of tables, into game folders | The **Import a Library** action, and an **Import** job in [Jobs](Jobs).  [Importing-a-Library](Importing-a-Library) walks through it. |
-| VPinPlay | Community ratings and top lists, and your plays shared with VPinPlay | A list under **Community** in the rail, as [Community](Community) describes, and a section on each player's panel in [Players](Players). |
+| Open the Manager | A **Community** group in the menu down the left, with VPinPlay's list of games | [Community](Community) |
+| Open a player | A VPinPlay section with the **Share** switch | [Players](Players) |
+| Bring a library over | **Import a Library** on the Library Importer's page, and its progress under [Jobs](Jobs) | [Importing-a-Library](Importing-a-Library) |
+| Want one gone | Switch **Enabled** off on its page.  Everything it added goes with it | [Switching one off and on](#switching-one-off-and-on) |
+| Get an extension from someone else | Nothing, until you put it in a folder, restart VPinFE and accept it | [Adding an extension](#adding-an-extension) |
 
-When an extension is off, or not running for any other reason, what it adds elsewhere goes with it.  Library Importer needs the **Library** feature switched on for this device ([Settings-This-Device](Settings-This-Device)).  VPinPlay needs no feature.
+## Switching one off and on
 
-Both come switched on, and most people leave them that way.
+Open **Extensions** in [Settings](Settings) and choose the extension.  **Enabled** is the first switch on its page.
 
-## Finding one in Settings
+- Switch it off and the extension stops at once.  Everything it added goes with it: its list, its actions, its player sections.  Its entry in the Settings list reads **Off**, and it stays off through a restart.
+- Switch it on and the extension starts at once.
 
-**Extensions** is the last group in the Settings index, with an entry for each extension in alphabetical order.  Two marks can sit on an entry:
+To keep VPinPlay quiet without removing it, switch **Enabled** off.  What is sent for each player is set in [Players](Players).
 
-- **Off** in the corner, when the extension is not running because you switched it off, because it starts at the next restart, or because this device cannot run it.
+## Adding an extension
+
+An extension is a folder, so you add one by copying it in.  VPinFE treats a folder as an extension when it holds a file named `extension.json`.  Add only one from someone you trust.  [Security](Security) covers what VPinFE does guard.
+
+1. Put the folder in the `extensions` folder inside your config folder.  [File-Locations](File-Locations) says where that is on each system, and **Configuration** on [About](About) shows where yours is.
+2. Restart VPinFE.  The extension's page appears under **Extensions** in [Settings](Settings).
+
+It does not run yet.  A row under **Needs You** on [Overview](Overview) says the extension isn't running, and a click on it opens the extension's page.
+
+### Accepting it
+
+Every extension except the two that come with VPinFE is marked Unofficial, and stays off until you accept it.  Themes that do not come from the official VPinFE Theme List work the same way, as [Themes](Themes) describes.
+
+1. Open its page.  A **Not Accepted** chip sits beside the name, and a block under the header says the extension is waiting for you to accept it.  Its author and version are under the name, and **About** says where it came from.
+2. Read **Reported Capabilities** in **About**, which [below](#reported-capabilities) explains.  Accept only an extension you trust.
+3. Choose **Accept** on the page.  A window asks you to confirm.  It shows the extension's author, version, source and the folder VPinFE found it in, and the same list, headed **Reported Capabilities**.  **A Remote Can Open** lists anything it puts in front of a phone running [The-Remote](The-Remote).
+4. Choose **Accept** in the window.  The extension starts.
+
+Accepting asks for a second code, a Confirm, when you are on another device, as [Confirming-a-Change](Confirming-a-Change) explains.  On the VPinFE device itself, the one VPinFE is installed on, it never asks.
+
+After that, the chip beside the name reads **Unofficial**, as a reminder that the extension did not come with VPinFE.  A small gray shield sits beside anything the extension added, such as its entry in the menu down the left of the Manager.  Point at the shield and it says the extension is unofficial and names it.  The two that come with VPinFE carry no shield.
+
+## The details
+
+### Updating, replacing and removing one
+
+To update an extension, replace its folder with the new version and restart VPinFE.  If the new version asks for nothing more than the old one did, it keeps running.  If it asks for more, it stops and the block returns.  **Accept** then opens a window that says which version it updated from and to, names the author and lists only what is new, under **New Capabilities**.
+
+To remove an extension, close VPinFE, delete its folder from `extensions` and start VPinFE.  Its page is gone.
+
+To stop one without removing it, switch **Enabled** off on its page.
+
+### What an extension can add
+
+An extension can add any of these.  They show only while the extension is running, and they go when you switch it off.
+
+| It can add | Where it shows |
+|---|---|
+| A page of its own | Under **Extensions** in [Settings](Settings), described next |
+| A list or a page | In the menu down the left of the Manager.  A list shows its rows in a grid ([The-Manager](The-Manager)).  Until you open a row, the pane beside the list says "Select a row".  The row's details open there, and a field saves when you leave it |
+| Items for a game or table | At the end of its menu, under the extension's name.  If one could do harm, VPinFE asks you to confirm first |
+| A group for a game or table | On its panel, with the extension's name and a small icon.  It fills in a moment after the panel opens, and is left out when the extension has nothing to show for that game |
+| A section for a player | On the player's panel, such as VPinPlay's **Share** switch ([Players](Players)) |
+| A row | Under **Needs You** on [Overview](Overview) |
+| Progress | Under [Jobs](Jobs) |
+| A page for a phone | On [The-Remote](The-Remote) |
+
+The two that come with VPinFE add none of the menu items, panel groups or **Needs You** rows.  An extension from someone else can.
+
+### An extension's page
+
+**Extensions** is the last group in the Settings list, with an entry for each extension in alphabetical order.  Two marks can sit on an entry:
+
+- **Off** in the corner, when the extension is not running.  You may have switched it off, it may be waiting for the next restart or for you to accept it, or it may need a feature that is switched off.
 - A warning mark, when the extension is **Failed** or **Stopped**.  Hover it for the reason.  The **Extensions** group carries the same mark while any entry under it has one.
 
 A running extension has no mark.
 
-## An extension's page
+The page's header gives the extension's name, its author and version, and a line about what it does.  A picture sits before the name: the author's own once you have accepted the extension, and a plain extension mark until then.  An extension that did not come with VPinFE carries a chip beside the name, **Not Accepted** until you accept it and **Unofficial** after.  If the extension cannot run, a block under the header says why (see [below](#when-an-extension-does-not-run)).
 
-The header gives the extension's name, its version and a line about what it does.  If the extension cannot run, a block under the header says why (see [below](#when-an-extension-does-not-run)).  The sections follow in this order.
+![the VPinPlay page under Settings > Extensions](images/extensions-page.png)
 
-### Settings
+**About** comes next, and says where the extension comes from:
 
-**Settings** starts with **Enabled**, the switch that turns the extension on or off.
-
-- Switch it off and the extension stops at once.  Everything it added to other pages goes with it: its list, its actions, its player sections.  The entry in the index reads **Off**, and it stays off through a restart.
-- Switch it on and the extension starts at the next restart, not right away.  A note under the switch reads "Starts at the next restart" until then.  Restart VPinFE to start it.
-- If the switch cannot be changed, the page says "Could not turn it on" or "Could not turn it off" and gives the reason.
-
-An extension can have options of its own, such as the **Server** that VPinPlay talks to.  They are listed under **Enabled** and each one saves when you leave it.  A line of help sits under a control when the extension gave one.  Options come in four kinds:
-
-- A switch.
-- A list to choose from.
-- A text field, which may show a hint of what to type while it is empty.
-- A secret, such as a password or a key.  The field is always empty.  It reads "Set" when a value is stored and "Not set" when there is none.  Type into it and leave to replace the value.  Leave it empty and the stored value stays.
-
-If an option cannot be saved, the page says "Could not save it" with the reason.  If it cannot read the options at all, it says "Could not read them" with the reason.  Options only show while the extension is running, and until then a note says "Its other settings show here while it is running".  An extension with no options shows **Enabled** and nothing else.
-
-### Actions
-
-A running extension that offers buttons shows them under **Actions**.  **Import a Library** is one.  Hover a button for a line about what it does.  Pressing it opens a dialog with as many steps as the extension needs.
-
-- A step that takes a moment shows "Getting it ready" while the next one loads.  If a step fails, the dialog says "Could not go on" and gives the reason.
-- If the run does not start, you see "It did not run", or the reason the extension gives.
-- A run that takes time shows a progress bar and the step it is on, as "{message} ({done} of {total})", or "Working" until it reports a step.  **Close** is gray until the run finishes, and the run also shows in [Jobs](Jobs).
-- When it ends, the dialog shows **What happened** over the result, or "It did not finish" over the error.  A result lists the counts the extension reports.  Where a count falls short of what was asked for, it reads "of {want}" with a chip saying "{short} short".
-- "Worth knowing" heads any notes the action has for you.
-- "Already here ({count})" lists what VPinFE already had, each as "{name} - matched by {how}".  "Did not come across ({count})" lists what failed, each as "{name} - {error}".  A long list ends "and {count} more".
-
-[Importing-a-Library](Importing-a-Library) goes through every step of the import.
-
-### What It Says It Uses
-
-Check **What It Says It Uses** at the bottom before you switch an extension on.  It is the list of permissions the author wrote into the extension, in two groups.  The author declares it and VPinFE does not enforce it, so it tells you what the author says the extension needs, not what stops it.  What an extension says it uses may not be what it does, and VPinFE cannot check.  Run only extensions you trust.
-
-**Library** is what it may do with your games and your install:
-
-| Word | What it lets the extension do |
+| Row | What it shows |
 |---|---|
-| "read your library" | Look at your games |
-| "add and change games" | Create games and change their records |
-| "see who plays here" | Read the players' names and initials |
-| "read folders you point it at" | Read folders you choose for it |
-| "see where your games are kept" | See where your library folders are |
-| "add library folders" | Add to the list of library folders |
+| **Home** | A web page the author keeps about it, as a link |
+| **Source** | Where its code is kept, as a link.  A GitHub address reads as owner/repo |
+| **Folder Path** | Where the extension is on the VPinFE device.  The two that come with VPinFE have none |
+| **Reported Capabilities** | What its author says it uses, [below](#reported-capabilities) |
+| **A Remote Can Open** | The pages it puts in front of a phone running [The-Remote](The-Remote) |
 
-**This Device** is what it may do on this computer:
+An extension can have options of its own, such as the **Server** that VPinPlay talks to.  They are listed under **Settings**, after the **Enabled** switch, and each one saves when you leave it.  An option can be a switch, a list, a number, text or a path with a picker beside it.  A secret such as a password or a key is different: its field is always empty, and says whether a value is stored.  Type into it and leave to replace the value, leave it empty to keep it, or choose **Clear** to forget it, which asks first.
 
-| Word | What it lets the extension do |
+A running extension that offers buttons shows them under **Actions**.  **Import a Library** is one.  Hover a button for a line about what it does.  Pressing it opens a dialog that takes you through the steps, and says why when a step fails or the run does not start.
+
+A run that takes time shows a progress bar and the step it is on, and also shows in [Jobs](Jobs).  **Close** is gray until the run finishes.  When it ends, the dialog shows:
+
+- **What happened**, with the counts the extension reports, or a line saying it did not finish and why.
+- Under the result, notes for you, what VPinFE already had and how it was matched, and anything that failed, each with its error.
+
+[Importing-a-Library](Importing-a-Library) goes through the import step by step.
+
+### Reported Capabilities
+
+Check **Reported Capabilities** in **About** before you accept an extension.  It is one row of short phrases, the permissions the author wrote into the extension.  VPinFE does not check it, so it is the author's word and not a guarantee, and the page says so under the row.
+
+Some phrases are about your games and your install:
+
+| Phrase | What it lets the extension do |
 |---|---|
-| "add a page to the Console" | Add its own page and buttons to the Console |
-| "keep its own settings" | Save its own options |
-| "reach the internet" | Talk to servers outside your network |
-| "run other programs" | Start other programs on this computer |
-| "talk to USB devices" | Use USB hardware.  If it cannot open a device, [Device Permissions](Device-Permissions) says what the computer needs |
-| "read files" | Read files on this computer |
-| "write files" | Write files on this computer |
+| **Read Your Library** | Look at your games |
+| **Add and Change Games** | Create games and change their records |
+| **See Who Plays Here** | Read the players' names and initials |
+| **Read Folders You Point It At** | Read folders you choose for it |
+| **See Where Your Games Are Kept** | See where your library folders are |
+| **Add Library Folders** | Add to the list of library folders |
 
-A permission VPinFE has no plain word for shows as the extension wrote it.  An empty group is left out, and an extension that asks for nothing has no **What It Says It Uses** at all.
+The rest are about the VPinFE device:
 
-Here is what the two that come with VPinFE ask for:
+| Phrase | What it lets the extension do |
+|---|---|
+| **Add a Page to the Manager** | Add its own page and buttons to the Manager |
+| **Keep Its Own Settings** | Save its own options |
+| **Reach the Internet** | Talk to servers outside your network |
+| **Run Other Programs** | Start other programs on the VPinFE device |
+| **Talk to USB Devices** | Use USB hardware.  If it cannot open a device, [Device Permissions](Device-Permissions) says what the device needs |
+| **Read Files** | Read files on the VPinFE device |
+| **Write Files** | Write files on the VPinFE device |
+| **Install System Updates on This Device** | Look for system updates and install them.  VPinOS is the only system where this does anything |
 
-- Library Importer: under **Library**, "read your library", "add and change games", "read folders you point it at", "see where your games are kept" and "add library folders".  Under **This Device**, "add a page to the Console", "keep its own settings", "read files" and "write files".
-- VPinPlay: under **Library**, "read your library" and "see who plays here".  Under **This Device**, "reach the internet", "keep its own settings" and "add a page to the Console".
+The two that come with VPinFE ask for:
 
-## What an extension adds to other pages
+| Extension | Phrases |
+|---|---|
+| Library Importer | **Read Your Library**, **Add and Change Games**, **Read Folders You Point It At**, **See Where Your Games Are Kept**, **Add Library Folders**, **Add a Page to the Manager**, **Keep Its Own Settings**, **Read Files**, **Write Files** |
+| VPinPlay | **Read Your Library**, **See Who Plays Here**, **Reach the Internet**, **Keep Its Own Settings**, **Add a Page to the Manager** |
 
-The page described above is where you switch an extension on and off and set it up.  An extension can also put things in other parts of the Console.  They appear only while it is running, and they go when you switch it off.
-
-- Menu entries on games and tables.  They sit at the end of the menu, under the extension's name.  You find them in the row menu, in the selection menu, and in the menu at the top of a game's or table's panel.  If an entry could do harm, VPinFE asks you to confirm first.
-- A group on a game's or table's panel.  It is either a section of its own after the ones VPinFE draws, headed with the extension's name and a small icon, or it ends one of the panel's sections (**Details**, **Play**, **Collections** or **Guides**).  The panel draws first and the group fills in a moment later.  If the extension has nothing to show for that game, the group is left out.  If it cannot be read, it says "Could not read {name}" with the reason.  A Private game shows only the groups made for Private games.
-- A list in the rail down the left ([The-Console](The-Console)), in the place the extension names: **Library**, **Frontend**, **Community** or **System**.  Until you open a row, the pane beside the list says "Select a row".  The row's details open in that pane, and a field there saves when you leave it.
-- A page in the rail, shown as one panel with no list.
-
-Neither extension that comes with VPinFE adds a group or a page.  VPinPlay's list is described in [Community](Community).
-
-## When an extension does not run
+### When an extension does not run
 
 A block under the header says why, in plain words.
 
 | Block | What it means |
 |---|---|
-| **Cannot run on this device** | The extension is fine.  This device cannot run it, so its settings are hidden. |
+| **Cannot run on this device** | The extension is fine.  A feature it needs is off on the VPinFE device, so its settings are hidden. |
 | **Failed** | VPinFE found the extension and it would not load.  It stays failed until the cause is fixed and VPinFE restarts. |
-| **Stopped** | The extension ran, and then something it owns broke.  It stays stopped until you restart VPinFE, which tries it again. |
+| **Stopped** | The extension ran, and then something it owns broke.  It stays stopped until you switch **Enabled** off and on again, or restart VPinFE.  Either tries it again. |
 
-A device that cannot run an extension gives one of these reasons:
+A device that lacks a feature the extension needs says which one is off.  Choose **Open This Device**, switch the feature on there and restart VPinFE.  Library Importer needs the **Library** feature, which a new install has on.  [Settings-This-Device](Settings-This-Device) covers features.
 
-- "It does not run on {platform}", where the platform is Linux, macOS or Windows.  The extension is not built for this operating system.
-- "It needs the {feature} feature, which is off on this device".  With several missing it reads "It needs the {features} features, which are off on this device".  Press **Open This Device** to go to **This Device**, where features are switched on, then turn the feature on and restart.
+**Failed** usually says the log has the reason.  Open [Logs](Logs) and read the lines that name the extension.
 
-**Failed** usually reads "The log says why it did not start".  Open [Logs](Logs) and read the lines that name the extension.  Every other **Failed** message points at the extension's own files, such as "Its manifest cannot be read" or "Asks for scopes that do not exist".  You cannot fix those from the Console.  Send the exact message to the extension's author.  Authors can find what each one means in [For-Extension-Authors](For-Extension-Authors#when-an-extension-fails-to-load).
-
-**Stopped** says "Failed while handling {event}" or "Unhandled error serving {path}", or "No reason recorded" when there was none.  [Logs](Logs) has the lines.
+**Stopped** says what it was doing when it broke, or that no reason was recorded.  [Logs](Logs) has the lines.
 
 A broken extension takes only itself out.  The others and VPinFE keep running.
 
-## Adding an extension
+### When something looks wrong
 
-The Console has no button for this.  Put the extension's folder in the `extensions` folder inside your config folder ([File-Locations](File-Locations)) and restart VPinFE.  Its page then appears under **Extensions**.  [For-Extension-Authors](For-Extension-Authors) explains what a folder has to hold.
-
-An extension you add does not run until you accept it.  VPinFE cannot check what it does, and an extension can run programs and read or change files on this computer.
-
-1. Open its page.  The **Found In** row under **Enabled** shows the folder it came from and a **Not Accepted** chip.  A block under the header reads "Waiting for you to accept it".
-2. Read **What It Says It Uses** at the bottom of the page.  It is what the author says, not something VPinFE has checked, so accept only an extension you trust.
-3. Press **Accept**.  A window titled "Run an Unofficial Extension?" lists the same permissions.  Confirm it and the extension starts.  Some need a restart first, and then the note under **Enabled** reads "Starts at the next restart".
-
-After that **Found In** shows an **Unofficial** chip.  It stays there as a reminder that the extension did not come with VPinFE.
-
-A small grey shield marks the same thing wherever an extension's name stands for something it added: beside its entry in the navigation rail, on its menu entries, on a group it added to a panel, and on its rows under **Needs You**.  Point at the shield and it reads "Unofficial, from" and the extension's name.  Extensions that come with VPinFE carry no shield.
-
-If an update to an extension asks for something it did not ask for before, it stops again.  The same block returns and **Accept** opens a window titled "Accept New Access for" the extension, with the new permissions listed.
-
-If your folder has the same name as one that comes with VPinFE, the one that comes with VPinFE keeps running until you accept yours.  The block reads "A replacement is waiting for you to accept it".  Once you accept, yours takes over at the next restart.
-
-## When something looks wrong
-
-- An extension is not in the list.  Check that its folder is in the `extensions` folder and that you restarted VPinFE after adding it.
+- An extension is not in the list.  Check that its folder is in the `extensions` folder, that the folder holds an `extension.json`, and that you restarted VPinFE after adding it.
 - It shows **Failed** with "Its manifest calls it {name}, so its folder has to be called that too".  Rename the folder to match the name in the message.
 - Its settings are missing.  The extension is not running, so start with the block under the header.
 - It shows **Failed**.  Open [Logs](Logs), choose **Warning** under **All levels** and read the lines that name it.
-- It shows **Stopped**.  It broke once while running.  Restart VPinFE to try it again, and read [Logs](Logs) if it stops again.
-- **Enabled** is on and the extension is not running.  The note under the switch says "Starts at the next restart".  Restart VPinFE.
-- A feature the extension added is gone from the Console.  Look at the extension's entry in the Settings index.  It is switched off or not running.
-- You want VPinPlay quiet without removing it.  Switch **Enabled** off on its page.  What is sent for each player is set in [Players](Players) and read in [Community](Community).
+- It shows **Stopped**.  It broke once while running.  Switch **Enabled** off and on again, or restart VPinFE, to try it again, and read [Logs](Logs) if it stops again.
+- **Enabled** is on and the extension is not running.  If the note under the switch says "Starts at the next restart", restart VPinFE.  If a block says it is waiting for you to accept it, accept it first.
+- A feature the extension added is gone from the Manager.  Look at the extension's entry in the Settings list.  It is switched off or not running.
+
+## Making one
+
+Anyone can write an extension.  It is Python code in a folder, and the repository's own documents are the reference.  [For-Extension-Authors](For-Extension-Authors) says where to start for each job.
+
+## Less common cases
+
+- A folder with the same name as an extension that comes with VPinFE does not take its place until you accept it.  The one that comes with VPinFE keeps running, and the block on your copy's page says a replacement is waiting for you to accept it.  Once you accept, your copy takes over at the next restart.
+- Removing an extension keeps your acceptance, its on or off switch and its saved options in the config folder, so putting the same extension back picks up where it was.
+- An extension that adds web pages of its own and was off when VPinFE started waits for the next restart when you switch it on.  A note under the switch reads "Starts at the next restart" until then.  If the **Enabled** switch cannot be changed, the page says so and gives the reason.
+- An extension's options show only while it is running, and until then a note says they show here while it is running.
+- A permission VPinFE has no plain phrase for shows exactly as the extension wrote it.  An extension that asks for nothing has no **Reported Capabilities** row on its page, and the accept window lists None.
+- **Home**, **A Remote Can Open** and the picture show only when the extension has them.  An extension whose manifest was refused shows no author, version, picture or **About** at all, only the reason it failed.
+- An extension built for a different operating system does not show up in Settings.
+- A **Failed** or **Stopped** extension does not appear under **Needs You**.  Look for its mark in the Settings list.
+- Other **Failed** messages name something wrong in the extension's own files, such as a manifest that cannot be read.  Some mean the extension and this VPinFE do not match, and name the version each one expects.  Look for a newer version of the extension.  Otherwise send the exact message to the extension's author, who can look it up in [For-Extension-Authors](For-Extension-Authors#when-an-extension-fails-to-load).

@@ -1,6 +1,6 @@
 # Themes
 
-A _theme_ is how the frontend looks and what it shows.  Open **Themes** to try another look, take an update, or add a theme from somewhere else.  Install a theme, switch to it, and update it here.
+A _theme_ is how the frontend, the part you play on, looks and what it shows.  Open **Themes** in the [Manager](The-Manager) to try another look, take an update, or add a theme from somewhere else.
 
 ![the Themes page with an installed theme open in the panel](images/themes-page.png)
 
@@ -11,11 +11,11 @@ Each row shows the theme's picture, its name with the author and version beneath
 | Status | What it means |
 |---|---|
 | **Active** | The frontend is playing it |
-| **Installed** | On this computer and not in use |
+| **Installed** | On this device and not in use |
 | **Not installed** | Offered by a list and not downloaded |
 | **Update available** | A newer version is out |
 
-**View** narrows the list.  **Everything** is every theme, with the active one first.  **Installed** is those on this computer, including the active one and any waiting on an update.  **Updates** is the installed themes with a newer version out, and **Available** is the ones you could install.  **Search themes** filters as you type, and the count says "N themes", or "N of M themes" when something is hiding some.
+**View** narrows the list.  **Everything** is every theme, with the active one first.  **Installed** is those on this device, including the active one and any waiting on an update.  **Updates** is the installed themes with a newer version out, and **Available** is the ones you could install.  **Search themes** filters as you type, and the count says "N themes", or "N of M themes" when something is hiding some.
 
 The refresh button beside the count is **Check for updates**.  It asks every source again at once.  If you do not press it, VPinFE checks on its own as often as **Check Sources** under **Settings > Frontend > Themes** says: **Daily**, **Weekly**, **Monthly** or **Never**.
 
@@ -23,7 +23,7 @@ The refresh button beside the count is **Check for updates**.  It asks every sou
 
 Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
 
-**Make Active** chooses the theme the frontend plays.  Nothing restarts.  The notice says the theme plays when the frontend next starts, which is after VPinFE restarts, and **Restart needed** shows until it has.  Only one theme is active at a time.
+**Make Active** chooses the theme the frontend plays.  Nothing restarts by itself.  The theme plays once VPinFE restarts, and **Restart needed** shows until then.  Only one theme is active at a time.
 
 **Uninstall** deletes an unused theme's files and any settings you gave it, after asking.  You can install it again from here, but the settings are gone.  You cannot uninstall the active theme, and a default theme VPinFE needs stays installed too.
 
@@ -41,7 +41,7 @@ The panel for a theme shows:
 - **Backups**, when copies exist, with **Restore...** to bring back an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
 - **New in This Version**, for a theme that is not installed or has an update waiting, when its author wrote what changed.
 
-An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, a line of text, a longer text or a block of JSON, with a line under it saying what it does and what answer it expects, such as "Expected: a number between 0 and 100".  They save as you change them.  JSON that does not parse is said and not saved, and a number outside its range is not saved, and the line says the range.
+An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, text or a block of JSON, with a line under it saying what it does and what it expects.  They save as you change them.  A number outside its range, or JSON that does not parse, is not saved, and the page says why.
 
 ## Where themes come from
 
@@ -49,7 +49,7 @@ A theme comes from a _source_: a list of themes, or a single theme, given by its
 
 **Add Theme** in the toolbar, and **Add Source** on the settings page, ask for the **Address** of another.  As you paste it, VPinFE checks it and tells you what it found, either "A list of N themes" or "One theme" with its name and version.  It also names anything wrong with it: **Not answering**, **Not found**, **Not a theme**, **Some unreadable** or **Needs a newer VPinFE**.  **Add** works only for an address that can be added.  **Name** is optional and starts as what the source is called.
 
-The dialog also says what adding does.  A source whose themes are put in place on their own says "Installed when VPinFE starts", which is true only of the VPinFE Theme List.  For every other source, nothing is installed until you choose it on the Themes page.
+The dialog also says what adding does.  The themes from the official VPinFE Theme List are installed when VPinFE starts.  For every other source, nothing is installed until you choose it on the Themes page.
 
 Sources are kept in one list, in order, under **Settings > Frontend > Themes**.  A source that is one theme's repository comes before any list, so a single theme outranks a list that offers the same theme.  Lists come after, most trusted first.  Drag a row, or use **Move Up** and **Move Down**, to reorder them.  When two lists offer the same theme, the one higher up supplies it, and the lower one says how many of its themes are offered by a source above.
 

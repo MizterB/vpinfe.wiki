@@ -1,12 +1,12 @@
 # Community
 
-Open **Community** to see what other players rate, play and keep installed, and to find a good game to play next from the ones you own.  VPinFE ships one community list, VPinPlay, a service where pinball players share their ratings, play times and high scores, and where you can share yours.  It appears under **Community** in the rail, named for the extension.  With no extension that offers a list, the group is not there.
+Open **Community** to see what other players rate, play and keep installed, and to find a good game to play next from the ones you own.  VPinFE ships one community list, VPinPlay, a service where pinball players share their ratings, play times and high scores, and where you can share yours.  It appears under **Community** in the left menu, named for the [extension](Extensions), the add-on that provides it.  With no extension that offers a list, the group is not there.
 
 ![the VPinPlay list on the Top Rated view with a game open in the panel](images/community-page.png)
 
 ## The list
 
-One row per game the service knows, with its **Game** (the manufacturer and year under it), **Rating**, **Ratings**, **Plays**, **Hours Played**, **Players** and **Last Played**.  The service calls a game a table.  Here it is a game, the same as everywhere else in the Console.  The column menu can also show **Manufacturer** and **Year**.
+One row per game the service knows, with its **Game** (the manufacturer and year under it), **Rating**, **Ratings**, **Plays**, **Hours Played**, **Players** and **Last Played**.  The column menu can also show **Manufacturer** and **Year**.
 
 The **View** menu holds the lists:
 
@@ -21,7 +21,7 @@ The **View** menu holds the lists:
 
 **In Your Library** is the one the page opens on, so the first thing you see is the best-rated games you can play tonight.  Switch to **Top Rated** to see the best games anywhere, including the ones you do not have.
 
-A game you own links to it in the Console from its name.  When you have a different version of what the service lists, the name says it is a different version and gives the one you have, because ratings are per version.  The **In Library** column, from the column menu, spells out whether you have each game: **In your library** or **Not in your library**.  Filter on it in any view to keep only what you have, or only what you are missing.
+A game you own links to it in the Manager from its name.  When you have a different version of what the service lists, the name says it is a different version and gives the one you have, because ratings are per version.  The **In Library** column, from the column menu, spells out whether you have each game: **In your library** or **Not in your library**.  Filter on it in any view to keep only what you have, or only what you are missing.
 
 **Search** finds a game by name.  The count at the foot says how many rows there are, and how many of them show while something is hiding some.
 
@@ -33,7 +33,7 @@ If the service cannot be reached, you still get the last list that worked, and t
 
 ### When the extension is off
 
-The list shows only while its extension runs.  If the extension is switched off or stops while the page is open, the refresh button is replaced by a mark that says **Off** or **Stopped**, and a line above the list says why.  Fix it on the extension's page under [Extensions](Extensions).
+The list shows only while its extension runs.  If the extension is switched off or stops while the page is open, the page says **Off** or **Stopped** and why.  Fix it on the extension's page under [Extensions](Extensions).
 
 ## Making a collection
 
@@ -67,7 +67,7 @@ Sharing is set per player, on [Players](Players).  A player's VPinPlay section h
 
 ## When the list looks off
 
-- _No Community in the rail._  No running extension offers a list.  Check [Extensions](Extensions).
+- _No Community in the left menu._  No running extension offers a list.  Check [Extensions](Extensions).
 - _The page says Stopped or Off._  The extension is not running.  The reason is above the list.
 - _"Last good read"._  The service could not be reached, and this is the list from the last time it could.
 - _A game you own says "Different version"._  The service lists another version than the one you have, and the note says which one you hold.

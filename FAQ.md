@@ -2,13 +2,13 @@
 
 If something has stopped working, start with [Troubleshooting](Troubleshooting), and if you are asking what a switch or field does, [Settings](Settings) says what every page of settings is for.
 
-![the Console on a desktop install, showing the rail of pages the answers below refer to](images/faq-console-home.png)
+![the Manager on a desktop install, showing the left menu of pages the answers below refer to](images/faq-manager-home.png)
 
 ## About VPinFE
 
 ### What is VPinFE?
 
-It is a frontend for Visual Pinball X, plus a Console in your browser for looking after the library behind it.  The frontend is where you pick a game and play.  The Console is where you match games to the Virtual Pinball Spreadsheet, fill in artwork, build collections and set the machine up.  [Why-VPinFE](Why-VPinFE) says more.
+It is much more than a frontend.  It is the center of your virtual pinball experience: it looks after your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want.  The frontend is where you pick a game and play.  The Manager, which opens in your browser, is where you match games to the Virtual Pinball Spreadsheet, fill in media, build collections and set VPinFE up.  [Why-VPinFE](Why-VPinFE) says more.
 
 ### Is it free?
 
@@ -36,11 +36,15 @@ Playing a table does not.  Matching games to the Virtual Pinball Spreadsheet, fe
 
 ### Can I run it with no frontend windows?
 
-Yes.  Start it with `--headless` and it runs the Console and its services only, which suits a computer that manages the library or a machine you reach from elsewhere.  [Command-Line-Options](Command-Line-Options) lists the options.
+Yes.  Start it with `--headless` and it runs the Manager and its services only, which suits a device that manages the library or one you reach from elsewhere.  [Command-Line-Options](Command-Line-Options) lists the options.
 
-### Does the Console ask me to sign in?
+### Does the Manager ask me to sign in?
 
-Not on the computer VPinFE runs on.  Another computer signs in once, with a code that shows on that computer's screen, and there is no password to set.  To make it answer only the computer it runs on, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Security](Security) has the whole picture.
+Not on the VPinFE device.  Another device signs in once, with a code that shows on the VPinFE device's screen, and there is no password to set.  To make VPinFE answer only the device it runs on, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the whole picture.
+
+### Can I reach VPinFE when I am not at home?
+
+Yes, through a VPN such as Tailscale, which keeps VPinFE closed to the internet.  [From-Another-Network](From-Another-Network) walks through it.
 
 ### Can it play something other than Visual Pinball tables?
 
@@ -66,7 +70,7 @@ Yes.  The importer reads that program's folder and makes a game folder for each 
 
 ### How do I add a table?
 
-Drop the `.vpx`, or the zip it came in, on the Console.  Dropped on the empty space of a grid it makes a new game, and dropped on a game's row it joins that game.  VPinFE shows you a plan and writes nothing until you press **Import**.  [Adding-Tables](Adding-Tables) covers each way in.
+Drop the `.vpx`, or the zip it came in, on the Manager.  Dropped on the empty space of a grid it makes a new game, and dropped on a game's row it joins that game.  VPinFE shows you a plan and writes nothing until you press **Import**.  [Adding-Tables](Adding-Tables) covers each way in.
 
 ### Can I put a table in the folder myself?
 
@@ -74,11 +78,11 @@ Yes.  Copy the game folder into your library folder and VPinFE finds it on its n
 
 ### Does VPinFE change my files?
 
-The file it keeps in each game's folder for itself is the game's metadata, which is plain text you can open in any editor.  It writes other files there for work you start or have switched on, such as fetching media, recording a video, importing a table or saving a file in the editor.  Before it edits a file, imports over one, resets or restores one, turns a picture or video, or updates a theme, it keeps a copy, and every copy is listed on Backups.  It never replaces media you added, and hiding a table leaves the file on disk.  [Backups](Backups) lists the copies.
+The file it keeps in each game's folder for itself is the game's metadata, which is plain text you can open in any editor.  It writes other files there for work you start or have switched on, such as fetching media, recording a video, importing a table or saving a file in the editor.  Before it makes a change it cannot easily undo, such as an edit, an import over a file or a theme update, it keeps a copy.  It never replaces media you added, and hiding a table leaves the file on disk.  [Backups](Backups) lists the copies.
 
 ### Where does VPinFE keep what it knows about a game?
 
-In the game's own folder, in its metadata file, which **Settings > Library > Metadata** checks.  There is no database to export from, so a game moved to another computer takes what VPinFE knew about it along.
+In the game's own folder, in its metadata file, which **Settings > Library > Metadata** checks.  There is no database to export from, so a game moved to another device takes what VPinFE knew about it along.
 
 ### What is Unmatched?
 
@@ -106,13 +110,13 @@ From VPinMediaDB for games matched to the Virtual Pinball Spreadsheet, from file
 
 No.  A media refresh leaves a file of yours alone.
 
-### How do I fill in the missing artwork?
+### How do I fill in the missing media?
 
 Select games on [Games](Games) and choose **Get Missing Media...**.  It fetches what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Get Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
 
 ### Can I record my own videos?
 
-Yes.  **Record** captures a table as it runs, using the length, frame rate, size and format on **Settings > Hardware > Recording**.  It needs a machine that can record, and FFmpeg.
+Yes.  **Record** captures a table as it runs, using the length, frame rate, size and format on **Settings > Hardware > Recording**.  It needs a device that can record, and FFmpeg.
 
 ### Do I need a .directb2s backglass file?
 
@@ -128,13 +132,13 @@ They say whose file fills a slot.  **This table** is a file named for one table,
 
 ### Which browser does the frontend need?
 
-The slim build uses the Google Chrome already on your computer, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most cabinets run the slim build.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
+The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
 
 ## Playing
 
 ### How do I start a table?
 
-Pick the game on the wheel and select it.  The keyboard or the cabinet's buttons do everything on the frontend, and [Controls](Controls) says which key is which.
+Pick the game in the frontend's list, the wheel, and select it.  A keyboard, a controller or a button board does everything on the frontend, and [Controls](Controls) says which key is which.
 
 ### Can I play from my mobile device?
 
@@ -142,7 +146,7 @@ Two different things share that question.  The Remote is a page in your phone's 
 
 ### How do I open the Remote?
 
-Scan the **Remote** QR code on the frontend's Main Menu, or type the Console's address followed by `/remote` in a browser on the same network.  It needs no app.
+Scan the **Remote** QR code on the frontend's Main Menu, or type the Manager's address followed by `/remote` in a browser on the same network.  It needs no app.
 
 ### Can several people have their own scores?
 
@@ -172,25 +176,25 @@ Open **Settings > Hardware > Input**, click a row and press the key or gamepad b
 
 ### Do flipper buttons work?
 
-Yes.  A button board shows up to the computer as a keyboard or a controller, so a cabinet's flipper and start buttons are mapped like any other key.  The keys a table uses while it plays belong to Visual Pinball and live on its launcher.
+Yes.  A button board shows up to the device as a keyboard or a controller, so a cabinet's flipper and start buttons are mapped like any other key.  The keys a table uses while it plays belong to Visual Pinball and live on its launcher.
 
 ### How do I set up a backglass, a score screen or a topper?
 
-Open **Settings > Hardware > Displays**.  It shows your cabinet as its parts and the screens the computer has, and you drag each screen onto the part that uses it.  A part with no screen gets no window.  On a desktop with one screen there is nothing to set.  [Screens](Screens) covers the page.
+Open **Settings > Hardware > Displays**.  It shows the parts a screen can serve, such as the playfield and the backglass, beside the screens the device has, and you drag each screen onto the part that uses it.  A part with no screen gets no window.  On a desktop with one screen there is nothing to set.  [Screens](Screens) covers the page.
 
-## The Console
+## The Manager
 
-### How do I open the Console?
+### How do I open the Manager?
 
-The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the same computer, and any computer or mobile device on your network can use the computer's address instead.
+The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the VPinFE device, and any other device on your network can use its address instead.
 
-### Do I need to turn on every part of the Console?
+### Do I need to turn on every part of the Manager?
 
-No.  Four switches under **Features** on **Settings > VPinFE > This Device** decide what a machine is for: **Library**, **Frontend**, **Device Management** and **Overview**.  A new install has all four on.  Each adds its pages to the rail and takes them away when it is off.
+No.  Four switches under **Features** on **Settings > VPinFE > This Device** decide what a device is for: **Library**, **Frontend**, **Device Management** and **Overview**.  A new install has all four on.  Each adds its pages to the left menu and takes them away when it is off.
 
 ### What is Overview?
 
-The front page: the game last played or playing now, the games before it, what needs you, the library's size and media, and the latest jobs.  Each row under **Needs You** has a count, and a click on it opens the games it counted.  It is on in a new install and is the page the Console opens on when it has no page of yours to go back to.  An install that chose its own features keeps them, so switch **Overview** on under **Features** if it is missing.
+The front page: the game last played or playing now, the games before it, what needs you, the library's size and media, and the latest jobs.  Each row under **Needs You** has a count, and a click on it opens the games it counted.  It is on in a new install and is the page the Manager opens on when it has no page of yours to go back to.  An install that chose its own features keeps them, so switch **Overview** on under **Features** if it is missing.
 
 ### Where do I see what is running in the background?
 
@@ -208,7 +212,7 @@ The setting is saved but has not taken effect yet.  **Restart needed** waits for
 
 ### Which ports does VPinFE use?
 
-The Console, the Remote and the API answer on 8001 on every interface.  The theme server uses 8000 and the WebSocket bridge uses 8002.  The bridge answers this computer only.  The theme server does too by default, and **Theme Server Address** opens it, which the library machine needs when a cabinet reads its library from another machine.  [Settings-Network](Settings-Network) has each setting.
+The Manager, the Remote and the API answer on 8001 on every interface.  The theme server uses 8000 and the WebSocket bridge uses 8002.  The bridge answers the VPinFE device only.  The theme server does too by default, and **Theme Server Address** opens it, which the device holding the library needs when another device reads its library.  [Settings-Network](Settings-Network) has each setting.
 
 ### Can I keep all of VPinFE's settings in one folder of my choice?
 
@@ -216,29 +220,29 @@ Yes.  Start VPinFE with `--configdir` and a folder, or set the `VPINFE_CONFIG_DI
 
 ### Where does VPinFE keep its files?
 
-In four folders, each where your operating system keeps that kind of file.  **About** in the Console shows the exact paths on your machine, and your games are not in any of them.  [File-Locations](File-Locations) lists each folder.
+In four folders, each where your operating system keeps that kind of file.  **About** in the Manager shows the exact paths on your device, and your games are not in any of them.  [File-Locations](File-Locations) lists each folder.
 
 ### How do I change the language?
 
 Pick **Language** on **Settings > VPinFE > This Device**.  The choices are **Auto**, which follows the operating system, and **English**.  Your library's own words, such as table names, are never translated.
 
-## Several machines
+## Several devices
 
-### Can I run more than one machine?
+### Can I run VPinFE on more than one device?
 
-Yes.  Each machine runs its own copy of VPinFE and the copies find each other on the network.  A common arrangement is a cabinet that plays and a computer that manages.  [Several-Machines](Several-Machines) explains how they fit together.
+Yes.  Each device runs its own copy of VPinFE and the copies find each other on the network.  A common arrangement is one device that plays and another that manages.  [Several-Devices](Several-Devices) explains how they fit together.
 
-### Can a cabinet use a library held on another computer?
+### Can a device use a library held on another device?
 
-Yes.  Choose the other install under **Library** on **Settings > VPinFE > Network** and the cabinet reads its game list from it.  The game files are not copied, so each game the cabinet plays must also be on its own disk, in a folder listed under **Folders**.
+Yes.  Choose the other install under **Library** on **Settings > VPinFE > Network** and the device reads its game list from it.  The game files are not copied, so each game the device plays must also be on its own disk, in a folder listed under **Folders**.
 
-### How do I see my other machines?
+### How do I see my other devices?
 
 Switch on **Device Management** and open [Devices](Devices).  It lists every install on the network and the mobile devices running VPX Mobile, with their state and version, and lets you update or restart one without walking over.
 
-### Can I power off or restart the cabinet from another computer?
+### Can I power off or restart the VPinFE device from another device?
 
-Yes.  The Console's power menu can close VPinFE, restart it, or ask the operating system to power off or reboot.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way.
+Yes.  The Manager's power menu can close VPinFE, restart it, or ask the operating system to power off or reboot.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way.
 
 ## Cabinet hardware
 
@@ -262,9 +266,9 @@ Moving up from an earlier release is covered on [Upgrading](Upgrading).
 
 On [Backups](Backups), choose **Back Up Now...** and pick **What** to keep: **All games**, **VPinFE's records**, a launcher's settings file, or **Everything**.  A backup never holds your tables or media, so it stays small, and you copy those folders as you would any large folder.  [Backing-Up-and-Moving](Backing-Up-and-Moving) has the whole routine.
 
-### How do I move to a new computer?
+### How do I move to a new device?
 
-Install VPinFE there, copy your library folders across, bring over an **Everything** backup, add the folders under **Settings > Library > Folders**, and choose **Restore...**.  The new computer is a new install with an identity of its own.
+Install VPinFE there, copy your library folders across, bring over an **Everything** backup, add the folders under **Settings > Library > Folders**, and choose **Restore...**.  The new device is a new install with an identity of its own.
 
 ### Where do the backups go?
 

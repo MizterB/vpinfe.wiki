@@ -1,6 +1,14 @@
 # This Device
 
-Come here to turn on a part of VPinFE this install does not show yet, to rename the device so it is easy to pick out from another computer, to run the first-run questions again, or to change how much VPinFE writes down and where its backups go.  This page covers three pages of [Settings](Settings), under **VPinFE**: **This Device**, **Logging** and **Backups**.  The records Logging produces are on [Logs](Logs), and the copies Backups keeps are on [Backups](Backups).
+These are the settings that belong to the device itself.  They are three pages of [Settings](Settings), under **VPinFE**: **This Device**, **Logging** and **Backups**.
+
+| You want to | Go to |
+|---|---|
+| Turn on a part of VPinFE this install does not show yet | [Features](#features) |
+| Rename the device so it is easy to pick out from another device | [Identity](#identity) |
+| Run the first-run questions again | [Setup](#setup) |
+| Change how much VPinFE writes down | [Logging](#logging) |
+| Change where backups go | [Backups](#backups) |
 
 ![Settings > VPinFE > This Device with Identity, Features and Setup](images/settings-this-device.png)
 
@@ -8,7 +16,7 @@ Come here to turn on a part of VPinFE this install does not show yet, to rename 
 
 A change is saved as you make it.  There is no Save button.  A text field is written when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Console also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you put the setting back.  [The-Console](The-Console) covers that line.
+A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you put the setting back.  [The-Manager](The-Manager) covers that line.
 
 ## This Device
 
@@ -16,7 +24,7 @@ The page has three headings: **Identity**, **Features** and **Setup**.
 
 ### Identity
 
-**Name** is what this device is called where one is listed.  Until you type something, it shows the computer's own host name, which is what other devices see when you leave it empty.  A computer renamed in the operating system is renamed here too until you type a name of your own.  The name is saved when you leave the field, and clearing the field goes back to the host name.
+**Name** is what this device is called where one is listed.  Until you type something, it shows the device's own host name, which is what other devices see when you leave it empty.  A device renamed in the operating system is renamed here too until you type a name of your own.  The name is saved when you leave the field, and clearing the field goes back to the host name.
 
 Give each device a name of its own if you have more than one.  The name shows on [Devices](Devices), in the **Identity** group of this device's own panel, and wherever another install lists this one.  A device is renamed on that device, not from another.
 
@@ -24,22 +32,24 @@ Give each device a name of its own if you have more than one.  The name shows on
 
 ### Features
 
-This is what the device is for.  Each switch you turn on adds its pages to the Console.  Turning a switch on or off reloads the page.
+This is what the device is for.  Each switch you turn on adds its pages to the Manager.  Turning a switch on or off reloads the page.
 
 | Switch | What it is for | What it adds |
 |---|---|---|
-| **Library** | Curating the game library on this device. | The library places in the rail: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections) and Tags.  In Settings, the **Library** group's **Media**, **Assets**, **Audit**, **Automatic** and **Metadata** pages. |
-| **Frontend** | Launching games on this device. | [Players](Players), [Launchers](Launchers) and [Themes](Themes) in the rail.  In Settings, the **Hardware** group (**Displays**, **Input**, **Output** and **Recording**) and the **Frontend** group (**Presentation**, **Behaviors**, **Themes**, **Commands** and **Browser**). |
+| **Library** | Curating the game library on this device. | The library places in the left menu: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections) and Tags.  In Settings, the **Library** group's **Media**, **Assets**, **Audit**, **Automatic** and **Metadata** pages. |
+| **Frontend** | Launching games on this device. | [Players](Players), [Launchers](Launchers) and [Themes](Themes) in the left menu.  In Settings, the **Hardware** group (**Displays**, **Input**, **Output** and **Recording**) and the **Frontend** group (**Presentation**, **Behaviors**, **Themes**, **Commands** and **Browser**). |
 | **Device Management** | Managing the other devices on your network. | [Devices](Devices) under System, and other installs recorded as they announce themselves. |
-| **Overview** | Seeing what needs you and what has been happening on this device. | The [Overview](Overview) page at the top of the rail.  It is also the page the Console opens on when it has no page of yours to go back to. |
+| **Overview** | Seeing what needs you and what has been happening on this device. | The [Overview](Overview) page at the top of the left menu.  It is also the page the Manager opens on when it has no page of yours to go back to. |
 
-**Folders** under the **Library** group appears when either **Library** or **Frontend** is on, because both need to know where the tables are.  A feature also decides which extensions are offered.
+**Folders** under the **Library** group appears when either **Library** or **Frontend** is on, because both need to know where the tables are.
 
-A cab usually has **Frontend** on.  A desktop used to manage the library has **Library** on.  A single computer that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
+An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **Settings > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
 
-All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the rail shows **System** alone.
+A device that plays games usually has **Frontend** on.  A device used to look after the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 
-A device that plays games and holds no library of its own reads it from another install.  If **Frontend** is on and **Library** is off with nothing chosen on [Settings-Network](Settings-Network), the **Library** field there is marked and says "No library chosen, and this device holds none of its own".  To make a device that only holds the library, leave **Library** on and turn **Frontend** off.  [Several-Machines](Several-Machines) covers both.
+All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
+
+A device that plays games and holds no library of its own reads it from another install.  If **Frontend** is on and **Library** is off with nothing chosen on [Settings-Network](Settings-Network), the **Library** field there is marked and says "No library chosen, and this device holds none of its own".  To make a device that only holds the library, leave **Library** on and turn **Frontend** off.  [Several-Devices](Several-Devices) covers both.
 
 ### Setup
 
@@ -91,7 +101,7 @@ If the new folder cannot hold them, the question says so and offers only **Leave
 
 ## When something looks wrong
 
-- A place is missing from the rail.  Its feature is off.  Look under **Features**.
+- A place is missing from the left menu.  Its feature is off.  Look under **Features**.
 - A change to the log level did nothing.  It takes effect after VPinFE restarts, and **Restart needed** is still showing until it has.
 - The terminal is silent but the file has records.  **Log to Terminal** is off.
 - The name shows the host name.  **Name** is empty.  Type one.

@@ -1,18 +1,18 @@
 # Tags
 
-A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.
+A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.  **Tags** is under **Library** in the left menu of the [Manager](The-Manager).
 
-You tag a game from its **Yours** group, in the **Game** section on [Games](Games), or a table from [Tables](Tables).  A smart collection can match on tags with the **Tags** rule, and [Collections](Collections) covers it.  A tag is a label on a game, and a collection is a list you browse.
+You tag a game from the **Yours** group of the **Game** section of its panel on [Games](Games), or a table from [Tables](Tables).  A smart collection can match on tags with the **Tags** rule, and [Collections](Collections) covers it.  A tag is a label on a game, and a collection is a list you browse.
 
 ![the Tags page with a tag open in the panel](images/tags-page.png)
 
 ## Two spellings of one word
 
-Entering a tag does not fold case, because a word you meant to be different should stay different.  So sci-fi and Sci-Fi can both exist, and a collection that matches one misses the other.  Spaces are tidied: leading and trailing spaces are dropped and a run of spaces becomes one.  This page finds the pairs that differ only in case or spacing and joins them.
+Tags are case sensitive, so sci-fi and Sci-Fi are two tags, and a collection that matches one misses the other.  Spaces are tidied: leading and trailing spaces are dropped and a run of spaces becomes one.  This page finds the pairs that differ only in case or spacing and joins them.
 
 When a pair exists, a card appears above the list headed "These look like the same tag".  Each row lists the spellings with their counts, such as "sci-fi (14) · Sci-Fi (3)", and has a **Merge** button.  The most-used spelling is the one that is kept, and when two have the same count the one that sorts first wins.  Press **Merge** and a confirm lists each spelling that goes, with its count.  **Merge** confirms, and Enter does not, because this cannot be undone.  The notice afterward gives the number of games whose tags changed, and the card goes when no pair is left.
 
-The **Two Spellings** view shows the same pairs side by side in the list.  Tags that an extension supplies are never on the card.
+The **Two Spellings** view shows the same pairs side by side in the list.  Tags that an [extension](Extensions) supplies are never on the card.
 
 ## The page
 
@@ -23,7 +23,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 - **View** picks which rows the list shows.
 - The button beside it is the columns menu.  It saves a view of your own, hides and shows columns, and sets how the picture beside each name looks, as [Grids-and-Panels](Grids-and-Panels) describes.
 - **Search tags** narrows any view as you type, across the columns that are showing.
-- The line under the bar gives the view's description and the count.  The count shows how many tags are showing out of all of them when the view, a filter or the search leaves some out, and how many are selected while rows are checked.
+- The line under the bar gives the view's description and the count.  The count shows how many tags are showing, or how many are selected.
 - The menu beside the count, "Actions for the selected tags", appears once rows are checked and acts on all of them.  Its last entry is **Clear Selection**.
 - **New tag...** is at the end of the bar.
 
@@ -46,7 +46,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 | **From** | Filled only when an extension puts the tag on, and named by the extension and its list |
 | **Unused** | Whether the tag is on no game and no table.  Filter by **Unused** or **In use** |
 | **Two Spellings** | Whether another tag is the same word.  Filter by **Two Spellings** or **One spelling** |
-| **Spelled As** | The word with case and spacing set aside, which is the key two spellings share |
+| **Spelled As** | The word with case and spacing set aside, which is the form two spellings share |
 
 **Unused** and **Two Spellings** are there to filter and sort by, and are hidden until you show them from the columns menu.  **Spelled As** shows in the **Two Spellings** view and is otherwise hidden.  Click a header to sort and use the funnel to filter, as on every list.
 
@@ -75,7 +75,7 @@ A tag that is gone from the library, for example one deleted from another window
 
 ## Renaming, merging and deleting
 
-A tag's row menu, the panel's menu and the menu for a selection hold the same verbs, except that the panel has no **Rename…**, because there you rename by typing in **Tag**.  Right-click a row to open its menu.  Right-click one of several checked rows and the menu acts on all of them.
+A tag's row menu, the panel's menu and the menu for a selection offer the same actions, except that the panel has no **Rename…**, because there you rename by typing in **Tag**.  Right-click a row to open its menu.  Right-click one of several checked rows and the menu acts on all of them.
 
 Renaming, merging and deleting change every game and table that carries the tag, and the tag's description and color go with it.
 
@@ -91,7 +91,7 @@ A tag that an extension puts on a game is not yours to change.  It has no row me
 
 ## When a write is blocked
 
-A rename, merge or delete rewrites the tags of every game it touches, and it is all or nothing.  If any of those games sits in a folder that cannot be written to, nothing is changed and a notice says "Could not do that", naming the games, such as "Nothing was changed: 4 games with this tag cannot be written to (Game A, Game B, Game C +1)".  Fix the folder's permissions, or reconnect the drive, and try again.
+A rename, merge or delete changes every game it touches, or none of them.  If any of those games sits in a folder that cannot be written to, nothing is changed and a notice names the games.  Fix the folder's permissions, or reconnect the drive, and try again.
 
 ## Tags elsewhere
 

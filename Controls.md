@@ -1,10 +1,15 @@
 # Controls
 
-The frontend is driven by a short list of actions: move along the wheel, jump a page, select, go back, open a menu, quit.  Each one can be a key, a game controller button or both, and you set them on **Settings > Hardware > Input**, or on the **Controls** step of [Setup](Setup), which is titled "Moving around VPinFE".
+What each key or controller button does while you choose a game is yours to set: moving along the wheel, jumping a page, selecting, going back, opening a menu and quitting.  If a button does the wrong thing, or you want the wheel on keys that suit your hands, change it on **Settings > Hardware > Input**.  The **Controls** step of [Setup](Setup), titled "Moving around VPinFE", sets the same thing the first time.  An action can be a key, a controller button or both.
 
-A cabinet's flipper and start buttons work the same way, because a button board shows up to the computer as a keyboard or a controller.  A keyboard-mode encoder, such as an I-PAC, sends keys, and the flipper buttons arrive as whichever keys you wired them to, which are Left Shift and Right Shift in a standard Visual Pinball layout.  A joystick-mode board, such as a Pinscape or a Zero Delay, shows up as a controller, and its buttons arrive as controller buttons.
+Flipper and start buttons wired to a button board work the same way, because a board shows up to the device as a keyboard or a controller.
 
-You come here when you set up a new cabinet, when a button does the wrong thing, or when you want the wheel to move on keys that suit your hands.
+| Board | Shows up as | Its buttons arrive as |
+|---|---|---|
+| Keyboard-mode encoder, such as an I-PAC | A keyboard | Whichever keys you wired them to: Left Shift and Right Shift for the flippers in a standard Visual Pinball layout |
+| Joystick-mode board, such as a Pinscape or a Zero Delay | A controller | Controller buttons |
+
+
 
 ![Settings > Hardware > Input with a row being changed](images/controls-input.png)
 
@@ -13,8 +18,6 @@ These keys move around VPinFE.  The keys a table uses while you play it belong t
 ## The page
 
 The page lists the actions in groups, **Navigation**, **Menus** and **During Play**, one row each.  A controller button has a controller symbol on its chip.  A row with nothing bound says **Nothing mapped**, and a note that nothing triggers it.
-
-If the page says it is read-only on this device, the settings file cannot be written, and nothing here will save.
 
 ## Changing a key
 
@@ -28,19 +31,13 @@ Changes take effect when the frontend windows reopen.  Nothing needs a restart.
 - A _hold_ is a key kept down.  Keep the key down while you bind and the row keeps it as a hold.  The chip shows its length, and clicking the chip opens a menu to change it: **No hold**, 0.5s, 1s, 1.5s, 2s or 3s.  **No hold** turns it back into an ordinary press.  A binding has one hold length, whatever else it does.
 - Holds exist for actions where a short press would be an accident.  **Quit** is the shipped example: Esc held for 1.5 seconds, so a press of Esc alone only goes **Back**.
 
-A key that is a hold on one row can slow a movement row that uses the same key.  The wheel scrolls while **Previous** or **Next** is held, and a key that is a hold elsewhere cannot do both, so the movement row moves one game at a time instead.  The page tells you before it happens, saying the row will move one at a time instead of scrolling.
-
 ### When a key already does something
 
-Press a key that another row already uses and the page asks whether to move it to this row.  Pressing **Move** takes it off the other row and puts it on this one.  Cancel leaves both alone.  The chip of a key that more than one row uses is marked, and hovering it says which rows share it.  A key pressed on a row that already holds it is not added twice.
-
-Removing a modifier or a controller axis asks first, because the page cannot bind it again by pressing it.  A key that can be pressed is removed at once, and pressing it again puts it back.
-
-Reverting a row asks only when it would take a key from another row or leave one with nothing, and lists what moves back.
+Press a key that another row already uses and the page asks whether to move it to this row.  Pressing **Move** takes it off the other row and puts it on this one.  Cancel leaves both alone.  The chip of a key that more than one row uses is marked, and hovering it says which rows share it.
 
 ### Trying a key
 
-At the top of the page, **Press anything on this computer to see what it does** names the row a press is bound to, and changes nothing.  Use it to check a button board: press each button and read the row it names.  It reads the computer showing the Console.  To try a cabinet's own buttons, open the Console on the cabinet.  Opened from elsewhere, the page says the cabinet's buttons are tried on the cabinet.
+At the top of the page, **Press anything to see what it does** names the row a press is bound to, and changes nothing.  Use it to check a button board: press each button and read the row it names.  It reads the device showing the Manager, so try buttons wired to the VPinFE device by opening the Manager on that device.
 
 ## What ships
 
@@ -76,25 +73,20 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 | ydotool's service isn't running | Start ydotoold, the service ydotool presses keys through |
 | Needs {tool} | Install the tool it names |
 
-Two summaries stand over those.  One says keys cannot be heard while a table is running, which means a press during play will not reach VPinFE.  The other says VPinFE cannot pause a running table, which means it hears the key but cannot pause the game.
-
 ## From a mobile device
 
 [The-Remote](The-Remote) has a **Control** screen with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
 
 ## Fixes by task
 
-To set up a cabinet, press each flipper and start button on the page's "Press anything" line and see which row it names.  Then rebind any that are wrong, by clicking the row and pressing the button.
-
-To use the magna buttons for paging, bind them to **Page Previous** and **Page Next**.
-
-To stop an accidental quit, hold the key for longer: click the hold on **Quit** and pick 2s or 3s.
-
-To use a key that is already taken, click the row you want it on, press it, and confirm **Move**.
-
-To get a row back to what it was, press the arrow at its end.
-
-To have a button take the picture during play, bind it on **Take Picture**.
+| To | Do this |
+|---|---|
+| Set up a button board | Press each flipper and start button on the page's "Press anything" line and see which row it names.  Then rebind any that are wrong, by clicking the row and pressing the button. |
+| Use the magna buttons for paging | Bind them to **Page Previous** and **Page Next**. |
+| Stop an accidental quit | Hold the key for longer: click the hold on **Quit** and pick 2s or 3s. |
+| Use a key that is already taken | Click the row you want it on, press it, and confirm **Move**. |
+| Get a row back to what it was | Press the arrow at its end. |
+| Have a button take the picture during play | Bind it on **Take Picture**. |
 
 ## When a button misbehaves
 
@@ -104,4 +96,12 @@ To have a button take the picture during play, bind it on **Take Picture**.
 - A controller button is missing.  VPinFE names buttons by position: look for **South** and **East** rather than A and B.
 - **Take Picture** does nothing in play.  Read the note under its row.
 - Nothing saves.  The page says it is read-only on this device when the file cannot be written.
-- A cabinet's buttons do not register.  Open the Console on the cabinet and try them there.
+- Buttons wired to the VPinFE device do not register.  Open the Manager on that device and try them there.
+
+## Less common cases
+
+- If the page says it is read-only on this device, the settings file cannot be written and nothing will save.
+- A key that is a hold on one row can slow a movement row that uses the same key.  The wheel scrolls while **Previous** or **Next** is held, and a key that is a hold elsewhere cannot do both, so the movement row moves one game at a time instead.  The page says so before it happens.
+- Removing a modifier or a controller axis asks first, because the page cannot bind it again by pressing it.  A key that can be pressed is removed at once, and pressing it again puts it back.
+- Reverting a row asks only when it would take a key from another row or leave one with nothing, and lists what moves back.
+- Under **Take Picture**, two notes can stand over the rows.  One says keys cannot be heard while a table is running, so a press during play will not reach VPinFE.  The other says VPinFE cannot pause a running table, so it hears the key but cannot pause the game.

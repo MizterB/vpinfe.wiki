@@ -1,18 +1,23 @@
 # Network
 
-Open this page to reach the Console from another computer, to keep it to this one, to move a port that something else is holding, or to play a library held on another computer.  It is a page of [Settings](Settings), under **VPinFE**.
+Most installs run on the defaults and never open Network.  You open it to:
+
+- Reach the Manager, VPinFE's library and settings pages, from another device
+- Keep the Manager to the VPinFE device, the one VPinFE is installed on
+- Move a port that something else is holding
+- Play a library held on another device
+
+It is a page of [Settings](Settings), under **VPinFE**.
 
 ![Settings > VPinFE > Network with Local Services and Remote Services](images/settings-network.png)
 
-Every setting here is read once, when VPinFE starts, so none of them changes anything until the restart.  After you change one, a **Restart needed** chip appears beside it, and the Console keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you put the setting back.  [The-Console](The-Console) covers that line.
-
-Most cabs run on the defaults and never open this page.
+A change here does nothing until VPinFE restarts.  After you change one, a **Restart needed** chip appears beside it, and the Manager keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you put the setting back.  [The-Manager](The-Manager) covers that line.
 
 ## What reaches what
 
-The web server's **HTTP Port** serves the Console, the remote and the mobile pages.  The theme server and the WebSocket bridge are for the frontend's own windows.
+The web server's **HTTP Port** serves the Manager, the remote and the mobile pages.  The theme server and the WebSocket bridge are for the frontend's own windows.
 
-Another computer signs in to the Console once, with a code that shows on this computer's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to this device with **HTTP Address**, below.  [Security](Security) covers who can do what.
+Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **HTTP Address**, below.  [Signing-In](Signing-In) covers the code, and [Security](Security) covers who can do what.
 
 ## The settings
 
@@ -22,11 +27,11 @@ Another computer signs in to the Console once, with a code that shows on this co
 |---|---|---|
 | **Theme Server Port** | 8000 | The port the frontend's windows fetch themes and media from. |
 | **Theme Server Address** | 127.0.0.1 | Which address to serve theme packages and table media on.  The default answers this device only.  Opening it wider shares read access to your table library. |
-| **WebSocket Bridge Port** | 8002 | The port the windows and the theme use to talk to VPinFE.  There is no address setting for it: it can start a game and power the machine off, so nothing opens it to the network. |
-| **HTTP Port** | 8001 | The port for the Console (at `/` and `/console`), the remote (at `/remote`), the HTTP API and the mobile pages.  Browsers on any computer or mobile device you let in, and other installs, use it. |
-| **HTTP Address** | 0.0.0.0 | Which address to serve on.  The default answers every interface.  Set 127.0.0.1 to reach it only from this device. |
+| **WebSocket Bridge Port** | 8002 | The port the windows and the theme use to talk to VPinFE.  There is no address setting for it: it can start a game and power the device off, so nothing opens it to the network. |
+| **HTTP Port** | 8001 | The port for the Manager (at `/` and `/manager`), the remote (at `/remote`), the HTTP API and the mobile pages.  Browsers on any device you let in, and other installs, use it. |
+| **HTTP Address** | 0.0.0.0 | Which address to serve on.  The default answers every interface.  Set 127.0.0.1 to reach it only from the VPinFE device. |
 
-A port is a number from 1 to 65535.  An address is the one VPinFE listens on.  0.0.0.0 means every network connection this computer has, so other computers can reach it.  127.0.0.1 means this computer only.  A field is checked and saved when you leave it or press Enter.
+A port is a number from 1 to 65535.  An address is the one VPinFE listens on.  0.0.0.0 means every network connection this device has, so other devices can reach it.  127.0.0.1 means this device only.  A field is checked and saved when you leave it or press Enter.
 
 ### Remote Services
 
@@ -43,15 +48,15 @@ A port is checked when you leave the field.  One that fails is not written, and 
 |---|---|
 | "Use a port from 1 to 65535" | The number is outside that range, or is not a number. |
 | "{setting} already uses port {port}" | Another of the three port settings holds that number, and the name is the other one.  Typing 8002 into **HTTP Port** says "WebSocket Bridge Port already uses port 8002". |
-| "Port {port} is in use by another program" | Something on this computer already answers on that number. |
+| "Port {port} is in use by another program" | Something on this device already answers on that number. |
 
 The last one is skipped for a port this VPinFE is itself serving, so putting a field back to the number it is running on is not refused.  A port that cannot be used would otherwise only show up as an install that does not come back after the restart.
 
 An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.  Close it, or pick another number.
 
-## Reaching the Console from another computer
+## Reaching the Manager from another device
 
-Leave **HTTP Address** at 0.0.0.0.  Then find this computer's address on your network and open `http://<address>:8001` on the other computer.  [The-Console](The-Console) covers the ways in.
+Leave **HTTP Address** at 0.0.0.0.  Then find the VPinFE device's address on your network and open `http://<address>:8001` on the other device.  [The-Manager](The-Manager) covers the ways in.
 
 To find the address:
 
@@ -59,36 +64,36 @@ To find the address:
 - **macOS**: open System Settings, then Network, and choose the connection that is in use.  The address is shown under its details.
 - **Linux**: type `ip addr` in a terminal, or look in your desktop's network settings.
 
-On a home network the address usually looks like 192.168.1.20.  It can change when the router restarts.  If you bookmark it, ask your router to always give the cabinet the same address, which most routers call an address reservation or a static lease.
+On a home network the address usually looks like 192.168.1.20.  It can change when the router restarts.  If you bookmark it, ask your router to always give the VPinFE device the same address, which most routers call an address reservation or a static lease.
 
 The page on [Devices](Devices) shows the address of every other install VPinFE has heard from, if you have more than one.
 
-If another computer cannot connect, the cause is usually **HTTP Address** set to 127.0.0.1, or a firewall on this computer blocking the port.
+If another device cannot connect, the cause is usually **HTTP Address** set to 127.0.0.1, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).
 
-## Keeping the Console to this device
+## Keeping the Manager to the VPinFE device
 
-Set **HTTP Address** to 127.0.0.1 and restart.  The Console, the API, the remote and the mobile pages then answer on this computer only, and another computer, a mobile device or another install can no longer reach it.
+Set **HTTP Address** to 127.0.0.1 and restart.  The Manager, the API, the remote and the mobile pages then answer on the VPinFE device only, and another device or another install can no longer reach it.
 
-If you opened the Console from this computer at 127.0.0.1 or localhost, the change is saved and waits for the restart.  If you opened it any other way, such as from another device or through this computer's own network address, saving would cut you off, so it asks first: "Change “HTTP Address”?", with the line "After the restart, the Console will be out of reach from this device."  **Change** saves it.  **Cancel** does not, and the page goes back to the address it had.
+If you opened the Manager on the VPinFE device at 127.0.0.1 or localhost, the change is saved and waits for the restart.  If you opened it any other way, such as from another device or through the VPinFE device's own network address, saving would cut you off, so it asks first.  The question is "Change “HTTP Address”?", with the line "After the restart, the Manager will be out of reach from this device."  **Change** saves it.  **Cancel** does not, and the page goes back to the address it had.
 
 It asks for any address other than the default, because any narrower address cuts someone off, not only 127.0.0.1.  It does not ask when the field is empty or back on 0.0.0.0.  **Theme Server Address** never asks, and its own line warns about the other direction: opening it wider shares your library.
 
-To undo it from this computer, set **HTTP Address** back to 0.0.0.0 and restart.
+To undo it from the VPinFE device, set **HTTP Address** back to 0.0.0.0 and restart.
 
 ## Moving a port
 
-Change **HTTP Port**, restart, and open the new port.  The Console that was open follows the restart by itself, even at a new port.  Any other tab or bookmark needs the new address.
+Change **HTTP Port**, restart, and open the new port.  The Manager that was open follows the restart by itself, even at a new port.  Any other tab or bookmark needs the new address.
 
-## Playing a library held on another computer
+## Playing a library held on another device
 
-**Library** is a choice you can type into.  Empty means this device holds its own library, which is every single-computer setup.  Otherwise it is the address of another VPinFE install, such as `http://<address>:8001`, and this device reads its games from that install.
+**Library** is a choice you can type into.  Empty means this device holds its own library, which is every setup with one device.  Otherwise it is the address of another VPinFE install, such as `http://<address>:8001`, and this device reads its games from that install.
 
 The list offers the installs on your network that have the **Library** feature, written "{name} - {address}".  [Devices](Devices) lists the same installs.  An install on another network, or one that does not announce itself, is typed in as an address.  Clear the field to go back to a library of its own.
 
 With a library set, the frontend's windows ask that install for its games, its media and its own theme server port.  This device's **HTTP Port** and **Theme Server Port** describe what this device serves, not what it reads from.  On the install that holds the library:
 
-- **HTTP Address** has to answer other computers, which the default does.
-- **Theme Server Address** has to be opened past 127.0.0.1, or the cabinet's windows have no pictures or videos to show.  That is the setting whose line warns that it shares read access to the library.
+- **HTTP Address** has to answer other devices, which the default does.
+- **Theme Server Address** has to be opened past 127.0.0.1, or the frontend's windows on the reading device have no pictures or videos to show.  That is the setting whose line warns that it shares read access to the library.
 
 Restart both installs.  Opening the theme server shares the library's media with the network, so do it on a network you trust.
 
@@ -96,20 +101,20 @@ When **Frontend** is on and **Library** is off on [Settings-This-Device](Setting
 
 **Verify Shared Library** matters only with a **Library** set.  On startup VPinFE compares the files on this device's disk with the games that library lists, by hashes.  A mismatch is the difference between a game that launches and one that fails for want of a file.  Turn it on, restart, and read the line in [Logs](Logs): it says how many tables match when all is well, and warns with the counts missing, different and not checkable when it is not.  It changes nothing.
 
-[Several-Machines](Several-Machines) explains how machines are meant to work together.
+[Several-Devices](Several-Devices) explains how devices are meant to work together.
 
 ## Other things you may want
 
 To open the mobile pages to a mobile device, use the web server's **HTTP Port** and **HTTP Address**, because the pages are on it.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) and [The-Remote](The-Remote) say how to open them.
 
-To work on a theme from another computer, set **Theme Server Address** to 0.0.0.0 and restart, knowing that shares the library's media with the network.  [For-Theme-Authors](For-Theme-Authors) covers theme work.
+To work on a theme from another device, set **Theme Server Address** to 0.0.0.0 and restart, knowing that shares the library's media with the network.  [For-Theme-Authors](For-Theme-Authors) covers theme work.
 
 ## When something looks wrong
 
 - A port says it is in use.  Another program, or an old copy of VPinFE that is still running, holds it.  Pick another number or close the program.
 - A port says another setting already uses it.  The three ports must differ.  The message names the one that has it.
-- The Console does not open after a restart.  A changed **HTTP Port** or **HTTP Address** moved it.
-- Another computer cannot reach the Console.  **HTTP Address** is 127.0.0.1, or a firewall on this computer is blocking the port.
-- A cabinet shows its games with no pictures.  The install holding the library has **Theme Server Address** at 127.0.0.1.
-- A cabinet shows no games at all.  **Library** is empty and this device has none of its own, or the install named there is off or unreachable.  [Devices](Devices) shows whether it answers.
+- The Manager does not open after a restart.  A changed **HTTP Port** or **HTTP Address** moved it.
+- Another device cannot reach the Manager.  **HTTP Address** is 127.0.0.1, or a firewall on the VPinFE device is blocking the port.
+- A device shows its games with no pictures.  The install holding the library has **Theme Server Address** at 127.0.0.1.
+- A device shows no games at all.  **Library** is empty and this device has none of its own, or the install named there is off or unreachable.  [Devices](Devices) shows whether it answers.
 - A change seems to do nothing.  The **Restart needed** chip is still showing.  Restart VPinFE from the line over the page.

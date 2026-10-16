@@ -1,13 +1,13 @@
 # Installation
 
-VPinFE runs on Linux (Intel and ARM), Windows and macOS (Apple silicon).  You download it, unpack it and start it.  There is no installer to run.  Removing it means deleting its folder, plus the folders that hold what you set, which [File-Locations](File-Locations) lists.
+VPinFE is the center of your virtual pinball experience: it lists your tables and starts the one you pick, and it comes with the Manager, its library and settings pages in your browser, for looking after everything behind them.  It runs on Linux (Intel and ARM), Windows and macOS (Apple silicon).  You download it, unpack it and start it.  There is no installer to run.  Removing it means deleting its folder, plus the folders that hold what you set, which [File-Locations](File-Locations) lists.
 
 ## What you need
 
 - Visual Pinball 10.8.0, or a recent 10.8.1 prerelease.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts Visual Pinball to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.
 - Google Chrome, if you take the slim build below.
 - On Windows, a Visual Pinball install that uses the standalone directory structure.
-- Your games on this computer, or on a share it can reach.  Setup asks for the folder.
+- Your games on the device you install VPinFE on, or on a share it can reach.  Setup asks for the folder.
 
 ## Choose a build
 
@@ -15,12 +15,12 @@ Each release comes in two builds for every platform.  The file name says which: 
 
 | Build | What it is |
 |---|---|
-| Slim | The smaller download.  Uses the Google Chrome already on your computer.  Recommended. |
-| Full | The larger download.  Carries a Chromium of its own, for a computer with no Chrome on it. |
+| Slim | The smaller download.  Uses the Google Chrome already on your device.  Recommended. |
+| Full | The larger download.  Carries a Chromium of its own, for a device with no Chrome on it. |
 
 The two differ only in the browser the frontend's windows open in.  Everything else is the same.
 
-Most shared table videos are H.264, and Chrome plays H.264.  The Chromium inside the full build does not, so those videos will not play.  A cabinet with Chrome installed wants the slim build.  Take the full build only for a computer that has no Chrome and will not get one, and expect to record your media as VP9 (see below) or add Chrome later.
+Most shared table videos use the H.264 format, and Chrome plays H.264.  The Chromium inside the full build does not, so those videos will not play.  A device with Chrome installed wants the slim build.  Take the full build only for a device that has no Chrome and will not get one, and expect to record your media as VP9, which [Settings-Browser](Settings-Browser) explains, or add Chrome later.
 
 What the full build does depends on the system:
 
@@ -47,33 +47,33 @@ On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.ar
 
 On Linux, if the shell says permission denied, the unzip dropped the executable bit.  Run `chmod +x vpinfe` in the folder and start it again.
 
-VPinFE has no start-at-boot switch of its own.  A cabinet that should come up with the power starts it from the system's startup applications, pointing at `vpinfe` on Linux or `vpinfe.bat` on Windows.
+VPinFE has no start-at-boot switch of its own.  A device that should start when the power comes on starts it from the system's startup applications, pointing at `vpinfe` on Linux or `vpinfe.bat` on Windows.
 
-## The Console
+## The Manager
 
-The first time VPinFE starts, it opens the Console on [Setup](Setup).  Setup asks how you play, how the Console should look, which screen is which on a cabinet, your controls, which Visual Pinball to run and where your games are.  It takes a few minutes, and you can change every answer later under [Settings](Settings).
+The first time VPinFE starts, it opens the Manager on [Setup](Setup).  Setup asks how you play, how the Manager should look, which screen is which on a cabinet, your controls, which Visual Pinball to run and where your games are.  It takes a few minutes, and you can change every answer later under [Settings](Settings).
 
-After that you reach the Console from a browser.  The terminal prints the address as VPinFE starts:
+After that you reach the Manager from a browser.  The terminal prints the address as VPinFE starts:
 
 ```
-NiceGUI ready to go on http://localhost:8001, and http://192.168.1.50:8001
+VPinFE ready to go on http://localhost:8001, and http://192.168.1.50:8001
 ```
 
-Open that address on this computer (`http://localhost:8001` by default), or on any other computer or mobile device on your network.  [The-Console](The-Console) is the tour.
+Open that address on the VPinFE device (`http://localhost:8001` by default), or on any other device on your network.  [The-Manager](The-Manager) is the tour.
 
-## Reaching it from another computer
+## Reaching it from another device
 
-Port 8001 is the one a browser on another computer needs.  If a computer on your network cannot open it, the firewall on the computer running VPinFE is the usual reason.  Allow port 8001 there.
+Port 8001 is the one a browser on another device needs.  If a device on your network cannot open it, the firewall on the VPinFE device is the usual reason.  Allow port 8001 there.
 
 VPinFE listens on three ports:
 
-- Port 8001 is the Console, the Remote and the API, on every interface, so you can run a cabinet from another computer or a mobile device.
-- Port 8000 is the theme server, which serves themes and table media to the frontend windows.  It answers this computer alone unless you change **Theme Server Address**.
-- Port 8002 is how the frontend windows talk to VPinFE.  It stays on this computer.
+- Port 8001 is the Manager, the Remote and the API, on every interface, so you can run VPinFE from another device.
+- Port 8000 is the theme server, which serves themes and table media to the frontend windows.  It answers the VPinFE device alone unless you change **Theme Server Address**.
+- Port 8002 is how the frontend windows talk to VPinFE.  It stays on the VPinFE device.
 
-A cabinet that reads its library from another computer also needs the theme server reachable.  Set **Theme Server Address** to 0.0.0.0 and allow port 8000.  [Several-Machines](Several-Machines) explains the whole setup.
+A device that reads its library from another device also needs the theme server reachable.  On the device that holds the library, set **Theme Server Address** to 0.0.0.0 and allow port 8000.  [Several-Devices](Several-Devices) explains the whole setup.
 
-Another computer signs in to the Console once, with a code that shows on this one, so keep it on a network you trust.  To make it answer this computer alone, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Security](Security) covers the rest.
+Another device signs in to the Manager once, with a code that shows on the VPinFE device, so keep it on a network you trust.  To make it answer the VPinFE device alone, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) covers the rest.
 
 If VPinFE will not start, a copy that never closed may still be holding port 8000.  Close that one first.
 
@@ -91,12 +91,12 @@ Open **Settings > Frontend > Browser** to see what the browser VPinFE uses can p
 
 ## Moving and updating
 
-To move to a new computer, unpack the release there, then bring your settings across as [Backing-Up-and-Moving](Backing-Up-and-Moving) describes.  To update to a new release, read [Upgrading](Upgrading) first.
+To move to a new device, unpack the release there, then bring your settings across as [Backing-Up-and-Moving](Backing-Up-and-Moving) describes.  To update to a new release, read [Upgrading](Upgrading) first.
 
 ## When something looks wrong
 
-- The Console is not at the address you expected.  Read the line the terminal printed when VPinFE started.
-- Another computer cannot open the Console.  Check the firewall on the computer running VPinFE for port 8001, and that **HTTP Address** under **Settings > VPinFE > Network** is not 127.0.0.1.
+- The Manager is not at the address you expected.  Read the line the terminal printed when VPinFE started.
+- Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **HTTP Address** under **Settings > VPinFE > Network** is not 127.0.0.1.
 - On Windows the frontend's windows lose focus.  Start it from `vpinfe.bat`, not from the program directly.
 - macOS refuses to open it.  The app is not notarized, so follow the written guide above to allow it.
 - The frontend opens with no picture or no video.  See "If videos will not play" above.

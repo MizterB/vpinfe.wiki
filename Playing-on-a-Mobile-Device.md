@@ -1,22 +1,22 @@
 # Playing on a Mobile Device
 
-VPX Mobile plays Visual Pinball tables on a mobile device.  VPinFE does not run the game there.  It keeps your library and sends the tables you choose across your network.
+VPX Mobile is a separate app that plays Visual Pinball tables on a phone or tablet.  Pair it with VPinFE and your library comes with you: you pick a table in VPinFE and it arrives on the mobile device, ready to play.  VPinFE does not run the game there.  It keeps your library and sends the tables you choose across your network, from **Devices** and **Games** in the [Manager](The-Manager), VPinFE's library and settings pages.
 
 ![the Add VPX Mobile dialog with a name, an address and the port 2112](images/mobile-add-device.png)
 
 ## Turn on VPX Mobile's web server
 
-VPinFE reaches the device through a web server that VPX Mobile runs.  Open VPX on the device, turn on the web server in its settings, and read off the address and port it shows.  The device has to be awake with VPX open and on the same network as the computer running VPinFE.
+VPinFE reaches the device through a web server that VPX Mobile runs.  Open VPX on the device, turn on the web server in its settings, and read off the address and port it shows.  The device has to be awake with VPX open and on the same network as the VPinFE device.
 
 ## Add the device
 
-On [Devices](Devices), choose **Add VPX Mobile**.  While the list holds only this computer the button carries those words, and afterward it is the plus button.  The dialog asks for:
+On [Devices](Devices), choose **Add VPX Mobile**.  While the list holds only this device the button carries those words, and afterward it is the plus button.  The dialog asks for:
 
 - **Name**, which is optional.  Left empty, it reads "VPX Mobile".
 - **Address**, which is required.
 - **Port**, filled with 2112, VPX Mobile's usual port.
 
-VPinFE asks the device before it adds it.  If it answers, the device is added and its panel opens.  If it does not, the dialog says why under **Address** and the button reads **Add anyway**, because a device that is asleep now can still be the right address.  The reason line names what to check: "Check that the device is awake, VPX is open and its web server is on".
+VPinFE asks the device before it adds it.  If it answers, the device is added and its panel opens.  If it does not, the dialog says why under **Address** and the button reads **Add anyway**, because a device that is asleep now can still be the right address.  The line says what to check: that the device is awake, VPX is open and its web server is on.
 
 A router can hand a device a new address.  Its panel lets you edit **Address** and **Port** later.  **Forget** takes the device out of the list and changes nothing on it, and adding it again restores it.
 
@@ -38,15 +38,22 @@ Then it confirms with a line like "Send 3 games to “VPX Mobile”?" and says w
 
 A send is a job, so [Jobs](Jobs) shows its progress.  The table, its backglass and its ROM go, which is enough to play.  Pictures, videos and the game's settings do not, so the device's list may show a name without its wheel.
 
-A table's settings file holds what should travel, such as script options and difficulty, beside what belongs to the machine that saved it, such as the point of view, screen outputs, sound devices and plugins.  Visual Pinball does not mark which is which, so a plain **Send** leaves the device's settings alone.  A view you tuned on the device survives a resend, so try a plain **Send** first.
+A table's settings file mixes two kinds of thing, and Visual Pinball does not mark which is which:
+
+| Kind | For example |
+|---|---|
+| What should travel | Script options and difficulty |
+| What belongs to the device that saved it | The point of view, screen outputs, sound devices and plugins |
+
+So a plain **Send** leaves the device's settings alone.  A view you tuned on the device survives a resend, so try a plain **Send** first.
 
 Choose **Send with Settings** to send the settings file Visual Pinball would read at home.  It replaces the device's copy.
 
-A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm says "1 of them send a mobile settings file, replacing the device's" or the count for several.
+A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm tells you how many of the games do this.
 
 ## What it holds
 
-A device's panel on [Devices](Devices) has **Carrying**, the games on the device.  Each is matched to your library by folder.  A folder that matches nothing keeps its folder name and **Missing**, and hovering says "Not in this library".  **Remove** takes a game off the device and asks first.  It says "It is removed from that device. Your own copy stays."  An empty device says "Nothing on it yet", with **Send a game** above it.
+A device's panel on [Devices](Devices) has **Carrying**, the games on the device.  Each is matched to your library by folder.  A folder that matches nothing keeps its folder name and shows **Missing**, meaning it is not in this library.  **Remove** takes a game off the device after asking, and your own copy stays.  An empty device has **Send a game** above it.
 
 If the device is not answering, the list says "Not listed until it answers".
 
@@ -62,6 +69,6 @@ Under **Carrying**, the device's panel has **Sending**, with the note "Shared by
 
 - "Could not send to" a device, with a reason.  The device slept or left the network.  Wake it and send again.
 - Sends fail partway on weak wifi.  Lower **Chunk Size**.
-- A table looks wrong on the device.  The view belongs to the machine, so set it on the device, or send a copy of the settings made for mobile devices.
+- A table looks wrong on the device.  The view belongs to the device, so set it on the device, or send a copy of the settings made for mobile devices.
 
-[Backing-Up-and-Moving](Backing-Up-and-Moving) covers carrying a whole setup to another computer, which is a different job.
+[Backing-Up-and-Moving](Backing-Up-and-Moving) covers carrying a whole setup to another device, which is a different job.

@@ -1,6 +1,6 @@
 # Your Game Library
 
-VPinFE keeps a library of _games_, and each game lives in one folder.  A game can hold several tables, and [Key-Concepts](Key-Concepts) says what each word means.  Everything in the folder that is not a table belongs to the game: its ROM, sounds, pictures and the `.info` file VPinFE keeps about it.
+Your library is the games you can play, and it is plain folders on your disk, one for each game.  A _game_ is one title, such as Medieval Madness.  Its folder holds the tables made for it, which are the Visual Pinball files you play, and what goes with them: its ROM (the machine's original software), sounds, pictures and the `.info` file VPinFE keeps about it.  VPinFE uses your folders where they are and does not copy or move your games.  You choose the folders on **Settings > Library > Folders**, or on the first run in [Setup](Setup).  [Key-Concepts](Key-Concepts) says what each word means.
 
 ## The library folder
 
@@ -20,15 +20,14 @@ Name each game folder Name (Maker Year), as the [Visual Pinball file layout stan
 You can have more than one library folder.  **Settings > Library > Folders** lists them under **Library Folders**, one row each, with how many games it holds.
 
 - **Add a Folder** takes a folder of games, or a single game folder.  The dialog asks what the folder contains: **A folder for each game**, or **One game**.
-- **Import a Library** brings in the library another program kept, as [Importing-a-Library](Importing-a-Library) describes.
+- **Import a Library** reads the library another program kept and makes a game for each table, as [Importing-a-Library](Importing-a-Library) describes.
 - **Put New Games Here** in a row's menu picks the folder where a game you add is created, shown by the chip **New games go here**.  With more than one folder that can take a game, **Ask Where a New Game Goes** is on at first, and adding a game asks instead.
 - **Change Folder...** points a row at another path or changes what it contains.
 - When two folders hold the same game, the higher one in the list is used.  Drag a row, or use **Move Up** and **Move Down** in its menu, to change the order.
-- A folder that repeats a game from one above it shows a count of duplicates.  Open it to see them, and use **Make It Its Own Game** to keep a copy as a game of its own.  Its collections and plays stay with the other copy.
 
-Each row says what the disk says each time you open the page: **Ready**, **Read-only**, **Not connected**, **Not found** or **Not answering**.  A read-only folder warns that scores and table settings may not be kept.  A folder on a share that has dropped says so, and while it cannot be reached, adding a game asks where it goes.
+Each row says what the disk says each time you open the page: **Ready**, **Read-only**, **Not connected**, **Not found** or **Not answering**.
 
-**Remove** takes a folder out of the library.  Its games leave the library, and nothing on disk is touched.  VPinFE uses your folders where they are.  It does not copy or move your games.
+**Remove** takes a folder out of the library.  Its games leave the library, and nothing on disk is touched.
 
 Below the folders, **Manufacturer Logos Folder** is where you put one image per manufacturer, named for the manufacturer.  It takes effect after VPinFE restarts.
 
@@ -86,4 +85,9 @@ Each game is matched to its [Virtual Pinball Spreadsheet](https://virtualpinball
 
 ![the Games page filtered to a game that is not matched, with its panel open on Match to VPS...](images/library-unmatched.png)
 
-[Adding-Tables](Adding-Tables) covers bringing a new table in, and [Games](Games) and [Tables](Tables) cover managing them in the Console.
+[Adding-Tables](Adding-Tables) covers adding a new table, and [Games](Games) and [Tables](Tables) cover managing them in the Manager.
+
+## Less common cases
+
+- A folder that repeats a game from one above it shows a count of duplicates.  Open it to see them, and use **Make It Its Own Game** to keep a copy as a game of its own.  Its collections and plays stay with the other copy.
+- A read-only folder warns that scores and table settings may not be kept.  A folder on a share that has dropped says so, and while it cannot be reached, adding a game asks where it goes.

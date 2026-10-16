@@ -1,6 +1,13 @@
 # Players
 
-_Players_ are the people who play on this install.  Open **Players** to add the family, put a visitor on for the evening, set whose turn the next game counts for, or bring a VPinPlay account over from another machine.  Each player has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players-and-High-Scores](Players-and-High-Scores) explains how a play or a score reaches a player.
+_Players_ are the people who play on this install.  **Players**, under **Frontend** in the left menu of the [Manager](The-Manager), is where you:
+
+- Add the family
+- Put a visitor on for the evening
+- Set whose turn the next game counts for
+- Bring a VPinPlay account over from another device
+
+Each player has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players-and-High-Scores](Players-and-High-Scores) explains how a play or a score reaches a player.
 
 ![the Players page with a player open on its Details section](images/players-page.png)
 
@@ -36,7 +43,7 @@ The plus button offers two choices.
 - **Use a Card** takes a card file saved on another device, so the guest arrives with the account they already have on a service.  Choose the file, and the guest is added with the card's initials, which may be one to three characters.  Sharing for that service starts on.
 - **Just Initials** opens a spot for initials, then joins as a guest under them.
 
-A guest is up as soon as they join, and up alone: anyone who was up before stops being up.  That is the point of a guest, who takes the next game without anyone going near the Console.
+A guest is up as soon as they join, and up alone: anyone who was up before stops being up.  That is the point of a guest, who takes the next game without anyone going near the Manager.
 
 ## The panel
 
@@ -67,14 +74,14 @@ An extension that offers accounts, such as VPinPlay, adds a section to the panel
 
 The section reads "No {service} account", with two buttons.
 
-- **Choose a User ID** picks the player's name on that service.  The field takes exactly what you type, with no spellcheck, autocorrect or capital letters added, and the dialog checks it after a short pause and shows **Available**, "Taken. If it's yours, use your card." or "Can't reach {service}".  **Choose** works only for an available one, and the ID is saved in lowercase.  Nothing is sent to the service yet.
-- **Use a Card** takes an account from a card saved on another device.  This is how you carry an account to a second machine, or recover your own after taking it off the first.
+- **Choose a User ID** picks the player's name on that service.  The field takes exactly what you type, and the dialog checks it after a short pause and shows **Available**, "Taken. If it's yours, use your card." or "Can't reach {service}".  **Choose** works only for an available one, and the ID is saved in lowercase.  Nothing is sent to the service yet.
+- **Use a Card** takes an account from a card saved on another device.  This is how you carry an account to a second device, or recover your own after taking it off the first.
 
 ### Chosen, not shared
 
 The section shows the **User ID**, a note that it is not on the service until you share, and the **Share** switch, off.  **Change User ID** picks a different name, and is free until the first time you share.  **Use a Card** replaces it with the one on a card.
 
-Turning **Share** on asks first.  The dialog, "Share as “{id}” on “{service}”?", lists under "Anyone can see:" what the service makes public, and says that the service cannot rename or delete an account.  The player needs initials, and the dialog says "Add initials in Details first to share" if they have none.  Pressing **Share** claims the ID on the service.  If that fails, because the ID was taken meanwhile or the service cannot be reached, you are told why and **Share** stays off.
+Turning **Share** on asks first.  The dialog, "Share as “{id}” on “{service}”?", lists what the service makes public, and says that the service cannot rename or delete an account.  The player needs initials, and the dialog says "Add initials in Details first to share" if they have none.  Pressing **Share** claims the ID on the service.  If that fails, because the ID was taken meanwhile or the service cannot be reached, you are told why and **Share** stays off.
 
 ### Shared
 
@@ -96,13 +103,13 @@ The row menu, and the one for a selection, depend on who is chosen.
 - **Disconnect {service}** forgets the ID and the key on this device.  It asks first, and offers **Save Card**.  The service keeps what was shared, and only this device forgets.
 - **Remove {service} User ID** is for an ID chosen but never shared.  Nothing was sent, so nothing is left behind.
 
-When a player you are removing holds a card, the question says that without it the account can never be used again, and offers **Save Card** beside **Remove**.  With several selected, it counts how many hold one.  Take the card first if the account matters.
+When a player you are removing holds a card, the question offers **Save Card** beside **Remove**.  With several selected, it counts how many hold one.  Take the card first if the account matters.
 
 ## Doing the usual things
 
 - _Add the family._  **Add Player** for each, with a name and three initials that no one else has.
 - _Put a visitor on._  **Add Guest**, **Just Initials**, type theirs.  When they leave, **Sign Out**, or let VPinFE closing do it.
-- _Bring your own account to this machine._  Open your player, press **Use a Card** in the service's section, and choose the card file you saved elsewhere.
+- _Bring your own account to this device._  Open your player, press **Use a Card** in the service's section, and choose the card file you saved elsewhere.
 - _Keep a score from going to the wrong person._  Give each player different initials, and clear any **Same initials** mark.
 
 ## When something looks wrong

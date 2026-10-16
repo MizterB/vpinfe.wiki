@@ -1,6 +1,6 @@
 # Settings Reference
 
-Every setting the Console offers, grouped the way **Settings** groups them. Each table is one page of the group named above it; the key is the name the setting has in the configuration file.
+Every setting the Manager offers, grouped the way **Settings** groups them. Each table is one page of the group named above it; the key is the name the setting has in the configuration file.
 
 ## VPinFE
 
@@ -11,7 +11,7 @@ Every setting the Console offers, grouped the way **Settings** groups them. Each
 | **Theme Server Port** | `network.theme_assets_port` | `8000` |  |
 | **Theme Server Address** | `network.theme_assets_bind` | `127.0.0.1` | Which address to serve theme packages and table media on. The default answers this device only. Opening it wider shares read access to your table library. |
 | **WebSocket Bridge Port** | `network.ws_port` | `8002` | Port the frontend windows and the theme use to talk to VPinFE. Reachable from this device only. |
-| **HTTP Port** | `network.http_port` | `8001` | Port this device answers on: the HTTP API, the Console, and the remote and mobile pages. |
+| **HTTP Port** | `network.http_port` | `8001` | Port this device answers on: the HTTP API, the Manager and the Remote. |
 | **Library** | `network.library_url` | empty | Which device this one reads its library from. Empty means it holds its own. Devices on your network are offered; type an address for one that is not. |
 | **Verify Shared Library** | `network.verify_shared_library` | `false` | On startup, check that the library this device reads is the one on disk here, by comparing file hashes. Reports what does not match, and changes nothing. |
 | **HTTP Address** | `network.http_bind` | `0.0.0.0` | Which address to serve on. The default answers every interface - set 127.0.0.1 to reach it only from this device. |
@@ -29,20 +29,20 @@ Every setting the Console offers, grouped the way **Settings** groups them. Each
 |---|---|---|---|
 | **Backups Folder** | `backups.folder` | empty | Where Back up now keeps its backups. Changing it asks whether to move the backups already taken. |
 
-### VPinFE > Console
+### VPinFE > Manager
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Look** | `console.appearance` | `synthwave` | How the Console and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
-| **Show** | `console.thumbnail` | `wheel` | The picture beside a game, table or collection's name in the Console's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
-| **Shape** | `console.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
-| **Height** | `console.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
-| **Frame** | `console.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
-| **Date Format** | `console.dates` | `language` | How a day is written, wherever the Console shows one. Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
-| **Time Format** | `console.times` | `24h` | How a time of day is written, where the Console shows one. Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
-| **Relative Dates** | `console.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
-| **Units** | `console.units` | `region` | How the Console writes a length. By default this computer's country decides. Choices: `region` (By region), `cm` (Centimeters (cm)), `in` (Inches (in)). |
-| **Rows to Hide** | `console.hidden_overview` | empty | Overview rows that stay quiet. A row left on reports whatever it finds. |
+| **Look** | `manager.appearance` | `synthwave` | How the Manager and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
+| **Show** | `manager.thumbnail` | `wheel` | The picture beside a game, table or collection's name in the Manager's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
+| **Shape** | `manager.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
+| **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
+| **Frame** | `manager.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
+| **Date Format** | `manager.dates` | `language` | How a day is written, wherever the Manager shows one. Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
+| **Time Format** | `manager.times` | `24h` | How a time of day is written, where the Manager shows one. Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
+| **Relative Dates** | `manager.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
+| **Units** | `manager.units` | `region` | How the Manager writes a length. By default this device's country decides. Choices: `region` (By region), `cm` (Centimeters (cm)), `in` (Inches (in)). |
+| **Rows to Hide** | `manager.hidden_overview` | empty | Overview rows that stay quiet. A row left on reports whatever it finds. |
 
 ### VPinFE > Commands
 
@@ -228,7 +228,7 @@ These are read from the configuration file, or set by a feature that draws them 
 | **Checks to Hide** | `library.hidden_checks` | empty | Library checks that stay quiet. A check left on reports every table it finds a gap in. |
 | **Switched-Off Extensions** | `extensions.switched_off` | empty | Extensions that stay unloaded. One installed later starts switched on. |
 | **Device Name** | `device.name` | empty | What to call this device where one is listed. Defaults to its hostname. |
-| **Features** | `device.features` | `library,frontend,devices,overview` | What this device is for. Each one you add appears in the Console. |
+| **Features** | `device.features` | `library,frontend,devices,overview` | What this device is for. Each one you add appears in the Manager. |
 | **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |
 | **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
 | **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file goes to the device in place of its own settings. |

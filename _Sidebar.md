@@ -22,9 +22,9 @@
 - [Playing on a Mobile Device](Playing-on-a-Mobile-Device)
 - [Backing Up and Moving](Backing-Up-and-Moving)
 
-### The Console
+### The Manager
 
-- [The Console](The-Console)
+- [The Manager](The-Manager)
 - [Grids and Panels](Grids-and-Panels)
 - [Overview](Overview)
 - [Games](Games)
@@ -41,13 +41,12 @@
 - [Settings](Settings)
   - [This Device](Settings-This-Device)
   - [Network](Settings-Network)
-  - [Console Settings](Settings-Console)
+  - [Manager Settings](Settings-Manager)
   - [Commands](Settings-Commands)
   - [Tools](Settings-Tools)
   - [Library Settings](Settings-Library)
   - [Frontend Settings](Settings-Frontend)
   - [Browser](Settings-Browser)
-  - [Security](Security)
 - [Extensions](Extensions)
 - [Devices](Devices)
 - [Metrics](Metrics)
@@ -63,14 +62,21 @@
 - [Controls](Controls)
 - [The Remote](The-Remote)
 
-### The cabinet
+### Hardware and Devices
 
 - [DOF and Real DMD](DOF-and-Real-DMD)
 - [Device Permissions](Device-Permissions)
-- [Several Machines](Several-Machines)
-- [Away From Home](Away-From-Home)
-- [HTTPS](HTTPS)
+- [Several Devices](Several-Devices)
 - [Shutdown and Reboot](Shutdown-and-Reboot)
+
+### Security
+
+- [Security](Security)
+- [Signing In](Signing-In)
+- [Confirming a Change](Confirming-a-Change)
+- [From Another Network](From-Another-Network)
+- [HTTPS](HTTPS)
+- [Scripts and Other Programs](Scripts-and-Other-Programs)
 
 ### Reference
 
@@ -84,6 +90,5 @@
 ### Developers
 
 - [For Theme Authors](For-Theme-Authors)
-- [Scripts and Other Programs](Scripts-and-Other-Programs)
 - [For Integrators](For-Integrators)
 - [For Extension Authors](For-Extension-Authors)

@@ -1,6 +1,6 @@
 # Jobs
 
-A _job_ is work VPinFE does in the background that can take a while: an import, a media fill, a library scan.  Open **Jobs** when you started something and want to know whether it finished, when something looks half done, or when you want to read what an import did.  It lists what has run on this device, how each went, and opens the report of any job that kept one.
+A _job_ is work VPinFE does in the background that can take a while: an import, a media fill, a library scan.  Open **Jobs** when you started something and want to know whether it finished, when something looks half done, or when you want to read what an import did.  It lists what has run on this device, how each went, and opens the report of any job that kept one.  It is under **System** in the left menu of the [Manager](The-Manager).
 
 ![the Jobs page with an import job open](images/jobs-page.png)
 
@@ -13,7 +13,7 @@ The page reads the list again every two seconds, so a running job updates while 
 
 The two combine with each other and with the filters in the column headers.
 
-An empty list says "Nothing has run yet".  When the outcome you chose leaves no job, it says "Nothing matches".  **Find** and the header filters leave the grid empty with its own "No Rows To Show".  If the page cannot read the list, it says "Could not read the jobs" and gives the reason under it, and keeps asking, so it fills in once the list can be read.
+An empty list means nothing has run, or your filters hide everything.  If the page cannot read the list, it says so and gives the reason, and keeps asking, so it fills in once the list can be read.
 
 ## The grid
 
@@ -49,21 +49,19 @@ What **Detail** says depends on the outcome.  A running job shows the step it is
 
 | What ran | What it is | Detail when finished |
 |---|---|---|
-| **Import** | Bringing a library in.  [Importing-a-Library](Importing-a-Library) covers it. | "Made {made}, failed {failed}", with ", filled {filled}" after made when media was fetched too, and ", stopped with {left} left" at the end of one you stopped |
-| Media fill | Fetching missing pictures and videos, or replacing them.  See [Filling-Media](Filling-Media). | "{count} games, {filled} filled, {unmatched} unmatched, {failed} failed", or "{count} games, {updated} replaced, {failed} failed" |
-| Library scan | Reading the library folders again | "{count} games", with ", {new} new, {matched} matched" after it when the read found games it had not seen.  A scan of folders reads "{found} found, {missing} not found". |
+| **Import** | Importing a library.  [Importing-a-Library](Importing-a-Library) covers it. | How many games were made and how many failed, how many got media too, and how many were left when you stopped it |
+| Media fill | Fetching missing pictures and videos, or replacing them.  See [Filling-Media](Filling-Media). | How many games, and how many were filled or replaced, left unmatched or failed |
+| Library scan | Reading the library folders again | How many games, and how many are new or matched when the read found games it had not seen.  A scan of folders says how many were found and how many were not. |
 | Spreadsheet download | Fetching the Virtual Pinball Spreadsheet's list | None |
 | Compare with VPS | Comparing your games against the spreadsheet, as [Discovery](Discovery) describes | None |
-| Recording | Capturing media from a running game, as [Media](Media) describes | "Recorded {done} of {total}" |
-| Turn media | Turning pictures or videos | "{count} games, {turned} turned, {skipped} skipped" |
-| Table settings | Changing settings on several tables at once, as [Changing-Many-Tables](Changing-Many-Tables) describes | "{count} tables changed, {failed} not" |
-| Send to device | Sending games to a mobile device, in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) | "Sent {count} games to {device}" |
-| Move backups | Moving your backups to another folder, from [Backing-Up-and-Moving](Backing-Up-and-Moving) | "{count} backups moved, {left} left in the old folder, {failed} failed" |
-| Tool download | Fetching a tool that VPinFE uses, such as FFmpeg | "Version {version}" |
-| Marks | Putting ratings, tags and other marks on a selection of games | "{count} written, {failed} not" |
-| DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers it. | "DOF config updated", or "Already up to date" when the file did not change |
-
-A count of one reads in the singular: "1 game", "1 table changed", "Sent 1 game to {device}".
+| Recording | Capturing media from a running game, as [Media](Media) describes | How many were recorded out of the total |
+| Turn media | Turning pictures or videos | How many games, and how many were turned or skipped |
+| Table settings | Changing settings on several tables at once, as [Changing-Many-Tables](Changing-Many-Tables) describes | How many tables changed and how many did not |
+| Send to device | Sending games to a mobile device, in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) | How many games were sent, and to which device |
+| Move backups | Moving your backups to another folder, from [Backing-Up-and-Moving](Backing-Up-and-Moving) | How many backups moved, how many are left in the old folder and how many failed |
+| Tool download | Fetching a tool that VPinFE uses, such as FFmpeg | The version |
+| Marks | Putting ratings, tags and other marks on a selection of games | How many were written and how many were not |
+| DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers it. | Whether the file was updated or was already up to date |
 
 A library scan started by something specific can carry a name of its own, and **What ran** shows that name in place of "Library scan":
 
@@ -80,25 +78,7 @@ A DOF config download that fails says why: "The DOF Config Tool did not accept y
 
 ## One at a time
 
-Most kinds run one at a time.  Starting a second of a kind already running is refused instead of queued, and the notice says which it is:
-
-| Kind | What the refusal says |
-|---|---|
-| Library scan | "The library is busy - try again when it finishes" |
-| Media fill | "Media is already being fetched" |
-| Recording | "A recording is already running" |
-| Turn media | "Media is already being turned" |
-| Move backups | "Backups are already being moved" |
-| Table settings | "Settings are already being written to other tables" |
-| Marks | "A selection is already being written" |
-| Send to device | "Already sending games to a device" |
-| Compare with VPS | "Already comparing the library with VPS" |
-| Spreadsheet download | "The spreadsheet is being downloaded already" |
-| Tool download | "FFmpeg is being downloaded already" |
-| DOF config | "The DOF config is being downloaded already" |
-| Anything else, including an import | "That is already running" |
-
-Different kinds run side by side, with one exception.  A recording and a media fill do not: asking for a recording while media is being fetched says "Media is being fetched. Record when it has finished", and asking for a fill during a recording says "A recording is running".
+Most kinds run one at a time.  Starting a second of a kind already running is refused instead of queued, and the notice says what is running.  Different kinds run side by side, except a recording and a media fill, which wait for each other.
 
 ## A job's report
 
@@ -110,21 +90,21 @@ An import keeps a report.  Its row ends with a **View Report** link in **Detail*
 
 A job with no report has no link, a double-click does nothing, and a right-click opens no menu.
 
-The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing-a-Library](Importing-a-Library) explains how to settle each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Console while you work through it.  **Close** shuts the window.  The own-tab page has no rail, and it reads the library again whenever you come back to it, so it shows what the games you settled in the other tab have changed.
+The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing-a-Library](Importing-a-Library) explains how to settle each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Manager while you work through it.  **Close** shuts the window.  The own-tab page has no left menu, and it reads the library again whenever you come back to it, so it shows what the games you settled in the other tab have changed.
 
 A long **Imported** group shows its first rows and a link reading "Show All {count} in Tables", which opens Tables on all of them.  A link in a report to a group that holds no games opens Tables with the notice "That report has no games in this group".  When a report cannot be opened, a notice says "Could not open the report" and gives the reason.
 
 The last 20 reports are kept.  Each is a row for every game in an import of a whole library, so the oldest go first.  A kept report comes back after VPinFE restarts, with its outcome and **Detail** as they were.  Every other job is gone after a restart.
 
-## On the rail
+## In the left menu
 
-The rail tells you about a job without the Jobs page open.
+The left menu tells you about a job without the Jobs page open.
 
-- _The running line._  At the foot of the rail, while a job runs, a line names what it is doing and the percent it has reached, as "{message} {percent}%".  It reads "Working" until the job reports a step.  "+{count} more" follows when others run too, and hovering it lists them.
+- _The running line._  At the foot of the left menu, while a job runs, a line names what it is doing and the percent it has reached, as "{message} {percent}%".  It reads "Working" until the job reports a step.  "+{count} more" follows when others run too, and hovering it lists them.
 - _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.  An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.  A recording asks "Stop recording?" and says the game being recorded is thrown away, and what the run recorded before it stays.  Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
 - _A recording left waiting._  When no job is running and a recording run is paused, the line reads "Recording paused at {at} of {of}", or "Recording stopped at {at} of {of}", with **Resume** and **Discard**.  Hovering it says why.
 - _A failure._  When no job is running and one failed since the page opened, its line shows what the job said, or "Failed", and hovering it gives the error.  Opening **Jobs** clears it.
-- _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with errors** since this browser last opened **Jobs**.  Its tooltip names up to three as "{what}, {outcome}", and says "{count} jobs to look at" past three.  Opening **Jobs** clears it.
+- _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with errors** since this browser last opened **Jobs**.  Hover it to see the first few.  Opening **Jobs** clears it.
 - _An import that ends while you are elsewhere._  A notice says "Import finished", "Import finished - did not come across: {count}" or "Import stopped", with **View report** beside it.  You do not get it while the import's own dialog is open.
 
 ## Finding things
@@ -141,5 +121,5 @@ The rail tells you about a job without the Jobs page open.
 - A job is gone.  The list holds the last 500 jobs, and only an import's report survives a restart.
 - **Done with errors** and no report.  Read **Detail** for the count, then [Logs](Logs) for each record.
 - A row has no **View Report** link.  Only an import keeps a report, and one past the last 20 has been cleared.
-- An empty grid with a filter you did not set.  Check **All outcomes**, **Find** and the header filters.  "Nothing matches" means the outcome list is the cause.
-- A refusal reading "That is already running".  The same kind of work is in progress.  Find it in the list and wait for it, or stop it from the rail.
+- An empty grid with a filter you did not set.  Check **All outcomes**, **Find** and the header filters. 
+- A refusal reading "That is already running".  The same kind of work is in progress.  Find it in the list and wait for it, or stop it from the left menu.

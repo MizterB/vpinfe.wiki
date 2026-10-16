@@ -1,6 +1,6 @@
 # The Frontend
 
-The frontend is what you see on a desktop or a cabinet while you choose a game: a wheel of your games on the playfield screen, with the backglass and the other screens following it.  Everything on it can be done from the keyboard or the cabinet's buttons, and [Controls](Controls) says which key is which.
+The frontend is what you see on the VPinFE device while you choose a game: a wheel of your games on the playfield screen, with the backglass and the other screens following it.  Everything on it can be done from a keyboard, a controller or a button board, and [Controls](Controls) says which key is which.
 
 ![the playfield window on the wheel, with the backglass beside it](images/frontend-wheel.png)
 
@@ -13,7 +13,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 - **Select** starts the game on the wheel.
 - **Back** closes a menu, and **Quit** closes VPinFE.
 
-**Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  A wheel sorted by Date Added, Last Played, Play Count, Play Time or a collection's own order has no groups to jump to, so it moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
+**Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  Some orders have no letters, years or ratings to jump between: Date Added, Last Played, Play Count, Play Time and a collection's own order.  On those the wheel moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
 
 **Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel back on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
 
@@ -22,13 +22,13 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 **Select** launches the table the wheel is sitting on.  In a collection that names a particular table it is that one, and otherwise the game's default table.  [Tables](Tables) explains which that is.  From then on:
 
 - The frontend's windows step aside while the table runs, and buttons do nothing in the frontend until it exits, so a flipper press does not move the wheel behind the game.
-- When it exits the windows come back, and the play, how long it lasted and any new high score are written before the wheel refreshes, so the game shows them at once.
-- A game started from [The-Remote](The-Remote) does the same.  The wheel and the Remote use the same launch.
+- When it exits the windows come back, and the wheel shows the play, how long it lasted and any new high score straight away.
+- A game started from [The-Remote](The-Remote) does the same.
 - A table that cannot start leaves the wheel where it is, and the reason is in [Logs](Logs).
 
 ## Behaviors
 
-**Settings > Frontend > Behaviors** holds the choices, and [Settings-Reference](Settings-Reference) lists each with its default.  Each one says when it takes effect, and a change shows on the cabinet once the frontend windows reopen, as the last section says.  Startup and Exit:
+**Settings > Frontend > Behaviors** holds the choices, and [Settings-Reference](Settings-Reference) lists each with its default.  Each one says when it takes effect, and a change shows on the screens once the frontend windows reopen, as the last section says.  Startup and Exit:
 
 | Group | Setting | At first |
 |---|---|---|
@@ -51,7 +51,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 | **Record Media** | Records media for the game on the wheel.  It appears only where this device can record for the game, and its label says whether anything is missing |
 | Frontend Audio | Shows whether the frontend's sound is On or Off, and a press switches it |
 | **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** fetches what is missing.  Matches you picked, and media you added, stay |
-| **Shutdown** | Powers off this machine.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers it |
+| **Shutdown** | Powers off this device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers it |
 | **Quit** | Closes VPinFE |
 
 **Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
@@ -96,4 +96,4 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 
 ## Windows come and go
 
-Changes to the playfield screen, the theme or the browser flags take effect when the frontend windows reopen, and the Console says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window by hand ends VPinFE, and it never asks first.
+Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window by hand ends VPinFE, and it never asks first.

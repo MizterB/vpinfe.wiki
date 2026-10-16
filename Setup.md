@@ -1,10 +1,10 @@
 # Setup
 
-The first time a new install starts, the Console opens on **Setup**.  A new install is the only one that opens on it.  It takes a few minutes, and a bare Console address opens it by itself until you finish.  Every answer is saved as you give it and you can change any of them later.
+The first time you start VPinFE, it asks a few questions so it can find your games, find Visual Pinball and fit the way you play.  That is **Setup**.  It runs in the Manager, VPinFE's library and settings pages, and opens by itself on a new install.  Until you finish, the Manager's plain address opens it too.  It takes a few minutes.  Every answer is saved as you give it, and you can change any of them later.
 
-Press **Finish later** to leave.  The Console then keeps a line above every page, **Setup isn't finished**, with **Continue**, and Setup reopens on the first question you have not answered.  The last page says **Finish** where the others say Next.
+Press **Finish later** to leave.  The Manager then keeps a line above every page, **Setup isn't finished**, with **Continue**, and Setup reopens on the first question you have not answered.  The last page says **Finish** where the others say Next.
 
-If the first run is on a cabinet with no mouse, the first page says "From another computer, open" and the address.  Open that address in a browser on any computer on your network and finish Setup there.
+If VPinFE opens Setup in its own window, the first page also says "From another device, open" and an address.  Open it in a browser on any device on your network to finish Setup there instead.
 
 ![the Welcome to VPinFE step with Desktop and Cabinet](images/setup-welcome.png)
 
@@ -13,7 +13,7 @@ If the first run is on a cabinet with no mouse, the first page says "From anothe
 | Step | What it decides |
 |---|---|
 | **How you play** | Desktop or cabinet |
-| **Appearance** | How the Console looks |
+| **Appearance** | How the Manager looks |
 | **Screens** | Which screen is the playfield, backglass, DMD and topper (cabinet only) |
 | **Controls** | The keys and buttons that move around VPinFE |
 | **Visual Pinball** | Which program plays your tables |
@@ -23,17 +23,16 @@ The row of steps along the top shows where you are, with a mark on each one done
 
 ### How you play
 
-Choose **Desktop** for one screen with a keyboard and mouse, or **Cabinet** for two or more screens and flipper buttons.  VPinFE starts on **Cabinet** when it finds two or more screens.  Your answer sets how the frontend places its windows, and VPinFE sets Visual Pinball's backglass option to match.  It is the one answer that changes what the rest of Setup asks: Desktop leaves out **Screens** and the playfield screen page.  Changing it later through Setup sets it again, and giving the same answer changes nothing.
-
+Choose **Desktop** for one screen with a keyboard and mouse, or **Cabinet** for two or more screens and flipper buttons.  VPinFE starts on **Cabinet** when it finds two or more screens.  Your answer sets how the frontend, the part of VPinFE you play on, places its windows, and VPinFE sets Visual Pinball's backglass option to match.  It is the one answer that changes what the rest of Setup asks: Desktop leaves out **Screens** and the playfield screen page.
 ### Appearance
 
-Pick the look of the Console from four miniatures: **System**, which follows this computer, **Synthwave**, the classic look, **Dark** and **Light**.  The page behind the dialog changes as you choose, and nothing is saved until you press Next, so closing Setup puts the old look back.  You can change it later under **Appearance** on **Settings > VPinFE > Console**.
+Pick the look of the Manager from four miniatures: **System**, which follows your device, **Synthwave**, the classic look, **Dark** and **Light**.  The page behind the dialog changes as you choose, and nothing is saved until you press Next, so closing Setup puts the old look back.  You can change it later under **Appearance** on **Settings > VPinFE > Manager**.
 
 ### Screens
 
 On a cabinet, say which screen is the playfield, the backglass, the DMD and the topper.  The step shows the screens VPinFE found, and below them the DMD and where the windows go.  The same controls are on **Settings > Hardware > Displays**, and [Screens](Screens) explains each part.  If you chose **Desktop**, this step is left out.
 
-![the Which screen is which? step on a three-screen machine](images/setup-screens.png)
+![the Which screen is which? step on a three-screen setup](images/setup-screens.png)
 
 ### Controls
 
@@ -68,6 +67,6 @@ When an import is needed, Setup closes once it has started and the import carrie
 ## When Setup does not behave
 
 - It reopens at a step you thought you finished.  A step counts as answered only once you press Next on it, and Setup resumes at the first one that is not.
-- **Cabinet** is chosen and you meant Desktop, or the reverse.  Open Setup again from **This Device**, choose the other, and carry on.  Only the changed answer is written.
+- **Cabinet** is chosen and you meant Desktop, or the reverse.  Open Setup again from **This Device**, choose the other, and carry on.  Your other answers stay as they are.
 - A step is missing from the row.  It does not apply to your answers.  **Screens** and the playfield page appear only on a cabinet, and the last two Visual Pinball pages are left out once you have answered **Not installed yet**.
 - Setup never opens.  It opens by itself only on a new install.  Use **Setup** on **Settings > VPinFE > This Device** whenever you like.

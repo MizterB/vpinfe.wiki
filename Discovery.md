@@ -1,6 +1,6 @@
 # Discovery
 
-You open Discovery when you want to know whether a machine you have heard about is in your library, and if it is, which files you hold for it and which you are still missing.  It lists every game the Virtual Pinball Spreadsheet (VPS) knows, one row each, and sets your library against that list.  It is in the rail after **Tags**, under Library.
+You open Discovery when you want to know whether a machine you have heard about is in your library, and if it is, which files you hold for it and which you are still missing.  It lists every game the Virtual Pinball Spreadsheet (VPS) knows, one row each, and sets your library against that list.  It is in the left menu after **Tags**, under Library.
 
 ![the Discovery page with a game selected on its Files tab](images/discovery-page.png)
 
@@ -34,7 +34,7 @@ Sorting, filtering, the columns menu and the row menus work as [Grids-and-Panels
 
 Only the kinds your library collects get a column.  Switch kinds off or on under **Settings > Library**, which [Settings-Library](Settings-Library) covers, and a kind you do not collect never counts toward a gap.
 
-**Manufacturer**, **Year**, **Type** and **Game Themes** are in the columns menu and off in every view, since the name's second line already carries the maker and year.  **Manufacturer** and **Type** filter by checkbox.  A catalog with more than 300 different values in one of them falls back to a text filter for that column.  **Year** sorts and filters as a number.
+**Manufacturer**, **Year**, **Type** and **Game Themes** are in the columns menu and off in every view, since the name's second line already carries the maker and year.  **Manufacturer** and **Type** filter by checkbox.  **Year** sorts and filters as a number.
 
 ## The pane
 
@@ -60,8 +60,8 @@ Select a game that reads **No** under **In Library** and choose **Add to Library
 
 - With several games selected, or with a selection a search or filter partly hides, VPinFE asks first: **Add 3 games to your library**, with "Each becomes a game with no tables" and the names.
 - If your library has more than one **Library Folder**, you are asked **Where should this game go?**  Pick one and press **Use This**.  Check **Always use this one, do not ask again** to stop being asked.  With only one folder, nothing is asked.
-- The console says **Added 1 game** or the count, and each game that could not be made says **Could not add {name}** with the reason, without stopping the rest.
+- VPinFE reports how many were added and lists any it could not add, with the reason, without stopping the rest.
 
-If **Add to Library** is gray, hover it.  It says **Compare with VPS first** until the library has been compared, and **Already in your library** when every game you selected is already there.
+**Add to Library** is gray until the library has been compared with VPS, or when every game you selected is already in your library.  Hover it to see which.
 
-If **Get Media for New Games** is on, the media fill is asked for the new game straight away.  [Settings-Library](Settings-Library) covers the switch and [Filling-Media](Filling-Media) the fill.  A game added this way is in the **No Tables** view on [Games](Games), counted by the **No Tables** row on [Overview](Overview) and by the line above [Tables](Tables), until you give it a table.  Drop a table file on the game, or use **Add Table…** in its panel, and [Adding-Tables](Adding-Tables) takes it from there.  Add the same machine by uploading a table later and it meets this folder instead of making a second one.
+If **Get Media for New Games** is on, the media fill is asked for the new game straight away.  [Settings-Library](Settings-Library) covers the switch and [Filling-Media](Filling-Media) the fill.  A game added this way is in the **No Tables** view on [Games](Games), counted by the **No Tables** row on [Overview](Overview) and by the line above [Tables](Tables), until you give it a table.  Drop a table file on the game, or use **Add Table…** in its panel, and [Adding-Tables](Adding-Tables) takes it from there.  Add the same game by uploading a table later and it uses this folder instead of making a second one.

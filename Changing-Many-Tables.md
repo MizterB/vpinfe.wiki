@@ -1,6 +1,6 @@
 # Changing Many Tables
 
-A new library often comes in set the way it was before: the wrong launcher, no ratings, no tags.  You want to fix a hundred tables without opening a hundred panels.  Select the ones you want, pick a field, pick a value, and it is written to every selected row at once.  One press of **Undo** puts all of them back.
+A new library often comes in set the way it was before: the wrong launcher (the program that plays a table), no ratings, no tags.  You want to fix a hundred tables without opening a hundred panels.  On [Tables](Tables) in the [Manager](The-Manager), select the ones you want, pick a field, pick a value, and every table you selected gets it at once.  One press of **Undo** puts all of them back.
 
 Typical jobs are giving a batch a tag, moving tables to another launcher, hiding the tables you never play, and setting a launcher's option on everything that uses it.
 
@@ -28,9 +28,9 @@ A game's name, year, maker and type come from the spreadsheet or its match, so t
 
 ## Pick a value
 
-Choose a value and it is written to every selected row.  There is no separate Save button.
+Choose a value and every selected table gets it.  There is no separate Save button.
 
-The panel shows what the selection holds.  When the rows agree, you see the value itself, so a panel with one launcher named means they all use it.  When they differ it says **Varies**, with empty stars or a switch that is off.  Hover **Varies** to see how many rows hold each value, such as how many tables use each launcher.
+The panel shows what the selection holds.  If every selected row has the same value, the panel shows it.  When they differ it says **Varies**, with empty stars or a switch that is off.  Hover **Varies** to see how many rows hold each value, such as how many tables use each launcher.
 
 **Tags** reads two ways:
 
@@ -41,15 +41,15 @@ Type in the field to add a tag, or pick one from the list.  Every selected row g
 
 ### Settings across tables
 
-On **Tables**, the **Settings** section works the same way a single table's does.  Its heading reads something like **Visual Pinball X for These Tables**, with "Changes here apply to all 2 selected tables" under it.  It lists each setting any of the tables sets for itself, and **Add a Setting** or **Show Every Setting** adds more.  A setting that differs reads **Varies**.  Change it and all of them get the value.  Its reset clears it from each table that set its own, so they follow the launcher again.
+On **Tables**, the **Settings** section works the same way a single table's does.  Its heading names the launcher, such as **Visual Pinball X for These Tables**, and says the change applies to all the selected tables.  It lists each setting any of the tables sets for itself, and **Add a Setting** or **Show Every Setting** adds more.  A setting that differs reads **Varies**.  Change it and all of them get the value.  Its reset clears it from each table that set its own, so they follow the launcher again.
 
 This section needs every selected table on one launcher.  With several launchers the panel lists each with how many tables use it, and a link keeps only those tables.  It is read-only while a table is playing.
 
-**Move to All Tables** sits next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's All Tables value and clears it from each selected table that set its own.  It asks first, with a question like "Move 'Cabinet View Mode' to All Tables?", saying how many selected tables stop setting their own and how many others follow All Tables and change with it.  When the selection spans launchers it is gray and says "The selected tables use 2 launchers", because All Tables belongs to one.  Like any change here, it has **Undo**.
+**Move to All Tables** sits next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's All Tables value and clears it from each selected table that set its own.  It asks first, saying how many selected tables stop setting their own and how many others follow All Tables and change with it.  When the selection spans launchers it is gray, because All Tables belongs to one launcher.  Like any change here, it has **Undo**.
 
 ## What happens to the rows
 
-The change runs as a job, so a big selection takes a moment, and the panel reads the rows again when it finishes.  A notice then says how many changed, "{count} tables changed" or "{count} games changed".
+A big selection takes a moment.  A notice then says how many changed.
 
 - A row that already holds the value is skipped.
 - A row that could not be saved is reported.  The notice says "{count} were not written" and gives the reason, and every other row was written.
@@ -57,7 +57,7 @@ The change runs as a job, so a big selection takes a moment, and the panel reads
 
 ## Undo
 
-The notice carries **Undo**.  It puts every row it changed back as it was, including a setting a table set for itself and a setting a table left to follow the launcher.  The Console says "Undone" when it has.  Press it straight away if the change was a mistake.
+The notice carries **Undo**.  It puts every row it changed back as it was, including a setting a table set for itself and a setting a table left to follow the launcher.  Press it straight away if the change was a mistake.
 
 Undo only reaches the rows that were written.  If it cannot restore some, it says "Could not undo that" with how many, and the rest are restored.
 

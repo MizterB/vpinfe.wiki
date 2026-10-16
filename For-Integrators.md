@@ -1,6 +1,6 @@
 # For Integrators
 
-VPinFE serves an HTTP API at `/api/v1`, on the same port as the Console.  The Console and the Remote both use it, so what they do, your program can do.  The reference is [docs/http-api.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/http-api.md).
+VPinFE serves an HTTP API at `/api/v1`, on the same port as the Manager.  The Manager and the Remote both use it, so what they do, your program can do.  The reference is [docs/http-api.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/http-api.md).
 
 The API is marked unstable and may change without notice, so pin to a release.
 
@@ -28,9 +28,9 @@ Discovery lists capabilities, each saying whether it works here and why not.  A 
 
 The scopes are `table`, `frontend`, `vpinfe` and `system`, and the actions are `start`, `stop` and `restart`.  Powering off is `system` with `stop`, and rebooting is `system` with `restart`.  Only the pairs this install performs are listed, so a headless install lists no window action.  Listing needs `system:read` and doing needs `system:admin`, its own scope because it is the one that can end someone's game.
 
-The reply says `performed` is true when the work has been handed over.  A request that takes VPinFE or the machine down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running.  A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
+The reply says `performed` is true when the work has been handed over.  A request that takes VPinFE or the device down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running.  A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
 
-The log line for a request reads like "Power off, asked for by api".  What asked is `frontend`, `manager_ui`, `signal`, `extension` or `api`, and the Console's own requests read as `api`.
+The log line for a request reads like "Power off, asked for by api".  What asked is `frontend`, `signal`, `extension` or `api`, and the Manager's own requests read as `api`.
 
 ### What it asks the system to do
 
@@ -42,7 +42,7 @@ VPinFE starts one command and does not wait for it.
 | macOS | `osascript`, telling System Events to shut down | `osascript`, telling System Events to restart |
 | Windows | `shutdown /s /t 1` | `shutdown /r /t 1` |
 
-The `-i` on Linux ignores inhibitors, so a program that has asked to delay shutdown does not hold the cabinet on.  The reboot command does not carry it.  On Linux the command runs with the library and Python search paths that a packaged VPinFE sets for itself removed.  macOS and Windows start theirs with VPinFE's environment as it is.
+The `-i` on Linux ignores inhibitors, so a program that has asked to delay shutdown does not hold the device on.  The reboot command does not carry it.  On Linux the command runs with the library and Python search paths that a packaged VPinFE sets for itself removed.  macOS and Windows start theirs with VPinFE's environment as it is.
 
 Whether the system accepts the command depends on the account VPinFE runs as, and VPinFE neither ships nor checks a permission rule.  On Linux, if the account may not power off or reboot, a polkit rule is one thing to try.  This is a sketch for the standard systemd actions, saved in `/etc/polkit-1/rules.d/` with the account's name in place of `<user>`:
 
@@ -66,25 +66,25 @@ polkit.addRule(function(action, subject) {
 
 Then run `sudo systemctl restart polkit`.  Which rule a desktop and distribution want varies, so check what the system reports if the command is still refused.
 
-VPinFE never reads the command's answer.  If the system says no, VPinFE has already started quitting: the windows close, VPinFE exits and the machine stays on, with nothing on screen reporting it.  A command that cannot be started at all, such as a Linux system with no `systemctl`, fails the request and VPinFE keeps running.
+VPinFE never reads the command's answer.  If the system says no, VPinFE has already started quitting: the windows close, VPinFE exits and the device stays on, with nothing on screen reporting it.  A command that cannot be started at all, such as a Linux system with no `systemctl`, fails the request and VPinFE keeps running.
 
 ### The order of events
 
 A request for power off or reboot starts the command, then quits VPinFE the way a quit does:
 
 1. The frontend loop ends and the windows close.
-2. The services stop: the channel the windows use, the DOF and DMD services, the announcement on the network, and the web servers, including the Console.
+2. The services stop: the channel the windows use, the DOF and DMD services, the announcement on the network, and the web servers, including the Manager.
 3. Restores that were waiting for VPinFE to close are carried out, then a request to go back to the earlier version.
 4. The exit commands under Settings-Commands run.
 5. A request to restart VPinFE is carried out, if one was made.  Only a restart makes one.
 
-The machine and VPinFE are closing side by side, and nothing holds the machine back for the exit commands.  A running table is not closed first.  Only `table` with `stop` ends it gently, waits up to 5 seconds for Visual Pinball to write its NVRAM, ends it by force if it is still there, and records the play.
+The device and VPinFE are closing side by side, and nothing holds the device back for the exit commands.  A running table is not closed first.  Only `table` with `stop` ends it gently, waits up to 5 seconds for Visual Pinball to write its NVRAM, ends it by force if it is still there, and records the play.
 
 ### Signals
 
 A `SIGTERM`, a `SIGINT`, or a `SIGBREAK` on Windows, sent to VPinFE takes the route a quit takes, so the services stop and the exit commands run.  Nothing asks.  A second signal of the same kind is left to the system and ends VPinFE outright, because stopping waits on services and one of them can hang.  A `--headless` run waits for the same event.  A signal that arrives while VPinFE is starting stops it at the next step.  `SIGHUP` is not handled, and the system's default applies.
 
-The channel the frontend's windows use can start a game and power the machine off, which is why **WebSocket Bridge Port** answers on this device only.
+The channel the frontend's windows use can start a game and power the device off, which is why **WebSocket Bridge Port** answers on this device only.
 
 ## DOF
 
@@ -106,11 +106,13 @@ An event is a letter and a number such as E905.  The reference above has the rep
 
 ## Know the network
 
-The API has no accounts and no tokens.  Whatever can reach the port can do everything, including editing the library and launching games.  VPinFE answers on every interface by default, which the Remote needs.  Set **HTTP Address** to 127.0.0.1 and restart to keep it on this device, at the cost of the Remote and mobile pages from other devices.  Run it on a network you trust.
+A program on the VPinFE device itself needs nothing.  A program on another device sends a token with each request, and a request without one is told only what this instance is.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) covers creating one and what each kind of token can do, and [Security](Security) covers the rest.
+
+VPinFE answers on every interface by default, which the Remote and the Manager on other devices need.  Set **HTTP Address** to 127.0.0.1 and restart to keep it on this device, at the cost of the Remote and the Manager from other devices.
 
 ## Install identity and state files
 
-`GET /api/v1` reports this install's id as `install_id`.  It names an install, is the same on every start and is not shown in the Console.  A backup restored on a new computer makes a new install with its own id.
+`GET /api/v1` reports this install's id as `install_id`.  It names an install, is the same on every start and is not shown in the Manager.  A backup restored on a new device makes a new install with its own id.
 
 The state folder carries the identity of the install it came from, so a copied folder answers as the original.  To give a copy its own, close VPinFE on the copy and delete `devices.json` in its state folder.  VPinFE makes a new identity when it starts.  `devices.json` also holds the other installs this one has seen and which Setup steps it has answered, and those start empty after the delete.  Leave the rest of the state folder alone unless you mean to lose it: it also holds `watching.json`, the saved job reports and, on Linux, the logs.
 

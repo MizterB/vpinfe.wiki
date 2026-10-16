@@ -1,6 +1,6 @@
 # Games
 
-Open Games when you want to see, or change, what VPinFE knows about a machine: whether it is matched to the Virtual Pinball Spreadsheet, what you rated it, whether it is hidden from the frontend, which media it has.  One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your-Game-Library](Your-Game-Library) explains how a game folder is laid out.
+Games lists every pinball machine in your library, one row each.  It is where you rate a game, hide it from the frontend (the part you play on), see which pictures and videos it has and fix what is wrong with it.  It is the first page under **Library** in the left menu of the [Manager](The-Manager).  A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the community's catalog of tables, which fills in the maker, year, type and themes and lets VPinFE look for media.  One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your-Game-Library](Your-Game-Library) explains how a game folder is laid out.
 
 ![the Games page with a game selected and its panel open](images/games-page.png)
 
@@ -26,13 +26,13 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 - **Game Rating** is your own 0 to 5 stars.  The stars are the control, so you rate in the cell.
 - **Tags** and **Collections** are chips.  Drag a row from the **Game** column onto a collection to add the game to it.  [Tags](Tags) and [Collections](Collections) cover them.
 - **Type** is solid state, electro-mechanical, mechanical or an original, and **Game Themes** is what the machine is about, from the spreadsheet.
-- **Manufacturer** and **Type** filter by checkbox, listing the values your library holds and **Not recorded** for the games with none.  A library with more than 300 different makers keeps a text filter for that column instead.  **Year** sorts and filters as a number, with games that have no year last.
+- **Manufacturer** and **Type** filter by checkbox, listing the values your library holds and **Not recorded** for the games with none.  **Year** sorts and filters as a number, with games that have no year last.
 
 A cell that names a problem is a shortcut.  Click **Unmatched**, **Hidden** or **Private** and the panel opens at the section where you change it.
 
 ### Frontend
 
-**Frontend** reads **Hidden** where the game has no table left to offer, so the frontend leaves it out.  **Community** reads **Private** where you keep the game away from VPinPlay and any other community service.  Both are blank for the ordinary case.  Hover the word for the reason.
+**Frontend** reads **Hidden** where the game has no table left to offer, so the frontend leaves it out.  **Community** reads **Private** where you keep the game away from VPinPlay, the community service where players share ratings and plays, and any other community service.  Both are blank for the ordinary case.  Hover the word for the reason.
 
 ### Media and Assets
 
@@ -42,11 +42,11 @@ In **Assets**, a cell is checked where the game holds the file and blank where i
 
 ## Above and below the grid
 
-A line can appear above the grid about the library's metadata files, such as "2 games are on an older format" or "1 game is not in your library".  The last means VPinFE could not read that game's folder.  The line is not there when everything reads.  **Show** opens **Metadata** under **Settings > Library**, which [Settings-Library](Settings-Library) covers, and the **Unreadable Folder** row on [Overview](Overview) opens the same page.  A game with no table does not get a line here.  [Tables](Tables) has one, and the **No Tables** view is how you list them.
+A line above the grid warns about games VPinFE could not read fully.  It goes away when every game reads.  **Show** opens **Metadata** under **Settings > Library**, which [Settings-Library](Settings-Library) covers, and the **Unreadable Folder** row on [Overview](Overview) opens the same page.
 
 The foot has the count, the selection's menu and **Reload from Disk**.
 
-- The count reads "{count} games", and "{shown} of {count} games" while a search or filter hides some.  Select rows and it reads "{picked} of {shown} selected".
+- The count shows how many games you have, or how many a search or filter leaves showing, and how many rows you have selected.
 - With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing-Many-Tables](Changing-Many-Tables) covers that.
 - The menu beside the count acts on whatever is selected.
 - **Reload from Disk** reads the library folders again.  Press it after you change files by hand.
@@ -77,23 +77,28 @@ A match is what fills the maker, year, type, themes and a game's online media, s
 2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.
 3. For each one left over, choose **Match to VPS...**.
 
-The picker is titled "Match “{name}” to Virtual Pinball Spreadsheet".  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is in no catalog and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.  If the spreadsheet has never been downloaded, the picker says so and there is nothing to match against yet.
+The picker names the game and the Virtual Pinball Spreadsheet.  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is in no catalog and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.
 
-When you pick an entry, VPinFE asks "Use the new entry's details?" and lists each field as **New** or **Changed**, all checked.  Uncheck what you want to keep and press **Use Selected**.
+When you pick an entry, VPinFE asks whether to use the new entry's details, and lists each field as **New** or **Changed**, all checked.  Uncheck what you want to keep and press **Use Selected**.
 
 ## The panel
 
-The header names the game, or reads "Game - not matched".  Where a section has a count it is in the heading: "Media (4/9)", or "Media (4/9, 2 borrowed)" where some come from another table's file.
+The header names the game, or says it is not matched.  Headings show a count, such as how many of the media kinds the game has, and how many are borrowed from another table's file.
 
 ### Game
 
 Under **VPS Match** the panel says where the game stands: **Not matched**, **No match** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows the entry with a link and a chip for who matched it.  **Change Match** opens the picker.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
 
-When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the spreadsheet's.  **Use What the Spreadsheet Says** takes all of them at once, because a year from one machine beside a maker from another would describe no machine at all.
+When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the spreadsheet's.  **Use What the Spreadsheet Says** takes all of them at once.
 
-**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.  A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.  **Themes** are read-only.  **Folder** has a button to copy the path.  **Backups** keeps copies of the game's metadata file: **Back Up Now** takes one and **Restore...** puts one back.
+**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.
 
-Under **Frontend**, the **DOF event** field names the effect, solenoids and lights, that fires on the cabinet when this game is selected in the frontend.  Leave it empty and the field reads **Random**, so each selection picks a different event.  It takes a letter and a number, such as E905, within the range your DOF config holds, which the hint under the field gives.  On a device that runs the frontend, **Test** turns the event on until you press **Stop**, and says why when it cannot, for example that DOF is off or the config has not been downloaded.  If no board answers it says **No boards connected** and links to **DOF Setup**.
+- A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.
+- **Themes** are read-only.
+- **Folder** has a button to copy the path.
+- **Backups** keeps copies of the game's metadata file: **Back Up Now** takes one and **Restore...** puts one back.
+
+Under **Frontend**, the **DOF event** field names the effect, solenoids and lights, that fires on any feedback hardware you have connected when this game is selected in the frontend.  Leave it empty and the field reads **Random**, so each selection picks a different event.  It takes a letter and a number, such as E905, within the range your DOF config holds, which the hint under the field gives.  On a device that runs the frontend, **Test** turns the event on until you press **Stop**.
 
 ### Yours
 
@@ -104,13 +109,19 @@ Under **Frontend**, the **DOF event** field names the effect, solenoids and ligh
 
 ### Tables
 
-The block headed **Tables** (**Table** for a game with one) lists each `.vpx` the game holds and marks the one the frontend plays.  [Tables](Tables) covers that block in full.  A game with none says "No tables yet".
+The block headed **Tables** (**Table** for a game with one) lists each `.vpx` the game holds and marks the one the frontend plays.  [Tables](Tables) covers that block in full.  A game with none says so.
 
 ### Play
 
 **Last played**, the number of times played and the play time, each reading **Never** or **None** until there is something to say.  Under a table the section is in two groups, **Game** and **Table**.
 
-**High Scores** appears where a table has a ROM and a score file.  It reads one of these: "None yet" with "Saved as each game ends"; "VPinFE can't read this game's high scores yet" where the community score map has no entry for the ROM; "Couldn't read the high scores" with the reason; or the scores, headed with when they were read.  Where **Clear NVRAM on Exit** is on for the table, it says the NVRAM is cleared when the table exits.  A game whose tables use more than one ROM lists each under its table.  A chip headed **New** marks a score set in the latest game.  [Players-and-High-Scores](Players-and-High-Scores) says how scores are read.
+**High Scores** appears where a table has a ROM and a score file.  It shows the scores, headed with when they were read, and a chip headed **New** marks a score set in the latest game.  [Players-and-High-Scores](Players-and-High-Scores) says how scores are read.
+
+When it has no scores to show, it says why:
+
+- There are none yet, because scores are saved as each game ends.
+- VPinFE does not support that ROM's scores yet.
+- It could not read them, and it gives the reason.
 
 **Pictures** are the ones taken while the game was played, with the date and size on each tile.  Delete one and **Undo** brings it back.
 
@@ -124,7 +135,7 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 ### Guides
 
-A matched game lists the guides the spreadsheet knows, with yours beside them and any rule sheet kept in the game folder.  With more than one, drag the handle on a row to put them in your order, or press Space on it and use the arrow keys.  **Hide** keeps a spreadsheet guide out of the list, and "Hidden ({count})" opens the ones you hid, each with **Unhide**.  **Remove** takes away one you added.
+A matched game lists the guides the spreadsheet knows, with yours beside them and any rule sheet kept in the game folder.  With more than one, drag the handle on a row to put them in your order, or press Space on it and use the arrow keys.  **Hide** keeps a spreadsheet guide out of the list, and a **Hidden** line with a count opens the ones you hid, each with **Unhide**.  **Remove** takes away one you added.
 
 **Add a Guide...** opens a dialog for a link:
 
@@ -143,3 +154,10 @@ A matched game lists the guides the spreadsheet knows, with yours beside them an
 - _Mark Private is not offered._  Every game selected is already private.
 - _A game is Hidden under Frontend._  Every table it holds is hidden or gone.  Offer one on [Tables](Tables), or add a table.
 - _A game has no tables at all._  It is in **No Tables**.  Games added from [Discovery](Discovery) start there.
+
+## Less common cases
+
+- The line above the grid names games on an older format, and a game that is not in your library, which means VPinFE could not read that game's folder.  A game with no table does not get a line here.  [Tables](Tables) has one, and the **No Tables** view is how you list them.
+- If the Virtual Pinball Spreadsheet has never been downloaded, the match picker says so and there is nothing to match against yet.
+- **Test** on the **DOF event** field says why it cannot turn the event on, for example that DOF is off or the config has not been downloaded.  If no board answers it says **No boards connected** and links to **DOF Setup**.
+- Where **Clear NVRAM on Exit** is on for the table, **High Scores** says the saved scores are wiped when the table exits.  A game whose tables use more than one ROM lists each under its table.

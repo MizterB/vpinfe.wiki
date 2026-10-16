@@ -1,12 +1,12 @@
 # Metrics
 
-Open **Metrics** when a table stutters, the machine feels slow or a disk is filling up.  It shows what this device is doing right now: how busy the processor and graphics card are, how much memory is in use, which programs use the most, and how full your disks are.  It also tells you whether a scan, a media fill or a launch is what made the load climb.
+Open **Metrics** when a table stutters, the device feels slow or a disk is filling up.  It shows what this device is doing right now: how busy the processor and graphics card are, how much memory is in use, which programs use the most, and how full your disks are.  It also tells you whether a scan, a media fill or a launch is what made the load climb.  **Metrics** is under **System** in the left menu of the [Manager](The-Manager).
 
 ![the Metrics page](images/metrics-page.png)
 
-The page reports on the machine that runs VPinFE, not the one holding the browser.  Open it from a laptop and you see the cabinet's readings.  Nothing on it is a control.  The tiles refresh every two seconds, and the Processor, Memory and Graphics Processor tiles show the last ten minutes beneath the number.
+The page reports on the device that runs VPinFE, not the one holding the browser.  Open it from a laptop and you see the VPinFE device's readings.  The page only shows readings, and you cannot change anything from it.  The tiles refresh every two seconds, and the Processor, Memory and Graphics Processor tiles show the last ten minutes beneath the number.
 
-Nothing is measured while nobody is looking, so the history is made of the times someone had the page open.  Leave it open while you play and it has something to show afterward.  The readings live in memory and start over when VPinFE restarts.
+Nothing is measured while nobody is looking, so the history is made of the times someone had the page open.  Leave it open while you play and it has something to show afterward.  The history starts over when VPinFE restarts.
 
 ## The tiles
 
@@ -14,7 +14,7 @@ A tile with no reading shows a dash.
 
 ### Processor
 
-**Processor** is how busy the whole processor is.  The detail line gives its temperature where the computer reports one, then the load average for the last one, five and fifteen minutes, written like "load 1.2, 1.1, 0.9".  Temperature is only read on Linux, and only where the computer has a sensor.  Windows has no load average, so that part is left out there.
+**Processor** is how busy the whole processor is.  The detail line gives its temperature where the device reports one, then the load average for the last one, five and fifteen minutes, written like "load 1.2, 1.1, 0.9".  Temperature is only read on Linux, and only where the device has a sensor.  Windows has no load average, so that part is left out there.
 
 ### Memory
 
@@ -22,11 +22,11 @@ A tile with no reading shows a dash.
 
 ### Graphics Processor
 
-A computer with a graphics card gets a **Graphics Processor** tile for each card.  Two cards mean two tiles, never an average, since an average of two cards describes neither.  The card's name sits under the title and the number is labeled **Busy**.
+A device with a graphics card gets a **Graphics Processor** tile for each card.  Two cards mean two tiles, never an average, since an average of two cards describes neither.  The card's name sits under the title and the number is labeled **Busy**.
 
 Two detail lines follow, and anything the card does not report is left out:
 
-- What the card holds: memory in use of the total, and its temperature.  A card that shares the computer's memory has no total of its own and says "Memory {used} in use".
+- What the card holds: memory in use of the total, and its temperature.  A card that shares the device's memory has no total of its own and says "Memory {used} in use".
 - What it is using: power, clock speed and fan, such as "45 W, 1800 MHz, fan 40%".
 
 Hover the name to see the whole of it and which source took the reading.
@@ -35,7 +35,7 @@ When VPinFE cannot read a card, its tile says why in place of the numbers:
 
 | What it says | When |
 |---|---|
-| "No graphics card found" | The computer reports none |
+| "No graphics card found" | The device reports none |
 | "Graphics cards are not read on {system}" | VPinFE has no reader for that system |
 | "This card cannot be read" | The system lists the card and gives no figures for it |
 | "{tool} is not installed" | The reading needs nvidia-smi or nvtop and it is missing |
@@ -46,7 +46,7 @@ Where a tool would fix it, a link beneath the reason goes to its row under **Too
 
 **What's Busy** lists the five programs using the most processor, busiest first, each with its share and the memory it holds.  One app that runs several processes counts once.  VPinFE itself is listed as "VPinFE".
 
-On Linux and macOS a full core counts as 100, so a program using several cores can read well over 100.  On Windows it is a share of the whole machine, as in Task Manager.  A process owned by another user that the system will not let VPinFE read is left out.  The tile says "collecting" until it has a second reading to compare.
+On Linux and macOS a full core counts as 100, so a program using several cores can read well over 100.  On Windows it is a share of the whole device, as in Task Manager.  A process owned by another user that the system will not let VPinFE read is left out.  The tile says "collecting" until it has a second reading to compare.
 
 ### Free Space
 
@@ -63,9 +63,9 @@ A reading turns amber at 75% and red at 90%, and so do the bars in its history, 
 A thin line through the bars is a _mark_, and it shows where something started.  Hover it to read what it was and when.  Two kinds are marked:
 
 - A job starting, such as a library scan, a media fill, an import or a recording.  [Jobs](Jobs) lists them.
-- A table launching, which reads "Launched {name}" with the game's title.  A private game reads "Table launched" with no name, because whoever has the Console open is not necessarily meant to see what is being played.
+- A table launching, which reads "Launched {name}" with the game's title.  A private game reads "Table launched" with no name, because whoever has the Manager open is not necessarily meant to see what is being played.
 
-The page keeps the 24 newest marks inside the window.  A bulk run can start many jobs close together, and the oldest of them drop off first.  Until there are two readings a tile says "collecting" in place of the bars.
+Until there are two readings a tile says "collecting" in place of the bars.
 
 ## Finding things
 
@@ -76,7 +76,7 @@ The page keeps the 24 newest marks inside the window.  A bulk run can start many
 
 ## When a reading is missing
 
-A computer VPinFE cannot measure shows a note in place of the processor, memory, program and disk tiles.  The Graphics Processor tiles stay, since they are read by other means.  The note says "psutil is not installed, so this device cannot report its processor or memory" when the part that reads those is missing, and "This device cannot report its readings." for any other machine.  If readings fail while the page is open, it says "Could not read this device" with the reason beneath, and tries again on the next refresh.
+A device VPinFE cannot measure shows a note in place of the processor, memory, program and disk tiles.  The Graphics Processor tiles stay, since they are read by other means.  The note says "psutil is not installed, so this device cannot report its processor or memory" when the part that reads those is missing, and "This device cannot report its readings." for any other device.  If readings fail while the page is open, it says "Could not read this device" with the reason beneath, and tries again on the next refresh.
 
 ## When something looks wrong
 

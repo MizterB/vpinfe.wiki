@@ -2,23 +2,21 @@
 
 If your tables are in PinballX, PinballY or PinUP Popper, VPinFE can read that library and make a game folder for each table, with the media, ROMs and play history that go with it.  It also takes a plain folder of tables.
 
-You do this once when you move to VPinFE, or again to bring over a second library.  The import asks a few questions and shows you what it is going to do before it starts.  Most answers are already filled in from what it found, so a first import is mostly reading each page and pressing the forward button.
+You do this once when you move to VPinFE, or again to import a second library.  The import asks a few questions and shows you what it is going to do before it starts.  Most answers are already filled in from what it found, so a first import is mostly reading each page and pressing the forward button.
 
 ![the first page, Import a Library, with Coming From and Folder](images/importing-start.png)
 
 ## Where to start it
 
 - From the Tables step of [Setup](Setup), under **In another frontend**.
-- From **Import a Library** on **Settings > Library > Folders**, beside **Add a Folder**.  When a device has no folders yet, the button is in the notice that says so.
+- From **Import a Library** on **Settings > Library > Folders**, beside **Add a Folder**.
 
 If the button is missing, see [Extensions](Extensions): the Library Importer extension has to be on, and so does the Library feature.
 
 ## Before you start
 
 - Point the import at the program's own folder.  For PinballX or PinballY that is the folder holding `Databases`.  For Popper it is the folder holding `PUPDatabase.db`.
-- A library on another computer works if you can reach its folder, for example across a network share.  The old computer's paths are read as the ones on your share, and the summary says so with a line that starts "Reading".
 - Your tables are not changed when you import from PinballX, PinballY or Popper, because the import copies them unless you choose to move them.  A plain folder of tables gets a folder made for each loose table, where it lies.
-- Matching games to the Virtual Pinball Spreadsheet needs the catalog.  Without it the import still runs and every game comes in unmatched, which [Games](Games) shows how to fix.
 
 ## The pages
 
@@ -29,8 +27,6 @@ Each page opens with the answer the import worked out already chosen.  A page wi
 Under **Coming From**, choose PinballX / PinballY, PinUP Popper or **No frontend**, then give the **Folder**.
 
 - With **No frontend**, the **Folder** is not used here and the next page asks where your tables are.
-- A folder that does not look like the source you chose gets "That does not look like {source}", and you cannot go on.
-- A folder that cannot be reached says "That folder is not reachable from here".
 
 ### 2. Reading it as your source
 
@@ -114,15 +110,15 @@ The button says what it will do: **Copy N tables**, **Move N tables**, **Put N t
 
 ## After you press the button
 
-The import runs as a job, and you can leave the page.  The foot of the rail names the game it is on, and [Jobs](Jobs) shows the same.  **Stop** ends it after the game it is on.  What it has made so far stays.
+The import runs as a job, and you can leave the page.  The foot of the left menu names the game it is on, and [Jobs](Jobs) shows the same.  **Stop** ends it after the game it is on.  What it has made so far stays.
 
 When it ends, a notice says "Import finished", "Import finished - did not come across: {count}" or "Import stopped", with **View report**.
 
-A [Games](Games) or [Tables](Tables) list you have open shows the new games at that point, without a reload.  The one exception is when something is open in the panel, a row is selected or the search box has text.  Then the list keeps what you are doing, and **Reload from Disk** brings the new games in.
+A [Games](Games) or [Tables](Tables) list you have open shows the new games at that point, without a reload.
 
 ## The report
 
-The report opens from that notice, from **View Report** on the job in [Jobs](Jobs), and from the line beside **Import a Library** on the Folders page.  That line reads "{program}, {count} to look at" until everything is settled and "{program}, imported {when}" after.  **Open in Its Own Tab** keeps the report beside the Console while you work through it.
+The report opens from that notice, from **View Report** on the job in [Jobs](Jobs), and from the line beside **Import a Library** on the Folders page.  That line reads "{program}, {count} to look at" until everything is settled and "{program}, imported {when}" after.  **Open in Its Own Tab** keeps the report beside the Manager while you work through it.
 
 A strip of figures runs across the top: **Games Imported**, **Need a Look**, **Already in VPinFE** and **Left Behind**.  Click one to jump to its section.  Each section is a card of rows in three columns: the game, a note, and what you can do about it.
 
@@ -138,7 +134,7 @@ It is a to-do list, in the order you would work down it.
 - **Good to Know**:
   - **Already in VPinFE, Left Alone** has **Open** and **Add What These Are Missing**.
   - **DMD Positioned on Its Own** lists games whose DMD sits in a place of its own, with **Displays**.
-- **Left Behind** lists cabinet files the import found beside your library and did not bring across, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
+- **Left Behind** lists hardware setup files the import found beside your library and did not bring across, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
 - **Imported** shows tiles for what came across, and **Show All {count} in Tables** lists every game it made.
 
 A group longer than a few rows names the first few and ends with "{count} more", which opens the rest in [Tables](Tables).  [Filling-Media](Filling-Media) covers anything still missing.
@@ -156,3 +152,11 @@ You can run an import again.  Games already in VPinFE are left alone unless you 
 - "Needs {size}, but only {free} is free on {where}".  Choose a **Library Folder** with room.
 - A table came in without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
 - To import only a few tables, press **Select None** on the Tables page and select the ones you want.
+
+## Less common cases
+
+- The old device's paths are read as the ones on your share when the library is on another device you reach across a network share, and the summary says so with a line that starts "Reading".
+- Matching games to the Virtual Pinball Spreadsheet needs the catalog.  Without it the import still runs and every game comes in unmatched, which [Games](Games) shows how to fix.
+- A folder that does not look like the source you chose gets "That does not look like {source}", and you cannot go on.  A folder that cannot be reached says "That folder is not reachable from here".
+- When a device has no folders yet, **Import a Library** is in the notice that says so.
+- A [Games](Games) or [Tables](Tables) list with something open in the panel, a row selected or text in the search box keeps what you are doing when the import ends, and **Reload from Disk** brings the new games in.

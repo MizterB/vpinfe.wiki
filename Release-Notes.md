@@ -48,7 +48,7 @@ build and it changes how your library is stored - read the next section first.
   `Ähre` files under A instead of after Z, `Ölçek` under O, and a library of Japanese tables
   gets one letter group in the picker instead of one per kanji.
 - **Core** - VPinFE can ask before it quits or powers off the machine.  Off by default,
-  which is how it has always behaved; tick Ask Before Quitting or Powering Off on the Frontend settings
+  which is how it has always behaved; check Ask Before Quitting or Powering Off on the Frontend settings
   page, or set `[frontend] confirm`.  Closing the frontend never asks - those windows reopen
   from the Manager UI, so there is nothing to lose.  The question appears on whatever you
   used to ask - the cabinet asks on the cabinet, the remote page asks on your phone - and
@@ -115,7 +115,7 @@ build and it changes how your library is stored - read the next section first.
   bus instead of blocking the page that started it.
 - **Console** - A new interface, and what you now land on.  It is the control plane: one
   place for the library, media, devices and settings, with a table grid that can draw an image
-  in a column instead of a tick, and a media map laid out like a pinball machine so a
+  in a column instead of a check mark, and a media map laid out like a pinball machine so a
   game's coverage reads before any label does.  Column layouts are kept with the library, so they
   follow you between machines.  The Manager UI moves to `/manager` and is still there, because
   parts of the Console are unfinished.

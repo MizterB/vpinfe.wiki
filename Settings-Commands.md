@@ -2,7 +2,7 @@
 
 Use commands to get the room ready before the game is.  Dim the lights when VPinFE starts, mount a network drive before a table, switch a power strip off when you are done.  A _command_ is a program VPinFE runs for you at a set moment.
 
-There are two **Commands** pages in Settings, and both are covered here because they work the same way.  Back to [Settings](Settings).
+There are two **Commands** pages in [Settings](Settings), and they work the same way:
 
 - **Settings > VPinFE > Commands** runs commands when VPinFE itself starts and when it exits.
 - **Settings > Frontend > Commands** runs commands around every table, whichever launcher plays it.
@@ -40,7 +40,7 @@ Put the pipes and redirects inside the script, as above.
 
 ### Who they run as
 
-Both pages carry the same warning: "These run as whoever VPinFE is running as, so anyone who can reach this page can run anything that account can."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Console and change these fields can run a program on the machine, so treat access to this page that way.  [Settings-Network](Settings-Network) covers who can reach the Console.
+Both pages carry the same warning: "These run as whoever VPinFE is running as, so anyone who can reach this page can run anything that account can."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Manager and change these fields can run a program on the VPinFE device, so treat access to this page that way.  [Settings-Network](Settings-Network) covers who can reach the Manager.
 
 ### Waiting, and the limit
 
@@ -97,7 +97,7 @@ A command that fails here is logged and the rest still run.  There is nothing le
 
 ### No names on this page
 
-The names listed further down are for table commands.  A VPinFE start or exit has no table, so there is nothing to put in them, and one used by mistake is refused.  The one exception is a name an extension adds, which is offered under **When VPinFE Exits** when there is one.
+The names listed further down are for table commands.  A VPinFE start or exit has no table, so there is nothing to put in them, and one used by mistake is refused.
 
 ## Settings > Frontend > Commands
 
@@ -143,8 +143,6 @@ Two things decide whether they run at all.
 
 - They run only if at least one start command ran.  An exit command with no start command beside it never runs, however it is written.  If you only want something after a table, put a harmless start command in the start box.  On macOS and Linux that is `true`, a program that does nothing.  On Windows use `cmd /c exit 0`, or a script that exits at once.
 - They run even if the table never started.  A start command that ran and a table that then failed to open still gets its exit commands, so what was switched on is switched off.
-
-A launch that a required start command refused is the exception: the exit commands do not run then.  They run at the next VPinFE start, before **When VPinFE Starts**, and the log says "Finishing the commands a previous run left".  The same happens if VPinFE is killed while a table is running.
 
 ### Names you can use
 
@@ -234,3 +232,8 @@ The exit line runs only because the start line ran.  `{exit_code}` is 0 for a no
 - A command is cut off with "still running after".  It ran longer than **Give Each Command** allows.  Raise the limit, or start the long work in the background from a script and return at once.
 - A table did not start and the message says a command did not work.  **A Failure Stops the Launch** is on and a start command failed.  The log names the command and the reason.  Fix the command, or turn the switch off if it is only a courtesy.
 - A start command works in a terminal and not here.  Programs started by VPinFE do not have your terminal's settings, and a program your shell finds on its search path may not be on the one VPinFE has.  Write the full path to the program.
+
+## Less common cases
+
+- A name an extension adds is offered under **When VPinFE Exits** when there is one, even though that page takes no names otherwise.
+- When a start command that is required to succeed refuses a launch, the exit commands do not run then.  They run at the next VPinFE start, before **When VPinFE Starts**, and the log says "Finishing the commands a previous run left".  The same happens if VPinFE is killed while a table is running.

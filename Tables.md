@@ -1,6 +1,14 @@
 # Tables
 
-Open Tables when the question is about a file: which table a game starts, whether a newer version is out, whether the ROM is installed, which launcher plays it, whether the community has a script fix for it.  Each row is one table, usually a `.vpx` file in a game's folder.  A game with a desktop build and a VR build has two rows here and one on [Games](Games), so use Games for anything about the machine itself, such as its rating, its match or its media.
+A _table_ is one Visual Pinball file for a game, usually a `.vpx` in the game's folder.  Open **Tables** in the [Manager](The-Manager) when the question is about that file:
+
+- Which table a game starts
+- Whether a newer version is out
+- Whether the ROM is installed
+- Which launcher, the program that starts a table, plays it
+- Whether the community has a script fix for it
+
+A game with a desktop build and a VR build has two rows here and one on [Games](Games), so use Games for anything about the game itself, such as its rating, its match or its media.
 
 ![the Tables page with a table selected and its Table section open](images/tables-page.png)
 
@@ -8,7 +16,7 @@ The panel opens on **Table File**.  **Table** is the first column of every view,
 
 ## Views
 
-**View** picks the columns, and each view carries a one-line description.  The columns menu, sorting, filtering, pinning and your own saved views are the same on every grid in the Console, and [Grids-and-Panels](Grids-and-Panels) describes them.
+**View** picks the columns, and each view carries a one-line description.  The columns menu, sorting, filtering, pinning and your own saved views are the same on every grid in the Manager, and [Grids-and-Panels](Grids-and-Panels) describes them.
 
 | View | Answers | Columns after **Table** |
 |---|---|---|
@@ -32,17 +40,17 @@ The columns menu groups them as **Game**, **Table**, **In this library**, **Asse
 - **Default Table** reads **Automatic** on the table the frontend plays because it is the newest you added, and **Locked** on one you chose.  A game with one table is blank.
 - **Hidden** is checked where the frontend does not offer the table, and **Missing** where the file is not on disk.
 - **Script Fix** reads **Has a Fix** where the community has a script fix for the table.  It is blank until you have pressed **Check Scripts**, and is under **Table** in the columns menu.
-- **File** is the table file, last and widest, because the part that tells two tables of one game apart is at the end of the name.
+- **File** is the table file, last and widest.
 
 The **Assets** view has a column for each kind of file a table can hold of its own: **B2S**, **Table INI**, **Table Script**, **Point of View** and **Score View Layout**.  Only the kinds your library collects are listed.  A solid mark is a file named for this table, a hollow mark is one the whole game shares, and no mark means none.  The filter offers **This table**, **All tables**, **Stand-in** and **Missing**.  [Media](Media) explains those four words, and [Assets](Assets) what each kind is.
 
-The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the script** or **Not used**, and **Not parsed yet** until the scan reaches that table.  On a settled library nothing stays unparsed, so the third state means the scan is still running.
+The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the script** or **Not used**, and **Not parsed yet** until the scan reaches that table.
 
 Rearrange the columns and filters and keep the result as a view of your own with **Save As…**, which [Grids-and-Panels](Grids-and-Panels) covers.
 
 ## Lines above the grid
 
-Up to three lines sit above the grid, each only while it has something to say.
+Up to three notices can show above the grid.
 
 - The metadata line, the same as on [Games](Games).  **Show** opens **Metadata** under **Settings > Library**, which [Settings-Library](Settings-Library) covers.
 - "{count} games have no table".  A game with no table has no row here, because this grid lists files.  **Show** opens [Games](Games) on **No Tables**, and a game added from [Discovery](Discovery) starts there.
@@ -59,7 +67,7 @@ Right-click a row for the menu, or select rows and use the menu in the foot.  Th
 | **Make Default** | Makes this the table the game offers.  Not offered on a hidden table or one whose file is gone, and the panel gives the reason.  Gray with "One at a time" when several rows are selected. |
 | **Lock to this table** | On the default of a game with more than one table.  Keeps a table you add later from taking its place. |
 | **Unlock: VPinFE picks the newest** | On a locked default.  The game follows the newest table again. |
-| **Hide** and **Unhide** | Leaves the table out of the frontend, collections and the Remote, or offers it again.  The file stays on disk.  Hiding the default hands the game to another table, and hiding the last one takes the game out of the frontend.  Both have **Undo**. |
+| **Hide** and **Unhide** | Leaves the table out of the frontend, collections and [the Remote](The-Remote), or offers it again.  The file stays on disk.  Hiding the default hands the game to another table, and hiding the last one takes the game out of the frontend.  Both have **Undo**. |
 | **Extract Script** | Saves the table's script as a `.vbs` beside it, which the table then runs, so you can patch it. |
 | **Delete Script** | Removes that `.vbs`, after asking, and the table goes back to the script inside its `.vpx`.  Anything the file held, a patch or an edit, goes with it. |
 | **Reset Play Record** | Clears this table's plays and keeps its rating and tags.  The game's own record is untouched, and **Reset game's play record** clears that instead. |
@@ -75,9 +83,9 @@ Choose **Updates**.  Every row is a table the spreadsheet lists a newer version 
 
 ## Script fixes
 
-The community publishes script fixes that let a table run under Standalone, which is Visual Pinball Standalone, the build that runs on Linux and macOS.  A fix is a `.vbs` the launcher runs in place of the script the table ships with, the same kind of file **Extract Script** makes.  VPinFE matches a fix to the script a table really runs and not to its name, because one script appears under many file names and a fix is right only for the bytes it was built against.
+The community publishes script fixes that let a table run under Standalone, which is Visual Pinball Standalone, the build that runs on Linux and macOS.  A fix is a `.vbs` the launcher runs in place of the script the table ships with, the same kind of file **Extract Script** makes.  VPinFE matches a fix to the script a table really runs and not to its name, so you are only offered a fix that fits.
 
-**Check Scripts**, in the foot, asks the community index whether it has fixes for your tables.  Nothing is asked until you press it, because it is a request to another server.  It checks one table of each game, the one the game starts.  A table whose script nothing has read yet has nothing to match and is not counted as checked.  The answer is one of three:
+**Check Scripts**, in the foot, asks the community index whether it has fixes for your tables.  It goes online only when you press it.  It checks one table of each game, the one the game starts.  A table whose script nothing has read yet has nothing to match and is not counted as checked.  The answer is one of three:
 
 - A notice above the grid, such as "3 of 40 can take a published fix: Attack from Mars, Medieval Madness, Twilight Zone", with **Show** and **Fetch**.  It names the first three, then "and more".
 - "Nothing published matches your tables (40 checked)", with how many already run a `.vbs` of their own.
@@ -85,7 +93,7 @@ The community publishes script fixes that let a table run under Standalone, whic
 
 **Show** opens Tables on the tables with a fix, one row per game.  Clear the **Script Fix** filter to see the whole list again.  **Fetch** asks "Fetch fixes for 3 tables?" first, then runs as a job named **Table Script Fixes** in [Jobs](Jobs).  It fetches for the games the check offered and no others, saves each fix as a `.vbs` beside its table, and leaves a table that already has one alone.  A game whose folder cannot be written is skipped, and the job says so.
 
-Once a fetch begins, the Console forgets the check, because the offers no longer say what is left.  The notice and the Overview row go until the next **Check Scripts**.  To take a fix for a table that runs its own `.vbs`, use **Delete Script** on it first and check again.  **Delete Script** on a fixed table also undoes the fix.
+Once a fetch starts, the notice and the Overview row go until you press **Check Scripts** again.  To take a fix for a table that runs its own `.vbs`, use **Delete Script** on it first and check again.  **Delete Script** on a fixed table also undoes the fix.
 
 [Overview](Overview) has a **Table Script Fixes** row under **Needs You** that counts the tables the last check found a fix for.  A click opens Tables on them and its icon is **Fetch**.  It is not there until someone has pressed **Check Scripts**, and **Dismiss** in its menu sets it aside until another table has a fix published.
 
@@ -98,14 +106,14 @@ Select a table and the panel gains **Table** and **Settings** beside the game's 
 The block headed **Tables** (**Table** for one) lists each table the game holds.
 
 - A round mark on the left shows which table the game offers.  A filled mark is the one it offers, and hovering says why.  An empty mark on another table is a button: click it to make that table the default.  The mark is gray on a table that cannot be, with the reason.
-- After the name come only the things that tell two rows apart, such as the version and author, and the file name where two rows match on both.
+- After the name, each row shows the version and author, or the file name if those match.
 - **Locked** with a padlock appears on a default you chose.  Where VPinFE picked it, the grid says **Automatic**.
 - A chip marks each exception and none the ordinary case: **Missing** when the file is gone, **Hidden**, and the launcher's name when it is not the one most of the game's tables use.
 - Under the name, in quiet type, is the release it is matched to: version, up to three authors, and what it is a mod of.  A mod of a table the library holds is a link to it.  One it does not hold says **Missing** and links to the release on VPS.
 
-Each row has buttons.  A padlock locks or unlocks the default.  A link opens the release picker, gray until the game is matched to VPS.  **Play This Table** starts this one table whichever is the default.  **Copy it in** and **Forget** appear only on a table that plays from outside the folder or is gone.  **Add Table…** under the rows opens the source picker described in [Adding-Tables](Adding-Tables).  When the new table becomes the default because it is the newest, the Console offers **Keep {table}**, which locks the game to the one it played before.
+Each row has buttons.  A padlock locks or unlocks the default.  A link opens the release picker, gray until the game is matched to VPS.  **Play This Table** starts this one table whichever is the default.  **Copy it in** and **Forget** appear only on a table that plays from outside the folder or is gone.  **Add Table…** under the rows opens the source picker described in [Adding-Tables](Adding-Tables).  When the new table becomes the default because it is the newest, the Manager offers **Keep {table}**, which locks the game to the one it played before.
 
-The release picker lists the builds VPS holds for the game, each with its picture, version, format, makers and how long ago it was updated, and a mod sits under its base.  Above it your file's name and what the file says about itself are shown, so you can tell which build you hold.  Pick one to match the table to it, or **Clear** to take the match back.
+The release picker lists the builds VPS holds for the game, with a mod under its base.  Each shows its picture, version, format, makers and how long ago it was updated.  Above it your file's name and what the file says about itself are shown, so you can tell which build you hold.  Pick one to match the table to it, or **Clear** to take the match back.
 
 ### Table
 

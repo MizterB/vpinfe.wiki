@@ -1,6 +1,10 @@
 # VPinFE
 
-VPinFE is a frontend for Visual Pinball and a Console for looking after the library behind it.  You pick a game and play it in the frontend.  You match games to the Virtual Pinball Spreadsheet, fill in artwork, build collections and set the machine up in the Console, which opens in a browser.
+VPinFE is much more than a frontend.  It is the center of your virtual pinball experience: it looks after your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want, on a desktop, a laptop or a full cabinet.
+
+It is open by design.  It follows the community's folder layout, works with the Virtual Pinball Spreadsheet, VPinMediaDB, DOF and the real DMDs, and has room for themes, extensions and your own programs through an HTTP API.  Visual Pinball is the program it starts most often, and a launcher can start any other.
+
+Getting started takes a few minutes.  [Install it](Installation), answer a few questions in [Setup](Setup) and pick a game.  The Manager, its library and settings pages, opens in your browser for everything after that.
 
 ![the frontend on a desktop, showing the wheel of games](images/hero-desktop.png)
 
@@ -31,11 +35,11 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 - [Changing-Many-Tables](Changing-Many-Tables) - change a setting on a whole selection at once.
 - [Players-and-High-Scores](Players-and-High-Scores) - who is playing, and what they scored.
 - [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) - send games to a mobile device.
-- [Backing-Up-and-Moving](Backing-Up-and-Moving) - back up, restore and move to another computer.
+- [Backing-Up-and-Moving](Backing-Up-and-Moving) - back up, restore and move to another device.
 
-## The Console
+## The Manager
 
-[The-Console](The-Console) is the tour, and [Grids-and-Panels](Grids-and-Panels) explains the grid and panel most of its pages share.  The pages it opens are [Overview](Overview), [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags), [Players](Players), [Launchers](Launchers), [Themes](Themes), [Settings](Settings), [Devices](Devices), [Metrics](Metrics), [Logs](Logs), [Jobs](Jobs), [Backups](Backups) and [About](About).  [Community](Community) joins them when an extension offers a list, and [Extensions](Extensions) is on Settings.
+[The-Manager](The-Manager) is the tour, and [Grids-and-Panels](Grids-and-Panels) explains the grid and panel most of its pages share.  The pages it opens are [Overview](Overview), [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags), [Players](Players), [Launchers](Launchers), [Themes](Themes), [Settings](Settings), [Devices](Devices), [Metrics](Metrics), [Logs](Logs), [Jobs](Jobs), [Backups](Backups) and [About](About).  [Community](Community) joins them when an extension offers a list, and [Extensions](Extensions) is on Settings.
 
 ## The frontend
 
@@ -46,8 +50,8 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 - [Screens](Screens) - one display for each part of the frontend.
 - [Controls](Controls) - keyboard, encoder and flipper buttons.
 - [DOF-and-Real-DMD](DOF-and-Real-DMD) - solenoids, shakers, lights and a real DMD.
-- [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network) - the name, features and addresses of each machine.
-- [Several-Machines](Several-Machines) - a cabinet and the computer you manage it from.
+- [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network) - the name, features and addresses of each device.
+- [Several-Devices](Several-Devices) - one device that holds the library and another you play on.
 - [Shutdown-and-Reboot](Shutdown-and-Reboot) - power off and restart from the frontend.
 
 ## Reference

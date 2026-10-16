@@ -1,6 +1,6 @@
 # Collections
 
-Collections are how you get a Williams list or a kids' list onto the wheel.  A _collection_ is a named group of games that the frontend offers as a list to browse.  Open **Collections** to make one from the games of one maker, the ones your family likes or the ones you have not tried yet.  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
+Collections are how you get a Williams list or a kids' list onto the wheel, the list of games you scroll through in the frontend, the part of VPinFE you play on.  A _collection_ is a named group of games that the frontend offers as a list to browse.  **Collections** is where you make one, from the games of one maker, the ones your family likes or the ones you have not tried yet.  It is under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
 
 ![the Collections page with a smart collection open on its Games section](images/collections-page.png)
 
@@ -47,7 +47,7 @@ The bar, the columns menu, the sort and filter controls and your own views work 
 
 ### Putting them in order
 
-Sorting by a column is for looking.  The order the frontend lists collections in is its own, and you set it by dragging a row, or by **Move Up**, **Move Down** and **Move to Top** in the row's menu.  While the grid is sorted by a column the arrangement is locked, and the grid tells you to clear the sort to arrange.  Sorting never changes the frontend's order.
+Sorting by a column is for looking.  The order the frontend lists collections in is its own, and you set it by dragging a row, or by **Move Up**, **Move Down** and **Move to Top** in the row's menu.  While the grid is sorted by a column you cannot rearrange it, so clear the sort first.  Sorting never changes the frontend's order.
 
 ### Row actions
 
@@ -83,7 +83,7 @@ Select a collection to open it in the panel.  The header names it and says wheth
 
 A smart collection's rules are rows, and a game must satisfy all of them.  A sentence under the rows says what they mean in words, such as "Every game where manufacturer is “Williams”, plus 2 you added, minus 1 you removed".  A collection with no complete rule says "Add a rule to choose games".
 
-**Add a Rule** offers the fields a rule can be about: **Letter**, **Game Theme**, **Type**, **Manufacturer**, **Year**, **Rating**, **Tags**, **Favorite** and **Played**.  A field that already has a row is not offered again, and a field is left out when the library has nothing for it to ask, so a library with no tags has no **Tags**.  The close button at the end of a row takes the rule away.
+**Add a Rule** offers the fields a rule can be about: **Letter**, **Game Theme**, **Type**, **Manufacturer**, **Year**, **Rating**, **Tags**, **Favorite** and **Played**.  A field that already has a row is not offered again, and a field is not offered when the library has no values for it, so a library with no tags has no **Tags**.  The close button at the end of a row takes the rule away.
 
 | Field | Asks |
 |---|---|
@@ -106,7 +106,7 @@ An empty collection offers two ways to fill it: **Add Games** to pick them by ha
 
 ### A draft until you save
 
-A change to the rules is a draft.  The frontend keeps showing the saved rules while the panel shows a bar at the foot with **Not saved**, how many games match, and how many would join or leave, such as "6 games match · 2 join · 1 leaves".  **Save Rules** applies the draft and **Cancel** drops it.  Read the match count before you save, since it is the quickest way to catch a rule that is too wide or too narrow.  A draft that finds nothing says so.
+A change to the rules is a draft.  The frontend keeps showing the saved rules while the panel shows a bar at the foot with **Not saved**, how many games match, and how many would join or leave, such as "6 games match · 2 join · 1 leaves".  **Save Rules** applies the draft and **Cancel** drops it.  Read the match count before you save.  A draft that finds nothing says so.
 
 Saving with every rule taken away opens **Remove Rules**, because a collection with no rules is hand-picked.  It asks what to keep: the games it found, or only the ones you added (or none, if you added none).
 
@@ -114,7 +114,7 @@ A hand-picked collection says it has no rules and holds only the games you add, 
 
 ## Order and limit
 
-**Order** sets how the list is sorted: **Title**, **Year**, **Rating**, **Date Added**, **Last Played**, **Play Count** or **Play Time**, each with a direction such as "Newest first".  A hand-picked collection can also use **Custom Order**, where you drag games into the sequence you want.  An extension that ranks tables, such as [Community](Community), can add orders of its own, and a ranked order says "In title order until it runs again" while its extension is not running.
+**Order** sets how the list is sorted: **Title**, **Year**, **Rating**, **Date Added**, **Last Played**, **Play Count** or **Play Time**, each with a direction such as "Newest first".  A hand-picked collection can also use **Custom Order**, where you drag games into the sequence you want.  An [extension](Extensions) that ranks tables, such as [Community](Community), can add orders of its own, and a ranked order falls back to title order while its extension is not running.
 
 **Show at most** caps how many games the collection holds, and blank means no cap.  Games past the cap stay in the list under a line that says they are not shown in the frontend, with the limit.  Sorted by **Rating** with a cap of 25, you get a top 25.
 
@@ -133,7 +133,7 @@ Under the order bar are the collection's games, each with its picture, name, mak
 
 **Add to Collection** on [Games](Games) adds the games you selected to a collection.  The picker lists collections with **Recent** ones first, **More Collections...** for the rest and **Find a collection** to filter a long list.  **New Collection...** makes one on the spot, starting with what you are adding.
 
-The answer says what happened to each game, and how many were already in it, since nothing is added twice.
+A notice says how many games were added and how many were already in it.
 
 ## Making the ones people usually want
 

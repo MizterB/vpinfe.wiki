@@ -1,6 +1,6 @@
 # Backups
 
-You open **Backups** to see what copies VPinFE is holding, to bring one back after a mistake, or to clear them out.  VPinFE takes one by itself before it changes something it cannot easily undo: when it upgrades a file, edits one, imports over one, resets or restores one, turns a picture or video, or updates a theme.  **Back Up Now...** takes one whenever you ask.
+You open **Backups** to see what copies VPinFE is holding, to bring one back after a mistake, or to clear them out.  VPinFE takes one by itself before it changes something it cannot easily undo, and the **Reason** column says which change.  **Back Up Now...** takes one whenever you ask.  **Backups** is under **System** in the left menu of the [Manager](The-Manager).
 
 You do not have to do anything for the automatic ones.  They are why the answer to "can I get that back?" is nearly always yes.  Most visits here are to look, and to restore when something went wrong.
 
@@ -8,7 +8,20 @@ You do not have to do anything for the automatic ones.  They are why the answer 
 
 ## The list
 
-There is one row per copy, newest first, with its **Name** (what it is a copy of), **Kind**, **Taken**, **Reason**, **Note**, **Written by**, **Size** and whether the **Original gone**.  **Search copies** filters the list as you type, and the line under it counts the copies and the disk they take.
+There is one row per copy, newest first:
+
+| Column | What it shows |
+|---|---|
+| **Name** | What the copy is of |
+| **Kind** | What sort of file it holds, such as a game's info, media or a theme, and **Backup** for one you took yourself |
+| **Taken** | When, in your time, with UTC when you hover the cell |
+| **Reason** | What led to the copy, below |
+| **Note** | What you wrote when you took the backup |
+| **Written by** | The VPinFE version that wrote the file the copy holds, which matters when you are going back from a newer version |
+| **Size** | The disk the copy takes |
+| **Original gone** | Whether what the copy was taken of is no longer here |
+
+**Search copies** filters the list as you type, and the line under it counts the copies and the disk they take.
 
 Under the toolbar, a line says "Kept in" and the folder holding the copies, with **Change** beside it.  **Change** opens **Settings > VPinFE > Backups**, where **Backups Folder** is the setting.  If something is wrong with the folder, the line says what.
 
@@ -24,10 +37,6 @@ The views narrow the list by what the copy is of:
 | **Themes** | The version of a theme kept before an update |
 | **VPinFE** | VPinFE's own settings, collections, devices and players |
 | **Yours** | The backups you took with **Back Up Now...** |
-
-**Kind** says what sort of file the copy holds: a game's info, a launcher's settings, media, an asset, a theme, settings, collections, devices, players or records, and a **Backup** for one you took yourself.
-
-**Taken** is in your time, and hovering a cell shows UTC.  **Written by** is the VPinFE version that wrote the file the copy holds, which matters when you are going back from a newer version.  **Size** is the disk the copy takes.
 
 ### Reason
 
@@ -64,7 +73,7 @@ A backup you took has a **Note** you can edit afterward, and a **Contents** list
 
 ## Taking one
 
-Take one before anything you would not enjoy repeating: a big edit across many games, an import, a move to a new computer.  [Backing-Up-and-Moving](Backing-Up-and-Moving) covers the move.
+Take one before anything you would not enjoy repeating: a big edit across many games, an import, a move to a new device.  [Backing-Up-and-Moving](Backing-Up-and-Moving) covers the move.
 
 **Back Up Now...** opens a dialog.
 
@@ -72,16 +81,16 @@ Take one before anything you would not enjoy repeating: a big edit across many g
 - **Name** starts as your choice and follows it until you type your own.
 - **Note** is optional.  It shows in the **Note** column, so write what you are about to do.
 
-Press **Back Up**.  It says **Backed up**.  If there is nothing to keep, it says "There is nothing to put in a backup".
+Press **Back Up**.  If there is nothing to keep, it tells you so.
 
 ## Restoring
 
 Select a copy and press **Restore...** from its menu.  It puts the copy back where it came from.
 
 - A restore keeps a copy of what it replaces, with the reason **Restore**.  When it replaced something, an **Undo** is offered that puts back what was there before.
-- Restoring VPinFE's own records, or a backup that contains them, restarts VPinFE.  It asks first: "VPinFE restarts to put its records back."  The Console follows it to its address afterward.
+- Restoring VPinFE's own records, or a backup that contains them, restarts VPinFE.  It asks first, and the Manager follows it to its address afterward.
 - To restore several, select them and press **Restore...**.  It asks "Restore N copies?" and puts them all back.  Anything that could not go back is listed in a warning, with the reason.
-- While a table is playing, a restore is refused: "A table is playing. Put the copy back when it has closed."
+- While a table is playing, a restore is refused until the table has closed.
 - A copy whose original is gone cannot be restored, and the menu says _What it was taken of is gone_.
 
 To undo a mistake on one game, choose the **Games** view, find the game and **Restore...** its newest copy.  An edit made inside VPinFE leaves one.
@@ -116,7 +125,7 @@ If the new folder cannot hold the copies yet, the question says so and offers on
 
 ## When something looks wrong
 
-- No copies.  The page says "No copies yet. VPinFE keeps one when it upgrades, restores or resets something, and Back up now keeps one on request."
+- No copies.  Nothing has been upgraded, restored or reset yet, and you have taken none.
 - **Restore...** is unavailable.  The original is gone, or a table is playing.
 - A restore asks to restart.  It includes VPinFE's records, and it puts them back as VPinFE closes.
 - Backups are missing after you changed the folder.  You chose **Leave them**, and the old folder is no longer listed.  Change the setting back to see them again.

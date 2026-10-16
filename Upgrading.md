@@ -1,6 +1,6 @@
 # Upgrading
 
-You run an earlier VPinFE and want to move to 3.x.  Start 3.x and it reads what you have and upgrades it on its first start.  Your games, tables, media and collections stay where they are.  VPinFE keeps a copy of everything it rewrites, so you can go back from the Console if you change your mind.
+You run an earlier VPinFE and want to move to 3.x.  Start 3.x and it reads what you have and upgrades it on its first start.  Your games, tables, media and collections stay where they are.  VPinFE keeps a copy of everything it rewrites, so you can go back from the Manager if you change your mind.
 
 ## Before you upgrade
 
@@ -8,19 +8,19 @@ You run an earlier VPinFE and want to move to 3.x.  Start 3.x and it reads what 
 2. Close the earlier VPinFE.
 3. Get 3.x as [Installation](Installation) describes, and start it.
 
-The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Console opens.  It happens once.
+The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Manager opens.  It happens once.
 
 Setup does not run for an upgraded install, because your answers are already there.  **Settings > VPinFE > This Device > Setup > Open** asks the same questions when you want them.
 
 ## What you see
 
-The first time you open the Console, a window called **What's New** opens over it, with up to three parts you read in turn and end with **Done**:
+The first time you open the Manager, a window called **What's New** opens over it, with up to three parts you read in turn and end with **Done**:
 
 - **What changed** is the release notes for the version you are now running.
 - **What it did to your files** says what VPinFE changed in your library, with a count for each, such as "N games' metadata brought onto the current format" under **Game Metadata**.  A game whose metadata was changed has the copy it had before beside it.
 - **What needs you** lists any step an update asks you to take, when it has one.
 
-A part with nothing to say is left out.  However you close the window, it counts as read and does not open again.  To see it again, press **What's New** on [About](About).  The frontend's own window never shows it, since nobody at the cabinet is reading notes.
+A part with nothing to say is left out.  However you close the window, it counts as read and does not open again.  To see it again, press **What's New** on [About](About).  The frontend's own window never shows it, since nobody playing is reading notes.
 
 ## What the first start changes
 

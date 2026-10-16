@@ -1,12 +1,12 @@
 # Settings
 
-Find the group below and follow its link.  A change saves the moment you make it.  There is no Save button and no Apply.
+Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.
 
-Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which, and [Setup](Setup) asks the first time.  Every setting with its default is in [Settings-Reference](Settings-Reference).
+Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings-Reference](Settings-Reference).
 
 ![Settings with the groups listed on the left and a page open](images/settings-page.png)
 
-Most cabs run on the defaults for **Network**, **Tools** and **Browser** and never open them.
+Most installs run on the defaults for **Network**, **Tools** and **Browser** and never open them.
 
 ## When a change takes effect
 
@@ -27,10 +27,10 @@ The install itself.
 |---|---|
 | **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [Settings-This-Device](Settings-This-Device) also covers **Logging** and **Backups**. |
 | **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
-| **Security** | Who is signed in, the authenticator app, tokens for scripts, the networks and proxies whose traffic is encrypted, and HTTPS.  [Security](Security) |
+| **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
 | **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already taken.  See also [Backups](Backups). |
-| **Console** | How the Console looks here.  [Settings-Console](Settings-Console) |
+| **Manager** | How the Manager looks here.  [Settings-Manager](Settings-Manager) |
 | **Commands** | Commands to run when VPinFE starts and when it exits.  [Settings-Commands](Settings-Commands) |
 | **Tools** | The programs VPinFE runs for a job.  [Settings-Tools](Settings-Tools) |
 
@@ -74,7 +74,7 @@ Each extension has a page of its own.  See [Extensions](Extensions).
 
 ## Quick answers
 
-- To keep the Console to this device, set **HTTP Address** to 127.0.0.1 on **Network** and restart.
+- To keep the Manager to this device, set **HTTP Address** to 127.0.0.1 on **Network** and restart.
 - To stop the frontend asking before it quits, turn off **Ask Before Quitting or Powering Off** under **Frontend > Behaviors**.
 - To fetch media for new games in the background, turn on **Get Media for New Games** under **Library > Automatic**.
 - To stop hearing about a check you do not care about, turn it off under **Library > Audit**.
