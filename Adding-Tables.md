@@ -48,7 +48,7 @@ Use this when you have the table file but want to say which game it belongs to, 
 
 ![the Add a Table dialog with its three tabs](images/adding-add-table.png)
 
-- **Upload** takes a table dropped on it, or **Choose Files** or **Choose a Folder** on the device you are using.  Its extras can come along: the dialog says so, "Its backglass, INI, script and point of view can come along".  What you send goes through the same plan as a drop.
+- **Upload** takes a table dropped on it, or **Choose Files** or **Choose a Folder** on the device you are using.  Its extras can be added with it: the dialog says so, "Its backglass, INI, script and point of view can be added with it".  What you send goes through the same plan as a drop.
 - The tab named for the device VPinFE runs on browses that device's folders.  Use it when the table is already on that device, or on a share it can see.  It has two ways to take the file:
   - **Copy Into This Game** puts the file in the game's folder, so the game is complete on its own.  It moves, backs up and exports as one folder.
   - **Use It Where It Is** plays the file from where it is, on a share, another drive, or one file two games use.  It won't play while that place is away, and it doesn't travel with the game.

@@ -23,7 +23,7 @@ One row for each job, newest first, up to the last 500.
 |---|---|---|
 | **What ran** | The kind of work, or the name a job gives itself.  It stays in view when you scroll sideways. | Text, "Contains" |
 | **Started** | When the job began, in your time | None |
-| **Took** | How long it ran, or how long so far while it runs: "Under a second", "{seconds} s", "{minutes} min {seconds} s" or "{hours} h {minutes} min" | None |
+| **Duration** | How long it ran, or how long so far while it runs: "Under a second", "{seconds} s", "{minutes} min {seconds} s" or "{hours} h {minutes} min" | None |
 | **Outcome** | How it went | A list of the five outcomes to check, each with a count |
 | **Detail** | What went wrong, what it is doing now, or what it did.  It ends in a **View Report** link on a job that kept a report. | Text, "Contains" |
 

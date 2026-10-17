@@ -37,7 +37,7 @@ VPinFE never deletes a backup you take to make room, and you can edit its **Note
 Select a backup and choose **Restore...**.  It asks first, then restores every part it can.  A part that has nowhere to go is listed, with the reason, under "Some could not go back".
 
 - A game's details go back to the game with the same id.  What they replace is kept as a copy.
-- Your records wait until VPinFE restarts.  The dialog says "VPinFE restarts to put its records back".
+- Your records wait until VPinFE restarts.  The dialog says "VPinFE restarts to restore its records".
 - A launcher's settings go back only to a launcher with the same id on this device, and not while a table is playing.  Close the table first.
 
 To restore one part, open the backup, search under **Search this backup**, and restore that part alone.  A restore keeps a copy of what it replaced, so a wrong restore can be undone.
@@ -54,7 +54,7 @@ A folder that is missing or cannot be written to is refused, so a share that is 
 2. Copy your library folders to it.  Copy each game's whole folder, so its id comes with it.  A backup of the library to a drive or a share is the same copy.
 3. Copy the backup file into the new device's backups folder, the one named under **Backups Folder**.  It appears on the Backups page.  Or point **Backups Folder** at the share that holds it.
 4. Under **Settings > Library > Folders**, add the library folders as they are on this device, so the restore can find each game by its id.
-5. On [Backups](Backups), select the **Everything** backup and choose **Restore...**.  VPinFE restarts to put its records back.
+5. On [Backups](Backups), select the **Everything** backup and choose **Restore...**.  VPinFE restarts to restore its records.
 6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore replaced the paths you added with the ones the old device had.  Set them to where the folders are on this device.
 7. Reinstall your themes on [Themes](Themes).  If you made your own themes, extensions or player pictures, copy those folders over from the old config folder.
 
