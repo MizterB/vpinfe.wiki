@@ -10,7 +10,7 @@ You tag a game from the **Yours** group of the **Game** section of its panel on 
 
 Tags are case sensitive, so sci-fi and Sci-Fi are two tags, and a collection that matches one misses the other.  Spaces are tidied: leading and trailing spaces are dropped and a run of spaces becomes one.  This page finds the pairs that differ only in case or spacing and joins them.
 
-When a pair exists, a card appears above the list headed "These look like the same tag".  Each row lists the spellings with their counts, such as "sci-fi (14) · Sci-Fi (3)", and has a **Merge** button.  The most-used spelling is the one that is kept, and when two have the same count the one that sorts first wins.  Press **Merge** and a confirm lists each spelling that goes, with its count.  **Merge** confirms, and Enter does not, because this cannot be undone.  The notice afterward gives the number of games whose tags changed, and the card goes when no pair is left.
+When a pair exists, a card appears above the list headed "These look like the same tag".  Each row lists the spellings with their counts, such as "sci-fi (14) · Sci-Fi (3)", and has a **Merge** button.  The most-used spelling is the one that is kept, and when two have the same count the one that sorts first wins.  Press **Merge** and a confirm lists each spelling that is removed, with its count.  **Merge** confirms, and Enter does not, because this cannot be undone.  The notice afterward gives the number of games whose tags changed, and the card is removed when no pair is left.
 
 The **Two Spellings** view shows the same pairs side by side in the list.  Tags that an [extension](Extensions) supplies are never on the card.
 
@@ -33,13 +33,13 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 |---|---|
 | **Everything** | Every tag, carried or only written down |
 | **Two Spellings** | One word spelled more than one way, side by side, with **Spelled As** beside the tag.  Ordered by the word they share, then by how many games carry each |
-| **Unused** | Tags on no game and no table, because they were never used or were left behind |
+| **Unused** | Tags on no game and no table, because they were never used or are no longer used |
 
 ### The columns
 
 | Column | What it holds |
 |---|---|
-| **Tag** | The tag, as a chip in the color it wears.  Pinned to the left |
+| **Tag** | The tag, as a chip in its color.  Pinned to the left |
 | **Description** | What the tag is for |
 | **Games** | How many games carry it |
 | **Tables** | How many tables carry it of their own, apart from their game's |
@@ -54,7 +54,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 
 **New tag...** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
 
-A tag written down this way has 0 **Games** and sits in **Unused** until a game gets it.  Writing the words down first is a good way to settle on a vocabulary before you start tagging, because the picker on a game offers the words that exist.
+A tag written down this way has 0 **Games** and is in **Unused** until a game gets it.  Writing the words down first is a good way to settle on a vocabulary before you start tagging, because the picker on a game offers the words that exist.
 
 ## The panel
 
@@ -71,17 +71,17 @@ Select a tag.  The title is the tag, and under it is how widely it is used: "On 
 
 The section is headed "Games ({count})" with how many games carry the tag.  It lists them by name, and selecting one goes to it on [Games](Games).  A tag that is on tables of their own adds a **Tables** group beneath, and selecting one goes to it on [Tables](Tables).  Games that carry the tag because an extension put it there are listed too.
 
-A tag that is gone from the library, for example one deleted from another window, leaves the panel saying "No longer in this library".
+A tag that is no longer in the library, for example one deleted from another window, leaves the panel saying "No longer in this library".
 
 ## Renaming, merging and deleting
 
 A tag's row menu, the panel's menu and the menu for a selection offer the same actions, except that the panel has no **Rename…**, because there you rename by typing in **Tag**.  Right-click a row to open its menu.  Right-click one of several checked rows and the menu acts on all of them.
 
-Renaming, merging and deleting change every game and table that carries the tag, and the tag's description and color go with it.
+Renaming, merging and deleting change every game and table that carries the tag.  A rename keeps the tag's description and color, and deleting removes them.
 
 **Rename…** asks for the new name in a field labelled **Tag**, and **Rename** or Enter confirms.  If the name you give is already a tag, a confirm asks "Merge into “{into}”?"  Say yes and the two become one, and the kept tag keeps its own description and color, or takes the renamed tag's if it had none.  Say no and nothing changes.  If you checked several tags, each gets its own dialog in turn, headed "2 of 5" and so on, with **Skip** and **Stop** in place of Cancel.  **Skip** leaves that tag as it was and goes on, and **Stop** ends the run.  Tags already done stay done.
 
-**Merge Into** offers every other tag alphabetically.  Pick one and every game carrying any of the checked tags carries that one instead.  One confirm lists each tag that goes with its count, however many you checked, and it cannot be undone.  Afterward the panel follows to the tag you merged into.
+**Merge Into** offers every other tag alphabetically.  Pick one and every game carrying any of the checked tags carries that one instead.  One confirm lists each tag that is deleted with its count, however many you checked, and it cannot be undone.  Afterward the panel follows to the tag you merged into.
 
 **Delete** removes the tag with its description and color, and every game and table that carries it loses it.  The confirm says how many games it is on.  Enter does not confirm it, since this one cannot be undone.
 
@@ -91,7 +91,7 @@ A tag that an extension puts on a game is not yours to change.  It has no row me
 
 ## When a write is blocked
 
-A rename, merge or delete changes every game it touches, or none of them.  If any of those games sits in a folder that cannot be written to, nothing is changed and a notice names the games.  Fix the folder's permissions, or reconnect the drive, and try again.
+A rename, merge or delete changes every game it touches, or none of them.  If any of those games is in a folder that cannot be written to, nothing is changed and a notice names the games.  Fix the folder's permissions, or reconnect the drive, and try again.
 
 ## Tags elsewhere
 

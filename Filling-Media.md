@@ -1,21 +1,21 @@
 # Filling Media
 
-A game looks bare until it has its pictures, videos and backglass, and you want every slot filled without doing it a file at a time.  You do it from [Games](Games) or [Media](Media) in the [Manager](The-Manager), VPinFE's library and settings pages.  VPinFE can fetch most of it from online sources, make some from files you already have, and record the rest from a table running.  [Media](Media) explains what each kind is and where it lives.
+A game looks bare until it has its pictures, videos and backglass, and you want every slot filled without doing it a file at a time.  You do it from [Games](Games) or [Media](Media) in the [Manager](The-Manager), VPinFE's library and settings pages.  VPinFE can download most of it from online sources, make some from files you already have, and record the rest from a table running.  [Media](Media) explains what each kind is and where it lives.
 
 Pick the route by how much you have to fill:
 
 | You want to... | Use | It needs |
 |---|---|---|
-| Fill the gaps in many games at once, or in one game with several | **Get Missing Media...** | Games matched to the Virtual Pinball Spreadsheet, or a backglass file |
+| Fill the gaps in many games at once, or in one game with several | **Download Missing Media...** | Games matched to the Virtual Pinball Spreadsheet, or a backglass file |
 | Fix one slot, because the automatic pick is wrong or you have your own file | The source picker, opened by clicking the slot | Nothing |
 | Make videos and pictures that do not exist anywhere | **Record Media...** | A device that can record, and FFmpeg, the free program VPinFE uses to record and convert video |
 | Have new games filled as they arrive | Two settings on **Settings > Library > Automatic** | The game matched |
 
-The routes mix freely.  Most people run **Get Missing Media...** once over the whole library, turn on the automatic setting, and use the source picker for the few pictures they dislike.
+The routes mix freely.  Most people run **Download Missing Media...** once over the whole library, turn on the automatic setting, and use the source picker for the few pictures they dislike.
 
 ## Fill many games, or one
 
-Select the games on [Games](Games) and choose **Get Missing Media...** from the menu.  A single game's panel has the same button under its Media section.  On [Media](Media), select rows and choose it there, and it asks about exactly the rows that have no file.  On [Overview](Overview), the **No Playfield** and **No Backglass** rows under **Needs You** each carry **Get Media**, which asks about that one kind.
+Select the games on [Games](Games) and choose **Download Missing Media...** from the menu.  A single game's panel has the same button under its Media section.  On [Media](Media), select rows and choose it there, and it asks about exactly the rows that have no file.  On [Overview](Overview), the **No Playfield** and **No Backglass** rows under **Needs You** each carry **Download Media**, which asks about that one kind.
 
 The dialog counts what it found before it does anything.  Each kind has a row with a check box and two counts:
 
@@ -26,21 +26,21 @@ The dialog counts what it found before it does anything.  Each kind has a row wi
 
 A kind with something available starts checked, unless you cleared it last time, since VPinFE remembers your answer for each kind in this browser.  A kind with nothing available cannot be checked.  The button at the foot shows the total of what is checked, and cannot be pressed while nothing is.
 
-Quiet lines under the rows say what will not happen.  A game that is not matched to the Virtual Pinball Spreadsheet (VPS) has nothing to look up, so match it first as [Games](Games) describes and ask again.  Backglass pictures are made from the game's own backglass file, not fetched online, so the dialog offers them even when no online source is on.  A source that did not answer is named.
+Quiet lines under the rows say what will not happen.  A game that is not matched to the Virtual Pinball Spreadsheet (VPS) has nothing to look up, so match it first as [Games](Games) describes and ask again.  Backglass pictures are made from the game's own backglass file, not downloaded, so the dialog offers them even when no online source is on.  A source that did not answer is named.
 
 ![the Get Missing Media dialog with a count missing and available for each kind](images/filling-get-missing.png)
 
 ### What it does, and how long it takes
 
-**Get Missing Media...** only fills empty slots, and only for games that are matched or have a backglass file.  It never replaces a file you have, and it never guesses a match.
+**Download Missing Media...** only fills empty slots, and only for games that are matched or have a backglass file.  It never replaces a file you have, and it never guesses a match.
 
 It runs as a job, a task VPinFE works through in the background.  The footer shows it while it works and [Jobs](Jobs) lists it with how many games were filled, unmatched and failed.  Only one fill runs at a time, and a second request waits until the first is done.
 
-It fills one game at a time, so the time depends on your connection.  A few games take seconds.  A whole library of a few hundred takes a while, and the usual advice is to start it, leave the Manager open or closed as you like, and come back.  Closing VPinFE stops the run.  Whatever was fetched stays, and asking again carries on with what is still empty.
+It fills one game at a time, so the time depends on your connection.  A few games take seconds.  A whole library of a few hundred takes a while, and the usual advice is to start it, leave the Manager open or closed as you like, and come back.  Closing VPinFE stops the run.  Whatever was downloaded stays, and asking again continues with what is still empty.
 
 If a source is away, the fill skips it, reports it, and fills what it can from the rest.  When it ends, the Manager says how many files arrived and how many failed, or that no media was found.  If some downloads failed, ask again later for the rest.  If the whole job failed, the reason is under the message.
 
-From the Media page the dialog is shorter, a question with **Get Media**.  From Overview it asks about that one kind, and says how many of the games have something on offer.
+From the Media page the dialog is shorter, a question with **Download Media**.  From Overview it asks about that one kind, and says how many of the games have something available.
 
 ### When it will not start
 
@@ -55,7 +55,7 @@ The Manager says why in a notice instead of opening the dialog:
 
 Two settings on **Settings > Library > Automatic** do it without being asked:
 
-- **Get Media for New Games** fetches what a new game is missing once it is matched, and makes a backglass picture from its backglass file.  It never replaces any.  A game already in the library still needs **Get Missing Media...**.
+- **Download Media for New Games** downloads what a new game is missing once it is matched, and makes a backglass picture from its backglass file.  It never replaces any.  A game already in the library still needs **Download Missing Media...**.
 - **Update Downloaded Media** decides when VPinMediaDB, the online media library, may replace media VPinFE downloaded for you.  Media you added or changed is never touched.
 
 [Settings](Settings) covers the rest of that page.
@@ -94,7 +94,7 @@ They are ordered by distance from you, closest first, and each loads only when y
 
 ### The Online tab
 
-The tab opens on the files found for the game.  Each row shows a picture, the source and the size.  Click one and the Manager fetches it and tells you when it is saved.
+The tab opens on the files found for the game.  Each row shows a picture, the source and the size.  Click one and the Manager downloads it and tells you when it is saved.
 
 When the files found are for the wrong game, or the game has no match, press **Search Another Game** under the files.  The view that opens takes the whole dialog and holds the game's name.  Edit it and press Enter to find any game VPS knows.  That fixes a wrong match, and it is also how you borrow media from a mod's parent table.  If nothing matches, it says so.
 
@@ -151,7 +151,7 @@ Most people leave **Existing Files** on **Fill Empty Slots**.
 
 The kinds you check are remembered in this browser.
 
-When the choice would delete files, **Record** asks first.  The question lists what goes, and says each is deleted when its recording is placed.  The button is **Record and Replace**.
+When the choice would delete files, **Record** asks first.  The question lists what is deleted, and says each is deleted when its recording is placed.  The button is **Record and Replace**.
 
 At the foot, **Save as Device Defaults** keeps the settings you changed here as the device's own.  It is gray until you change a setting.
 
@@ -163,7 +163,7 @@ The dialog carries the same settings as **Settings > Hardware > Recording**.  Ch
 |---|---|
 | **Wait** | Seconds after the table has started before recording begins |
 | **Length** | Seconds of each screen to record |
-| **Picture At** | Seconds into the recording that each picture is taken |
+| **Picture At** | Seconds into the recording that each picture is captured |
 | **Frame Rate** | 30 or 60 |
 | **Size** | **1920 on the Long Side**, or **Screen's Own** |
 | **Quality** | **Standard**, or **High**, which is sharper in larger files |
@@ -178,7 +178,7 @@ Under **Video Format**, a line says what Automatic records on this device, H.264
 
 Leave the two commands alone unless a recording fails.  If you do edit one, a list under it names what the command can contain, each in braces, and the field says what it cannot run.
 
-**Reset to Default** appears under a command you have changed and puts VPinFE's own back.
+**Reset to Default** appears under a command you have changed and restores VPinFE's own.
 
 ### What happens when you press Record
 
@@ -207,7 +207,7 @@ On **Settings > Hardware > Recording** a block at the top says why this device c
 
 | Message | What to do |
 |---|---|
-| "Needs" and a tool name | A program is missing.  A link to the **Tools** page appears where VPinFE can get it itself, and **FFmpeg Path** on that page says where it looks. |
+| "Needs" and a tool name | A program is missing.  A link to the **Tools** page appears where VPinFE can download it itself, and **FFmpeg Path** on that page says where it looks. |
 | "FFmpeg here can't record the screen" | This FFmpeg has no screen input.  Point **FFmpeg Path** at another one. |
 | "FFmpeg here can't write" and a format | This FFmpeg has no encoder for H.264, VP9 or MP3.  Choose another **Video Format**, or point **FFmpeg Path** at another FFmpeg. |
 | "macOS hasn't allowed VPinFE to record the screen" | Allow it in System Settings, Privacy & Security, then restart VPinFE |
@@ -254,10 +254,10 @@ A picture or video at the wrong angle can be turned from the Media page with **T
 
 ## When something looks wrong
 
-- **Get Missing Media... says nothing is available.**  The games are probably **Unmatched**.  Match them on [Games](Games).
+- **Download Missing Media... says nothing is available.**  The games are probably **Unmatched**.  Match them on [Games](Games).
 - "No media found".  The sources have nothing for these games.  Open the slot, choose **Online** and use **Search Another Game**.
 - A source "could not be reached".  The device may be offline, or the source is away.  The fill reports it and fills the rest, so ask again later.
-- Fetched media does not show.  The notice says when the saved file is not what the view is showing.  Switch to the other view.
+- Downloaded media does not show.  The notice says when the saved file is not what the view is showing.  Switch to the other view.
 - **Record** is gray.  Hover for the reason.  Usually FFmpeg is missing, or a table is running.
 - A recording failed.  The message under "Couldn't record" names the reason, as listed above.  Run **Test** on the Recording page to check the commands.
 - A wheel does not change after choosing **Wheel Set**.  A game without that set keeps its own wheel.

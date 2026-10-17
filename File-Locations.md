@@ -47,7 +47,7 @@ The config folder is the setup.  It holds what you set, what you made and what y
 | `backups/` | Backups, until **Backups Folder** names another place |
 | `ui-preferences.json` | How you arranged the Manager, such as column layouts |
 | `manufacturer_logos/` | Manufacturer logos, until **Manufacturer Logos Folder** names another place |
-| `tools/ffmpeg/` | FFmpeg, if you pressed **Get FFmpeg** |
+| `tools/ffmpeg/` | FFmpeg, if you pressed **Download FFmpeg** |
 | `window-rules-*.conf` | Window placement rules, written for a Sway or Hyprland session |
 
 A folder can also hold files VPinFE keeps while it works, such as a restore waiting for VPinFE to restart.  Leave the files that begin with a dot alone.
@@ -81,7 +81,7 @@ The cache holds what VPinFE downloaded or worked out and can do again:
 - The downloaded DOF config
 - Resized pictures and backglass images
 
-Delete it and VPinFE fetches it again.
+Delete it and VPinFE downloads or rebuilds it again.
 
 ## Where your games are
 
@@ -97,14 +97,14 @@ _The config folder is the setup._  Copy it, and the copy carries settings, launc
 
 _The state folder is this install._  Never copy it.  It holds this install's identity, and a copy would make the new device a clone of this one rather than a new install.  A device started without a state folder makes a new identity of its own, which is what you want.
 
-_The cache needs no copying._  VPinFE fetches it again.
+_The cache needs no copying._  VPinFE downloads or rebuilds it again.
 
 Two kinds of entry in the config folder name a place on this device, so a copy to a different operating system, or to a device where things sit elsewhere, needs them pointed again:
 
 - A launcher's **Program** is a path to the program that plays your tables.  Open it on [Launchers](Launchers) and set the path as it is on the new device.
 - A library folder is a path under **Settings > Library > Folders**.  Use **Change Folder...** on each row.
 
-`tools/ffmpeg/` holds the FFmpeg build for the device it was downloaded on, so do not carry it to another operating system.  Press **Get FFmpeg** on **Settings > VPinFE > Tools** there instead.
+`tools/ffmpeg/` holds the FFmpeg build for the device it was downloaded on, so do not carry it to another operating system.  Press **Download FFmpeg** on **Settings > VPinFE > Tools** there instead.
 
 ## Finding things
 

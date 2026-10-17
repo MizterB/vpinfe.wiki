@@ -1,6 +1,6 @@
 # Several Devices
 
-You run VPinFE on more than one device, and you want to look after the library on one and play it on another.  Each device runs its own copy of VPinFE, and the copies find each other on the network.  The settings are on [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network).
+You run VPinFE on more than one device, and you want to manage the library on one and play it on another.  Each device runs its own copy of VPinFE, and the copies find each other on the network.  The settings are on [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network).
 
 ![Devices listing this device, a second VPinFE device and a VPX Mobile device, all Answering, with this device marked as the one in use](images/several-devices.png)
 
@@ -19,7 +19,7 @@ You run VPinFE on more than one device, and you want to look after the library o
 5. Add the mounted folder under **Folders** on [Settings-Library](Settings-Library).
 6. Restart the playing device.  **Library** is read when VPinFE starts.
 
-If the games are on the playing device's own disk instead, put **Library** on there and reverse the roles.  If you only want to watch or update one device from another, you need none of the above: leave **Device Management** on, open [Devices](Devices) on the one you work at, and the other shows up.
+If the games are on the playing device's own disk instead, put **Library** on there and reverse the roles.  If you only want to watch or update one device from another, you need none of the above: leave **Device Management** on, open [Devices](Devices) on the one you work at, and the other appears.
 
 ## What each device is for
 
@@ -66,9 +66,9 @@ Turn on **Verify Shared Library** next to **Library** on [Settings-Network](Sett
 
 Each install announces itself on the local network: its name, which features are on, its version and its port, and nothing about the games.  A device with **Device Management** on records what it hears in [Devices](Devices).  Finding is best effort.  A network that filters multicast traffic, such as a guest network, some routers and some virtual machines, hides the other devices, and nothing else is lost.  Type the library device's address instead.  Devices cannot add an install by address, only a mobile device running VPX Mobile.
 
-Two lists are fed in different ways.  The **Library** list on [Settings-Network](Settings-Network) is what the network is announcing now.  [Devices](Devices), the device picker in the Remote and the targets for **Copy to Devices** read what **Device Management** has recorded, so without it they hold only this device and any mobile device added by hand.
+Two lists are fed in different ways.  The **Library** list on [Settings-Network](Settings-Network) is what the network is announcing now.  [Devices](Devices), the device picker in the Remote and the targets for **Copy to Devices** read what **Device Management** has recorded, so without it they hold only this device and any mobile device added manually.
 
-Every install serves its Manager and API on **HTTP Port** 8001, on every interface by default.  A device signs in to each of the others once, with a code that shows on that device's screen, and a device you manage from another is paired with a code the same way.  [Signing-In](Signing-In) covers both, and [Security](Security) covers the rest.  Anyone who can open a device's address can ask for that code, so keep these devices on a network you trust.  A folder picker in the Manager shows the folders of the device VPinFE runs on, not of the one holding the browser, so use the Manager of the device whose disk you want.
+Every install serves its Manager and API on **Port** 8001, on every interface by default.  A device signs in to each of the others once, with a code that shows on that device's screen, and a device you manage from another is paired with a code the same way.  [Signing-In](Signing-In) covers both, and [Security](Security) covers the rest.  Anyone who can open a device's address can ask for that code, so keep these devices on a network you trust.  A folder picker in the Manager shows the folders of the device VPinFE runs on, not of the one holding the browser, so use the Manager of the device whose disk you want.
 
 ## Managing a device from another
 
@@ -83,7 +83,7 @@ Every install serves its Manager and API on **HTTP Port** 8001, on every interfa
 
 The Devices entry in the left menu is marked when a device has an update waiting.  [The-Remote](The-Remote) has a device picker, to drive the frontend of any device that runs one.  [Media](Media) marks a file "Won't play on {device}" when one of your devices has a browser that cannot play it.  [Overview](Overview) is for the device it is on and does not summarize the others.
 
-A mobile device running VPX Mobile is added by hand under **Add VPX Mobile**.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it.
+A mobile device running VPX Mobile is added manually under **Add VPX Mobile**.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it.
 
 ## Setups people ask for
 
@@ -95,7 +95,7 @@ _Move a launcher to the other device._  Open [Launchers](Launchers), open the la
 
 _Update every device from one._  Open [Devices](Devices), where each device with an update waiting is marked, and update them from there.
 
-_Find which device a problem is on._  Open [Devices](Devices), then a device's **Logs**, or **Open Its Settings** to look at it in the browser.
+_Find which device a problem is on._  Open [Devices](Devices), then a device's **Logs**, or **Open Its Settings** to view it in the browser.
 
 ## When devices disagree
 

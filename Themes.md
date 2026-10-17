@@ -19,13 +19,13 @@ Each row shows the theme's picture, its name with the author and version beneath
 
 The refresh button beside the count is **Check for updates**.  It asks every source again at once.  If you do not press it, VPinFE checks on its own as often as **Check Sources** under **Settings > Frontend > Themes** says: **Daily**, **Weekly**, **Monthly** or **Never**.
 
-## Getting one
+## Installing a theme
 
 Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
 
 **Make Active** chooses the theme the frontend plays.  Nothing restarts by itself.  The theme plays once VPinFE restarts, and **Restart needed** shows until then.  Only one theme is active at a time.
 
-**Uninstall** deletes an unused theme's files and any settings you gave it, after asking.  You can install it again from here, but the settings are gone.  You cannot uninstall the active theme, and a default theme VPinFE needs stays installed too.
+**Uninstall** deletes an unused theme's files and any settings you gave it, after asking.  You can install it again from here, but the settings are lost.  You cannot uninstall the active theme, and a default theme VPinFE needs stays installed too.
 
 A theme can ask for a newer VPinFE than the one you run, and then it will not install, and says which version it needs and which you have.  A host that limits downloads says "The host is limiting downloads - try again later", and the fix is to try again later.
 
@@ -38,14 +38,14 @@ The panel for a theme shows:
 - **Version**, **Author** and **Last Updated**, which is when the author last changed the release you would get.
 - **Made For**: **Cabinet**, **Desktop** or **Cabinet or desktop**, as the author says.
 - **List** and **Repository**, which link to where the theme is published.  A theme no source offers shows **Repository** as none, and says it gets no updates.
-- **Backups**, when copies exist, with **Restore...** to bring back an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
+- **Backups**, when copies exist, with **Restore...** to restore an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
 - **New in This Version**, for a theme that is not installed or has an update waiting, when its author wrote what changed.
 
 An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, text or a block of JSON, with a line under it saying what it does and what it expects.  They save as you change them.  A number outside its range, or JSON that does not parse, is not saved, and the page says why.
 
 ## Where themes come from
 
-A theme comes from a _source_: a list of themes, or a single theme, given by its address.  VPinFE ships with the **VPinFE Theme List**.  A theme runs inside VPinFE, so add sources you trust.
+A theme comes from a _source_: a list of themes, or a single theme, given by its address.  VPinFE comes with the **VPinFE Theme List**.  A theme runs inside VPinFE, so add sources you trust.
 
 **Add Theme** in the toolbar, and **Add Source** on the settings page, ask for the **Address** of another.  As you paste it, VPinFE checks it and tells you what it found, either "A list of N themes" or "One theme" with its name and version.  It also names anything wrong with it: **Not answering**, **Not found**, **Not a theme**, **Some unreadable** or **Needs a newer VPinFE**.  **Add** works only for an address that can be added.  **Name** is optional and starts as what the source is called.
 
@@ -53,7 +53,7 @@ The dialog also says what adding does.  The themes from the official VPinFE Them
 
 Sources are kept in one list, in order, under **Settings > Frontend > Themes**.  A source that is one theme's repository comes before any list, so a single theme outranks a list that offers the same theme.  Lists come after, most trusted first.  Drag a row, or use **Move Up** and **Move Down**, to reorder them.  When two lists offer the same theme, the one higher up supplies it, and the lower one says how many of its themes are offered by a source above.
 
-Each source can be renamed and removed.  Removing a list leaves its installed themes in place, and they update only from another source.  Removing a single theme leaves it installed with no updates.  If you remove the VPinFE Theme List, **Add the VPinFE Theme List** puts it back.
+Each source can be renamed and removed.  Removing a list leaves its installed themes in place, and they update only from another source.  Removing a single theme leaves it installed with no updates.  If you remove the VPinFE Theme List, **Add the VPinFE Theme List** restores it.
 
 When a source cannot be read, the Themes page says so above the grid, "N theme sources could not be read", with **Review in Settings**.  The themes it offered are not listed until it answers again.
 

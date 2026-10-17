@@ -29,7 +29,7 @@ One row for each job, newest first, up to the last 500.
 
 Hover a header for what its column holds.  The tooltip on **Outcome** lists the five outcomes with a line each.
 
-Click a header to sort by it, and click again to turn the order around.  Drag a header to move the column and its edge to resize it.  Right-click a header for **Pin Left**, which keeps the column in view while the others scroll, and for **Hide Column**.  A pinned column gets **Unpin** in its place.  When there is no room beside the columns already pinned, **Pin Left** is gray and its tooltip says "Not enough room to pin this column".  Order, widths and pins are kept for next time.  A hidden column comes back.
+Click a header to sort by it, and click again to turn the order around.  Drag a header to move the column and its edge to resize it.  Right-click a header for **Pin Left**, which keeps the column in view while the others scroll, and for **Hide Column**.  A pinned column gets **Unpin** in its place.  When there is no room beside the columns already pinned, **Pin Left** is gray and its tooltip says "Not enough room to pin this column".  Order, widths and pins are kept for next time.  A hidden column returns.
 
 ### Outcome
 
@@ -37,7 +37,7 @@ Click a header to sort by it, and click again to turn the order around.  Drag a 
 |---|---|
 | **Running** | In progress |
 | **Done** | Finished |
-| **Done with errors** | Finished, and some did not come across |
+| **Done with errors** | Finished, and some were not imported |
 | **Failed** | An error stopped it |
 | **Stopped** | Ended early, because you stopped it |
 
@@ -50,16 +50,16 @@ What **Detail** says depends on the outcome.  A running job shows the step it is
 | What ran | What it is | Detail when finished |
 |---|---|---|
 | **Import** | Importing a library.  [Importing-a-Library](Importing-a-Library) covers it. | How many games were made and how many failed, how many got media too, and how many were left when you stopped it |
-| Media fill | Fetching missing pictures and videos, or replacing them.  See [Filling-Media](Filling-Media). | How many games, and how many were filled or replaced, left unmatched or failed |
+| Media fill | Downloading missing pictures and videos, or replacing them.  See [Filling-Media](Filling-Media). | How many games, and how many were filled or replaced, left unmatched or failed |
 | Library scan | Reading the library folders again | How many games, and how many are new or matched when the read found games it had not seen.  A scan of folders says how many were found and how many were not. |
-| Spreadsheet download | Fetching the Virtual Pinball Spreadsheet's list | None |
+| Spreadsheet download | Downloading the Virtual Pinball Spreadsheet's list | None |
 | Compare with VPS | Comparing your games against the spreadsheet, as [Discovery](Discovery) describes | None |
 | Recording | Capturing media from a running game, as [Media](Media) describes | How many were recorded out of the total |
 | Turn media | Turning pictures or videos | How many games, and how many were turned or skipped |
 | Table settings | Changing settings on several tables at once, as [Changing-Many-Tables](Changing-Many-Tables) describes | How many tables changed and how many did not |
 | Send to device | Sending games to a mobile device, in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) | How many games were sent, and to which device |
 | Move backups | Moving your backups to another folder, from [Backing-Up-and-Moving](Backing-Up-and-Moving) | How many backups moved, how many are left in the old folder and how many failed |
-| Tool download | Fetching a tool that VPinFE uses, such as FFmpeg | The version |
+| Tool download | Downloading a tool that VPinFE uses, such as FFmpeg | The version |
 | Marks | Putting ratings, tags and other marks on a selection of games | How many were written and how many were not |
 | DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers it. | Whether the file was updated or was already up to date |
 
@@ -70,7 +70,7 @@ A library scan started by something specific can carry a name of its own, and **
 - "Auto-Match".
 - "Table Script Fixes".
 - "Upgrade Game Metadata" and "Restore Game Metadata".
-- "Restore a Backup" and "Put Back a Backup".
+- "Restore a Backup".
 
 An extension that runs work of its own appears under its name and the kind of work, joined by a dot.  Library Importer's import has a word of its own and reads **Import**.
 
@@ -90,22 +90,22 @@ An import keeps a report.  Its row ends with a **View Report** link in **Detail*
 
 A job with no report has no link, a double-click does nothing, and a right-click opens no menu.
 
-The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing-a-Library](Importing-a-Library) explains how to settle each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Manager while you work through it.  **Close** shuts the window.  The own-tab page has no left menu, and it reads the library again whenever you come back to it, so it shows what the games you settled in the other tab have changed.
+The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing-a-Library](Importing-a-Library) explains how to resolve each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Manager while you work through it.  **Close** shuts the window.  The own-tab page has no left menu, and it reads the library again whenever you return to it, so it shows what the games you settled in the other tab have changed.
 
 A long **Imported** group shows its first rows and a link reading "Show All {count} in Tables", which opens Tables on all of them.  A link in a report to a group that holds no games opens Tables with the notice "That report has no games in this group".  When a report cannot be opened, a notice says "Could not open the report" and gives the reason.
 
-The last 20 reports are kept.  Each is a row for every game in an import of a whole library, so the oldest go first.  A kept report comes back after VPinFE restarts, with its outcome and **Detail** as they were.  Every other job is gone after a restart.
+The last 20 reports are kept.  Each is a row for every game in an import of a whole library, so the oldest are removed first.  A kept report is still there after VPinFE restarts, with its outcome and **Detail** as they were.  Every other job is removed after a restart.
 
 ## In the left menu
 
 The left menu tells you about a job without the Jobs page open.
 
 - _The running line._  At the foot of the left menu, while a job runs, a line names what it is doing and the percent it has reached, as "{message} {percent}%".  It reads "Working" until the job reports a step.  "+{count} more" follows when others run too, and hovering it lists them.
-- _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.  An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.  A recording asks "Stop recording?" and says the game being recorded is thrown away, and what the run recorded before it stays.  Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
+- _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.  An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.  A recording asks "Stop recording?" and says the game being recorded is discarded, and what the run recorded before it stays.  Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
 - _A recording left waiting._  When no job is running and a recording run is paused, the line reads "Recording paused at {at} of {of}", or "Recording stopped at {at} of {of}", with **Resume** and **Discard**.  Hovering it says why.
 - _A failure._  When no job is running and one failed since the page opened, its line shows what the job said, or "Failed", and hovering it gives the error.  Opening **Jobs** clears it.
 - _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with errors** since this browser last opened **Jobs**.  Hover it to see the first few.  Opening **Jobs** clears it.
-- _An import that ends while you are elsewhere._  A notice says "Import finished", "Import finished - did not come across: {count}" or "Import stopped", with **View report** beside it.  You do not get it while the import's own dialog is open.
+- _An import that ends while you are elsewhere._  A notice says "Import finished", "Import finished - not imported: {count}" or "Import stopped", with **View report** beside it.  You do not get it while the import's own dialog is open.
 
 ## Finding things
 
@@ -113,12 +113,12 @@ The left menu tells you about a job without the Jobs page open.
 - _Why did it fail?_  Choose **Failed** under **All outcomes** and read **Detail**.
 - _What did an import do?_  Double-click its row.
 - _Every job of one kind._  Type its name into **Find**.
-- _Only the jobs that need a look._  Check **Failed** and **Done with errors** in the **Outcome** filter.
+- _Only the jobs that need review._  Check **Failed** and **Done with errors** in the **Outcome** filter.
 
 ## When something looks wrong
 
-- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a fetch from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).
-- A job is gone.  The list holds the last 500 jobs, and only an import's report survives a restart.
+- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).
+- A job is no longer listed.  The list holds the last 500 jobs, and only an import's report survives a restart.
 - **Done with errors** and no report.  Read **Detail** for the count, then [Logs](Logs) for each record.
 - A row has no **View Report** link.  Only an import keeps a report, and one past the last 20 has been cleared.
 - An empty grid with a filter you did not set.  Check **All outcomes**, **Find** and the header filters. 

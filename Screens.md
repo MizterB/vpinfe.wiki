@@ -2,7 +2,7 @@
 
 VPinFE shows the frontend on up to four screens: the **Playfield**, the **Backglass**, the **Score View** (the DMD) and the **Topper**.  Say which screen is which once, and every window opens where it belongs.  On a device with one screen there is nothing to set.
 
-A window on the wrong screen, a screen you have added and a playfield that is sideways all have the same fix: put each screen on the part it sits behind.  The parts are shown next to the screens the device has, and you drag one onto the other.
+A window on the wrong screen, a screen you have added and a playfield that is sideways all have the same fix: put each screen on the part it is behind.  The parts are shown next to the screens the device has, and you drag one onto the other.
 
 ![Settings > Hardware > Displays on a cabinet with four screens](images/screens-displays.png)
 
@@ -21,7 +21,7 @@ To put a screen on a part, drag the screen from the list onto the part, or click
 | **Score View** | The DMD, or the screen the score shows on |
 | **Topper** | The game's topper picture or video.  VPinFE opens a window for it only where it has a screen, and shows it unless the theme shows its own |
 
-A screen sits on one part and a part holds one screen.  Put a screen on a part that already has one and the two swap: the part you took it from gets the one you displaced.  If the backglass and score view are the wrong way round, drag one onto the other.
+A screen is on one part and a part holds one screen.  Put a screen on a part that already has one and the two swap: the part you took it from gets the one you displaced.  If the backglass and score view are the wrong way round, drag one onto the other.
 
 ### Which screen is which
 
@@ -50,11 +50,11 @@ Pick the arrow, and **Rotation** and **Mounting** are set for you.
 
 ## A window's place
 
-**Backglass** and **Score View** each have a **Window Override**: the position and size as `x,y,width,height`.  Empty means no override, and the window fills its screen.  Use it when the picture should sit in part of a screen, such as a DMD in a corner of a larger display.  It takes effect when the windows reopen.
+**Backglass** and **Score View** each have a **Window Override**: the position and size as `x,y,width,height`.  Empty means no override, and the window fills its screen.  Use it when the picture should fill only part of a screen, such as a DMD in a corner of a larger display.  It takes effect when the windows reopen.
 
 ## Visual Pinball's screens
 
-Visual Pinball keeps screens of its own for the same parts.  Each launcher for Visual Pinball X, the entry that starts it, has them on its **Displays** page, which says "The same as VPinFE's screens until one is changed here or in Visual Pinball", and where VPinFE's are.  It shows the same picture, with an extra choice on a part's menu, **In the playfield**, for a part that sits inside the playfield's window instead of on a screen of its own.  A **Screen Size** row holds the playfield screen's **Long side** and **Short side**.
+Visual Pinball keeps screens of its own for the same parts.  Each launcher for Visual Pinball X, the entry that starts it, has them on its **Displays** page, which says "The same as VPinFE's screens until one is changed here or in Visual Pinball", and where VPinFE's are.  It shows the same picture, with an extra choice on a part's menu, **In the playfield**, for a part that is inside the playfield's window instead of on a screen of its own.  A **Screen Size** row holds the playfield screen's **Long side** and **Short side**.
 
 Three things keep the two in step:
 
@@ -91,7 +91,7 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 | Use a screen for something else | Drag it onto the part.  The one that was there swaps to where it came from. |
 | Take a topper out of use | Click its box and pick **No screen**. |
 | Put the DMD in a corner of a screen | Set **Score View** to that screen and give it a **Window Override**. |
-| Bring Visual Pinball back in line | Open the launcher's **Displays** and press **Match VPinFE**. |
+| Match Visual Pinball to VPinFE | Open the launcher's **Displays** and press **Match VPinFE**. |
 
 ## When a screen is wrong
 
@@ -108,6 +108,6 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 - A part shows **Not connected** when it was given a screen the device no longer reports, such as a screen that is switched off.  Nothing is lost: turn the screen back on, or put the part on another.  The playfield has screen 1 unless you say otherwise, and opens on the first screen when its own is missing.  The other windows stay closed while their screen is missing, and [Logs](Logs) says so.
 - If the device cannot show the numbers, **Show Numbers** says "Could not show the numbers on the screens" and gives the reason.
 - Setup leaves a part of Visual Pinball's screens where it was, and says why, when Visual Pinball has no name for that screen yet or the playfield has no screen to hold a part.
-- On Windows, VPinFE minimizes its windows when a table starts so that Visual Pinball gets the foreground, and brings them back when the table ends.
+- On Windows, VPinFE minimizes its windows when a table starts so that Visual Pinball gets the foreground, and shows them again when the table ends.
 - Setup warns "Videos need FFmpeg, which was not found" when a DMD panel is on and FFmpeg is missing.
 - On Wayland, VPinFE only adds to a Sway or Hyprland config you already have, and says "None found" when there is none.  If you set a window to a screen the desktop does not report, the page says so and leaves your existing rules alone.

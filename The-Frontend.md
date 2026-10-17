@@ -15,14 +15,14 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 **Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  Some orders have no letters, years or ratings to jump between: Date Added, Last Played, Play Count, Play Time and a collection's own order.  On those the wheel moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
 
-**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel back on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
+**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
 
 ## Starting a game
 
 **Select** launches the table the wheel is sitting on.  In a collection that names a particular table it is that one, and otherwise the game's default table.  [Tables](Tables) explains which that is.  From then on:
 
 - The frontend's windows step aside while the table runs, and buttons do nothing in the frontend until it exits, so a flipper press does not move the wheel behind the game.
-- When it exits the windows come back, and the wheel shows the play, how long it lasted and any new high score straight away.
+- When it exits the windows return, and the wheel shows the play, how long it lasted and any new high score straight away.
 - A game started from [The-Remote](The-Remote) does the same.
 - A table that cannot start leaves the wheel where it is, and the reason is in [Logs](Logs).
 
@@ -50,7 +50,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 | **Player** or **Players** | Choose **Who's Up**.  It appears only when there is more than one player.  [Players-and-High-Scores](Players-and-High-Scores) covers them |
 | **Record Media** | Records media for the game on the wheel.  It appears only where this device can record for the game, and its label says whether anything is missing |
 | Frontend Audio | Shows whether the frontend's sound is On or Off, and a press switches it |
-| **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** fetches what is missing.  Matches you picked, and media you added, stay |
+| **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** downloads what is missing.  Matches you picked, and media you added, stay |
 | **Shutdown** | Powers off this device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers it |
 | **Quit** | Closes VPinFE |
 
@@ -81,7 +81,7 @@ If the same choices are already a collection, the menu says "Already saved as" a
 
 ## The tutorial
 
-**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE fetches the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
+**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE loads the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
 
 ## When the library is not there yet
 
@@ -96,4 +96,4 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 
 ## Windows come and go
 
-Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window by hand ends VPinFE, and it never asks first.
+Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window yourself ends VPinFE, and it never asks first.

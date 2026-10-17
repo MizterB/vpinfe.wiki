@@ -57,7 +57,7 @@ A game's sheet comes up from the bottom of the screen:
 
 - The rating, in stars.
 - **Favorite**, or **Remove Favorite**, for the owner.
-- **Add to Collection**, which lists the collections you keep by hand.
+- **Add to Collection**, which lists the collections you keep yourself.
 - **Record Media**, on a device that records, with **Missing Only** and **Replace**.  See Recording below.
 - **Launch**, the main button.  It starts the table and the phone moves to **Now**.
 
@@ -121,18 +121,18 @@ Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing 
 - The buttons do nothing.  Read the line on **Control**.  The frontend may be closed, or a table may be up.
 - A tap on a game does not move the wheel.  The theme did not act on the move, so the sheet opens in its place.
 - A rating went to the wrong place.  Check who the phone is: the person icon shows it.
-- **Add to Collection** cannot be pressed.  Make a collection by hand first, or the phone is a guest's.
+- **Add to Collection** cannot be pressed.  Make a collection yourself first, or the phone is a guest's.
 - **Record Media** cannot be pressed.  The reason is under it.
 - No picture on **Now**.  **Take Picture** shows only while a table is up and the frontend is running.
 
 ## Less common cases
 
-- If the phone locks its screen, the page waits several minutes for it to come back and carries on where it was.  If the phone locks or your finger slides off a direction on **Control**, the press ends and the wheel stops.
+- If the phone locks its screen, the page waits several minutes for it to wake and carries on where it was.  If the phone locks or your finger slides off a direction on **Control**, the press ends and the wheel stops.
 - With more than one device registered, a picker beside the device name in the header switches between them, and everything below the header is read again from the device you chose, including the library.  See [Several-Devices](Several-Devices).
 - With the frontend closed, **Now** and **Control** say "The frontend is closed", since a press has no window to reach.  **Play** still lists the library, and a tap on a game opens its sheet straight away.
 - Where several players were up and a score was not the one credited, the card on **Now** says "Not sent: {service} takes one player per game".
 - A kept player who has not put themselves up sees **I'm Up** alone instead of the whole list of switches on **Now**.  A guest sees only their own switch.
-- **Add to Collection** cannot be pressed when you keep no collections by hand, and says so.  Where the device cannot record, **Record Media** cannot be pressed and has the reason beneath it.
+- **Add to Collection** cannot be pressed when you keep no collections yourself, and says so.  Where the device cannot record, **Record Media** cannot be pressed and has the reason beneath it.
 - **Control** says what stops it rather than showing buttons that do nothing:
   - "The frontend is closed".
   - "The wheel is not listening while a table is up", over the card for the table, since the frontend stops listening for the length of a launch.

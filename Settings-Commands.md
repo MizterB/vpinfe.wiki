@@ -60,7 +60,7 @@ A command fails in one of three ways, and the log says which.
 | The program cannot be started | The reason the system gives, such as "No such file or directory" or "Permission denied" |
 | The program is still running at the limit | "still running after 15s" |
 
-What happens next depends on where the command sits and whether a failure is allowed to stop anything.  The log on the [Logs](Logs) page gets a warning, "Command failed and was allowed to", when nothing was stopped.  Make the last line your script prints say what went wrong, since that line is what you read.
+What happens next depends on where the command is listed and whether a failure is allowed to stop anything.  The log on the [Logs](Logs) page gets a warning, "Command failed and was allowed to", when nothing was stopped.  Make the last line your script prints say what went wrong, since that line is what you read.
 
 ### One bad line spoils the whole box
 
@@ -91,7 +91,7 @@ Every line is tried.  If the first one fails, the second still runs, and VPinFE 
 
 ### When VPinFE Exits
 
-These run last, after the windows, the services and everything else have stopped, and before a restart if one was asked for.  They run when VPinFE is stopping because something went wrong too.  That is the point: whatever you switched on for VPinFE gets switched off even if it fell over.
+These run last, after the windows, the services and everything else have stopped, and before a restart if one was asked for.  They run when VPinFE is stopping because something went wrong too.  That is the point: whatever you switched on for VPinFE gets switched off even if it crashed.
 
 A command that fails here is logged and the rest still run.  There is nothing left to stop.
 

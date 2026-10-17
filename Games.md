@@ -49,7 +49,7 @@ The foot has the count, the selection's menu and **Reload from Disk**.
 - The count shows how many games you have, or how many a search or filter leaves showing, and how many rows you have selected.
 - With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing-Many-Tables](Changing-Many-Tables) covers that.
 - The menu beside the count acts on whatever is selected.
-- **Reload from Disk** reads the library folders again.  Press it after you change files by hand.
+- **Reload from Disk** reads the library folders again.  Press it after you change files yourself.
 
 ## What you can do to a game
 
@@ -59,10 +59,10 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 |---|---|
 | **Launch** | Starts the game on its default table.  One game at a time. |
 | **Rate...** | Sets a rating for every game selected, with **Undo**. |
-| **Mark Private** and **Mark Not Private** | Keeps a game out of VPinPlay and any other community service, or puts it back.  Each has **Undo**. |
+| **Mark Private** and **Mark Not Private** | Keeps a game out of VPinPlay and any other community service, or includes it again.  Each has **Undo**. |
 | **Match to VPS...** | Opens the match picker, below, for one game and then the next. |
 | **Auto-Match** | Matches each game again from its folder name and leaves a match you picked yourself alone.  It reports what it matched, what still needs a match and what it skipped because the folder cannot be written to. |
-| **Get Missing Media...** | Fills in the media the game lacks from the community library.  [Filling-Media](Filling-Media) covers it. |
+| **Download Missing Media...** | Fills in the media the game lacks from the community library.  [Filling-Media](Filling-Media) covers it. |
 | **Record Media...** | Records pictures and videos from the game running.  [Filling-Media](Filling-Media) covers it. |
 | **Send to Device...** | Sends the game to a mobile device.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it. |
 | **Back Up Now** | Copies the game's metadata file, the record of everything on its panel.  [Backups](Backups) lists the copies. |
@@ -96,7 +96,7 @@ When the spreadsheet says something different from what the game holds, an amber
 - A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.
 - **Themes** are read-only.
 - **Folder** has a button to copy the path.
-- **Backups** keeps copies of the game's metadata file: **Back Up Now** takes one and **Restore...** puts one back.
+- **Backups** keeps copies of the game's metadata file: **Back Up Now** makes one and **Restore...** restores one.
 
 Under **Frontend**, the **DOF event** field names the effect, solenoids and lights, that fires on any feedback hardware you have connected when this game is selected in the frontend.  Leave it empty and the field reads **Random**, so each selection picks a different event.  It takes a letter and a number, such as E905, within the range your DOF config holds, which the hint under the field gives.  On a device that runs the frontend, **Test** turns the event on until you press **Stop**.
 
@@ -123,11 +123,11 @@ When it has no scores to show, it says why:
 - VPinFE does not support that ROM's scores yet.
 - It could not read them, and it gives the reason.
 
-**Pictures** are the ones taken while the game was played, with the date and size on each tile.  Delete one and **Undo** brings it back.
+**Pictures** are the ones captured while the game was played, with the date and size on each tile.  Delete one and **Undo** restores it.
 
 ### Collections
 
-Each row is a link to the collection and a chip saying why the game is in it: "Manually added", "Rule matched", or "Manually removed" where a rule would have matched and you took the game out.  The row's button removes it, or excludes a game a rule matched, and a removed game offers **Put Back**.  **Add to Collection** adds the game to another.
+Each row is a link to the collection and a chip saying why the game is in it: "Manually added", "Rule matched", or "Manually removed" where a rule would have matched and you took the game out.  The row's button removes it, or excludes a game a rule matched, and a removed game offers **Restore**.  **Add to Collection** adds the game to another.
 
 ### Media and Assets
 
@@ -152,7 +152,7 @@ A matched game lists the guides the spreadsheet knows, with yours beside them an
 - _Auto-Match skipped some._  Their folders cannot be written to, so VPinFE could not record a match there.
 - _Auto-Match left some unmatched._  Their folder names did not match anything.  Search by name with **Match to VPS...**.
 - _Mark Private is not offered._  Every game selected is already private.
-- _A game is Hidden under Frontend._  Every table it holds is hidden or gone.  Offer one on [Tables](Tables), or add a table.
+- _A game is Hidden under Frontend._  Every table it holds is hidden or missing.  Offer one on [Tables](Tables), or add a table.
 - _A game has no tables at all._  It is in **No Tables**.  Games added from [Discovery](Discovery) start there.
 
 ## Less common cases

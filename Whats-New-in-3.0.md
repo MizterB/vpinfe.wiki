@@ -11,7 +11,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - One place for everything.  The library, media, devices and settings are all in a web page VPinFE serves, which any browser on your network can open.  [The-Manager](The-Manager)
 - Addresses that mean something.  Bookmark a game, or send its address to someone, and it opens on the same game with the same part of its panel showing.  [The-Manager](The-Manager)
 - Grids.  Sort, filter and search, with a picture beside each name, and save the arrangement of columns as a view of your own.  Each grid opens on the view that answers its first question.  [The-Manager](The-Manager)
-- A look of your own.  The Manager comes in System, Synthwave, Dark or Light, and dates, times and lengths are written the way you choose.  [Settings-Manager](Settings-Manager)
+- Your own appearance.  The Manager comes in System, Synthwave, Dark or Light, and dates, times and lengths are written the way you choose.  [Settings-Manager](Settings-Manager)
 - A panel for the selection.  Select a row and its panel answers for it.  Select several and you change them together, with one **Undo** for the lot.  [Changing-Many-Tables](Changing-Many-Tables)
 - Drop files in.  Drop a file, a zip or a folder on the Manager to make a game, or on a game to add to it, and read the plan before anything is written.  [Adding-Tables](Adding-Tables)
 - **Overview.**  The page the Manager opens on shows the game last played or playing now, the games before it, what needs you in the order of what leaving it costs, the library's size and the latest jobs.  [Overview](Overview)
@@ -23,23 +23,23 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Two ways to look.  **Games** shows one row per game and **Tables** one row per `.vpx` file.  [Games](Games), [Tables](Tables)
 - Which table plays.  Pick the table a game plays, lock the choice, or hide a table so the frontend stops offering it.  [Tables](Tables)
 - Matching.  Pick a game's match to the Virtual Pinball Spreadsheet from a list, see how it was made, and go back to the earlier one.  [Games](Games)
-- Details.  A game takes its details from the spreadsheet, you can type your own over any of them, and one click puts a field back.  [Games](Games)
+- Details.  A game takes its details from the spreadsheet, you can type your own over any of them, and one click returns a field to the spreadsheet's.  [Games](Games)
 - Releases.  Say which release of a game a table is, and see which tables have a newer version on the spreadsheet.  [Tables](Tables)
 - What a script uses.  The Tables page shows which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
 - Layered launcher settings.  A launcher's settings can apply to all tables, one game or one table, and the Manager shows which layer each value comes from.  [Tables](Tables)
-- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it, and fetch the script fixes the community publishes.  [Tables](Tables)
+- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it, and download the script fixes the community publishes.  [Tables](Tables)
 - Patches.  Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder and writes the result as a new table beside it.  [Release-Notes](Release-Notes)
 - ROM check.  The Manager shows whether the ROM a table names is installed before you launch it.  [Tables](Tables)
 - Ratings and plays.  Rate a game or a table, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)
-- **Discovery.**  A page lists every game the Virtual Pinball Spreadsheet knows against your library, shows what you have and what is missing for each kind of file, and adds a game from its entry.  It sits in the left menu after **Tags**.
-- Importing.  Import a library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, after reading what the import will do.  A finished import shows its games in the list without a reload, and its report opens with a strip of figures and a section for each kind of thing to look at.  [Importing-a-Library](Importing-a-Library)
+- **Discovery.**  A page lists every game the Virtual Pinball Spreadsheet knows against your library, shows what you have and what is missing for each kind of file, and adds a game from its entry.  It is in the left menu after **Tags**.
+- Importing.  Import a library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, after reading what the import will do.  A finished import shows its games in the list without a reload, and its report opens with a strip of figures and a section for each kind of thing to review.  [Importing-a-Library](Importing-a-Library)
 - Library checks.  Choose which checks the library is held to, which jobs run on their own, and see whether every game's metadata can be read and is on the current format under **Metadata**.  [Settings-Library](Settings-Library)
 
 ## Media and assets
 
 - 22 kinds of media.  Instruction cards, toppers and topper videos, loading videos, launch audio, rule sheets and logos are among them.  [Media](Media)
 - Whose file it is.  Each file is this table's, all the game's tables', a stand-in, or missing.  [Media](Media)
-- Views of the gaps.  The files that are here, the ones that are missing, the ones left behind and the ones nothing loads each have a view of their own.  [Media](Media)
+- Views of the gaps.  The files that are here, the ones that are missing, the ones no longer used and the ones nothing loads each have a view of their own.  [Media](Media)
 - Laid out like the machine.  A game's media shows as tiles from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
 - Filling the gaps.  Gaps fill from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling-Media](Filling-Media)
 - Wheels and logos.  Choose a wheel set, the images the frontend's list of games is made of, or show logos in their place, and keep a folder of manufacturer logos.  [Settings-Library](Settings-Library)
@@ -49,7 +49,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 ## Collections and tags
 
 - Smart and hand-picked.  A smart collection fills itself from rules on letter, theme, type, manufacturer, year, rating, tags, favorite and played.  A hand-picked one holds what you add.  [Collections](Collections)
-- By hand on top of a rule.  Adjust a smart collection by hand and put back a game you took out.  [Collections](Collections)
+- Manual changes on top of a rule.  Adjust a smart collection by hand and restore a game you removed.  [Collections](Collections)
 - Ready-made rules.  Start from recently played, favorites, never played or top rated.  [Collections](Collections)
 - Order and size.  Order by title, year, rating, date added, last played, play count or play time, cap the number of games, or drag a hand-picked collection into your own order.  [Collections](Collections)
 - The collection the frontend opens on is one you choose.  [Collections](Collections)
@@ -92,12 +92,12 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - The browser the frontend runs in, with a check that it plays your videos and a place for its flags.  [Settings-Browser](Settings-Browser)
 - Ports and addresses, including keeping the Manager to the VPinFE device itself.  [Settings-Network](Settings-Network)
 - Copies before changes.  VPinFE keeps a copy before it changes something it cannot easily undo, and **Backups** lists, restores or clears them.  [Backups](Backups)
-- Your own backups, taken whenever you like and carried to another device.  [Backing-Up-and-Moving](Backing-Up-and-Moving)
+- Your own backups, made whenever you like and carried to another device.  [Backing-Up-and-Moving](Backing-Up-and-Moving)
 
 ## Extensions and themes
 
 - **Extensions** add a feature without changing VPinFE, with a page of their own under **Extensions** in Settings.  [Extensions](Extensions)
-- Two ship with it: the Library Importer, and VPinPlay for community ratings and top lists.  [Extensions](Extensions)
+- Two come with it: the Library Importer, and VPinPlay for community ratings and top lists.  [Extensions](Extensions)
 - Community lists in the Manager, and a collection that follows the service's ranking.  [Community](Community)
 - **Themes.**  Install one, make it the one playing, take its updates and set its options, all from **Themes**.  [Themes](Themes)
 - Your own sources for themes, in an order you choose, so you decide which one wins.  [Themes](Themes)

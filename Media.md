@@ -3,11 +3,11 @@
 Media is every picture, video and sound a game shows or plays in the frontend.  **Media** lists them as files, and you open it to see what is missing or left over.  It answers questions like these, each a view of the list that lets you act on a whole selection at once:
 
 - Which games have no wheel picture, the logo that stands for a game in the frontend's list of games
-- Which pictures were left behind when you replaced a table
+- Which pictures are no longer used after you replaced a table
 - Where a backglass, the picture behind the playfield, came from
 - Which games still need a playfield video
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling-Media](Filling-Media) covers getting more of it.
+It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling-Media](Filling-Media) covers adding more of it.
 
 ![the Media page on the Have view with a media file open in the panel](images/media-page.png)
 
@@ -50,7 +50,7 @@ Hover a word on the page for the same thing in a sentence.
 Two more words describe a file that is here and serves nobody:
 
 - **Orphan** is named for a table the folder does not have, so nothing can use it.  Hover it for the same sentence.
-- **Unused** is named correctly, but a more specific file wins for every table.  If the more specific file goes, this one is used again.  Deleting it gives up a fall-back, which is not the same as tidying.
+- **Unused** is named correctly, but a more specific file wins for every table.  If the more specific file is removed, this one is used again.  Deleting it gives up a fall-back, which is not the same as tidying.
 
 A line under a file's name says the same in a sentence, such as that only this table uses it, or, from a table's side, that it has none of its own and uses what the game shares.  For a stand-in it names the source, a set or another kind.
 
@@ -63,9 +63,9 @@ Pick the view that answers your question.
 | You want | View | What it holds |
 |---|---|---|
 | The files you have | **Have** | The files that are here, whether in use, unused or orphaned |
-| The gaps | **Missing** | The media you do not have, one row per game, whatever its tables have, for the kinds you collect.  Select the games you want and choose **Get Missing Media...**, which never replaces a file you have.  What is left after is for **Record Media...** or **Add...**.  To check one game, open its **Media** section on [Games](Games) and look for dashed tiles. |
-| Leftovers to clear out | **Orphans** | Media left behind when a table was renamed, replaced or deleted.  Select them all and use **Remove**. |
-| Files that do nothing | **Unused** | Files nothing loads, because something more specific wins.  Removing the more specific file brings an unused one back into use. |
+| The gaps | **Missing** | The media you do not have, one row per game, whatever its tables have, for the kinds you collect.  Select the games you want and choose **Download Missing Media...**, which never replaces a file you have.  What is left after is for **Record Media...** or **Add...**.  To check one game, open its **Media** section on [Games](Games) and look for dashed tiles. |
+| Leftovers to clear out | **Orphans** | Media no longer used after a table was renamed, replaced or deleted.  Select them all and use **Remove**. |
+| Files that do nothing | **Unused** | Files nothing loads, because something more specific wins.  Removing the more specific file makes an unused one used again. |
 | Where it all came from | **Sources** | Where your media came from, with the rows whose source is **Unknown** first. |
 | Every row | **Everything** | Every row, with no filter |
 
@@ -106,7 +106,7 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 
 | Column | What it shows |
 |---|---|
-| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **Backglass File** is a picture taken from the game's backglass file.  A catalog is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
+| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **Backglass File** is a picture made from the game's backglass file.  A catalog is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
 | **VPS Match** | The Virtual Pinball Spreadsheet file the media is for.  Blank until someone says. |
 
 **Game**
@@ -152,14 +152,14 @@ The panel's buttons are **Replace**, **Record** and **Remove**, and the menu bes
 | Action | What it does |
 |---|---|
 | **Replace...** | Puts a file in the place of this one.  On a row with no file it reads **Add...**, and on a mix **Add or Replace...**.  With several rows it walks them one at a time, each numbered, such as 2 of 7. |
-| **Get Missing Media...** | Offered on rows with no file.  Asks first, then fetches from the online sources and the games' backglass files.  It never replaces a file you have.  [Filling-Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
+| **Download Missing Media...** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling-Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
 | **Record Media...** | Captures the kind from the running game, where that kind can be recorded.  [Filling-Media](Filling-Media) covers it. |
 | **Match to VPS...** | Ties the file to its Virtual Pinball Spreadsheet file, so a later update can tell which one it is.  Gray until the game itself is matched, and the hint says to match the game first. |
 | **Turn** | Offered on pictures and videos.  See below. |
 | **Give to All Tables** | Offered on a file named for one table.  Makes it the game's, so every table uses it.  A notice says every table in this game uses it now, or that it could not be moved. |
 | **Remove** | Deletes the file after asking.  See below. |
 
-**Get Missing Media...** is not offered when none of the rows you selected is missing a file, and **Match to VPS...** stays gray until you match the game on [Games](Games).
+**Download Missing Media...** is not offered when none of the rows you selected is missing a file, and **Match to VPS...** stays gray until you match the game on [Games](Games).
 
 ### Turn
 
@@ -183,8 +183,8 @@ When it ends, the Manager says how many files were turned and why any were skipp
 **Remove** asks first and says what happens next:
 
 - For a file the game shares, every table without a file of its own loses it.
-- For a table's own file, the table goes back to the file named for the folder, where there is one.
-- Where something else will take over, the table shows that instead, and where nothing will, it goes without one.
+- For a table's own file, the table reverts to the file named for the folder, where there is one.
+- Where something else will take over, the table shows that instead, and where nothing will, it has none.
 - For a loose file, nothing reads it now.
 
 With several rows it asks about all of them and says tables that used them go to the next file they can find, or without one, then lists the games and kinds.  Afterwards the Manager counts what it removed, or says there is nothing to remove at this level.  A failure gives the reason.

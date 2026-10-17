@@ -14,7 +14,7 @@ When you open Discovery, the list is VPS's, and nothing says which games you own
 2. VPinFE checks your library against the catalog as a job, also named **Compare with VPS**.  [Jobs](Jobs) shows it running.
 3. When it ends, the grid fills in, and the foot says when the library was last compared.
 
-The result is a snapshot.  Press **Compare with VPS** again after you add or remove files by hand.  Adding a game from this page updates that row on its own.
+The result is a snapshot.  Press **Compare with VPS** again after you add or remove files yourself.  Adding a game from this page updates that row on its own.
 
 Only a game that is matched to VPS can be found in the catalog.  When some of yours are not matched, a line above the grid says so ("5 of your games aren't matched to VPS") and a click on it opens [Games](Games) on them.  Match those first, and they stop counting as missing.  [Games](Games) covers how a match is made.
 
@@ -64,4 +64,4 @@ Select a game that reads **No** under **In Library** and choose **Add to Library
 
 **Add to Library** is gray until the library has been compared with VPS, or when every game you selected is already in your library.  Hover it to see which.
 
-If **Get Media for New Games** is on, the media fill is asked for the new game straight away.  [Settings-Library](Settings-Library) covers the switch and [Filling-Media](Filling-Media) the fill.  A game added this way is in the **No Tables** view on [Games](Games), counted by the **No Tables** row on [Overview](Overview) and by the line above [Tables](Tables), until you give it a table.  Drop a table file on the game, or use **Add Table…** in its panel, and [Adding-Tables](Adding-Tables) takes it from there.  Add the same game by uploading a table later and it uses this folder instead of making a second one.
+If **Download Media for New Games** is on, the media fill is asked for the new game straight away.  [Settings-Library](Settings-Library) covers the switch and [Filling-Media](Filling-Media) the fill.  A game added this way is in the **No Tables** view on [Games](Games), counted by the **No Tables** row on [Overview](Overview) and by the line above [Tables](Tables), until you give it a table.  Drop a table file on the game, or use **Add Table…** in its panel, and [Adding-Tables](Adding-Tables) takes it from there.  Add the same game by uploading a table later and it uses this folder instead of making a second one.

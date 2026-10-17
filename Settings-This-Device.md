@@ -16,7 +16,7 @@ These are the settings that belong to the device itself.  They are three pages o
 
 A change is saved as you make it.  There is no Save button.  A text field is written when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you put the setting back.  [The-Manager](The-Manager) covers that line.
+A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
 
 ## This Device
 
@@ -24,7 +24,7 @@ The page has three headings: **Identity**, **Features** and **Setup**.
 
 ### Identity
 
-**Name** is what this device is called where one is listed.  Until you type something, it shows the device's own host name, which is what other devices see when you leave it empty.  A device renamed in the operating system is renamed here too until you type a name of your own.  The name is saved when you leave the field, and clearing the field goes back to the host name.
+**Name** is what this device is called where one is listed.  Until you type something, it shows the device's own host name, which is what other devices see when you leave it empty.  A device renamed in the operating system is renamed here too until you type a name of your own.  The name is saved when you leave the field, and clearing the field reverts to the host name.
 
 Give each device a name of its own if you have more than one.  The name shows on [Devices](Devices), in the **Identity** group of this device's own panel, and wherever another install lists this one.  A device is renamed on that device, not from another.
 
@@ -45,7 +45,7 @@ This is what the device is for.  Each switch you turn on adds its pages to the M
 
 An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **Settings > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
 
-A device that plays games usually has **Frontend** on.  A device used to look after the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
+A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 
 All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
 
@@ -72,9 +72,9 @@ To get more detail for a bug report, set **Log Verbosity** back to **Debug** if 
 
 ## Backups
 
-The page holds one setting, **Backups Folder**, which is where **Back Up Now** keeps its backups.  Changing it asks whether to move the backups already taken.
+The page holds one setting, **Backups Folder**, which is where **Back Up Now** keeps its backups.  Changing it asks whether to move the backups already made.
 
-The field is a path with two buttons beside it, one that copies the path and one that opens the folder picker.  When it is empty, the field shows VPinFE's own folder in quiet text, with the hover "VPinFE's default".  A path you have changed carries a dot, and **Reset** puts the folder back to VPinFE's.  To put backups on a bigger disk, set the folder there and choose **Move**.
+The field is a path with two buttons beside it, one that copies the path and one that opens the folder picker.  When it is empty, the field shows VPinFE's own folder in quiet text, with the hover "VPinFE's default".  A path you have changed carries a dot, and **Reset** returns the folder to VPinFE's.  To put backups on a bigger disk, set the folder there and choose **Move**.
 
 The path is saved when you leave the field or press Enter.  A check mark or a cross follows, and the cross says why:
 
@@ -89,13 +89,13 @@ The path is kept either way.  The cross only tells you what is wrong with it.
 
 ### Moving the copies
 
-Changing the folder asks what to do with the copies already taken, unless the old folder holds none.  A backup named like one already in the new folder is skipped and stays put.
+Changing the folder asks what to do with the copies already made, unless the old folder holds none.  A backup named like one already in the new folder is skipped and stays put.
 
 The buttons are **Move**, **Leave them** and **Cancel**.
 
 - **Move** starts a job you can follow under [Jobs](Jobs), and a notice says how many moved.  When some share a name with ones in the new folder, or could not be moved, a line beneath says how many stayed in the old folder.  If the job never started or ended in failure, the line gives the reason.
 - **Leave them** changes the folder and leaves the old copies where they are.  They stop being listed.  Change the folder back and they are listed again.
-- **Cancel** changes nothing, and the field goes back to the folder it had.
+- **Cancel** changes nothing, and the field reverts to the folder it had.
 
 If the new folder cannot hold them, the question says so and offers only **Leave them** and **Cancel**.  [Backups](Backups) shows the folder in use in its "Kept in" line, with **Change** beside it, which comes back to this page.
 

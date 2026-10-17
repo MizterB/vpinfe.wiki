@@ -1,6 +1,6 @@
 # Security
 
-VPinFE is more than the screen you play on.  It also runs the Manager, where you look after your games, and the Remote, where you pick one from the sofa.  You can open both from a phone, tablet or laptop on your network, so you do not have to walk over to the VPinFE device, the one VPinFE is installed on, every time you want to change something.  Other programs can use the same address too: a script, a home-automation system or another VPinFE can launch a game, rate one or edit your library for you.
+VPinFE is more than the screen you play on.  It also runs the Manager, where you manage your games, and the Remote, where you pick one from the sofa.  You can open both from a phone, tablet or laptop on your network, so you do not have to walk over to the VPinFE device, the one VPinFE is installed on, every time you want to change something.  Other programs can use the same address too: a script, a home-automation system or another VPinFE can launch a game, rate one or edit your library for you.
 
 That is the catch.  Anyone else on the same Wi-Fi can type in the same address, and so can any program on it.  The Manager can delete games, run programs and turn the device off, and a guest, a smart TV or a stranger on a shared network should not get that.
 
@@ -11,16 +11,16 @@ So VPinFE checks who is asking, and tries to stay out of your way while it does.
 | When you | You see | More |
 |---|---|---|
 | Play on the VPinFE device | Nothing | |
-| Open the Manager from a laptop or tablet for the first time | The sign-in page.  Choose **Get a Code** and type the six digits from the VPinFE device's screen | [Signing-In](Signing-In) |
+| Open the Manager from a laptop or tablet for the first time | The sign-in page.  Choose **Request a Code** and type the six digits from the VPinFE device's screen | [Signing-In](Signing-In) |
 | Use the Remote on a phone | Nothing to sign in to.  Scan its QR code and go.  It can browse, launch, stop and rate, and it cannot change your library | [The-Remote](The-Remote) |
 | Let a script or a home-automation system use VPinFE | You create a token for it, and it sends the token with each request | [Scripts-and-Other-Programs](Scripts-and-Other-Programs) |
 | Make one of the bigger changes | A second code, good for the next 30 minutes | [Confirming-a-Change](Confirming-a-Change) |
 
 ## If your network is not just yours
 
-A home network needs nothing more.  If other people share yours, these are worth a look.
+A home network needs nothing more.  If other people share yours, these are worth checking.
 
-- If guests, a shared building, a hotel, a venue or a show are on your network, other devices can still open the address, and all they get is the sign-in page.  A request to sign in shows on the VPinFE device with **Show** and **Ignore**, and no code appears until you choose **Show**.  If you never open VPinFE from another device, set **HTTP Address** to 127.0.0.1 and other devices cannot open it at all.  [Settings-Network](Settings-Network)
+- If guests, a shared building, a hotel, a venue or a show are on your network, other devices can still open the address, and all they get is the sign-in page.  A request to sign in shows on the VPinFE device with **Show** and **Ignore**, and no code appears until you choose **Show**.  If you never open VPinFE from another device, set **Reachable From** to This Device Only and other devices cannot open it at all.  [Settings-Network](Settings-Network)
 - If people can see the VPinFE device's screen, they can read a sign-in code there too.  Set up an authenticator app and switch off the codes on the screen, and only the app signs a browser in.  [Signing-In](Signing-In)
 
 If you are unsure, leave everything as it is.
@@ -51,7 +51,7 @@ VPinFE sorts what can be done into three kinds, by what can go wrong.
 |---|---|---|
 | Playing | Browse your games, launch and stop a table, press a button, rate, favorite, take a picture | You on the VPinFE device.  A phone that scanned the Remote code.  A script with a token.  A browser that has signed in |
 | Library work | Games, tables, media, collections, players, matching, scans and ordinary settings | A browser that has signed in.  A script with a Full Control token.  Another VPinFE you paired with ([Devices](Devices)) |
-| A change that needs a Confirm | What runs, the way back, who gets in and power | You on the VPinFE device.  A browser that has signed in and answered a second code |
+| A change that needs a Confirm | What runs, the way back, who can sign in and power | You on the VPinFE device.  A browser that has signed in and answered a second code |
 
 ### What is open to your network
 
@@ -69,4 +69,4 @@ Security works the same on Windows, macOS, Linux and VPinOS: the same sign-in, t
 
 ### Where to act
 
-Everything you can change is under **VPinFE > Security** in [Settings](Settings), except **HTTP Address**, which is on [Settings-Network](Settings-Network).  **Sign In** (who is waiting and who is signed in) and **Authenticator** are covered in [Signing-In](Signing-In), **Encrypted Connections** (**Trusted Proxies** and **Trusted Networks**) in [Confirming-a-Change](Confirming-a-Change), **HTTPS** in [HTTPS](HTTPS), and **Tokens** in [Scripts-and-Other-Programs](Scripts-and-Other-Programs).
+Everything you can change is under **VPinFE > Security** in [Settings](Settings), except **Reachable From**, which is on [Settings-Network](Settings-Network).  **Sign In** (who is waiting and who is signed in) and **Authenticator** are covered in [Signing-In](Signing-In), **Encrypted Connections** (**Trusted Proxies** and **Trusted Networks**) in [Confirming-a-Change](Confirming-a-Change), **HTTPS** in [HTTPS](HTTPS), and **Tokens** in [Scripts-and-Other-Programs](Scripts-and-Other-Programs).

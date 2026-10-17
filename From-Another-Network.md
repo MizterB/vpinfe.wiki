@@ -11,7 +11,7 @@ Do not forward VPinFE's port on your router, which means telling the router to p
 | Away from home, on a hotel, work or mobile connection | A VPN, set up below |
 | At home, on a guest or other separate Wi-Fi that cannot reach the VPinFE device | The same VPN, or a rule on your router that lets that Wi-Fi reach port 8001 on the VPinFE device.  The router's settings are outside VPinFE |
 | On the same network | Nothing.  [Signing-In](Signing-In) is all you need |
-| You never want it reachable from anywhere else | Set **HTTP Address** to 127.0.0.1 in [Settings-Network](Settings-Network).  No network reaches VPinFE then, a VPN included |
+| You never want it reachable from anywhere else | Set **Reachable From** to This Device Only in [Settings-Network](Settings-Network).  No network reaches VPinFE then, a VPN included |
 
 ## Setting up a VPN
 

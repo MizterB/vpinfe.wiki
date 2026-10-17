@@ -44,7 +44,7 @@ What the field shows tells you where you stand.
 
 _Found._  The field is empty and shows the path VPinFE found, in quiet gray.  Hover it for "Found on this device", with the version when the program reports one.  **Copy Path** puts the path on the clipboard.  The folder button opens a picker so you can browse to a different copy instead of typing it.
 
-_Not found._  The field reads "Not found" in the same gray.  Hover it for what to do, which depends on the system.  On Linux it says to install the tool from your package manager.  On macOS it names `brew install unar` for RAR, and on Windows it suggests WinRAR or 7-Zip.  On macOS and Windows, FFmpeg's hint points at **Get FFmpeg** below.
+_Not found._  The field reads "Not found" in the same gray.  Hover it for what to do, which depends on the system.  On Linux it says to install the tool from your package manager.  On macOS it names `brew install unar` for RAR, and on Windows it suggests WinRAR or 7-Zip.  On macOS and Windows, FFmpeg's hint points at **Download FFmpeg** below.
 
 _Found but unusable._  A program can be there and still not work.  The row marks it, and the hover says why.
 
@@ -55,7 +55,7 @@ _Found but unusable._  A program can be there and still not work.  The row marks
 | "Didn't answer in time" | It was still running ten seconds later. |
 | "Too old to take a reading" | An nvtop too old to give a one-off reading. |
 
-_Doesn't work - using a different one._  If you typed a path that does not work and VPinFE found another that does, the field shows a warning mark, and the hover names the program in use instead.  Your typed path is kept, so a fixed or reinstalled program takes over again without you typing it a second time.
+_Doesn't work - using a different one._  If you typed a path that does not work and VPinFE found another that does, the field shows a warning mark, and the hover names the program in use instead.  Your typed path is kept, so a fixed or reinstalled program is used again without you typing it a second time.
 
 _A typed path that is wrong._  The field says what it finds: nothing is at that path, it is a folder and this wants a program, or the file is not executable.  A path that exists and runs raises nothing.
 
@@ -63,11 +63,11 @@ _A typed path that is wrong._  The field says what it finds: nothing is at that 
 
 Type a full path, paste one, or press the folder button.  The picker browses this device's disk, because that is where the program has to be.  Leave the field blank to go back to what VPinFE finds.  Clearing the field is how you undo an override.
 
-## Get FFmpeg
+## Download FFmpeg
 
-On macOS and Windows, when FFmpeg is not found, a block at the top of the page says "FFmpeg isn't on this device" and offers **Get FFmpeg**.  On Linux the block does not appear, and the "Not found" hint tells you to install it with your package manager.
+On macOS and Windows, when FFmpeg is not found, a block at the top of the page says "FFmpeg isn't on this device" and offers **Download FFmpeg**.  On Linux the block does not appear, and the "Not found" hint tells you to install it with your package manager.
 
-Pressing **Get FFmpeg** does not start a download.  It asks first, with a dialog titled "Get FFmpeg?" that says what it will fetch, where from, and how big it is, and that it is kept in VPinFE's own folder.  The build is fixed for each system, so you see the same figures every time.
+Pressing **Download FFmpeg** does not start the download yet.  It asks first, with a dialog titled "Download FFmpeg?" that says what it will download, where from, and how big it is, and that it is kept in VPinFE's own folder.  The build is fixed for each system, so you see the same figures every time.
 
 | System | From | Size |
 |---|---|---|
@@ -75,7 +75,7 @@ Pressing **Get FFmpeg** does not start a download.  It asks first, with a dialog
 | macOS, Apple silicon | martin-riedl.de | about 27.1 MB |
 | macOS, Intel | martin-riedl.de | about 32.2 MB |
 
-Pressing **Get FFmpeg** in the dialog is the permission.  Pressing anything else leaves nothing downloaded.
+Pressing **Download FFmpeg** in the dialog is the permission.  Pressing anything else leaves nothing downloaded.
 
 What happens then:
 
@@ -94,7 +94,7 @@ On a failure, a notice gives the reason.  FFmpeg is kept in a folder of its own 
 
 ### Record media with no FFmpeg
 
-On macOS or Windows press **Get FFmpeg**, read the dialog and confirm.  On Linux install `ffmpeg` with your package manager.
+On macOS or Windows press **Download FFmpeg**, read the dialog and confirm.  On Linux install `ffmpeg` with your package manager.
 
 ### Use a particular copy of a tool
 
@@ -102,16 +102,16 @@ You may want a newer build installed beside the system one, or one on a drive th
 
 ### Go back to the automatic choice
 
-Clear the field.  The quiet path VPinFE found comes back.
+Clear the field.  The path VPinFE found on its own returns.
 
 ## When something looks wrong
 
-- A row says "Not found" for a program you installed.  The program is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  If the program came from a package manager and sits somewhere VPinFE does not look, `which` (macOS and Linux) or `where` (Windows) in a terminal gives the path.
+- A row says "Not found" for a program you installed.  The program is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  If the program came from a package manager and is somewhere VPinFE does not look, `which` (macOS and Linux) or `where` (Windows) in a terminal gives the path.
 - The Manager says the tool is found and the feature still fails.  Read [Logs](Logs).  A feature that needs a tool names it when it cannot run.
 - A warning mark says "Doesn't work - using {path} instead".  The path you typed is not working.  Fix it, or clear the field to use the automatic one.
 - A tool you expect has no row.  Rows appear only for tools that apply to this system and, for graphics cards, to a card that is listed.
-- **Get FFmpeg** fails with "The download wasn't the FFmpeg VPinFE expects".  Something between you and the download changed it, or the connection was cut.  Nothing was kept.  Try again later, or install FFmpeg yourself and name it in **FFmpeg Path**.
-- The **Get FFmpeg** block is missing on Linux.  It is for macOS and Windows only.
+- **Download FFmpeg** fails with "The download wasn't the FFmpeg VPinFE expects".  Something between you and the download changed it, or the connection was cut.  Nothing was kept.  Try again later, or install FFmpeg yourself and name it in **FFmpeg Path**.
+- The **Download FFmpeg** block is missing on Linux.  It is for macOS and Windows only.
 
 ## Less common cases
 

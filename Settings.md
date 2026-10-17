@@ -15,7 +15,7 @@ Most settings apply the moment you change them.  A few cannot, and a chip beside
 - **Restart needed** is for ports, addresses and the like.  It waits for VPinFE to restart.
 - **Reopen needed** is for the browser, the screens and the keys the frontend listens for.  It waits for the frontend windows to reopen.
 
-A bar over the page asks for the restart or the reopen.  The chip stays until the change has taken effect, and goes away if you put the setting back.  That chip is how you tell a setting that has not applied yet from one that did nothing.  A command, and a setting a table reads as it opens, take effect the next time a table starts and show neither chip nor bar, because the setting's label already says when it runs.
+A bar over the page asks for the restart or the reopen.  The chip stays until the change has taken effect, and goes away if you change the setting back.  That chip is how you tell a setting that has not applied yet from one that did nothing.  A command, and a setting a table reads as it opens, take effect the next time a table starts and show neither chip nor bar, because the setting's label already says when it runs.
 
 A setting you have changed shows its default underneath, such as "Default: 8001".  A few, such as the recording ones, say **Community standard**, which means the default is the one the virtual pinball community usually uses.
 
@@ -29,7 +29,7 @@ The install itself.
 | **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
 | **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
-| **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already taken.  See also [Backups](Backups). |
+| **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already made.  See also [Backups](Backups). |
 | **Manager** | How the Manager looks here.  [Settings-Manager](Settings-Manager) |
 | **Commands** | Commands to run when VPinFE starts and when it exits.  [Settings-Commands](Settings-Commands) |
 | **Tools** | The programs VPinFE runs for a job.  [Settings-Tools](Settings-Tools) |
@@ -74,9 +74,9 @@ Each extension has a page of its own.  See [Extensions](Extensions).
 
 ## Quick answers
 
-- To keep the Manager to this device, set **HTTP Address** to 127.0.0.1 on **Network** and restart.
+- To keep the Manager to this device, set **Reachable From** to This Device Only on **Network** and restart.
 - To stop the frontend asking before it quits, turn off **Ask Before Quitting or Powering Off** under **Frontend > Behaviors**.
-- To fetch media for new games in the background, turn on **Get Media for New Games** under **Library > Automatic**.
+- To download media for new games in the background, turn on **Download Media for New Games** under **Library > Automatic**.
 - To stop hearing about a check you do not care about, turn it off under **Library > Audit**.
 
 ## When something looks wrong

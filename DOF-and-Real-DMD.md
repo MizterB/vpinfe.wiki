@@ -15,7 +15,7 @@ _DOF_ (the Direct Output Framework) turns what a table does, such as a flipper f
 
 - A board that DOF drives, plugged in by USB.  LedWiz, Pinscape, Pinscape Pico, DudesCab and the PacLed boards are recognized.
 - A DOF config for your cabinet, made on the DOF Config Tool's website.  You sign in there, describe the cabinet, and copy its API key from the Cabinets page.
-- DOF itself.  Release builds of VPinFE include it, and a copy run from source needs it fetched first.
+- DOF itself.  Release builds of VPinFE include it, and a copy run from source needs it downloaded first.
 
 VPinFE only uses DOF for one thing of its own.  While you scroll the wheel, it turns on an event for the game you are on so the cabinet's lights answer the selection.  Everything the table does while it plays is Visual Pinball's work, through the same config.
 
@@ -41,7 +41,7 @@ If **Stop** shows and the page says "No boards connected", DOF started and found
 
 **Enable DOF** is off by default.  Turn it on and DOF starts at once, and starts again after each table.  Turn it off and DOF stops.  Nothing needs a restart.
 
-**Download Config** is how often VPinFE asks the DOF Config Tool for newer config.  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  It only fetches files when the tool has a newer version, and a check that fails is written to [Logs](Logs) and tried again later.  Most people leave it alone.  Pasting a different key makes a check due on the next round.
+**Download Config** is how often VPinFE asks the DOF Config Tool for newer config.  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  It only downloads files when the tool has a newer version, and a check that fails is written to [Logs](Logs) and tried again later.  Most people leave it alone.  Pasting a different key makes a check due on the next round.
 
 **Last checked** shows when the tool was last asked, or "Never".  Hover it for the exact time.  **Check Now** is different from the schedule.  It always downloads and shows in [Jobs](Jobs) as a **DOF config** job.  It ends one of two ways:
 
@@ -56,7 +56,7 @@ If VPinFE cannot read when the config was last downloaded, the row says so, with
 
 Each game can name the event that fires when the frontend is on it.  Open the game in [Games](Games) and find **DOF event** under **Frontend**.  Its line gives the range, E900 to E990, from your DOF config.
 
-Empty, the field reads "Random", and the game gets a fresh event from that range each time it is selected, so the cabinet shows a different pattern each time.  Type an event and that one is used every time.  Clear the field and it is random again.  It saves when you leave the field or press Enter, and Escape puts back what it held.  A **Test** beside the field works as it does on the Output page.
+Empty, the field reads "Random", and the game gets a fresh event from that range each time it is selected, so the cabinet shows a different pattern each time.  Type an event and that one is used every time.  Clear the field and it is random again.  It saves when you leave the field or press Enter, and Escape returns the field to what it held.  A **Test** beside the field works as it does on the Output page.
 
 An event only does something if your DOF config has it.
 
@@ -90,7 +90,7 @@ If both ZeDMD settings are filled, the serial port wins.  If both are empty, VPi
 
 ### Which picture or video plays
 
-A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling-Media](Filling-Media) can fetch the two pictures.  The videos are only ever files you add.
+A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling-Media](Filling-Media) can download the two pictures.  The videos are only ever files you add.
 
 | Kind | File |
 |---|---|
@@ -113,7 +113,7 @@ To give a game its own lights, enter an event in **DOF event** on the game, such
 
 To point the frontend at a ZeDMD over Wi-Fi, open **Settings > Hardware > Displays**, switch on **Enable Real DMD**, empty **ZeDMD Serial Port** and enter the panel's address in **ZeDMD Wi-Fi Address**.  Then choose **ZeDMD** in Setup under **Which panel**, so Visual Pinball knows the kind.
 
-To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.png` in its `medias` folder, or fetch it with [Filling-Media](Filling-Media).
+To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.png` in its `medias` folder, or download it with [Filling-Media](Filling-Media).
 
 ## When it does not answer
 
@@ -135,4 +135,4 @@ To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.pn
 - The wrong one of color and standard plays.  Change **Real DMD Media Priority**.  A video beats a picture whatever it is set to.
 - Visual Pinball shows nothing on the panel.  Setup has not told its launcher the kind, or the system is Windows.  Choose the panel again under **Which panel** and open the launcher's Plugins page.
 
-Programs that want to fire an event or fetch the config themselves will find the routes in [For-Integrators](For-Integrators#dof).
+Programs that want to fire an event or read the config themselves will find the routes in [For-Integrators](For-Integrators#dof).

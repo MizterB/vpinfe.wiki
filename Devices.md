@@ -22,7 +22,7 @@ Each device is a row with its **Name**, **Kind** (VPinFE, or a mobile device), *
 | State | What it means |
 |---|---|
 | **Answering** | It is there |
-| **Not answering** | It was asked and nothing came back |
+| **Not answering** | It was asked and there was no reply |
 | **Cannot be asked** | It has never said which port it uses |
 
 The views narrow the list:
@@ -31,14 +31,14 @@ The views narrow the list:
 |---|---|
 | **All devices** | Every device, answering first |
 | **Answering** | What is switched on and reachable right now |
-| **Not answering** | Devices that did not answer, longest gone first |
+| **Not answering** | Devices that did not answer, the longest silent first |
 | **Everything** | Every device, every column |
 
-**Browser** tells you whether the browser a device's frontend runs in plays the videos VPinFE shows.  Most rows just show a browser name.  Three are worth a look: **No browser**, **No H.264** and **Can't play video**.  Each means the frontend there will show gaps where videos should be.  **Not checked yet** and "Checked when its frontend next opens" mean nobody has opened that frontend yet, so there is nothing to report.
+**Browser** tells you whether the browser a device's frontend runs in plays the videos VPinFE shows.  Most rows just show a browser name.  Three are worth checking: **No browser**, **No H.264** and **Can't play video**.  Each means the frontend there will show gaps where videos should be.  **Not checked yet** and "Checked when its frontend next opens" mean nobody has opened that frontend yet, so there is nothing to report.
 
 ### How devices are found
 
-Other installs show up by themselves when they appear on the network, and VPinFE asks them again from time to time.  Press the refresh button, tip "Ask every device whether it is there", after you switch a device on instead of waiting.  A device that is not answering has its own **Try Again** on its panel, which asks only that one.
+Other installs are listed by themselves when they appear on the network, and VPinFE asks them again from time to time.  Press the refresh button, tip "Ask every device whether it is there", after you switch a device on instead of waiting.  A device that is not answering has its own **Try Again** on its panel, which asks only that one.
 
 ## The panel
 
@@ -89,7 +89,7 @@ Only a device that offers to share its log has this section.  [Logs](Logs) reads
 
 ## Forgetting a device, and adding one by hand
 
-**Forget** removes a device's entry from the list.  It asks first, and nothing on the device changes.  An install that appears on the network again is listed again.  A mobile device you added by hand stays out until you add it again.  You cannot forget the device you are using, since it would announce itself at once.  With several selected, it asks about all of them.
+**Forget** removes a device's entry from the list.  It asks first, and nothing on the device changes.  An install that appears on the network again is listed again.  A mobile device you added manually stays out until you add it again.  You cannot forget the device you are using, since it would announce itself at once.  With several selected, it asks about all of them.
 
 The plus button reads **Add VPX Mobile**.  It asks for an **Address** and a **Port**, which VPX Mobile shows once its web server is on.  Turning that on is a setting inside VPX.  A port is a number from 1 to 65535.  If the device does not answer, the dialog says "Check that the device is awake, VPX is open and its web server is on", and **Add anyway** adds a device you know is just off for now.
 
@@ -107,10 +107,10 @@ Restart, Quit, Reboot and Power off ask first.  The question says which device i
 
 ## When something looks wrong
 
-- A device is not in the list.  Press the refresh button once it is on and running VPinFE.  A mobile device has to be added by hand.
+- A device is not in the list.  Press the refresh button once it is on and running VPinFE.  A mobile device has to be added manually.
 - **Not answering** for a device that is on.  Press **Try Again** on its panel.
 - **Certificate changed**.  The device shows a different certificate than when you paired.  Pair again to trust the one it shows now.  [HTTPS](HTTPS) covers certificates.
-- **Cannot be asked**.  The entry was made before the device said which port it uses.  It becomes reachable once it shows up on the network again.
+- **Cannot be asked**.  The entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
 - There is no _Update To_ for a device.  Read the note under **Version**.  The install may run from source, or there may be no release for its hardware.
 - A command is missing from the menu.  **Capabilities** shows whether that device offers it.
 - You want to see why a device misbehaves without going over to it.  Select it and open **Logs**.

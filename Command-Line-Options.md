@@ -25,7 +25,7 @@ Some of these change what another option does; the help for each says which.
 | `--update-all` | Read every game again when building the .info files. |
 | `--user-media` | With --buildmeta: download nothing from VPinMediaDB and use only the media you supply. |
 | `--upgrade-info` | Upgrade every game's .info file to the current format, backing up each one first. Normally done automatically at startup; use this to finish an upgrade that was interrupted. |
-| `--restore-info` | Put back the .info files saved before they were upgraded, for every game that has one. Your current .info is kept first. |
+| `--restore-info` | Restore the .info files saved before they were upgraded, for every game that has one. Your current .info is kept first. |
 | `--reset-3x-state` | Remove the state 3.x wrote so the next start migrates from scratch: its settings and collections files, the .info files it made, and every backup copy it kept. Settings you changed under 3.x are lost, and so is any rating or play count on a game 3.x added. Refuses while VPinFE is running. |
 | `--config-only` | With --reset-3x-state: reset the config directory and leave the game library alone. |
 | `--dry-run` | With --reset-3x-state: list what would be removed and change nothing. |

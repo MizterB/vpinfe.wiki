@@ -60,7 +60,7 @@ The new launcher is switched on.  It becomes the default only if it is the first
 For Visual Pinball X the remaining sections are its settings, and they edit the file named in **Settings File**.  These are the settings every table starts with.
 
 - **Displays**, **Input**, **Sound**, **Graphics** and **Plugins** hold the ones most people change.
-- **All Settings** lists every one.  A search filters by label, key and description, and a filter shows only the settings you have changed.  A setting that is not at its default has a dot beside it and a button to put it back.
+- **All Settings** lists every one.  A search filters by label, key and description, and a filter shows only the settings you have changed.  A setting that is not at its default has a dot beside it and a button to reset it.
 - A setting that some tables set for themselves says how many ("N tables set their own") and links to those tables on [Tables](Tables), so you can see what a change here will not reach.
 - **Settings file** shows the file and its backups.
 
@@ -71,7 +71,7 @@ While a table is being played the settings are read-only, because Visual Pinball
 A launcher's menu, and the menu for a selection, offers:
 
 - **Duplicate** makes a copy to change.  It suggests "{name} copy" and you can rename it before it is made.  With several selected it goes through them one by one, with **Skip** and **Stop**.  The copy shares the original's settings file, so give the copy a file of its own when you want it to play differently.
-- **Back Up Now** and **Restore...** keep and bring back the settings file the launcher's program writes.  They appear for a launcher whose program is on this device and which has such a file.  [Backups](Backups) covers where the copies are kept and how restoring works.
+- **Back Up Now** and **Restore...** keep and restore the settings file the launcher's program writes.  They appear for a launcher whose program is on this device and which has such a file.  [Backups](Backups) covers where the copies are kept and how restoring works.
 - **Copy to Devices** sends the launcher to another install that runs the frontend, and shows when **Device Management** is on.  It arrives with the same name, and if its program is somewhere else there, you change it on that device.  Check "Also copy which tables use it" and the assignments go too.  It is a one-time copy, and a later change on either device stays there.  With no other device that runs the frontend, it says so.
 - **Remove** takes it away, after asking.  The program and any file it points at stay where they are.  The question counts the tables that use it and says what becomes of them: they launch with the default instead, or, when no other launcher can play them, they are left with no launcher.  An install keeps at least one launcher.
 

@@ -77,5 +77,5 @@ An extension that was running and then raised an unhandled error out of a route 
 
 ## Less common cases
 
-- A folder with the name of an extension that ships with VPinFE waits to be accepted, then starts at the next restart.
+- A folder with the name of an extension that comes with VPinFE waits to be accepted, then starts at the next restart.
 - A manifest can limit an extension to `windows`, `macos`, `linux` or one distribution such as VPinOS.  On any other system it has no entry in Settings, so nobody sees why.

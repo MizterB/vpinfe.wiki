@@ -8,13 +8,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Theme Server Port** | `network.theme_assets_port` | `8000` |  |
-| **Theme Server Address** | `network.theme_assets_bind` | `127.0.0.1` | Which address to serve theme packages and table media on. The default answers this device only. Opening it wider shares read access to your table library. |
-| **WebSocket Bridge Port** | `network.ws_port` | `8002` | Port the frontend windows and the theme use to talk to VPinFE. Reachable from this device only. |
-| **HTTP Port** | `network.http_port` | `8001` | Port this device answers on: the HTTP API, the Manager and the Remote. |
+| **Port** | `network.http_port` | `8001` | Port this device answers on: the Manager, the Remote, the HTTP API and the frontend's windows. |
+| **Reachable From** | `network.http_bind` | `0.0.0.0` | Which devices can open VPinFE. This Device Only keeps every other device out, the Remote included. |
+| **Window Port** | `network.ws_port` | `8002` | Port the frontend windows and the theme use to talk to VPinFE. Reachable from this device only. |
 | **Library** | `network.library_url` | empty | Which device this one reads its library from. Empty means it holds its own. Devices on your network are offered; type an address for one that is not. |
 | **Verify Shared Library** | `network.verify_shared_library` | `false` | On startup, check that the library this device reads is the one on disk here, by comparing file hashes. Reports what does not match, and changes nothing. |
-| **HTTP Address** | `network.http_bind` | `0.0.0.0` | Which address to serve on. The default answers every interface - set 127.0.0.1 to reach it only from this device. |
 
 ### VPinFE > Logging
 
@@ -27,13 +25,13 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Backups Folder** | `backups.folder` | empty | Where Back up now keeps its backups. Changing it asks whether to move the backups already taken. |
+| **Backups Folder** | `backups.folder` | empty | Where Back up now keeps its backups. Changing it asks whether to move the backups already made. |
 
 ### VPinFE > Manager
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Look** | `manager.appearance` | `synthwave` | How the Manager and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
+| **Appearance** | `manager.appearance` | `synthwave` | How the Manager and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
 | **Show** | `manager.thumbnail` | `wheel` | The picture beside a game, table or collection's name in the Manager's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
 | **Shape** | `manager.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
 | **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
@@ -152,11 +150,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | Setting | Key | Default | What it does |
 |---|---|---|---|
 | **Match New Games** | `updates.match_new_games` | `true` | When VPinFE finds a new game, match it to the spreadsheet from its folder name. |
-| **Get Media for New Games** | `updates.get_media_for_new_games` | `true` | Gets the media a new game is missing, online once matched or from its backglass file, and never replaces any. For games already here, use Get missing media. |
+| **Download Media for New Games** | `updates.get_media_for_new_games` | `true` | Downloads the media a new game is missing, online once matched or from its backglass file, and never replaces any. For games already here, use Download missing media. |
 | **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | When VPinMediaDB replaces media VPinFE downloaded for you. Media you added or changed is never touched. |
 | **Update Game Details** | `updates.update_game_details` | `never` | How often to copy name, year, type, themes and guides from the spreadsheet onto matched games. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
-| **Re-Read the Library Every** | `updates.refresh_minutes` | `0` | How often to re-read the library from disk. It picks up media and assets, not just tables. A read walks every game folder, so it is slow over a network share. |
-| **Download Spreadsheet** | `updates.download_spreadsheet` | `daily` | How often to fetch the spreadsheet. Matching and release lists read this copy. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Re-Read the Library Every** | `updates.refresh_minutes` | `0` | How often to re-read the library from disk. It also reads media and assets, not just tables. A read walks every game folder, so it is slow over a network share. |
+| **Download Spreadsheet** | `updates.download_spreadsheet` | `daily` | How often to download the spreadsheet. Matching and release lists read this copy. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
 
 ## Frontend
 

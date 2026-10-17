@@ -33,7 +33,7 @@ VPinFE starts a new log each time it runs, or once a log reaches 2 MB, and keeps
 
 **Visual Pinball** is the log Visual Pinball writes, beside the **Settings File** of the default launcher.  It is listed whenever that launcher names a settings file, and says "Nothing logged yet" until Visual Pinball has written one.  VPinFE only starts the program, so what it said about a table, a missing font or a script error is here and not in the VPinFE log.  **Clear the Log on Launch** on the launcher empties it before each table, so it covers only the last table played.  [Launchers](Launchers) covers both.
 
-If the file you chose is gone, the page goes back to **VPinFE**.
+If the file you chose is missing, the page returns to **VPinFE**.
 
 ### Stream and Digest
 
@@ -73,7 +73,7 @@ Only a file still being written can be followed, which means the current VPinFE 
 
 - "Nothing logged yet" means the file is empty or does not exist.  **Visual Pinball** shows it before Visual Pinball has run.
 - "Nothing matches" means **Find** or **All levels** leaves no record.
-- "Could not read the log" means the file could not be read, and the reason sits under it.
+- "Could not read the log" means the file could not be read, and the reason is under it.
 
 ## How much is written
 

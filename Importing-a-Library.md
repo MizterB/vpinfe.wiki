@@ -44,7 +44,7 @@ A game already in VPinFE is left alone unless you select it.  Then it is only gi
 
 This page appears when some games could not be settled on their own.  VPS is the Virtual Pinball Spreadsheet, the community's database of tables.  A game that matches an entry gets its proper name, media and update notices.
 
-- **Games to Match** lists the games VPinFE could not settle, each with the reason ("Two entries" or "IPDB says another entry") and the entry it would offer.
+- **Games to Match** lists the games VPinFE could not match on its own, each with the reason ("Two entries" or "IPDB says another entry") and the entry it would offer.
 - **Change...** picks another entry.
 - A Show All link with a count, and **Hide the Settled**, bring the settled rows in and out.
 
@@ -59,11 +59,11 @@ This page appears when the spreadsheet would name a matched game differently fro
 
 ### 6. Media
 
-This page appears when the source has pictures.  It lists the kinds of picture your games come with and how many of each.  Every one comes across.
+This page appears when the source has pictures.  It lists the kinds of picture your games come with and how many of each.  Every one is imported.
 
 - **Your Wheel Images Are**: PinballX, PinballY and Popper do not tell wheels from logos, so this asks.  VPinFE marks the one it thinks it sees and shows a few of your images to help.  A wheel is the picture a theme scrolls through to pick a game.  A logo is the game's title as a picture.
 - If you choose **Logos**, VPinFE sets **Wheel Set** so themes keep showing them.
-- **Get Missing Media** fills gaps afterward from VPinMediaDB.  It only fills empty slots, and only for games matched to the spreadsheet.
+- **Download Missing Media** fills gaps afterward from VPinMediaDB.  It only fills empty slots, and only for games matched to the spreadsheet.
 - **Manufacturer Logos** adds a logo for each maker your folder does not have one for.  It appears when the import finds some.
 
 ![the Media page, asking whether the wheel images are wheels or logos](images/importing-media.png)
@@ -84,7 +84,7 @@ A folder of loose tables you point at needs no copy.  Each table gets a folder w
 
 ### 9. This is what will happen
 
-The summary, with what comes across and what is left behind.  The next section goes through it.
+The summary, with what will be imported and what will not.  The next section goes through it.
 
 A step that takes longer than a second, such as reading a large source or matching games, shows a bar and a line about what it is doing above the buttons.  The forward button waits until the step is done.  **Back** and **Cancel** stay available.
 
@@ -99,8 +99,8 @@ The last page is the whole import in rows, so read it before you press the butto
 - **VPS Matching**: how the matching went.  If some games did not match, **Not Matched to VPS** says how many were not found, how many could be two entries, and how many have an entry IPDB disagrees with.
 - **Already Here**: how many existing games are given what they are missing, and how many are left alone.  **Left Out** counts the new ones you did not select.
 - **How** and **Going Into**: copied, moved or put in a folder where they lie, and where to.  **Space Needed** shows the room.  The import will not start without enough: "Needs {size}, but only {free} is free on {where}".
-- **What Comes Across**: **Games**, **Tables**, **Media Files**, **Backglasses and Settings**, **Games with Play History** and **Matched to VPS**.
-- **Left Behind**: the media folders your source has that VPinFE has no slot for, each with how many files.  Pages after the first, and videos in a folder that takes pictures only, are counted here too.
+- **What Is Imported**: **Games**, **Tables**, **Media Files**, **Backglasses and Settings**, **Games with Play History** and **Matched to VPS**.
+- **Files Not Imported**: the media folders your source has that VPinFE has no slot for, each with how many files.  Pages after the first, and videos in a folder that takes pictures only, are counted here too.
 
 Under the rows are notes on what the import found while reading, such as a file it could not parse or an encoding it had to guess.  They do not stop the import.
 
@@ -112,30 +112,30 @@ The button says what it will do: **Copy N tables**, **Move N tables**, **Put N t
 
 The import runs as a job, and you can leave the page.  The foot of the left menu names the game it is on, and [Jobs](Jobs) shows the same.  **Stop** ends it after the game it is on.  What it has made so far stays.
 
-When it ends, a notice says "Import finished", "Import finished - did not come across: {count}" or "Import stopped", with **View report**.
+When it ends, a notice says "Import finished", "Import finished - not imported: {count}" or "Import stopped", with **View report**.
 
 A [Games](Games) or [Tables](Tables) list you have open shows the new games at that point, without a reload.
 
 ## The report
 
-The report opens from that notice, from **View Report** on the job in [Jobs](Jobs), and from the line beside **Import a Library** on the Folders page.  That line reads "{program}, {count} to look at" until everything is settled and "{program}, imported {when}" after.  **Open in Its Own Tab** keeps the report beside the Manager while you work through it.
+The report opens from that notice, from **View Report** on the job in [Jobs](Jobs), and from the line beside **Import a Library** on the Folders page.  That line reads "{program}, {count} to review" until everything is settled and "{program}, imported {when}" after.  **Open in Its Own Tab** keeps the report beside the Manager while you work through it.
 
-A strip of figures runs across the top: **Games Imported**, **Need a Look**, **Already in VPinFE** and **Left Behind**.  Click one to jump to its section.  Each section is a card of rows in three columns: the game, a note, and what you can do about it.
+A strip of figures runs across the top: **Games Imported**, **Need Review**, **Already in VPinFE** and **Files Not Imported**.  Click one to jump to its section.  Each section is a card of rows in three columns: the game, a note, and what you can do about it.
 
 ![the Import report with its strip of figures and the Needs a Look section](images/importing-report.png)
 
 It is a to-do list, in the order you would work down it.
 
-- **Needs a Look**:
+- **Needs Review**:
   - **Not Imported** lists games that failed, with the reason, **See the Log**, and **Try These Again**, which starts a second import with just those games selected.
   - **Need a ROM** lists tables whose ROM is not there, with **Add the ROM**.
   - **Not Matched to VPS** has **Match**, and **Nothing for the Wheel** has **Add a Wheel**.
   - Each link opens that game at the right place.  When you fix one, its row keeps a mark (**Added** or **Matched**) and moves down, so the list shortens without losing your place.
 - **Good to Know**:
   - **Already in VPinFE, Left Alone** has **Open** and **Add What These Are Missing**.
-  - **DMD Positioned on Its Own** lists games whose DMD sits in a place of its own, with **Displays**.
-- **Left Behind** lists hardware setup files the import found beside your library and did not bring across, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
-- **Imported** shows tiles for what came across, and **Show All {count} in Tables** lists every game it made.
+  - **DMD Positioned on Its Own** lists games whose DMD is in a place of its own, with **Displays**.
+- **Files Not Imported** lists hardware setup files the import found beside your library and did not import, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
+- **Imported** shows tiles for what was imported, and **Show All {count} in Tables** lists every game it made.
 
 A group longer than a few rows names the first few and ends with "{count} more", which opens the rest in [Tables](Tables).  [Filling-Media](Filling-Media) covers anything still missing.
 

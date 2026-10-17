@@ -7,7 +7,7 @@ Two come with VPinFE.  Both are on from the start, and neither needs setting up.
 - VPinPlay shows the games other players rate and play, under **Community** in the Manager, VPinFE's library and settings pages, so you can find something good to play next.  When you turn **Share** on for a player, VPinPlay sends that player's plays, ratings and high scores to its online service, and until then it sends nothing.  [Community](Community) and [Players](Players) cover it.
 - Library Importer imports your library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, and shows you what it will do before it does anything.  [Importing-a-Library](Importing-a-Library) walks through it.
 
-Those are the two so far.  You switch each one on or off on its own page, under **Extensions** in [Settings](Settings), and everything it added goes when you switch it off.
+Those are the two so far.  You switch each one on or off on its own page, under **Extensions** in [Settings](Settings), and everything it added is removed when you switch it off.
 
 The catch is that an extension runs inside VPinFE with the same access VPinFE has.  It can read and change files, start other programs and reach the internet.  So VPinFE asks first.  The two that come with VPinFE are part of the project, so they just run.  Any other extension stays off until you accept it, and before you do, VPinFE shows you what its author says it needs.  VPinFE cannot check that the extension sticks to that list, so add one only if you trust where it came from.
 
@@ -18,14 +18,14 @@ The catch is that an extension runs inside VPinFE with the same access VPinFE ha
 | Open the Manager | A **Community** group in the menu down the left, with VPinPlay's list of games | [Community](Community) |
 | Open a player | A VPinPlay section with the **Share** switch | [Players](Players) |
 | Bring a library over | **Import a Library** on the Library Importer's page, and its progress under [Jobs](Jobs) | [Importing-a-Library](Importing-a-Library) |
-| Want one gone | Switch **Enabled** off on its page.  Everything it added goes with it | [Switching one off and on](#switching-one-off-and-on) |
+| Remove one | Switch **Enabled** off on its page.  Everything it added is removed with it | [Switching one off and on](#switching-one-off-and-on) |
 | Get an extension from someone else | Nothing, until you put it in a folder, restart VPinFE and accept it | [Adding an extension](#adding-an-extension) |
 
 ## Switching one off and on
 
 Open **Extensions** in [Settings](Settings) and choose the extension.  **Enabled** is the first switch on its page.
 
-- Switch it off and the extension stops at once.  Everything it added goes with it: its list, its actions, its player sections.  Its entry in the Settings list reads **Off**, and it stays off through a restart.
+- Switch it off and the extension stops at once.  Everything it added is removed with it: its list, its actions, its player sections.  Its entry in the Settings list reads **Off**, and it stays off through a restart.
 - Switch it on and the extension starts at once.
 
 To keep VPinPlay quiet without removing it, switch **Enabled** off.  What is sent for each player is set in [Players](Players).
@@ -43,14 +43,14 @@ It does not run yet.  A row under **Needs You** on [Overview](Overview) says the
 
 Every extension except the two that come with VPinFE is marked Unofficial, and stays off until you accept it.  Themes that do not come from the official VPinFE Theme List work the same way, as [Themes](Themes) describes.
 
-1. Open its page.  A **Not Accepted** chip sits beside the name, and a block under the header says the extension is waiting for you to accept it.  Its author and version are under the name, and **About** says where it came from.
+1. Open its page.  A **Not Accepted** chip is beside the name, and a block under the header says the extension is waiting for you to accept it.  Its author and version are under the name, and **About** says where it came from.
 2. Read **Reported Capabilities** in **About**, which [below](#reported-capabilities) explains.  Accept only an extension you trust.
 3. Choose **Accept** on the page.  A window asks you to confirm.  It shows the extension's author, version, source and the folder VPinFE found it in, and the same list, headed **Reported Capabilities**.  **A Remote Can Open** lists anything it puts in front of a phone running [The-Remote](The-Remote).
 4. Choose **Accept** in the window.  The extension starts.
 
 Accepting asks for a second code, a Confirm, when you are on another device, as [Confirming-a-Change](Confirming-a-Change) explains.  On the VPinFE device itself, the one VPinFE is installed on, it never asks.
 
-After that, the chip beside the name reads **Unofficial**, as a reminder that the extension did not come with VPinFE.  A small gray shield sits beside anything the extension added, such as its entry in the menu down the left of the Manager.  Point at the shield and it says the extension is unofficial and names it.  The two that come with VPinFE carry no shield.
+After that, the chip beside the name reads **Unofficial**, as a reminder that the extension did not come with VPinFE.  A small gray shield is beside anything the extension added, such as its entry in the menu down the left of the Manager.  Point at the shield and it says the extension is unofficial and names it.  The two that come with VPinFE carry no shield.
 
 ## The details
 
@@ -58,7 +58,7 @@ After that, the chip beside the name reads **Unofficial**, as a reminder that th
 
 To update an extension, replace its folder with the new version and restart VPinFE.  If the new version asks for nothing more than the old one did, it keeps running.  If it asks for more, it stops and the block returns.  **Accept** then opens a window that says which version it updated from and to, names the author and lists only what is new, under **New Capabilities**.
 
-To remove an extension, close VPinFE, delete its folder from `extensions` and start VPinFE.  Its page is gone.
+To remove an extension, close VPinFE, delete its folder from `extensions` and start VPinFE.  Its page is removed.
 
 To stop one without removing it, switch **Enabled** off on its page.
 
@@ -81,14 +81,14 @@ The two that come with VPinFE add none of the menu items, panel groups or **Need
 
 ### An extension's page
 
-**Extensions** is the last group in the Settings list, with an entry for each extension in alphabetical order.  Two marks can sit on an entry:
+**Extensions** is the last group in the Settings list, with an entry for each extension in alphabetical order.  Two marks can appear on an entry:
 
 - **Off** in the corner, when the extension is not running.  You may have switched it off, it may be waiting for the next restart or for you to accept it, or it may need a feature that is switched off.
 - A warning mark, when the extension is **Failed** or **Stopped**.  Hover it for the reason.  The **Extensions** group carries the same mark while any entry under it has one.
 
 A running extension has no mark.
 
-The page's header gives the extension's name, its author and version, and a line about what it does.  A picture sits before the name: the author's own once you have accepted the extension, and a plain extension mark until then.  An extension that did not come with VPinFE carries a chip beside the name, **Not Accepted** until you accept it and **Unofficial** after.  If the extension cannot run, a block under the header says why (see [below](#when-an-extension-does-not-run)).
+The page's header gives the extension's name, its author and version, and a line about what it does.  A picture appears before the name: the author's own once you have accepted the extension, and a plain extension mark until then.  An extension that did not come with VPinFE carries a chip beside the name, **Not Accepted** until you accept it and **Unofficial** after.  If the extension cannot run, a block under the header says why (see [below](#when-an-extension-does-not-run)).
 
 ![the VPinPlay page under Settings > Extensions](images/extensions-page.png)
 
@@ -174,7 +174,7 @@ A broken extension takes only itself out.  The others and VPinFE keep running.
 - It shows **Failed**.  Open [Logs](Logs), choose **Warning** under **All levels** and read the lines that name it.
 - It shows **Stopped**.  It broke once while running.  Switch **Enabled** off and on again, or restart VPinFE, to try it again, and read [Logs](Logs) if it stops again.
 - **Enabled** is on and the extension is not running.  If the note under the switch says "Starts at the next restart", restart VPinFE.  If a block says it is waiting for you to accept it, accept it first.
-- A feature the extension added is gone from the Manager.  Look at the extension's entry in the Settings list.  It is switched off or not running.
+- A feature the extension added is no longer in the Manager.  Look at the extension's entry in the Settings list.  It is switched off or not running.
 
 ## Making one
 
@@ -182,12 +182,12 @@ Anyone can write an extension.  It is Python code in a folder, and the repositor
 
 ## Less common cases
 
-- A folder with the same name as an extension that comes with VPinFE does not take its place until you accept it.  The one that comes with VPinFE keeps running, and the block on your copy's page says a replacement is waiting for you to accept it.  Once you accept, your copy takes over at the next restart.
-- Removing an extension keeps your acceptance, its on or off switch and its saved options in the config folder, so putting the same extension back picks up where it was.
+- A folder with the same name as an extension that comes with VPinFE does not take its place until you accept it.  The one that comes with VPinFE keeps running, and the block on your copy's page says a replacement is waiting for you to accept it.  Once you accept, your copy replaces it at the next restart.
+- Removing an extension keeps your acceptance, its on or off switch and its saved options in the config folder, so putting the same extension back resumes where it was.
 - An extension that adds web pages of its own and was off when VPinFE started waits for the next restart when you switch it on.  A note under the switch reads "Starts at the next restart" until then.  If the **Enabled** switch cannot be changed, the page says so and gives the reason.
 - An extension's options show only while it is running, and until then a note says they show here while it is running.
 - A permission VPinFE has no plain phrase for shows exactly as the extension wrote it.  An extension that asks for nothing has no **Reported Capabilities** row on its page, and the accept window lists None.
 - **Home**, **A Remote Can Open** and the picture show only when the extension has them.  An extension whose manifest was refused shows no author, version, picture or **About** at all, only the reason it failed.
-- An extension built for a different operating system does not show up in Settings.
+- An extension built for a different operating system does not appear in Settings.
 - A **Failed** or **Stopped** extension does not appear under **Needs You**.  Look for its mark in the Settings list.
 - Other **Failed** messages name something wrong in the extension's own files, such as a manifest that cannot be read.  Some mean the extension and this VPinFE do not match, and name the version each one expects.  Look for a newer version of the extension.  Otherwise send the exact message to the extension's author, who can look it up in [For-Extension-Authors](For-Extension-Authors#when-an-extension-fails-to-load).

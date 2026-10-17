@@ -22,7 +22,7 @@ A tile with no reading shows a dash.
 
 ### Graphics Processor
 
-A device with a graphics card gets a **Graphics Processor** tile for each card.  Two cards mean two tiles, never an average, since an average of two cards describes neither.  The card's name sits under the title and the number is labeled **Busy**.
+A device with a graphics card gets a **Graphics Processor** tile for each card.  Two cards mean two tiles, never an average, since an average of two cards describes neither.  The card's name is under the title and the number is labeled **Busy**.
 
 Two detail lines follow, and anything the card does not report is left out:
 
@@ -52,7 +52,7 @@ On Linux and macOS a full core counts as 100, so a program using several cores c
 
 **Free Space** has a tile for each disk VPinFE writes to.  It watches your library folders, the configuration folder and the cache folder, and places on the same disk share a tile.  The title says what is on the disk: **Library**, **Configuration** and **Cache**, joined by commas when a disk holds more than one.  If you have several library folders and a disk holds just one, the title names it, as "Library, {name}".  Hover the title to see the paths.
 
-Under the title a bar and a line such as "62% full - 148 GB free" say how much room is left.  A disk that cannot be read says "cannot be read" in red.  A network share that has gone away shows up this way.
+Under the title a bar and a line such as "62% full - 148 GB free" say how much room is left.  A disk that cannot be read says "cannot be read" in red.  A network share that is no longer reachable appears this way.
 
 ## Colors
 
@@ -70,7 +70,7 @@ Until there are two readings a tile says "collecting" in place of the bars.
 ## Finding things
 
 - _A table stutters._  Open **Metrics** on another device, start the table from there or from [The-Remote](The-Remote), and watch **Processor**, **Graphics Processor** and **Memory** while it plays.  A mark shows when it launched.
-- _A scan or media fill slowed things down._  Start it and read the marks.  A job's mark sits on the same bars as the climb.
+- _A scan or media fill slowed things down._  Start it and read the marks.  A job's mark is on the same bars as the climb.
 - _A disk is full._  Read **Free Space** and find the tile whose title names the folder.
 - _The processor is busy with nothing running._  Read **What's Busy**.  Something other than VPinFE may be the answer.
 
@@ -84,7 +84,7 @@ A device VPinFE cannot measure shows a note in place of the processor, memory, p
 - The history is short after a restart.  VPinFE starts a new set each time it runs.
 - "Could not read this device".  Open [Logs](Logs) for the reason.
 - The numbers are high with no table running.  Read **What's Busy**.
-- A disk tile says "cannot be read".  The folder is gone or its drive is not there.  Check that a network share is mounted, and the folder's path in [Settings](Settings).
+- A disk tile says "cannot be read".  The folder is missing or its drive is not there.  Check that a network share is mounted, and the folder's path in [Settings](Settings).
 - A mark has no game name.  The game is private.
 - A card shows a note and no number.  Follow the link on its tile to **Tools** in [Settings](Settings).
 - There is no processor temperature.  Only Linux reports it, and only where there is a sensor.

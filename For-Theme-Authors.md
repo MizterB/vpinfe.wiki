@@ -18,7 +18,7 @@ For a theme that says `min_vpinfe` `3.0`, VPinFE also does the jobs every theme 
 
 - Moving the selection.
 - Playing each game's sound.
-- Fetching the media ahead of the wheel.
+- Loading the media ahead of the wheel.
 - Dimming the screens while a game starts.
 - Filling the backglass and score screens, with no code at all.
 

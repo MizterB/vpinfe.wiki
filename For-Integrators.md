@@ -8,7 +8,7 @@ The API is marked unstable and may change without notice, so pin to a release.
 
 - `GET /api/v1` says what this install is and what it can do.  Read it first.
 - `/api/v1/docs` is the generated reference, and `/api/v1/openapi.json` is the same as a spec for a client generator.
-- The port is **HTTP Port** under **Settings > VPinFE > Network**, 8001 by default.
+- The port is **Port** under **Settings > VPinFE > Network**, 8001 by default.
 
 ## Games have an id
 
@@ -20,7 +20,7 @@ Discovery lists capabilities, each saying whether it works here and why not.  A 
 
 ## Power and lifecycle
 
-`GET /api/v1/actions` lists what this install can be asked to do, and `POST /api/v1/actions` does one.  The body names a pair and may give a reason, which goes into the log:
+`GET /api/v1/actions` lists what this install can be asked to do, and `POST /api/v1/actions` does one.  The body names a pair and may give a reason, which is written to the log:
 
 ```
 {"scope": "system", "action": "stop", "reason": "end of the night"}
@@ -28,7 +28,7 @@ Discovery lists capabilities, each saying whether it works here and why not.  A 
 
 The scopes are `table`, `frontend`, `vpinfe` and `system`, and the actions are `start`, `stop` and `restart`.  Powering off is `system` with `stop`, and rebooting is `system` with `restart`.  Only the pairs this install performs are listed, so a headless install lists no window action.  Listing needs `system:read` and doing needs `system:admin`, its own scope because it is the one that can end someone's game.
 
-The reply says `performed` is true when the work has been handed over.  A request that takes VPinFE or the device down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running.  A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
+The reply says `performed` is true when VPinFE has started the work.  A request that takes VPinFE or the device down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running.  A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
 
 The log line for a request reads like "Power off, asked for by api".  What asked is `frontend`, `signal`, `extension` or `api`, and the Manager's own requests read as `api`.
 
@@ -84,7 +84,7 @@ The device and VPinFE are closing side by side, and nothing holds the device bac
 
 A `SIGTERM`, a `SIGINT`, or a `SIGBREAK` on Windows, sent to VPinFE takes the route a quit takes, so the services stop and the exit commands run.  Nothing asks.  A second signal of the same kind is left to the system and ends VPinFE outright, because stopping waits on services and one of them can hang.  A `--headless` run waits for the same event.  A signal that arrives while VPinFE is starting stops it at the next step.  `SIGHUP` is not handled, and the system's default applies.
 
-The channel the frontend's windows use can start a game and power the device off, which is why **WebSocket Bridge Port** answers on this device only.
+The channel the frontend's windows use can start a game and power the device off, which is why **Window Port** answers on this device only.
 
 ## DOF
 
@@ -108,7 +108,7 @@ An event is a letter and a number such as E905.  The reference above has the rep
 
 A program on the VPinFE device itself needs nothing.  A program on another device sends a token with each request, and a request without one is told only what this instance is.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) covers creating one and what each kind of token can do, and [Security](Security) covers the rest.
 
-VPinFE answers on every interface by default, which the Remote and the Manager on other devices need.  Set **HTTP Address** to 127.0.0.1 and restart to keep it on this device, at the cost of the Remote and the Manager from other devices.
+VPinFE answers on every interface by default, which the Remote and the Manager on other devices need.  Set **Reachable From** to This Device Only and restart to keep it on this device, at the cost of the Remote and the Manager from other devices.
 
 ## Install identity and state files
 

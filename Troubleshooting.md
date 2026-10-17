@@ -21,7 +21,7 @@ Find the heading that matches what you see, and check the causes in the order gi
 ### The Manager is not at the address you expected
 
 1. Read the line the terminal printed when VPinFE started.  It reads like "VPinFE ready to go on http://localhost:8001" and lists every address the Manager answers on.
-2. If you changed **HTTP Port** or **HTTP Address** under **Settings > VPinFE > Network**, the Manager moved with them, and any bookmark or open tab needs the new address.
+2. If you changed **Port** or **Reachable From** under **Settings > VPinFE > Network**, the Manager moved with them, and any bookmark or open tab needs the new address.
 3. If nothing prints an address, VPinFE did not finish starting.  Read the terminal for the last thing it said, and then read the log.
 
 [Installation](Installation) and [Settings-Network](Settings-Network) cover the ports.
@@ -29,7 +29,7 @@ Find the heading that matches what you see, and check the causes in the order gi
 ### Another device cannot open the Manager
 
 1. On the VPinFE device, allow port 8001 through its firewall.  It is the only port a browser on another device needs.  A device that reads its library from this one also needs port 8000 (see [A device shows no games, or games without pictures](#a-device-shows-no-games-or-games-without-pictures)), and port 8002 stays on the VPinFE device.
-2. Check that **HTTP Address** under **Settings > VPinFE > Network** is not 127.0.0.1.  That value makes the Manager answer the VPinFE device and nothing else.
+2. Check that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.  That value makes the Manager answer the VPinFE device and nothing else.
 3. Use the VPinFE device's own address, not `localhost`, on the other device.  To reach it from another network, see [From-Another-Network](From-Another-Network).
 
 ### The Manager says "Could not load the Manager"
@@ -44,7 +44,7 @@ The page loaded but VPinFE did not answer its first question.  The reason sits u
 
 ### VPinFE will not start because an old copy is still running
 
-The terminal ends with an error such as "Address already in use", or the Manager never comes up.  A copy of VPinFE that was closed badly, or started twice, can still hold the theme server's port 8000, and a new copy cannot take it.
+The terminal ends with an error such as "Address already in use", or the Manager never comes up.  A copy of VPinFE that was closed badly, or started twice, can still hold port 8001, and a new copy cannot take it.  VPinFE says which setting to change, for example "Port is set to 8001, and another program is using it."
 
 1. If the old copy's Manager still answers on port 8001, open it.  Use the power icon at the foot of the left menu, choose **Quit VPinFE**, and start VPinFE again.
 2. If nothing answers, find the leftover VPinFE process in Task Manager, Activity Monitor or `ps` and end it.
@@ -58,7 +58,7 @@ Each of the three ports must be free and different from the others.
 
 - A port that says it is in use is held by another program, or by an old copy of VPinFE that is still running.  Pick another number, or close the other program.
 - A port that says another setting already uses it names the setting.  Choose a different number for one of them.
-- If you changed **HTTP Port** or **HTTP Address**, the Manager is at the new address now.
+- If you changed **Port** or **Reachable From**, the Manager is at the new address now.
 
 [Settings-Network](Settings-Network) has the port settings.
 
@@ -72,14 +72,14 @@ Apple has not notarized the app, so macOS asks you to allow it before it will op
 
 ### Setup reopens
 
-- Setup resumes at the first step you have not pressed Next on, so a step you thought you finished can come back.
+- Setup resumes at the first step you have not pressed Next on, so a step you thought you finished can open again.
 - A step missing from the row does not apply to your answers.  **Screens** and the playfield page appear only on a cabinet.
 
 You can also run it whenever you like from the Setup section of **Settings > VPinFE > This Device**.  [Setup](Setup) walks through each step.
 
 ### A change did nothing
 
-Look for **Restart needed** or **Reopen needed** beside the setting, and for the "Waiting for a restart" or "Waiting for the windows to reopen" line over the page.  **Undo Changes** there puts the waiting settings back to what VPinFE is running with.  Restart VPinFE from that line, or press **Reopen Windows** when only the windows wait.
+Look for **Restart needed** or **Reopen needed** beside the setting, and for the "Waiting for a restart" or "Waiting for the windows to reopen" line over the page.  **Undo Changes** there returns the waiting settings to what VPinFE is running with.  Restart VPinFE from that line, or press **Reopen Windows** when only the windows wait.
 
 ## Signing in and access
 
@@ -93,7 +93,7 @@ Another device signs in with a six-digit code that VPinFE shows on the VPinFE de
 
 ### The code is refused, or the page asks you to wait
 
-- A code works for 10 minutes, and five wrong tries use it up.  Choose **Get a Code** again.
+- A code works for 10 minutes, and five wrong tries use it up.  Choose **Request a Code** again.
 - Codes can be asked for every 30 seconds, and the wait doubles after three go unused.  Wait, then ask once.
 - A browser signed in under one name or number is not signed in under another.  Use the same address each time.
 
@@ -120,7 +120,7 @@ At the VPinFE device nothing asks for a code.  Open the Manager there, then swit
 Check in this order.
 
 1. Clear the search and the filters.  The count above the grid says how many games there are.
-2. Press **Reload from Disk** on [Games](Games).  A game you copied in by hand is not seen until the library is read again.
+2. Press **Reload from Disk** on [Games](Games).  A game you copied in yourself is not seen until the library is read again.
 3. Check the library folders under **Settings > Library > Folders**.  A folder that shows **Not connected** or **Not answering** is a drive or a share that dropped, and its games return when it does.
 4. A game folder whose name begins with a dot is not read.  Rename it.
 5. If a folder you meant to add is not in the folder picker, check **Show hidden**.  A folder whose name begins with a dot is left out until you do, and the picker never shows folders that hold passwords, keys or browser profiles.  It says so beside the check box.
@@ -143,9 +143,9 @@ The library folders are on a drive or a share that is not connected.  The wheel,
 
 - **Import a Library** is missing.  The Library Importer extension is not running, or the install has no Library feature.  [Extensions](Extensions) says how to turn it on.
 - "Nothing this build can read is in that folder" means the folder is not one a supported frontend uses.  Pick the one that holds your frontend's own database.
-- Tables came across with no media.  The folder for media on the second page is empty or wrong.
+- Tables were imported with no media.  The folder for media on the second page is empty or wrong.
 - "Needs {size}, but only {free} is free on {where}".  Choose a **Library Folder** with room.
-- A table came across without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
+- A table was imported without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
 
 [Importing-a-Library](Importing-a-Library) has the wizard step by step.
 
@@ -173,9 +173,9 @@ The game's folder is **Read-only**.  Mount it writable.  Two devices playing two
 
 ### A collection, tag or table list looks wrong
 
-- A game is missing from a smart collection.  Every rule must match, and a game you removed by hand stays out.
-- A tag rename or delete says "Could not do that" with "Nothing was changed".  A game it would touch sits in a folder that cannot be written to.  Fix the folder's permissions, or reconnect the drive, and try again.
-- **Make Default** is not offered.  The table is hidden or its file is gone, and the panel says which.
+- A game is missing from a smart collection.  Every rule must match, and a game you removed manually stays out.
+- A tag rename or delete says "Could not do that" with "Nothing was changed".  A game it would touch is in a folder that cannot be written to.  Fix the folder's permissions, or reconnect the drive, and try again.
+- **Make Default** is not offered.  The table is hidden or its file is missing, and the panel says which.
 
 ## Media
 
@@ -183,16 +183,16 @@ The game's folder is **Read-only**.  Mount it writable.  Two devices playing two
 
 1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.
 2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
-3. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither fetched nor counted.
+3. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither downloaded nor counted.
 4. Check **Match New Games** if the game is new.  A game with no match and no backglass file has nothing to look up.
-5. Press **Get Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Search Another Game** tries another.
+5. Press **Download Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Search Another Game** tries another.
 6. A source that "could not be reached" means the device may be offline.  The fill reports it and fills the rest.
 
 [Filling-Media](Filling-Media) covers the routes in full.
 
 ### A file is there and the table shows another picture
 
-A file named for a table beats the game's own.  On [Media](Media), look for a row with **Scope** **Table** for the same kind.  The one that loses reads **Unused**, with a **Used by** of 0.  A file you copied in by hand does not appear until you press the refresh button.
+A file named for a table beats the game's own.  On [Media](Media), look for a row with **Scope** **Table** for the same kind.  The one that loses reads **Unused**, with a **Used by** of 0.  A file you copied in yourself does not appear until you press the refresh button.
 
 ### A video does not play
 
@@ -210,7 +210,7 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 
 ### The frontend does not start, or a window is blank
 
-1. If you changed **Settings > Frontend > Browser** just before, put it back.  Clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend, then add your changes back one at a time.
+1. If you changed **Settings > Frontend > Browser** just before, change it back.  Clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend, then add your changes back one at a time.
 2. Read **Effective Options** for a flag you added.  A quote in **Additional Options** that never closes shows "Unmatched quote - none of these are used", and the options are ignored.  A flag that changes how Chrome renders can leave a window blank, black or not shown.
 3. Check **Browser Program** points at a program that is there.  A path that does not exist shows "No browser" in the status block, and VPinFE does not look elsewhere.  Press the button after the path, or clear the field, to go back to the automatic choice, which the field then shows.
 4. A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
@@ -243,7 +243,7 @@ A slim build has no browser of its own and needs Google Chrome installed.  A ful
 
 ### Ubuntu's Chromium is a snap and things break
 
-On Ubuntu, the Chromium you get from the software store is a snap, and a snap is sandboxed.  VPinFE looks for a Chromium before it looks for Chrome, so that snap is the browser it finds, and the sandbox gets in the way of the frontend's windows.  Linux Mint does not ship Chromium as a snap, so it does not have this trouble.
+On Ubuntu, the Chromium you get from the software store is a snap, and a snap is sandboxed.  VPinFE looks for a Chromium before it looks for Chrome, so that snap is the browser it finds, and the sandbox blocks the frontend's windows.  Linux Mint does not ship Chromium as a snap, so it does not have this trouble.
 
 1. Install Google Chrome from Google's own download, not from the store.
 2. On **Settings > Frontend > Browser**, press **Use Google Chrome** if it is offered, or set **Browser Program** to Chrome.  Reopen the windows.
@@ -327,7 +327,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 
 ### A notice says "Could not turn the event on"
 
-- With "DOF is not installed here" under it, this copy of VPinFE has no DOF.  Release builds include it.  A copy run from source needs it fetched.
+- With "DOF is not installed here" under it, this copy of VPinFE has no DOF.  Release builds include it.  A copy run from source needs it downloaded.
 - With "DOF did not answer", turn **Enable DOF** off and on, and read the log.
 - With a sentence after it, DOF was asked and said why.  The words after the full stop are DOF's own.
 - "Use a letter and a number, like E905" means the event is not a letter followed by digits.
@@ -392,8 +392,8 @@ If you are moving up from an earlier release, [Upgrading](Upgrading) has what to
 ### A restore or backup does not go through
 
 - No copies: the page says VPinFE keeps one when it upgrades, restores or resets something, and **Back Up Now...** keeps one on request.
-- **Restore...** is gray when the original is gone, or a table is playing.
-- A restore that asks to restart includes VPinFE's records, and puts them back as VPinFE closes.
+- **Restore...** is gray when the original is missing, or a table is playing.
+- A restore that asks to restart includes VPinFE's records, and restores them as VPinFE closes.
 - "There is nothing to put in a backup" means the choice held nothing, such as a launcher with no settings file yet.  "Could not back up" gives its reason under it.
 - Backups are missing after you changed the folder.  You chose **Leave them**.  Change **Backups Folder** back to see them again.
 
@@ -413,7 +413,7 @@ Paths on the old device do not exist on the new one.  Point each library folder 
 
 A row says "Not found" for a program you installed when it is not in a place VPinFE looks, or it did not run when VPinFE tried.  Type its full path.  `which` or `where` in a terminal gives it.  A warning mark saying "Doesn't work - using {path} instead" means the path you typed is not working.  Fix it, or clear the field.
 
-### Get FFmpeg fails
+### Download FFmpeg fails
 
 "The download wasn't the FFmpeg VPinFE expects" means something between you and the download changed it, or the connection was cut.  Nothing was kept.  Try again later, or install FFmpeg yourself and name it in **FFmpeg Path**.  The dialog and block are macOS and Windows only.
 
@@ -429,7 +429,7 @@ Open the log and look for "Command failed and was allowed to:" or "Ignoring a co
 
 ### A job is stuck
 
-Open **Jobs** and read its detail.  A send to a mobile device or a fetch from the network waits on the other side, so check the device is awake and the network is up.  **Stop** beside it ends it if it can be stopped.  "That is already running" means the same kind of work is in progress.  [Jobs](Jobs) lists them all.
+Open **Jobs** and read its detail.  A send to a mobile device or a download from the network waits on the other side, so check the device is awake and the network is up.  **Stop** beside it ends it if it can be stopped.  "That is already running" means the same kind of work is in progress.  [Jobs](Jobs) lists them all.
 
 ### Readings are missing
 

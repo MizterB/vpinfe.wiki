@@ -23,7 +23,7 @@ From a phone, the Remote's header opens a sheet that asks **Who is this?**  A ke
 
 On [Players](Players), **Up** is the same thing as a button, and the next game counts for them.  The owner counts when nobody else is up.
 
-Joining makes the newcomer the only one up, not an addition to the owner.  A visitor's half hour is not credited to the owner.  Two people sharing a game can both be up, and then it counts for both.  When the last guest leaves, it goes back to the owner.
+Joining makes the newcomer the only one up, not an addition to the owner.  A visitor's half hour is not credited to the owner.  Two people sharing a game can both be up, and then it counts for both.  When the last guest leaves, it returns to the owner.
 
 ## Guests
 

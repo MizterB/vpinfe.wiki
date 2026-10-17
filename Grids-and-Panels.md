@@ -32,7 +32,7 @@ The count above the grid says how many rows there are and how many are selected.
 The button beside **View** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds what you do to a view:
 
 - **Save As…** keeps the result of your changes as a view of your own.
-- **Revert** puts a view back once you have drifted from it.
+- **Revert** returns to the saved view once you have changed away from it.
 - **Name and Description…** and **Delete View** change a view of yours.  The built-in views can be neither renamed nor deleted.
 - **Thumbnail Settings…** opens the Manager setting that decides how the picture in the first column looks.
 

@@ -1,6 +1,6 @@
 # Changing Many Tables
 
-A new library often comes in set the way it was before: the wrong launcher (the program that plays a table), no ratings, no tags.  You want to fix a hundred tables without opening a hundred panels.  On [Tables](Tables) in the [Manager](The-Manager), select the ones you want, pick a field, pick a value, and every table you selected gets it at once.  One press of **Undo** puts all of them back.
+A new library often comes in set the way it was before: the wrong launcher (the program that plays a table), no ratings, no tags.  You want to fix a hundred tables without opening a hundred panels.  On [Tables](Tables) in the [Manager](The-Manager), select the ones you want, pick a field, pick a value, and every table you selected gets it at once.  One press of **Undo** restores all of them.
 
 Typical jobs are giving a batch a tag, moving tables to another launcher, hiding the tables you never play, and setting a launcher's option on everything that uses it.
 
@@ -12,7 +12,7 @@ Check the box at the left of each row, or the box in the header for every row th
 
 A search or filter can hide some of what you checked.  The checks stay and the bar says so: "{count} selected, {hidden} hidden".  A change reaches the hidden ones too, so read that number before you press anything, and clear the filter if you want to see them.
 
-Once two or more rows are checked, the panel is about the selection.  Its header reads "12 tables" or "12 games" and says **Selection**.  Click a row to look at it without losing your checks, and the bar then offers **Show the selection in the panel** to get back.
+Once two or more rows are checked, the panel is about the selection.  Its header reads "12 tables" or "12 games" and says **Selection**.  Click a row to view it without losing your checks, and the bar then offers **Show the selection in the panel** to return to the selection.
 
 ## Pick a field
 
@@ -35,7 +35,7 @@ The panel shows what the selection holds.  If every selected row has the same va
 **Tags** reads two ways:
 
 - A tag every selected row carries is a chip in the field.  Remove it there and it comes off all of them.
-- A tag only some carry sits quietly beside the field with its count, such as "37 of 141".  Click it to give it to all, or use its cross to take it away from the ones that have it.
+- A tag only some carry appears beside the field with its count, such as "37 of 141".  Click it to give it to all, or use its cross to take it away from the ones that have it.
 
 Type in the field to add a tag, or pick one from the list.  Every selected row gets it, and a row that already had it is left as it was.
 
@@ -45,7 +45,7 @@ On **Tables**, the **Settings** section works the same way a single table's does
 
 This section needs every selected table on one launcher.  With several launchers the panel lists each with how many tables use it, and a link keeps only those tables.  It is read-only while a table is playing.
 
-**Move to All Tables** sits next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's All Tables value and clears it from each selected table that set its own.  It asks first, saying how many selected tables stop setting their own and how many others follow All Tables and change with it.  When the selection spans launchers it is gray, because All Tables belongs to one launcher.  Like any change here, it has **Undo**.
+**Move to All Tables** appears next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's All Tables value and clears it from each selected table that set its own.  It asks first, saying how many selected tables stop setting their own and how many others follow All Tables and change with it.  When the selection spans launchers it is gray, because All Tables belongs to one launcher.  Like any change here, it has **Undo**.
 
 ## What happens to the rows
 
@@ -57,7 +57,7 @@ A big selection takes a moment.  A notice then says how many changed.
 
 ## Undo
 
-The notice carries **Undo**.  It puts every row it changed back as it was, including a setting a table set for itself and a setting a table left to follow the launcher.  Press it straight away if the change was a mistake.
+The notice carries **Undo**.  It restores every row it changed to how it was, including a setting a table set for itself and a setting a table left to follow the launcher.  Press it straight away if the change was a mistake.
 
 Undo only reaches the rows that were written.  If it cannot restore some, it says "Could not undo that" with how many, and the rest are restored.
 

@@ -8,7 +8,7 @@ If something has stopped working, start with [Troubleshooting](Troubleshooting),
 
 ### What is VPinFE?
 
-It is much more than a frontend.  It is the center of your virtual pinball experience: it looks after your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want.  The frontend is where you pick a game and play.  The Manager, which opens in your browser, is where you match games to the Virtual Pinball Spreadsheet, fill in media, build collections and set VPinFE up.  [Why-VPinFE](Why-VPinFE) says more.
+It is much more than a frontend.  It is the center of your virtual pinball experience: it manages your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want.  The frontend is where you pick a game and play.  The Manager, which opens in your browser, is where you match games to the Virtual Pinball Spreadsheet, fill in media, build collections and set VPinFE up.  [Why-VPinFE](Why-VPinFE) says more.
 
 ### Is it free?
 
@@ -32,7 +32,7 @@ No.  A desktop with one screen, a keyboard and a folder of tables is enough to u
 
 ### Does it need the internet?
 
-Playing a table does not.  Matching games to the Virtual Pinball Spreadsheet, fetching media from VPinMediaDB, checking for a newer release and the frontend's Tutorial screen do.  If a source cannot be reached, the job says so and carries on with the rest.
+Playing a table does not.  Matching games to the Virtual Pinball Spreadsheet, downloading media from VPinMediaDB, checking for a newer release and the frontend's Tutorial screen do.  If a source cannot be reached, the job says so and carries on with the rest.
 
 ### Can I run it with no frontend windows?
 
@@ -40,7 +40,7 @@ Yes.  Start it with `--headless` and it runs the Manager and its services only, 
 
 ### Does the Manager ask me to sign in?
 
-Not on the VPinFE device.  Another device signs in once, with a code that shows on the VPinFE device's screen, and there is no password to set.  To make VPinFE answer only the device it runs on, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the whole picture.
+Not on the VPinFE device.  Another device signs in once, with a code that shows on the VPinFE device's screen, and there is no password to set.  To make VPinFE answer only the device it runs on, set **Reachable From** to This Device Only under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the whole picture.
 
 ### Can I reach VPinFE when I am not at home?
 
@@ -58,7 +58,7 @@ A game is one real machine, such as Medieval Madness, and it lives in one folder
 
 ### Can I use my existing tables folder?
 
-Yes.  Add the folder under **Settings > Library > Folders** and VPinFE reads it where it lies, on this disk or on a share.  A game folder holding only a `.vpx` is enough to work.
+Yes.  Add the folder under **Settings > Library > Folders** and VPinFE reads it in place, on this disk or on a share.  A game folder holding only a `.vpx` is enough to work.
 
 ### Do my folders have to be named a particular way?
 
@@ -78,7 +78,7 @@ Yes.  Copy the game folder into your library folder and VPinFE finds it on its n
 
 ### Does VPinFE change my files?
 
-The file it keeps in each game's folder for itself is the game's metadata, which is plain text you can open in any editor.  It writes other files there for work you start or have switched on, such as fetching media, recording a video, importing a table or saving a file in the editor.  Before it makes a change it cannot easily undo, such as an edit, an import over a file or a theme update, it keeps a copy.  It never replaces media you added, and hiding a table leaves the file on disk.  [Backups](Backups) lists the copies.
+The file it keeps in each game's folder for itself is the game's metadata, which is plain text you can open in any editor.  It writes other files there for work you start or have switched on, such as downloading media, recording a video, importing a table or saving a file in the editor.  Before it makes a change it cannot easily undo, such as an edit, an import over a file or a theme update, it keeps a copy.  It never replaces media you added, and hiding a table leaves the file on disk.  [Backups](Backups) lists the copies.
 
 ### Where does VPinFE keep what it knows about a game?
 
@@ -86,11 +86,11 @@ In the game's own folder, in its metadata file, which **Settings > Library > Met
 
 ### What is Unmatched?
 
-It means the game is not yet matched to an entry on the Virtual Pinball Spreadsheet.  A match is what fills the maker, year, type, themes and media.  **Auto-Match** tries again from the folder names, and **Match to VPS...** lets you pick the entry yourself.  A match you picked stays when matching runs again.  [Games](Games) is where you match by hand.
+It means the game is not yet matched to an entry on the Virtual Pinball Spreadsheet.  A match is what fills the maker, year, type, themes and media.  **Auto-Match** tries again from the folder names, and **Match to VPS...** lets you pick the entry yourself.  A match you picked stays when matching runs again.  [Games](Games) is where you match manually.
 
 ### Can I change many tables at once?
 
-Yes.  Select the rows you want, change the launcher, a tag, a rating or whether they are hidden, and the change is written to all of them.  One press of **Undo** puts them all back.  [Changing-Many-Tables](Changing-Many-Tables) has the steps.
+Yes.  Select the rows you want, change the launcher, a tag, a rating or whether they are hidden, and the change is written to all of them.  One press of **Undo** restores them all.  [Changing-Many-Tables](Changing-Many-Tables) has the steps.
 
 ### How do I hide a table without deleting it?
 
@@ -112,7 +112,7 @@ No.  A media refresh leaves a file of yours alone.
 
 ### How do I fill in the missing media?
 
-Select games on [Games](Games) and choose **Get Missing Media...**.  It fetches what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Get Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
+Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
 
 ### Can I record my own videos?
 
@@ -176,7 +176,7 @@ Open **Settings > Hardware > Input**, click a row and press the key or gamepad b
 
 ### Do flipper buttons work?
 
-Yes.  A button board shows up to the device as a keyboard or a controller, so a cabinet's flipper and start buttons are mapped like any other key.  The keys a table uses while it plays belong to Visual Pinball and live on its launcher.
+Yes.  A button board appears to the device as a keyboard or a controller, so a cabinet's flipper and start buttons are mapped like any other key.  The keys a table uses while it plays belong to Visual Pinball and live on its launcher.
 
 ### How do I set up a backglass, a score screen or a topper?
 
@@ -208,11 +208,11 @@ There is none.  A change saves as you make it: a text field when you leave it or
 
 ### What do Restart needed and Reopen needed mean?
 
-The setting is saved but has not taken effect yet.  **Restart needed** waits for VPinFE to restart, and **Reopen needed** waits for the frontend windows to reopen.  The tag goes when the change has taken effect, or when you put the setting back.
+The setting is saved but has not taken effect yet.  **Restart needed** waits for VPinFE to restart, and **Reopen needed** waits for the frontend windows to reopen.  The tag goes when the change has taken effect, or when you change the setting back.
 
 ### Which ports does VPinFE use?
 
-The Manager, the Remote and the API answer on 8001 on every interface.  The theme server uses 8000 and the WebSocket bridge uses 8002.  The bridge answers the VPinFE device only.  The theme server does too by default, and **Theme Server Address** opens it, which the device holding the library needs when another device reads its library.  [Settings-Network](Settings-Network) has each setting.
+The Manager, the Remote, the API, and the themes and table media the frontend's windows load answer on 8001 on every interface.  The windows talk to VPinFE over 8002, which answers the VPinFE device only.  [Settings-Network](Settings-Network) has each setting.
 
 ### Can I keep all of VPinFE's settings in one folder of my choice?
 
@@ -272,4 +272,4 @@ Install VPinFE there, copy your library folders across, bring over an **Everythi
 
 ### Where do the backups go?
 
-Into the config folder at first.  Set **Backups Folder** on **Settings > VPinFE > Backups** to put them on another disk or a share, and VPinFE asks whether to move the ones already taken.
+Into the config folder at first.  Set **Backups Folder** on **Settings > VPinFE > Backups** to put them on another disk or a share, and VPinFE asks whether to move the ones already made.

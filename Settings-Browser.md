@@ -32,7 +32,7 @@ The same chips show for each device on [Devices](Devices).
 
 ### If the row says No H.264
 
-Google Chrome is the fix.  If Chrome is installed on this device and is not the one in use, a button **Use Google Chrome** sits beside the problem.  Press it, then reopen the frontend.  A notice with **Undo** on it for eight seconds says it is done, and Undo puts back what **Browser Program** held before.  If saving fails, you get the reason.
+Google Chrome is the fix.  If Chrome is installed on this device and is not the one in use, a button **Use Google Chrome** appears beside the problem.  Press it, then reopen the frontend.  A notice with **Undo** on it for eight seconds says it is done, and **Undo** restores what **Browser Program** held before.  If saving fails, you get the reason.
 
 If Chrome is not installed, the line says how to get it.
 
@@ -40,7 +40,7 @@ If Chrome is not installed, the line says how to get it.
 - On Linux, where VPinFE has a browser of its own, install Google Chrome and VPinFE uses it from then on.
 - Anywhere else, install Google Chrome, then set **Browser Program** to it.
 
-The other fix is to record this device's media as VP9, which the browser does play.  A link to Recording sits under the problem for that.  Use it when you would rather keep the browser you have.
+The other fix is to record this device's media as VP9, which the browser does play.  A link to Recording appears under the problem for that.  Use it when you would rather keep the browser you have.
 
 ### If the row says Can't play video, or No browser
 
@@ -52,7 +52,7 @@ The other fix is to record this device's media as VP9, which the browser does pl
 
 Until you set one, the field shows the browser VPinFE would use, in a quieter ink than a path you typed.  Hover it and the second line says whose it is: "Bundled with VPinFE" for the browser that comes with VPinFE, or "Found on this device" for one it found installed.  Nothing is saved while the field shows it, and VPinFE chooses again each time the windows open.
 
-A path of your own shows in the full ink, with a dot before it and a button after it that puts the choice back.  Hover the path and its second line reads "Changed from" and the browser VPinFE would use.  Pressing that button, or typing that browser's path, clears the setting, so VPinFE goes on choosing for you.
+A path of your own shows in the full ink, with a dot before it and a button after it that resets the choice.  Hover the path and its second line reads "Changed from" and the browser VPinFE would use.  Pressing that button, or typing that browser's path, clears the setting, so VPinFE keeps choosing for you.
 
 What VPinFE chooses when you have not set one, in the order it tries:
 
@@ -111,7 +111,7 @@ Whether defaults are on or off, each window is started with the flags that put i
 
 **Leave Out** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
 
-When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not it, put the flag back by removing it from the list.
+When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not the cause, remove `--kiosk` from the list so it is used again.
 
 The other reason is a flag that does not suit your hardware, such as `--ignore-gpu-blocklist` on a card that misbehaves with it.  Leave out the one you suspect and leave everything else alone.
 
@@ -150,7 +150,7 @@ The page checks the quoting and the window flags.  Chrome decides the rest, and 
 - A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
 - A path that does not exist is logged as "Chromium binary not found:", and the status row shows "No browser".
 
-When a window will not come up, put the page back to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.  The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
+When a window will not come up, return the page to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.  The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
 
 ## When something looks wrong
 

@@ -15,20 +15,20 @@ Each player has a name, initials and a picture, and what they play, rate and sco
 
 - The **Owner** is whoever set VPinFE up.  There is always one and it cannot be removed.  Its plays and ratings are kept with the library itself, which is why it has no **Plays** section.
 - A regular player stays until you remove them.  Family and friends who come round are regulars.
-- A **Guest** is a visitor.  A guest is forgotten when VPinFE closes, along with what they played and any account they brought.
+- A **Guest** is a visitor.  A guest is forgotten when VPinFE closes, along with what they played and any account they added.
 
 **Up** means the next game counts for them.  When nobody is up it counts for the owner.
 
 ## The grid
 
-One row per player, with their picture, a **Name** and their **Initials**, in a single view, **Everything**.  The owner and guests wear an **Owner** or **Guest** mark, and whoever is **Up** wears an **Up** mark.  A guest also shows how many games they have played this session.  **Search players** filters the list as you type, and the count under it says how many there are, or how many you have selected.  A player with no name is shown by their initials, and one with neither reads "No name".
+One row per player, with their picture, a **Name** and their **Initials**, in a single view, **Everything**.  The owner and guests have an **Owner** or **Guest** mark, and whoever is **Up** has an **Up** mark.  A guest also shows how many games they have played this session.  **Search players** filters the list as you type, and the count under it says how many there are, or how many you have selected.  A player with no name is shown by their initials, and one with neither reads "No name".
 
 ### Same initials
 
 A score finds its player by the three initials entered on a high score table.  Two players with the same initials make that impossible, so VPinFE keeps it from happening where it can.
 
 - Two regular players cannot share initials.  The second is refused on the field, naming the player who already has them.
-- A guest can share initials with someone, because a guest cannot know who is already a regular.  Both rows then carry a **Same initials** mark, and the panel opens with "Same initials as {player} - their scores go to neither".  Change one of them and the mark goes.
+- A guest can share initials with someone, because a guest cannot know who is already a regular.  Both rows then carry a **Same initials** mark, and the panel opens with "Same initials as {player} - their scores go to neither".  Change one of them and the mark is removed.
 
 Initials are exactly three characters, and are kept in capitals however you type them.  A regular player may have none, which is how you add someone before you know what they use.  A guest must have them.
 
@@ -58,7 +58,7 @@ Select a player and their panel opens beside the grid.
 
 ### Pictures
 
-**Add** chooses a picture, and **Replace** chooses a different one.  It is cropped to a square.  **Remove** goes back to the initials.  Each saves at once and offers an **Undo** that puts back what was there, even after you select someone else.  A file that is not an image VPinFE can read, or is empty, is not accepted, and the message says why.  A guest has no picture to set, because a guest leaves and a file would outlive them.
+**Add** chooses a picture, and **Replace** chooses a different one.  It is cropped to a square.  **Remove** returns to the initials.  Each saves at once and offers an **Undo** that restores what was there, even after you select someone else.  A file that is not an image VPinFE can read, or is empty, is not accepted, and the message says why.  A guest has no picture to set, because a guest leaves and a file would outlive them.
 
 When an extension offers an account that has a picture for this player, the picture chooser also offers "Use {service}'s Picture".  It copies the picture once, and does not follow later changes on the service.
 
@@ -89,7 +89,7 @@ Once claimed, the section has **Account** with:
 
 - The **User ID**, and **Your Page**, a link to the public page on the service.
 - **Share**, which switches sending on and off.  What was already sent stays with the service.
-- **Waiting**, when games have not gone yet, such as "3 games waiting", with **Send Now** to try again.
+- **Waiting**, when games have not been sent yet, such as "3 games waiting", with **Send Now** to try again.
 - **Card**, a tile with the note "Anyone holding this card can play as you on {service}. Keep it like a password."  **Show** makes it large, to scan with a mobile device.  **Save Card** downloads it as an image.  **Use a Card** replaces this account with the one on a card.
 
 Replacing asks first, and says it replaces the account they hold here.  If the current account has a card, **Save Card** is offered beside the answer, because without the old card that account can never be used again.
@@ -99,9 +99,9 @@ Replacing asks first, and says it replaces the account they hold here.  If the c
 The row menu, and the one for a selection, depend on who is chosen.
 
 - **Sign Out** is for guests.  It asks first, and says what they played this session and their accounts are forgotten, which cannot be undone.  **Sign Out Guests** in the grid's bar does the same for every guest at once, including any who joined after the page opened.
-- **Remove** is for regular players.  It asks first and says their plays, ratings and accounts go with them.  For the owner it is unavailable, with "The owner cannot be removed".
+- **Remove** is for regular players.  It asks first and says their plays, ratings and accounts are deleted with them.  For the owner it is unavailable, with "The owner cannot be removed".
 - **Disconnect {service}** forgets the ID and the key on this device.  It asks first, and offers **Save Card**.  The service keeps what was shared, and only this device forgets.
-- **Remove {service} User ID** is for an ID chosen but never shared.  Nothing was sent, so nothing is left behind.
+- **Remove {service} User ID** is for an ID chosen but never shared.  Nothing was sent, so nothing remains on the service.
 
 When a player you are removing holds a card, the question offers **Save Card** beside **Remove**.  With several selected, it counts how many hold one.  Take the card first if the account matters.
 

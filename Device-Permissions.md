@@ -21,7 +21,7 @@ sudo udevadm trigger
 
 DOF drives Ultimarc PacDrive and PacLed boards (vendor id `d209`) this way, so they need this rule.
 
-A board that shows up as a serial port (`/dev/ttyACM0` or `/dev/ttyUSB0`) belongs to a group.  `ls -l /dev/ttyACM0` shows which.  It is `dialout` on Debian, Ubuntu and Fedora and `uucp` on Arch.  Add the account to it, then sign out and back in:
+A board that appears as a serial port (`/dev/ttyACM0` or `/dev/ttyUSB0`) belongs to a group.  `ls -l /dev/ttyACM0` shows which.  It is `dialout` on Debian, Ubuntu and Fedora and `uucp` on Arch.  Add the account to it, then sign out and back in:
 
 ```
 sudo usermod -aG dialout $USER

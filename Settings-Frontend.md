@@ -4,7 +4,7 @@ The frontend is the part of VPinFE you play on.  The **Frontend** group in [Sett
 
 - What each screen shows
 - How the wheel, the list of games you scroll through, behaves
-- Which theme, the look of the whole frontend, it wears
+- Which theme the frontend uses, which sets its whole appearance
 
 Open on a different collection, show a picture where a video plays, take the quit option away or add a source for themes, all from here.  [The-Frontend](The-Frontend) shows what each setting changes on screen.
 
@@ -114,10 +114,10 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 - A page that this device will not let you change says "Read-only on this device" at the top.
 - [Setup](Setup) preselects Cabinet when the device has two or more screens.  Changing **Cabinet Mode** here alone leaves what Setup wrote for Visual Pinball alone.
 - With **Letter, Year or Rating**, a page jump falls back to a count for an order with no groups.  **Games per Page** never moves more than half the list.
-- Until a collection has been shown, **Last Collection** opens on the whole library.  If the collection is renamed, **Open On** follows the new name.  If it is deleted, **Open On** goes back to **All Games**.
+- Until a collection has been shown, **Last Collection** opens on the whole library.  If the collection is renamed, **Open On** follows the new name.  If it is deleted, **Open On** reverts to **All Games**.
 - If **Select the Last Table Played** is off, nothing has been saved, or the table is not in the collection it opens on, the frontend opens on the first game.
 - Only the main window plays sound, and the others are always muted, so **Mute Frontend Audio** silences the one that remains.  A theme can mute and unmute while it runs.
 - A theme that runs its own attract mode, or one made for an older VPinFE, leaves the attract settings alone, and the page says so above them.
 - A check that is overdue when VPinFE starts runs then.
 - Under the sources, a line may say that some of these themes are offered by a source above, so those stay as they are.  With no sources, the list says "No sources".
-- **Add Source** refuses an address where it stands when it is not the address of a theme or of a list, when it is already added, or when it gets one of the chips above.  If you removed the stock list, **Add the VPinFE Theme List** puts it back.
+- **Add Source** refuses an address where it stands when it is not the address of a theme or of a list, when it is already added, or when it gets one of the chips above.  If you removed the stock list, **Add the VPinFE Theme List** restores it.

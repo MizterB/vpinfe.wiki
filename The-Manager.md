@@ -32,9 +32,9 @@ The left menu holds every place, in groups:
 
 A **Community** group appears when an extension adds a place, such as VPinPlay.  Close a group with its arrow and the left menu remembers.
 
-Start on [Overview](Overview).  It lists what stands between you and a library that just works, one row per problem, cheapest to ignore last.  A row you do not want to hear about can be dismissed, and it comes back only if something new joins what it counted.  Dismissed rows, and checks you turned off, wait in a Set Aside block under the list, so you can always bring one back.
+Start on [Overview](Overview).  It lists what stands between you and a library that just works, one row per problem, cheapest to ignore last.  A row you do not want a notice about can be dismissed, and it returns only if something new is added to what it counted.  Dismissed rows, and checks you turned off, wait in a Dismissed block under the list, so you can always restore one.
 
-The left menu marks what needs a look:
+The left menu marks what needs review:
 
 - A badge on a place says something there wants attention.  **Jobs** counts the jobs that failed since you last opened it, so opening it clears the count.
 - A count on **Devices** says how many devices have an update waiting.  Hover over it to see which.
@@ -52,7 +52,7 @@ At the foot of the left menu, in order:
 
 While nothing runs, the foot of the left menu is empty.  Otherwise it shows each job's message and a percentage, such as an import going through a folder.  With several jobs, the first is named, "+N more" follows, and the rest are in its tooltip.  A click opens [Jobs](Jobs).
 
-- **Stop** sits beside a job that can be stopped.  Stopping an import asks first and keeps what it has made so far.  Stopping a recording throws the game being recorded away.
+- **Stop** is beside a job that can be stopped.  Stopping an import asks first and keeps what it has made so far.  Stopping a recording throws the game being recorded away.
 - A recording run that was left waiting shows its state with **Resume** and **Discard**.
 - A job that failed since the page opened shows in red.  A click opens [Jobs](Jobs), which also clears it.
 
@@ -81,7 +81,7 @@ Use the picker even when you know the path, because it answers for the right dev
 
 ## Reading the library again
 
-VPinFE reads the library when it starts and notices what it changes itself.  After you add, remove or rename folders by hand, press **Reload from Disk** on [Games](Games).  The scan is a job, so [Jobs](Jobs) lists it with its outcome, and when it ends the Manager says one of:
+VPinFE reads the library when it starts and notices what it changes itself.  After you add, remove or rename folders yourself, press **Reload from Disk** on [Games](Games).  The scan is a job, so [Jobs](Jobs) lists it with its outcome, and when it ends the Manager says one of:
 
 - "The library is up to date", when nothing differed.
 - "Matched 1 new game", or the count, when the new games were identified.  A second line says how many earlier games that needed a match were matched as well.
@@ -94,9 +94,9 @@ Work that takes time, such as a scan, an import or a download, runs as a job.  A
 
 A notice tells you how an import you started ended, whether it finished, left some games behind or was stopped.  Each has **View report**, which opens the games and the reasons.
 
-## How it looks
+## Appearance
 
-**Settings > VPinFE > Manager** sets **Look**, which is System, Synthwave, Dark or Light, and how dates and times show.  Times are always in your own time zone.
+**Settings > VPinFE > Manager** sets **Appearance**, which is System, Synthwave, Dark or Light, and how dates and times show.  Times are always in your own time zone.
 
 ## Features
 
@@ -104,7 +104,7 @@ Each install has four features, **Library**, **Frontend**, **Device Management**
 
 ## Settings that are waiting
 
-Some settings save at once and take effect later.  A line over the page then says "Waiting for a restart: {names}", or "Waiting for the windows to reopen: {names}" when the windows are all it needs, with a button to do it: **Restart VPinFE** or **Reopen Windows**.  **Undo Changes** puts the settings back to what VPinFE is running with, and the cross puts the line away until something new waits.
+Some settings save at once and take effect later.  A line over the page then says "Waiting for a restart: {names}", or "Waiting for the windows to reopen: {names}" when the windows are all it needs, with a button to do it: **Restart VPinFE** or **Reopen Windows**.  **Undo Changes** returns the settings to what VPinFE is running with, and the cross hides the line until something new waits.
 
 A restart asks first.  Once you confirm, the page follows VPinFE back when it answers, even at a new port.  With the line put away, the same action leads the power menu, with how many changes wait.
 
@@ -123,4 +123,4 @@ The Manager answers at `/` and at `/manager`.
 
 ## Less common cases
 
-- A link can point at something that is gone.  One to a game that was removed says "No longer in this library", and one to something VPinFE never had says "Not in this library" or "Not found".  That means the link is out of date, not that the Manager is broken.
+- A link can point at something that no longer exists.  One to a game that was removed says "No longer in this library", and one to something VPinFE never had says "Not in this library" or "Not found".  That means the link is out of date, not that the Manager is broken.

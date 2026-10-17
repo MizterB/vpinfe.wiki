@@ -1,6 +1,6 @@
 # VPinFE
 
-VPinFE is much more than a frontend.  It is the center of your virtual pinball experience: it looks after your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want, on a desktop, a laptop or a full cabinet.
+VPinFE is much more than a frontend.  It is the center of your virtual pinball experience: it manages your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want, on a desktop, a laptop or a full cabinet.
 
 It is open by design.  It follows the community's folder layout, works with the Virtual Pinball Spreadsheet, VPinMediaDB, DOF and the real DMDs, and has room for themes, extensions and your own programs through an HTTP API.  Visual Pinball is the program it starts most often, and a launcher can start any other.
 
@@ -31,7 +31,7 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 ## Doing things
 
 - [Adding-Tables](Adding-Tables) - put a table in the library.
-- [Filling-Media](Filling-Media) - get pictures and videos for your games.
+- [Filling-Media](Filling-Media) - fill in the pictures and videos for your games.
 - [Changing-Many-Tables](Changing-Many-Tables) - change a setting on a whole selection at once.
 - [Players-and-High-Scores](Players-and-High-Scores) - who is playing, and what they scored.
 - [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) - send games to a mobile device.

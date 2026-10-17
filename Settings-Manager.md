@@ -8,7 +8,7 @@ A change is saved as you make it and takes effect at once.  Nothing on this page
 
 ## Appearance
 
-**Look** is four tiles, each a miniature of the Manager in that scheme.
+**Appearance** is four tiles, each a miniature of the Manager in that scheme.
 
 | Tile | What it is |
 |---|---|
@@ -17,7 +17,7 @@ A change is saved as you make it and takes effect at once.  Nothing on this page
 | **Dark** | A neutral dark Manager, with no purple, no glow and no backdrop. |
 | **Light** | A light Manager. |
 
-The tile in use has an edge around it.  Pick another and the Manager repaints in place, with no reload.  A tile is a choice and not a preview, so picking the earlier one again puts it back.  The scheme applies to [The-Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
+The tile in use has an edge around it.  Pick another and the Manager repaints in place, with no reload.  A tile is a choice and not a preview, so picking the earlier one again restores it.  The scheme applies to [The-Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
 
 ## Thumbnails
 
@@ -43,7 +43,7 @@ A taller row shows a bigger picture and fits fewer games on a screen.  Open [Tab
 
 ### Frame
 
-A switch, on at first.  On, each picture sits on a dark tile of its own.  Off, the picture sits straight on the row.  You want it on with the **Light** look, where a pale wheel or a white backglass would vanish otherwise.
+A switch, on at first.  On, each picture is on a dark tile of its own.  Off, the picture sits straight on the row.  You want it on with the **Light** look, where a pale wheel or a white backglass would vanish otherwise.
 
 ## Dates and Times
 
@@ -76,7 +76,7 @@ Open [Themes](Themes) and read the **Last Updated** column: a theme updated yest
 
 The same settings write dates in:
 
-- the **Taken** column of [Backups](Backups)
+- the **Created** column of [Backups](Backups)
 - the **Last seen** column of [Devices](Devices)
 - the "Last played" line in a game's panel
 - when a file was last changed, in a media or asset panel
@@ -98,13 +98,13 @@ Both have a centimeters-or-inches switch beside the numbers, and it writes this 
 
 **Overview** has one switch for each row of **Needs You** on [Overview](Overview) that is about this install and not the library: **No Working Launcher**, **Media Fill Had Errors**, **A Newer VPinFE Is Out** and **Recordings to Review**.  All four start on.
 
-Turn one off and Overview stops looking for it, so the row is not shown and does not count.  That is the same as **Stop Checking** on the row itself.  The row then waits under _Set Aside_ on Overview, where **Check Again** turns it back on.
+Turn one off and Overview stops looking for it, so the row is not shown and does not count.  That is the same as **Stop Checking** on the row itself.  The row then waits under _Dismissed_ on Overview, where **Check Again** turns it back on.
 
 Checks about the library, such as **Missing ROM** and **No Year**, are not here.  They are on the Audit page of [Settings-Library](Settings-Library).  [Settings-Reference](Settings-Reference) lists this setting as **Rows to Hide**.
 
 ## Quick answers
 
-- For a light or dark Manager, pick **Light** or **Dark** under **Look**.  Pick **System** to follow the device from then on.
+- For a light or dark Manager, pick **Light** or **Dark** under **Appearance**.  Pick **System** to follow the device from then on.
 - For bigger pictures, set **Height** to **Large**.  For more games on a screen, set it to **Small**, or set **Show** to **None**.
 - To show backglasses instead of wheels, set **Show** to **Backglass**.
 - To always see a date and never "3 days ago", turn **Relative Dates** off.

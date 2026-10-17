@@ -29,7 +29,7 @@ What the full build does depends on the system:
 
 **Browser Program**, on **Settings > Frontend > Browser**, shows the browser VPinFE would use until you set one.  [Settings-Browser](Settings-Browser) covers the page.
 
-On Ubuntu, a Chromium installed from the Snap store is sandboxed, which gets in VPinFE's way.  Chrome from Google is the way round it.  [Troubleshooting](Troubleshooting) has the details.
+On Ubuntu, a Chromium installed from the Snap store is sandboxed, which stops it opening VPinFE's windows.  Chrome from Google is the way round it.  [Troubleshooting](Troubleshooting) has the details.
 
 ## Download
 
@@ -65,17 +65,14 @@ Open that address on the VPinFE device (`http://localhost:8001` by default), or 
 
 Port 8001 is the one a browser on another device needs.  If a device on your network cannot open it, the firewall on the VPinFE device is the usual reason.  Allow port 8001 there.
 
-VPinFE listens on three ports:
+VPinFE listens on two ports:
 
-- Port 8001 is the Manager, the Remote and the API, on every interface, so you can run VPinFE from another device.
-- Port 8000 is the theme server, which serves themes and table media to the frontend windows.  It answers the VPinFE device alone unless you change **Theme Server Address**.
+- Port 8001 is the Manager, the Remote, the API, and the themes and table media the frontend windows load, on every interface, so you can run VPinFE from another device.
 - Port 8002 is how the frontend windows talk to VPinFE.  It stays on the VPinFE device.
 
-A device that reads its library from another device also needs the theme server reachable.  On the device that holds the library, set **Theme Server Address** to 0.0.0.0 and allow port 8000.  [Several-Devices](Several-Devices) explains the whole setup.
+Another device signs in to the Manager once, with a code that shows on the VPinFE device, so keep it on a network you trust.  To make it answer the VPinFE device alone, set **Reachable From** to This Device Only under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) covers the rest.
 
-Another device signs in to the Manager once, with a code that shows on the VPinFE device, so keep it on a network you trust.  To make it answer the VPinFE device alone, set **HTTP Address** to 127.0.0.1 under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) covers the rest.
-
-If VPinFE will not start, a copy that never closed may still be holding port 8000.  Close that one first.
+If VPinFE will not start, a copy that never closed may still be holding port 8001.  Close that one first.
 
 ## Keeping your settings somewhere else
 
@@ -96,7 +93,7 @@ To move to a new device, unpack the release there, then bring your settings acro
 ## When something looks wrong
 
 - The Manager is not at the address you expected.  Read the line the terminal printed when VPinFE started.
-- Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **HTTP Address** under **Settings > VPinFE > Network** is not 127.0.0.1.
+- Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.
 - On Windows the frontend's windows lose focus.  Start it from `vpinfe.bat`, not from the program directly.
 - macOS refuses to open it.  The app is not notarized, so follow the written guide above to allow it.
 - The frontend opens with no picture or no video.  See "If videos will not play" above.

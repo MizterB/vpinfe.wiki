@@ -6,7 +6,7 @@ A _game_ is the machine, and a _table_ is one way to play it.  Medieval Madness 
 
 ## The Manager and the frontend
 
-VPinFE has two faces.  The _frontend_ is what you play in: a wheel of your games, with the backglass and the other screens following it.  The _Manager_ is where you look after everything behind it: your library, your players, your settings.  It is a web page that VPinFE serves, so you open it in a browser on this device or any other on your network.
+VPinFE has two faces.  The _frontend_ is what you play in: a wheel of your games, with the backglass and the other screens following it.  The _Manager_ is where you manage everything behind it: your library, your players, your settings.  It is a web page that VPinFE serves, so you open it in a browser on this device or any other on your network.
 
 The Manager is the one you meet first.  Most of its pages are a grid with a panel beside it, which [Grids-and-Panels](Grids-and-Panels) explains.  [The-Manager](The-Manager) is the tour of it and [The-Frontend](The-Frontend) is the tour of the frontend.
 
@@ -38,7 +38,7 @@ Each game can be matched to its entry on the Virtual Pinball Spreadsheet, which 
 
 ## Media and assets
 
-_Media_ is what a game looks and sounds like in the frontend: its playfield, backglass, wheel, DMD, videos, flyers and the rest.  Each of those is a _kind_, and a game needs none of them.  **Media** in the left menu lists one row for each file.  [Media](Media) covers it, and [Filling-Media](Filling-Media) covers getting it.
+_Media_ is what a game looks and sounds like in the frontend: its playfield, backglass, wheel, DMD, videos, flyers and the rest.  Each of those is a _kind_, and a game needs none of them.  **Media** in the left menu lists one row for each file.  [Media](Media) covers it, and [Filling-Media](Filling-Media) covers filling it in.
 
 _Assets_ are the supporting files a table needs to play as its author intended:
 
@@ -129,7 +129,7 @@ The ids are why a game can be found again after it moves.  [Backing-Up-and-Movin
 | Guest | A visitor, forgotten when VPinFE closes. | [Players](Players) |
 | Theme | How the frontend looks and what it shows. | [Themes](Themes) |
 | Frontend | The software you pick a game and play in. | [The-Frontend](The-Frontend) |
-| Manager | The web page where you set VPinFE up and look after the library. | [The-Manager](The-Manager) |
+| Manager | The web page where you set VPinFE up and manage the library. | [The-Manager](The-Manager) |
 | Device | One piece of hardware running VPinFE, or a mobile device running VPX Mobile. | [Devices](Devices) |
 | Feature | One of the four things a device can be for: library, frontend, device management and overview. | [Settings-This-Device](Settings-This-Device) |
 | Game id | The code VPinFE gives a game, kept in its `.info` file. | [Your-Game-Library](Your-Game-Library) |

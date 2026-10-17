@@ -18,7 +18,7 @@ What you drop it on decides where it goes:
 
 A table dropped on a game's row joins the game as one more table and replaces nothing.
 
-A zip, 7z or rar is opened for you, and a folder is read as it lies.  What is inside is sorted by what it is, from the table and its backglass to a ROM, a PinUP pack and media.  Each goes where VPinFE keeps that kind of thing for a game, so you never choose a folder for a ROM or a backglass.  [Assets](Assets) covers each kind.
+A zip, 7z or rar is opened for you, and a folder is read in place.  What is inside is sorted by what it is, from the table and its backglass to a ROM, a PinUP pack and media.  Each goes where VPinFE keeps that kind of thing for a game, so you never choose a folder for a ROM or a backglass.  [Assets](Assets) covers each kind.
 
 ### The plan
 
@@ -32,7 +32,7 @@ Clear the check on a row to leave that file out.  A line over the buttons counts
 
 ![the import dialog for a dropped zip, with the folder name field and a row for each file](images/adding-import-plan.png)
 
-If you cancel, the files you dropped are thrown away and nothing changes.  When it finishes it says "Imported {count} item(s)", and the grid reads the library again so the new game is there.
+If you cancel, the files you dropped are discarded and nothing changes.  When it finishes it says "Imported {count} item(s)", and the grid reads the library again so the new game is there.
 
 ### A new game's folder
 
@@ -60,18 +60,18 @@ The new table appears in the game's list, marked as new for a few seconds.
 
 Copy a game folder into your library folder, named Name (Maker Year).  A folder holding only a `.vpx` is enough.  VPinFE finds it when it next reads the library.  **Reload from Disk** on [Games](Games) does that at once, and **Re-Read the Library Every** under **Settings > Library > Automatic** does it on a schedule.
 
-A library that lives somewhere else can stay there.  **Add a Folder** under **Settings > Library > Folders** points VPinFE at it, and its games show up as the others do.
+A library that lives somewhere else can stay there.  **Add a Folder** under **Settings > Library > Folders** points VPinFE at it, and its games appear as the others do.
 
-Adding by hand skips the plan, so nothing is sorted for you.  A ROM, a backglass or a script has to be in the folder where VPinFE looks for it, which [Assets](Assets) describes.  If you would rather not think about it, drop the folder on the Manager instead and let the plan do the sorting.
+Adding it yourself skips the plan, so nothing is sorted for you.  A ROM, a backglass or a script has to be in the folder where VPinFE looks for it, which [Assets](Assets) describes.  If you would rather not think about it, drop the folder on the Manager instead and let the plan do the sorting.
 
 ## After it arrives
 
 Two settings under **Settings > Library > Automatic** decide what VPinFE does next on its own:
 
 - With **Match New Games** on, it matches the game to the spreadsheet from its folder name.
-- With **Get Media for New Games** on, it fetches the pictures and videos the game is missing, from the sources you have switched on.
+- With **Download Media for New Games** on, it downloads the pictures and videos the game is missing, from the sources you have switched on.
 
-A game that could not be matched is **Unmatched**, and [Games](Games) is where you match it by hand.  [Filling-Media](Filling-Media) covers what is still missing.
+A game that could not be matched is **Unmatched**, and [Games](Games) is where you match it manually.  [Filling-Media](Filling-Media) covers what is still missing.
 
 ## When something looks wrong
 
@@ -82,13 +82,13 @@ A game that could not be matched is **Unmatched**, and [Games](Games) is where y
 - The dialog asks **Where should this game go?** every time.  Check **Always use this one, do not ask again**.
 - "There is nowhere to put a new game".  No library folder can take one.  **Add a Folder** under **Settings > Library > Folders**.
 - The game is there but has no media.  It is probably **Unmatched**, and the online sources need the game's VPS ID.  See [Filling-Media](Filling-Media).
-- A table added by hand is not in the grid.  Press **Reload from Disk** on [Games](Games).
+- A table you copied into the folder is not in the grid.  Press **Reload from Disk** on [Games](Games).
 
 ## Less common cases
 
 - A table with the same filename as one the game already has gets "This game already has a file by that name", and the other files in the drop carry on.
 - A rar needs a tool on the VPinFE device.  When it is missing, the Manager says which one and which setting points at it, before you are asked to confirm anything.
 - A drop with no table in it cannot make a new game.  The Manager says "Drop this on a game to add it to that one, or drop a table to make a new game", and nothing is kept.
-- In the plan, a drop of one thing with nothing blocked has no check boxes, since there is nothing to choose.  Files that cannot come across are listed under "Not imported ({count})", each as its kind and the reason, and they do not stop the rest.  If you press **Import** with nothing checked, the Manager says "Nothing was selected, so nothing was imported".
+- In the plan, a drop of one thing with nothing blocked has no check boxes, since there is nothing to choose.  Files that cannot be imported are listed under "Not imported ({count})", each as its kind and the reason, and they do not stop the rest.  If you press **Import** with nothing checked, the Manager says "Nothing was selected, so nothing was imported".
 - If an import cannot match the new game, the table is still in: the Manager says "Imported, but could not match it", and the game waits as **Unmatched**.
 - The Manager does not ask **Where should this game go?** when there is nothing to choose.  If the folder it would use cannot take a new game, the reason leads and the others are offered, without the check box.  If no folder can, the Manager says "There is nowhere to put a new game".  [Your-Game-Library](Your-Game-Library) covers the folders, and the fix is usually **Add a Folder** under **Settings > Library > Folders**.

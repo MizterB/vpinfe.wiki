@@ -9,7 +9,7 @@ On the VPinFE device itself, nothing asks you for anything.
 Do this the first time you open the Manager, VPinFE's library and settings pages, from another device.
 
 1. Open the VPinFE device's address in the browser, such as `http://192.168.1.50:8001`.  The terminal VPinFE started from prints it, and [Settings-Network](Settings-Network) shows the port.
-2. Choose **Get a Code**.
+2. Choose **Request a Code**.
 3. On the VPinFE device, choose **Show** when it says a browser wants to sign in.
 4. Type the six digits in the other browser and choose **Sign In**.
 
@@ -38,10 +38,10 @@ If you cannot get to any of these, sign in with an authenticator app instead.
 Everything about who is signed in is in the **Sign In** section of **VPinFE > Security** in [Settings](Settings).
 
 - **Waiting** shows while a browser is asking for a code, with its address and how long ago it asked.  It is only a notice.  **Show** and **Ignore** stay on the VPinFE device's screen, beside the code.
-- **Signed In** says how many browsers are signed in and when one last came back.  Choose it to open the list.  Each browser shows its name and address, how it signed in (**Owner** with a code from the VPinFE device, **Remote** from a phone that scanned the Remote's code), the day it first signed in and when it was last used.
-- **Sign Out** in the list ends the browsers you picked, and **Sign Out Everywhere** ends all of them.  Each asks for a new code to get back in.  Signing out the browser you are using asks first, then takes you back to the sign-in page.
+- **Signed In** says how many browsers are signed in and when one last signed in.  Choose it to open the list.  Each browser shows its name and address, how it signed in (**Owner** with a code from the VPinFE device, **Remote** from a phone that scanned the Remote's code), the day it first signed in and when it was last used.
+- **Sign Out** in the list ends the browsers you picked, and **Sign Out Everywhere** ends all of them.  Each asks for a new code to sign in again.  Signing out the browser you are using asks first, then takes you back to the sign-in page.
 
-![Settings > Security with the Sign In section: a summary of three browsers signed in and when one last came back](images/security-signed-in.png)
+![Settings > Security with the Sign In section: a summary of three browsers signed in and when one last signed in](images/security-signed-in.png)
 
 ![The Signed In list: each browser with its address, how it signed in, the day it first signed in and when it was last used, and Sign Out and Sign Out Everywhere](images/security-signed-in-list.png)
 
@@ -84,7 +84,7 @@ To manage another VPinFE from this one, [Devices](Devices) asks for a pairing co
 ## When something looks wrong
 
 - No code shows on the VPinFE device.  A table is running, or the frontend is off.  Exit the table, or look in the Manager open on that device or in the terminal.
-- **Show** does nothing, or the window is gone.  You may have chosen **Ignore**.  Restart VPinFE, or sign in with the app.
+- **Show** does nothing, or the window is closed.  You may have chosen **Ignore**.  Restart VPinFE, or sign in with the app.
 - The page says to wait.  You asked for codes too quickly.  Wait a little, then ask once.
-- The code is refused.  It is older than 10 minutes, or used up by wrong tries.  Choose **Get a Code** again.
+- The code is refused.  It is older than 10 minutes, or used up by wrong tries.  Choose **Request a Code** again.
 - You are asked again for a code you already gave.  You opened VPinFE under a different name or number than last time.  Use the same one each time.

@@ -1,6 +1,6 @@
 # Assets
 
-**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when a stray file turns up in a game folder, or when you want to change the script a table runs.  It is under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
+**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when an unexpected file appears in a game folder, or when you want to change the script a table runs.  It is under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
 
 ![the Assets page on the Have view with a backglass open in the panel](images/assets-page.png)
 
@@ -37,7 +37,7 @@ Supporting files of other kinds, such as a ROM, a table patch or the author's no
 |---|---|---|
 | What is here | **Have** | The files that are here: in use, unused or orphaned |
 | What is missing | **Missing** | One row per game, whatever its tables have, for the kinds you collect.  Filter **Kind** to the one you want.  A gap is not always a fault, since a table with no PUP Pack does not need one, so switch off the kinds you do not collect and they stop counting. |
-| Leftovers | **Orphans** | Files left behind by a renamed, updated or deleted table.  Nothing looks for these names again, so they are safe to clear out: select them all and use **Remove**. |
+| Leftovers | **Orphans** | Files no longer used after a table was renamed, updated or deleted.  Nothing looks for these names again, so they are safe to clear out: select them all and use **Remove**. |
 | Files that do nothing | **Unused** | Correctly named files that nothing loads |
 | Where they came from | **Sources** | Where each file came from.  Bind it to its VPS record to tell a newer version from the one you have.  A **Source** of **Unknown** means nothing recorded who put the file there. |
 | Everything | **Everything** | Every row, no filter |
@@ -75,7 +75,7 @@ A row is one file, or one gap where a file should be.  The columns sit in three 
 
 The funnel on a header filters by that column: **Scope**, **Kind**, **Unused reason** and **Source** offer their values as a list, and **Name** and **Path** take what you type.  Sorting, pinning, moving columns and the columns menu work as [Grids-and-Panels](Grids-and-Panels) describes.
 
-The foot counts the files and the gaps, or how many the view, a filter or the search leaves showing, or how many rows you have checked.  A menu beside the count appears when rows are checked and acts on all of them.  The button at the end rereads the library folders.  Use it after copying files in by hand, because they do not appear until you do.
+The foot counts the files and the gaps, or how many the view, a filter or the search leaves showing, or how many rows you have checked.  A menu beside the count appears when rows are checked and acts on all of them.  The button at the end rereads the library folders.  Use it after copying files in yourself, because they do not appear until you do.
 
 A row you expected can be missing because its kind is switched off under **Settings > Library > Assets**, or because the view filters it out.  **Everything** shows every row.
 
@@ -91,8 +91,8 @@ Select a row and the panel shows the file.  Use the arrows at the top to move to
 ### Add, Replace, Remove and Delete
 
 - **Add** appears on a row with no file and **Replace** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
-- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file falls back to the one named for the folder where there is one, or goes without.  For a whole-folder kind it says the folder and the files in it go.
-- **Delete** replaces **Remove** on a table's own script.  The table goes back to the script inside its `.vpx`, and a patch or edit that file held goes with it.  The notice says the table runs its own script.  This is the way to put a table's script back as the author made it.
+- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.
+- **Delete** replaces **Remove** on a table's own script.  The table reverts to the script inside its `.vpx`, and a patch or edit that file held is deleted with it.  The notice says the table runs its own script.  This is the way to restore a table's script to how the author made it.
 
 A file nothing reads, an orphan or an unused one, can be removed and cannot be replaced, since there is nothing in its place to put a file into.
 

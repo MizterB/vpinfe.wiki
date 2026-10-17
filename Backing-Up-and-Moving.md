@@ -1,6 +1,6 @@
 # Backing Up and Moving
 
-You want a copy of your VPinFE setup to restore after a mistake or a failed disk, or you are moving to a new device and want everything to come with you.  The tables and their pictures and videos are big and sit in your library folders, so you copy them the way you copy any large folder.  The rest of the setup is small, and VPinFE copies it for you.
+You want a copy of your VPinFE setup to restore after a mistake or a failed disk, or you are moving to a new device and want everything to come with you.  The tables and their pictures and videos are big and are in your library folders, so you copy them the way you copy any large folder.  The rest of the setup is small, and VPinFE copies it for you.
 
 You take and restore those copies on [Backups](Backups), under **System** in the left menu of the [Manager](The-Manager), VPinFE's library and settings pages.
 
@@ -32,19 +32,19 @@ On [Backups](Backups), open the plus menu and choose **Back Up Now...**.  Pick *
 
 VPinFE never deletes a backup you take to make room, and you can edit its **Note** later.  Copies VPinFE takes on its own, before an upgrade or an edit, are kept differently: [Backups](Backups) says how.
 
-## Put it back
+## Restore it
 
-Select a backup and choose **Restore...**.  It asks first, then puts back every part it can.  A part that has nowhere to go is listed, with the reason, under "Some could not go back".
+Select a backup and choose **Restore...**.  It asks first, then restores every part it can.  A part that has nowhere to go is listed, with the reason, under "Some could not go back".
 
 - A game's details go back to the game with the same id.  What they replace is kept as a copy.
 - Your records wait until VPinFE restarts.  The dialog says "VPinFE restarts to put its records back".
 - A launcher's settings go back only to a launcher with the same id on this device, and not while a table is playing.  Close the table first.
 
-To put back one part, open the backup, search under **Search this backup**, and restore that part alone.  A restore keeps a copy of what it replaced, so a wrong restore can be undone.
+To restore one part, open the backup, search under **Search this backup**, and restore that part alone.  A restore keeps a copy of what it replaced, so a wrong restore can be undone.
 
 ## Keep them somewhere safe
 
-Backups go in the config folder at first, so a disk that fails takes them with the setup.  Under **Settings > VPinFE > Backups**, **Backups Folder** names another place, such as a share on another device.  VPinFE asks first whether to move the backups already taken.  **Move** carries them.  **Leave them** keeps them where they are, and Backups stops listing them.  A backup whose name is already in the new folder is skipped.
+Backups go in the config folder at first, so a disk that fails takes them with the setup.  Under **Settings > VPinFE > Backups**, **Backups Folder** names another place, such as a share on another device.  VPinFE asks first whether to move the backups already made.  **Move** carries them.  **Leave them** keeps them where they are, and Backups stops listing them.  A backup whose name is already in the new folder is skipped.
 
 A folder that is missing or cannot be written to is refused, so a share that is not connected never fills the wrong disk.
 
@@ -55,7 +55,7 @@ A folder that is missing or cannot be written to is refused, so a share that is 
 3. Copy the backup file into the new device's backups folder, the one named under **Backups Folder**.  It appears on the Backups page.  Or point **Backups Folder** at the share that holds it.
 4. Under **Settings > Library > Folders**, add the library folders as they are on this device, so the restore can find each game by its id.
 5. On [Backups](Backups), select the **Everything** backup and choose **Restore...**.  VPinFE restarts to put its records back.
-6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore put back the paths the old device had over the ones you added.  Set them to where the folders are on this device.
+6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore replaced the paths you added with the ones the old device had.  Set them to where the folders are on this device.
 7. Reinstall your themes on [Themes](Themes).  If you made your own themes, extensions or player pictures, copy those folders over from the old config folder.
 
 The new device is a new install.  It has an identity of its own, because the state folder does not travel, and the devices list restored from a backup keeps this device's own entry.  Do not copy the state folder to make it the same install twice.

@@ -1,6 +1,6 @@
 # Shutdown and Reboot
 
-You want to turn the VPinFE device off after a night's play, restart it when something has gone odd, or just close VPinFE and get back to the system.  You can do it from the frontend's own menu or from the Manager on another device, and a mobile device running the Remote can close VPinFE.
+You want to turn the VPinFE device off after a night's play, restart it when something is behaving oddly, or just close VPinFE and return to the system.  You can do it from the frontend's own menu or from the Manager on another device, and a mobile device running the Remote can close VPinFE.
 
 ![the Manager's power menu open at the foot of the left menu, with Reboot and Power off in red](images/shutdown-power-menu.png)
 
@@ -14,7 +14,7 @@ Close the table first if one is running.  The next section says why.
 
 ## If a table is running
 
-**Quit VPinFE**, **Reboot** and **Power off** do not close a running table for you.  VPinFE goes down, or the device does, and Visual Pinball is left to fend for itself.  The play may not be counted, and Visual Pinball may not get to write its state.
+**Quit VPinFE**, **Reboot** and **Power off** do not close a running table for you.  VPinFE goes down, or the device does, and Visual Pinball is left running with no one to manage it.  The play may not be counted, and Visual Pinball may not get to write its state.
 
 The way to close a table cleanly is **Close the Table** on the **Playing** row of [Devices](Devices), or **Quit Table** in the Remote.  VPinFE asks Visual Pinball to stop, gives it up to 5 seconds to save, and ends it if it is still there.  The play is counted as it would be after any normal quit of the table.
 
@@ -26,8 +26,8 @@ The icon at the foot of the left menu has the tooltip "Power".  Its menu is head
 
 - **Restart VPinFE** closes and starts VPinFE again, and the Manager follows it back up, even to a new port.
 - **Reopen the frontend windows** closes and reopens the frontend's screens without restarting anything else.  A headless install leaves this one out.
-- **Quit VPinFE** closes VPinFE, and it has to be started again by hand.
-- **Reboot** and **Power off**, under a rule and in red, act on the whole device.  **Power off** needs switching on again by hand.
+- **Quit VPinFE** closes VPinFE, and it has to be started again manually.
+- **Reboot** and **Power off**, under a rule and in red, act on the whole device.  **Power off** needs switching on again manually.
 
 The Manager asks first before all of these except reopening the windows, with a question that names the entry and the device and a **Cancel**.  If you have the page open on another device, every other window shows a notice that the device is going, so nobody is left clicking at a dead page.  The icon is missing if the install can do none of these.
 
@@ -69,4 +69,4 @@ If VPinFE itself will not close, ending it from the system works too, and it shu
 
 ## Keep the doors shut
 
-The web server on **HTTP Port** listens on every interface by default, which is what lets the Remote and the Manager on other devices reach it.  A device that has signed in can power the VPinFE device off through it, after a Confirm.  A phone with the Remote code cannot, and a token can only if **Can Shut Down and Restart** is switched on for it.  [Confirming-a-Change](Confirming-a-Change) explains the Confirm, and [Security](Security) has the rest.  On a network you do not trust, set **HTTP Address** to 127.0.0.1 and restart, and the Remote and other devices lose it too.  [Settings-Network](Settings-Network) lists both.
+The web server on **Port** listens on every interface by default, which is what lets the Remote and the Manager on other devices reach it.  A device that has signed in can power the VPinFE device off through it, after a Confirm.  A phone with the Remote code cannot, and a token can only if **Can Shut Down and Restart** is switched on for it.  [Confirming-a-Change](Confirming-a-Change) explains the Confirm, and [Security](Security) has the rest.  On a network you do not trust, set **Reachable From** to This Device Only and restart, and the Remote and other devices lose it too.  [Settings-Network](Settings-Network) lists both.

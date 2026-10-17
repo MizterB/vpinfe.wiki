@@ -1,6 +1,6 @@
 # Library Settings
 
-The **Library** group in [Settings](Settings) is where you tell VPinFE where your games are and what it may do with them on its own, such as fetching missing media or checking for problems.  A count on [Overview](Overview) that reports something you do not keep, such as ROMs in an all-EM library, wanting VPinFE to stop fetching media (or start), a library that changes on disk and a game that has dropped out of the grid all lead here.
+The **Library** group in [Settings](Settings) is where you tell VPinFE where your games are and what it may do with them on its own, such as downloading missing media or checking for problems.  A count on [Overview](Overview) that reports something you do not keep, such as ROMs in an all-EM library, wanting VPinFE to stop downloading media (or start), a library that changes on disk and a game that is no longer in the grid all lead here.
 
 | Page | What it says |
 |---|---|
@@ -21,7 +21,7 @@ The kinds and online sources on **Media**, and the lists on **Assets** and **Aud
 
 The list is headed **Library Folders**.  Under each path a line says what it holds:
 
-- "{count} games", "One game" for a single game folder, or "No games" for an empty one.  A folder that cannot be reached shows no count, because zero would say its games are gone when they are only away.
+- "{count} games", "One game" for a single game folder, or "No games" for an empty one.  A folder that cannot be reached shows no count, because zero would say its games are missing when they are only unreachable.
 - "on {server}" when the folder is on another device's share.
 - "{count} duplicates" when it repeats games from a folder above it.  Select the count to open "Duplicates in " followed by the path, which lists each repeat.  **Make It Its Own Game** in that dialog keeps a copy as a game of its own.
 
@@ -44,7 +44,7 @@ The buttons under the list are **Add a Folder** and, when the Library Importer e
 
 **Remove** asks nothing and offers undo.  The notification says how many games left the library and that nothing on disk was touched.
 
-**Ask Where a New Game Goes** shows up only when more than one folder can take a game.  On, adding a game asks which folder.  Off, it goes to the folder marked **New games go here**.  Choosing **Put New Games Here** turns the asking off, and turning it on again removes the chip.
+**Ask Where a New Game Goes** appears only when more than one folder can take a game.  On, adding a game asks which folder.  Off, it goes to the folder marked **New games go here**.  Choosing **Put New Games Here** turns the asking off, and turning it on again removes the chip.
 
 Under the folders, a **Logos** group holds **Manufacturer Logos Folder**.  Put one image per manufacturer in it, named for the manufacturer.  A change waits for a restart, so a **Restart needed** tag shows beside it.
 
@@ -55,10 +55,10 @@ Under the folders, a **Logos** group holds **Manufacturer Logos Folder**.  Put o
 ### Playfield Media
 
 - **Playfield Media** says which playfield picture this library holds.  **Standard** means `table.png`.  **Full Single Screen** means `fss.png`, for captures made in Visual Pinball's Full Single Screen mode.  Pick **Full Single Screen** only if that is how you capture your tables.  The **Playfield** slot then reads `fss.png`, and the playfield video is not offered from the online source.  It takes effect when the windows reopen.
-- **Playfield Resolution** is **4K** or **1K**, and sets which size of playfield picture is fetched from the online source.  It covers the **Playfield FSS** picture too.  The default is **4K**.
-- **Playfield Video Resolution** is **4K** or **1K**, and sets which size of video is fetched.  The default is **1K**, because a video is much larger than a picture.  Backglass and DMD videos are fetched at this size too.
+- **Playfield Resolution** is **4K** or **1K**, and sets which size of playfield picture is downloaded from the online source.  It covers the **Playfield FSS** picture too.  The default is **4K**.
+- **Playfield Video Resolution** is **4K** or **1K**, and sets which size of video is downloaded.  The default is **1K**, because a video is much larger than a picture.  Backglass and DMD videos are downloaded at this size too.
 
-Neither resolution changes a file that is already there.  They set what a fetch asks for.
+Neither resolution changes a file that is already there.  They set what a download asks for.
 
 ### Kinds
 
@@ -68,14 +68,14 @@ Turn a kind off when your setup has no screen for it.  A setup with no topper, f
 
 - It leaves the [Media](Media) grid and the media columns on [Games](Games) and [Tables](Tables).
 - It leaves the bars of the Library card on [Overview](Overview), so a library with no toppers does not read as incomplete.  When no game holds a kind, the card offers **Hide These Kinds**, which switches those kinds off here.
-- [Filling-Media](Filling-Media) and **Get Media for New Games** stop fetching it.
+- [Filling-Media](Filling-Media) and **Download Media for New Games** stop downloading it.
 - The checks about it go quiet.  **No Playfield** and **No Backglass** are not reported once their kind is off, and **No Media** counts only the kinds that are on.
 
 No file is deleted, and the frontend still has them: a theme that asks for one gets it.  Turn the kind back on and everything is counted again.
 
 ### Online Sources
 
-All the online sources are searched for media until you turn one off.  One source is listed, VPinMediaDB.  Turn it off and no fetch goes online.  [Filling-Media](Filling-Media) then says no online sources are switched on, though a backglass can still be taken from a game's own `.directb2s` file.  Media you already hold is untouched.
+All the online sources are searched for media until you turn one off.  One source is listed, VPinMediaDB.  Turn it off and no download goes online.  [Filling-Media](Filling-Media) then says no online sources are switched on, though a backglass picture can still be made from a game's own `.directb2s` file.  Media you already hold is untouched.
 
 ### Wheels
 
@@ -113,18 +113,18 @@ Each switch is a check that looks for a gap across the library, and a check left
 |---|---|---|
 | **Missing ROM** | A table declares a ROM that PinMAME does not find.  "The table will not boot: PinMAME has nothing to load". | **Needs You** on [Overview](Overview), counted in tables.  It opens [Tables](Tables) on the ones affected. |
 | **Unmatched** | A game has no Virtual Pinball Spreadsheet match, so "its data does not reach these games". | **Needs You**, counted in games.  It opens [Games](Games) on them. |
-| **No Tables** | A game has no table file.  "Drop a table file on the game, or look one up on Virtual Pinball Spreadsheet". | **Needs You**, counted in games.  It opens [Games](Games) on the games with no table. |
-| **No Playfield** | A game has no playfield picture, so the frontend has nothing to show on the playfield screen. | **Needs You**, with **Get Media** beside it. |
-| **No Backglass** | A game has no backglass picture, so that screen sits empty. | **Needs You**, with **Get Media** beside it. |
+| **No Tables** | A game has no table file.  "Drop a table file on the game, or search for one on Virtual Pinball Spreadsheet". | **Needs You**, counted in games.  It opens [Games](Games) on the games with no table. |
+| **No Playfield** | A game has no playfield picture, so the frontend has nothing to show on the playfield screen. | **Needs You**, with **Download Media** beside it. |
+| **No Backglass** | A game has no backglass picture, so that screen is empty. | **Needs You**, with **Download Media** beside it. |
 | **No Media** | A game has none of the kinds you collect.  The folder may be empty. | **Needs You**, counted in games. |
 | **No Year** | A game has no year, so sorting and filtering by year place it arbitrarily. | **Needs You**, the last of the rows about games. |
 | **Unreadable Folder** | A game folder's info file cannot be read. | **Needs You**, counted in folders.  It opens **Library > Metadata**, below. |
 | **Newer on VPS** | "A newer release of these tables is on the Virtual Pinball Spreadsheet". | **Needs You**, counted in tables.  It opens [Tables](Tables) on them. |
-| **Table Script Fixes** | "The community has published script fixes for these tables". | **Needs You**, counted in tables, with a fetch beside it.  It opens [Tables](Tables) on them. |
+| **Table Script Fixes** | "The community has published script fixes for these tables". | **Needs You**, counted in tables, with a **Download** button beside it.  It opens [Tables](Tables) on them. |
 
 On Overview the rows run in order of what they cost you: a table that cannot start first, then what is missing, then tidy-up.  A check you turned off has no row and is not counted anywhere.  Turning off a media kind removes the checks that need it.
 
-**Stop Checking** on a row of [Overview](Overview) does the same as turning that check off here.  The row then waits under _Set Aside_, marked **Not Checked**, and **Check Again** there turns the switch back on.  The rows about this device, such as **No Working Launcher**, are not on this page.  They are under **Overview** on **Settings > VPinFE > Manager**, as [Settings-Manager](Settings-Manager) describes.
+**Stop Checking** on a row of [Overview](Overview) does the same as turning that check off here.  The row then waits under _Dismissed_, marked **Not Checked**, and **Check Again** there turns the switch back on.  The rows about this device, such as **No Working Launcher**, are not on this page.  They are under **Overview** on **Settings > VPinFE > Manager**, as [Settings-Manager](Settings-Manager) describes.
 
 ## Automatic
 
@@ -134,14 +134,14 @@ A schedule is **Never**, **Daily**, **Weekly** or **Monthly**.  **Never** means 
 
 ### The spreadsheet
 
-**Download Spreadsheet** is how often to fetch the Virtual Pinball Spreadsheet, the catalog every match and every release list reads.  The default is **Daily**.
+**Download Spreadsheet** is how often to download the Virtual Pinball Spreadsheet, the catalog every match and every release list reads.  The default is **Daily**.
 
 At the foot of the page, "Last Checked" says when it last asked, such as "23 hours ago", or "never".  Hover it for the date and time.  **Check Now** asks straight away, then says "VPSdb updated" if the file changed or "Already up to date".  If it fails it says "Could not check".  This is about the spreadsheet only, not the other settings on the page.
 
 ### Matching and media
 
 - **Match New Games** matches a game VPinFE has not seen before to the spreadsheet, from its folder name.  Leave it on: the spreadsheet match is what lets media, game details and release lists work for a game.  It runs at startup, on each library read and when a game is added, and a game still waiting is tried again.  It never overrides a match you made or a "no match" you declared.  Off, a game stays unmatched until you match it yourself.
-- **Get Media for New Games** fetches the media a new game is missing from the online sources you have on, once the game is matched, and from its own backglass file straight away.  It fills empty slots only and never replaces a file, and it covers only the kinds you collect.  It runs as a media fill that you can follow under [Jobs](Jobs).  Turn it off if you curate your own media, or want nothing downloaded without you asking.  For games already here, use **Get Missing Media...** on [Media](Media).
+- **Download Media for New Games** downloads the media a new game is missing from the online sources you have on, once the game is matched, and makes it from its own backglass file straight away.  It fills empty slots only and never replaces a file, and it covers only the kinds you collect.  It runs as a media fill that you can follow under [Jobs](Jobs).  Turn it off if you curate your own media, or want nothing downloaded without you asking.  For games already here, use **Download Missing Media...** on [Media](Media).
 - **Update Downloaded Media** compares, once a day, the media VPinFE downloaded with what VPinMediaDB now holds, and replaces what has changed.  "Media you added or changed is never touched."  Turn it off if you want a picture you were happy with to stay as it is.
 
 ### Game details
@@ -150,7 +150,7 @@ At the foot of the page, "Last Checked" says when it last asked, such as "23 hou
 
 ### Reading the library
 
-**Re-Read the Library Every** is a number of minutes between reads of the library from disk.  It picks up media and assets, not just tables.  The default is 0, which never re-reads, and the library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Library scan** under [Jobs](Jobs).
+**Re-Read the Library Every** is a number of minutes between reads of the library from disk.  It also reads media and assets, not just tables.  The default is 0, which never re-reads, and the library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Library scan** under [Jobs](Jobs).
 
 ## Metadata
 
@@ -162,10 +162,10 @@ There are two rows, each with a check mark when all is well and a warning when i
 
 | Row | What it says |
 |---|---|
-| **Format** | Whether every game is on the current format.  When some are not, it says "{count} were written by an older build and can be brought forward" and offers **Upgrade**. |
+| **Format** | Whether every game is on the current format.  When some are not, it says "{count} were written by an older build and can be upgraded" and offers **Upgrade**. |
 | **Readable** | Whether every folder's info file could be read.  When one cannot, it says "1 could not be read, so that game is not in your library", or the same for several, and names each folder with what went wrong. |
 
-**Upgrade** asks "Bring every game onto the current format?" and says "Each game's metadata file is copied first, so this can be undone".  Confirm, and it runs as a job under [Jobs](Jobs) and ends with "Upgraded {count} games".  The copies it made are on the Backups page, if you want one put back, as [Backups](Backups) describes.
+**Upgrade** asks "Bring every game onto the current format?" and says "Each game's metadata file is copied first, so this can be undone".  Confirm, and it runs as a job under [Jobs](Jobs) and ends with "Upgraded {count} games".  The copies it made are on the Backups page, if you want to restore one, as [Backups](Backups) describes.
 
 VPinFE does not repair a folder that cannot be read, since it would have to guess what the file meant to say.  Open or replace the file in the folder named, and the game returns when the library is read again.
 
@@ -175,7 +175,7 @@ You usually arrive here from somewhere else.  The line above the [Games](Games) 
 
 - A count on [Overview](Overview) went down after a change here.  A kind or a check you turned off is not counted.  Turn it back on.
 - A file is in the game's folder but not on the page.  Its kind is off under **Media** or **Assets**.
-- Nothing is fetched for a new game.  **Match New Games** may be off, the game may be unmatched, no source may be on, or the kind may be off.  A game with no match and no backglass file has nothing to look up.
+- Nothing is downloaded for a new game.  **Match New Games** may be off, the game may be unmatched, no source may be on, or the kind may be off.  A game with no match and no backglass file has nothing to look up.
 - "Last Checked" keeps saying "never".  The schedule is **Never**, or the first download has not happened.  Press **Check Now**.  If it says "Could not check", the spreadsheet host cannot be reached from this device.
 - Details did not change after **Update Game Details**.  The game is unmatched, its fields already agree with the spreadsheet, or the spreadsheet has not changed since the last copy.
 - A folder shows **Not connected** or **Not answering**.  A share dropped.  Adding a game asks where it goes until it is back.
@@ -187,7 +187,7 @@ You usually arrive here from somewhere else.  The line above the [Games](Games) 
 - On **Folders**:
   - **Put New Games Here** is offered on a folder of games that is not already the one, and a single game folder cannot take new games.  While the folder is read-only or away, adding a game asks where it goes instead.
   - When no folder can take a new game, because they are all single game folders or none is reachable, a line under the list reads "None of these can take a new game".
-  - Beside **Import a Library**, a line names the program and how much there is to look at, and after an import it names the program and when.
+  - Beside **Import a Library**, a line names the program and how much there is to review, and after an import it names the program and when.
   - With no folder at all the page says "No folders yet" and asks for the one your games are in.
 - On **Media** and **Assets**:
   - **Thumbnail Cache Max (MB)** of 0 means no limit, and so does a number that is not whole.
@@ -198,7 +198,7 @@ You usually arrive here from somewhere else.  The line above the [Games](Games) 
 - On **Automatic**:
   - A check that is overdue at startup runs then.
   - With **Never** on **Download Spreadsheet**, VPinFE still downloads one if there is none on disk at all, so matching has something to read, and does not update it afterwards.
-  - **Get Media for New Games** stops if you turn the switch off while it runs.
+  - **Download Media for New Games** stops if you turn the switch off while it runs.
   - **Daily**, **Weekly** and **Monthly** on **Update Game Details** all do the same, because the check follows the spreadsheet changing and not the clock: it runs at the next hourly wake after a new spreadsheet arrives.
   - A read that comes due while the library is busy is skipped and the next one runs on time.
 - On **Metadata**:

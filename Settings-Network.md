@@ -9,31 +9,29 @@ Most installs run on the defaults and never open Network.  You open it to:
 
 It is a page of [Settings](Settings), under **VPinFE**.
 
-![Settings > VPinFE > Network with Local Services and Remote Services](images/settings-network.png)
+![Settings > VPinFE > Network with Connections and Shared Library](images/settings-network.png)
 
-A change here does nothing until VPinFE restarts.  After you change one, a **Restart needed** chip appears beside it, and the Manager keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you put the setting back.  [The-Manager](The-Manager) covers that line.
+A change here does nothing until VPinFE restarts.  After you change one, a **Restart needed** chip appears beside it, and the Manager keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
 
 ## What reaches what
 
-The web server's **HTTP Port** serves the Manager, the remote and the mobile pages.  The theme server and the WebSocket bridge are for the frontend's own windows.
+The **Port** serves the Manager, the remote, the mobile pages, the HTTP API, and the themes and table media the frontend's own windows load.  The **Window Port** is how those windows talk to VPinFE, and it answers the VPinFE device only.
 
-Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **HTTP Address**, below.  [Signing-In](Signing-In) covers the code, and [Security](Security) covers who can do what.
+Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **Reachable From**, below.  [Signing-In](Signing-In) covers the code, and [Security](Security) covers who can do what.
 
 ## The settings
 
-### Local Services
+### Connections
 
 | Setting | Default | What it is for |
 |---|---|---|
-| **Theme Server Port** | 8000 | The port the frontend's windows fetch themes and media from. |
-| **Theme Server Address** | 127.0.0.1 | Which address to serve theme packages and table media on.  The default answers this device only.  Opening it wider shares read access to your table library. |
-| **WebSocket Bridge Port** | 8002 | The port the windows and the theme use to talk to VPinFE.  There is no address setting for it: it can start a game and power the device off, so nothing opens it to the network. |
-| **HTTP Port** | 8001 | The port for the Manager (at `/` and `/manager`), the remote (at `/remote`), the HTTP API and the mobile pages.  Browsers on any device you let in, and other installs, use it. |
-| **HTTP Address** | 0.0.0.0 | Which address to serve on.  The default answers every interface.  Set 127.0.0.1 to reach it only from the VPinFE device. |
+| **Port** | 8001 | The port for the Manager (at `/` and `/manager`), the remote (at `/remote`), the HTTP API, the mobile pages, and the themes and table media the frontend's windows load.  Browsers on any device you let in, and other installs, use it.  Under it, **From another device, open** gives the address to type on the other device. |
+| **Reachable From** | Your Network | Which devices can open VPinFE.  **Your Network** answers every device that can reach this one.  **This Device Only** answers the VPinFE device and keeps every other device out, the Remote included. |
+| **Window Port** | 8002 | The port the windows and the theme use to talk to VPinFE.  There is no setting to open it: it can start a game and power the device off, so it answers this device only. |
 
-A port is a number from 1 to 65535.  An address is the one VPinFE listens on.  0.0.0.0 means every network connection this device has, so other devices can reach it.  127.0.0.1 means this device only.  A field is checked and saved when you leave it or press Enter.
+A port is a number from 1 to 65535.  A field is checked and saved when you leave it or press Enter.
 
-### Remote Services
+### Shared Library
 
 | Setting | Default | What it is for |
 |---|---|---|
@@ -47,16 +45,18 @@ A port is checked when you leave the field.  One that fails is not written, and 
 | It says | It means |
 |---|---|
 | "Use a port from 1 to 65535" | The number is outside that range, or is not a number. |
-| "{setting} already uses port {port}" | Another of the three port settings holds that number, and the name is the other one.  Typing 8002 into **HTTP Port** says "WebSocket Bridge Port already uses port 8002". |
+| "{setting} already uses port {port}" | The other port setting holds that number, and the name is the other one.  Typing 8002 into **Port** says "Window Port already uses port 8002". |
 | "Port {port} is in use by another program" | Something on this device already answers on that number. |
 
-The last one is skipped for a port this VPinFE is itself serving, so putting a field back to the number it is running on is not refused.  A port that cannot be used would otherwise only show up as an install that does not come back after the restart.
+The last one is skipped for a port this VPinFE is itself serving, so putting a field back to the number it is running on is not refused.  A port that cannot be used would otherwise only show up as an install that does not start again after the restart.
 
 An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.  Close it, or pick another number.
 
+A port is checked again when VPinFE starts, for a number typed into the settings file by hand.  A start that cannot go ahead says which setting to change, in the terminal and in [Logs](Logs), for example "Port is set to 8001, and another program is using it.  Change Port (network.http_port) or close that program."  Two settings on one number are reported the same way.
+
 ## Reaching the Manager from another device
 
-Leave **HTTP Address** at 0.0.0.0.  Then find the VPinFE device's address on your network and open `http://<address>:8001` on the other device.  [The-Manager](The-Manager) covers the ways in.
+Leave **Reachable From** at Your Network.  The line under **Port** gives the address to open on the other device, such as `http://<address>:8001`.  If it is not shown, find the VPinFE device's address on your network and open `http://<address>:8001`.  [The-Manager](The-Manager) covers the ways in.
 
 To find the address:
 
@@ -68,21 +68,21 @@ On a home network the address usually looks like 192.168.1.20.  It can change wh
 
 The page on [Devices](Devices) shows the address of every other install VPinFE has heard from, if you have more than one.
 
-If another device cannot connect, the cause is usually **HTTP Address** set to 127.0.0.1, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).
+If another device cannot connect, the cause is usually **Reachable From** set to This Device Only, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).
 
 ## Keeping the Manager to the VPinFE device
 
-Set **HTTP Address** to 127.0.0.1 and restart.  The Manager, the API, the remote and the mobile pages then answer on the VPinFE device only, and another device or another install can no longer reach it.
+Set **Reachable From** to This Device Only and restart.  The Manager, the API, the remote and the mobile pages then answer on the VPinFE device only, and another device or another install can no longer reach it.
 
-If you opened the Manager on the VPinFE device at 127.0.0.1 or localhost, the change is saved and waits for the restart.  If you opened it any other way, such as from another device or through the VPinFE device's own network address, saving would cut you off, so it asks first.  The question is "Change “HTTP Address”?", with the line "After the restart, the Manager will be out of reach from this device."  **Change** saves it.  **Cancel** does not, and the page goes back to the address it had.
+If you opened the Manager on the VPinFE device at 127.0.0.1 or localhost, the change is saved and waits for the restart.  If you opened it any other way, such as from another device or through the VPinFE device's own network address, saving would cut you off, so it asks first.  The question is "Change “Reachable From”?", with the line "After the restart, the Manager will be out of reach from this device."  **Change** saves it.  **Cancel** does not, and the page reverts to the address it had.
 
-It asks for any address other than the default, because any narrower address cuts someone off, not only 127.0.0.1.  It does not ask when the field is empty or back on 0.0.0.0.  **Theme Server Address** never asks, and its own line warns about the other direction: opening it wider shares your library.
+It does not ask when the setting is back on Your Network.
 
-To undo it from the VPinFE device, set **HTTP Address** back to 0.0.0.0 and restart.
+To undo it from the VPinFE device, set **Reachable From** back to Your Network and restart.
 
 ## Moving a port
 
-Change **HTTP Port**, restart, and open the new port.  The Manager that was open follows the restart by itself, even at a new port.  Any other tab or bookmark needs the new address.
+Change **Port**, restart, and open the new port.  The Manager that was open follows the restart by itself, even at a new port.  Any other tab or bookmark needs the new address.
 
 ## Playing a library held on another device
 
@@ -105,16 +105,16 @@ When **Frontend** is on and **Library** is off on [Settings-This-Device](Setting
 
 ## Other things you may want
 
-To open the mobile pages to a mobile device, use the web server's **HTTP Port** and **HTTP Address**, because the pages are on it.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) and [The-Remote](The-Remote) say how to open them.
+To open the mobile pages to a mobile device, use **Port** and **Reachable From**, because the pages are on it.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) and [The-Remote](The-Remote) say how to open them.
 
-To work on a theme from another device, set **Theme Server Address** to 0.0.0.0 and restart, knowing that shares the library's media with the network.  [For-Theme-Authors](For-Theme-Authors) covers theme work.
+To work on a theme from another device, open the address under **Port** there.  A device you have signed in can load the themes and the library's media, and a device that has not signed in cannot.  [For-Theme-Authors](For-Theme-Authors) covers theme work.
 
 ## When something looks wrong
 
 - A port says it is in use.  Another program, or an old copy of VPinFE that is still running, holds it.  Pick another number or close the program.
-- A port says another setting already uses it.  The three ports must differ.  The message names the one that has it.
-- The Manager does not open after a restart.  A changed **HTTP Port** or **HTTP Address** moved it.
-- Another device cannot reach the Manager.  **HTTP Address** is 127.0.0.1, or a firewall on the VPinFE device is blocking the port.
+- A port says another setting already uses it.  The two ports must differ.  The message names the one that has it.
+- The Manager does not open after a restart.  A changed **Port** or **Reachable From** moved it.
+- Another device cannot reach the Manager.  **Reachable From** is This Device Only, or a firewall on the VPinFE device is blocking the port.
 - A device shows its games with no pictures.  The install holding the library has **Theme Server Address** at 127.0.0.1.
 - A device shows no games at all.  **Library** is empty and this device has none of its own, or the install named there is off or unreachable.  [Devices](Devices) shows whether it answers.
 - A change seems to do nothing.  The **Restart needed** chip is still showing.  Restart VPinFE from the line over the page.

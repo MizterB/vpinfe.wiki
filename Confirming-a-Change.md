@@ -62,7 +62,7 @@ An entry trusts every device on that network.  List one that is not encrypted, s
 
 ### Trusted Proxies
 
-A proxy is a program that sits in front of VPinFE and serves it over HTTPS, such as Caddy or nginx.  To the VPinFE device, every request then comes from the proxy.  VPinFE needs to know the proxy is yours before it believes what the proxy says about the connection: that it was HTTPS, and which device is really asking.
+A proxy is a program that stands between the browser and VPinFE and serves it over HTTPS, such as Caddy or nginx.  To the VPinFE device, every request then comes from the proxy.  VPinFE needs to know the proxy is yours before it believes what the proxy says about the connection: that it was HTTPS, and which device is really asking.
 
 **Trusted Proxies** lists the proxies VPinFE should believe.  **Add Proxy** takes one **Address**, because a range would let a whole network claim to be a proxy.  [HTTPS](HTTPS) walks through setting one up.
 

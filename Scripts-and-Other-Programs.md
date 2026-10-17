@@ -1,6 +1,6 @@
 # Scripts and Other Programs
 
-You want a script, a home-automation system or another program to use VPinFE, from launching a game to editing the library.  It gets in with a token, a long secret that you create under **Tokens** in **VPinFE > Security** in [Settings](Settings), which takes a minute.  [For-Integrators](For-Integrators) lists every call the program can make.
+You want a script, a home-automation system or another program to use VPinFE, from launching a game to editing the library.  It signs in with a token, a long secret that you create under **Tokens** in **VPinFE > Security** in [Settings](Settings), which takes a minute.  [For-Integrators](For-Integrators) lists every call the program can make.
 
 ## Creating a token
 
