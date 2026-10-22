@@ -2,10 +2,9 @@
 
 VPinFE leans on a few other programs for jobs it cannot do itself, such as unpacking a RAR archive, recording the screen or reading a graphics card.  Each is a _tool_.  When a program is reported missing, a feature picks the wrong copy of one, or you want to know what a feature needs before you rely on it, **Settings > VPinFE > Tools** shows each one and lets you point VPinFE at another copy.
 
-![Settings > VPinFE > Tools with a found program and the Get FFmpeg block](images/settings-tools.png)
+![Settings > VPinFE > Tools with a found program and the Download FFmpeg block](images/settings-tools.png)
 
 Most people never type anything here, because VPinFE looks on its own.
-
 ## How a tool is found
 
 VPinFE looks in the places programs normally live on your system, and on macOS and Windows it checks its own folder for FFmpeg too.  Each field on this page is an _override_.  Leave it blank and VPinFE uses what it found.  Type a path and VPinFE uses that instead.

@@ -68,8 +68,7 @@ VPinFE takes care of what it did not make:
 
 ## Good to know
 
-- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.
-- The frontend's windows open in Google Chrome.  The full build carries a Chromium for devices with no Chrome, and that Chromium cannot play H.264 video, so most people take the slim build.  [Installation](Installation) helps you choose.
+- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.- The frontend's windows open in Google Chrome.  The full build carries a Chromium for devices with no Chrome, and that Chromium cannot play H.264 video, so most people take the slim build.  [Installation](Installation) helps you choose.
 - Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Run it on a network you trust.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the details.
 - The screens are in English for now.  Every word comes from a translation catalog, so another language is a file added to the catalog.
 - The HTTP API is marked unstable and can change between releases.  If you build on it, pin to a release.

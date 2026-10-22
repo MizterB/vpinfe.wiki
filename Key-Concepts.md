@@ -53,9 +53,11 @@ Every media slot has an owner, and four words say whose it is.  They are the sam
 | Word | Meaning |
 |---|---|
 | **This table** | The file is named for one table, so only that table uses it, and it beats the game's. |
-| **All tables** | The file is named for the game, so every table of the game can use it. |
+| **This game** | The file is named for the game, so every table of the game can use it. |
 | **Stand-in** | The kind has no file, and something else is showing in its place. |
 | **Missing** | Nothing fills the slot. |
+
+A file moves from one owner to the other with **Move to Game** and **Choose Tables...**, which [Media](Media) describes.
 
 A file that is there but serves nobody is an **Orphan** (named for a table the folder does not have) or **Unused** (named correctly, but a more specific file wins).
 

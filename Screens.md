@@ -40,8 +40,9 @@ With **Cabinet Mode** on, the playfield's box carries four arrows, and **Show Nu
 | **Toward me** | At you, so the picture is upside down from where you stand | Turns it 180 degrees |
 | **Right** | To the right | Turns it 270 degrees |
 
-If you choose wrong, the picture is still sideways, so pick the opposite arrow.
+![the playfield box on Displays with Cabinet Mode on and the four arrows, one selected](images/screens-playfield-arrows.png)
 
+If you choose wrong, the picture is still sideways, so pick the opposite arrow.
 If your system's own display settings already turn the monitor so the desktop is upright on it, choose **Toward the backglass** and VPinFE adds no turn of its own.  If the desktop is sideways on that monitor, choose **Left** or **Right** and VPinFE turns the frontend.  VPinFE turns only its own playfield window.
 
 Pick the arrow, and **Rotation** and **Mounting** are set for you.

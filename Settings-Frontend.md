@@ -63,7 +63,7 @@ The theme that stays active and the places VPinFE looks for new ones are set her
 
 - **Active Theme** is the theme the frontend runs.  Beside it are its author and version, and the link **Change on the Themes Page**, since the choice is made there, where you can see what a theme looks like.  It takes effect after VPinFE restarts, and **Make Active** on the Themes page waits for the same restart.
 - **Sources** is where VPinFE looks for themes.  A source is the address of a _theme list_, which offers many themes, or of a single theme's repository.  Single themes come first and the lists after them, and where two sources offer the same theme, the one nearer the top is used.  Each row shows its name and a detail line, such as how many themes a list holds or the version of a single theme.  A row has a state chip only when something is wrong.
-- **Check Sources** is how often VPinFE reads the sources again for new themes and updates: **Never**, **Daily**, **Weekly** or **Monthly**.  The default is **Daily**.  A scheduled check refreshes what each source offers and installs nothing.
+- **Check Sources** is how often VPinFE reads the sources again for new themes and updates: **Never**, **Daily**, **Weekly** or **Monthly**.  The default is **Daily**.  A scheduled check updates the list of what each source offers and installs nothing.
 - "Last Checked" says when the sources were last read, and **Check Now** reads them at once instead of waiting.
 
 When VPinFE starts, it installs the themes the official VPinFE Theme List marks as installed by default, and updates them when a newer version exists.  A theme from any other source is installed only when you choose it on [Themes](Themes).

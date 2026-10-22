@@ -8,11 +8,27 @@ The API is marked unstable and may change without notice, so pin to a release.
 
 - `GET /api/v1` says what this install is and what it can do.  Read it first.
 - `/api/v1/docs` is the generated reference, and `/api/v1/openapi.json` is the same as a spec for a client generator.
-- The port is **Port** under **Settings > VPinFE > Network**, 8001 by default.
+- The port is **Port** under **Settings > VPinFE > Network**, 8001 by default.  One server answers on it: the Manager, the Remote, the API, the themes at `/themes` and the table media at `/media` and `/tables`.  A program that shows media asks the same port and needs no address of its own.
 
 ## Games have an id
 
 Address a game by its `id`.  It is minted once, survives renames, rematches and table updates.  The VPS id is an attribute, not the key: it can be empty or shared.
+
+## Reading and changing a game's files
+
+The reference lists every route.  These are the ones a program that works on files reaches for:
+
+| Route | What it does |
+|---|---|
+| `GET /api/v1/library/discovery` | Every VPS entry against what the library holds.  Each row has a `releases` list, and the reply has `people`, which the releases name by position in the list |
+| `GET /api/v1/vps/entry/{id}/releases` | The releases VPS lists for one entry, with every address it gives for each |
+| `GET /api/v1/games/{id}/moves/{family}/{kind}` | What giving a game's file to its tables, or a table's file to the game, would start from |
+| `POST /api/v1/games/{id}/moves/{family}/{kind}/to-tables`, `.../to-game` | Does the move, and answers with an `undo` token |
+| `POST /api/v1/games/{id}/moves/undo` | Puts a move back, once, until VPinFE restarts |
+| `GET /api/v1/uploads/{id}/picture` | A loose image in an upload session, at a smaller size when asked |
+| `GET /api/v1/media-sources/changes` | Which VPS entries an extension's online source has something new for |
+
+A file that a write replaces is copied to Backups first.  When the backups folder cannot be written to, a media `PUT` or an import answers 409 and changes nothing.  **Backups Folder** under **Settings > VPinFE > Backups** is the setting that names the folder.
 
 ## Features may be absent
 
@@ -108,7 +124,9 @@ An event is a letter and a number such as E905.  The reference above has the rep
 
 A program on the VPinFE device itself needs nothing.  A program on another device sends a token with each request, and a request without one is told only what this instance is.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) covers creating one and what each kind of token can do, and [Security](Security) covers the rest.
 
-VPinFE answers on every interface by default, which the Remote and the Manager on other devices need.  Set **Reachable From** to This Device Only and restart to keep it on this device, at the cost of the Remote and the Manager from other devices.
+A program on another device also needs `games:read` to fetch media from `/media` and `/tables`, and `games:export_full` for a file outside the default export bundle.
+
+VPinFE answers on every interface by default, which the Remote and the Manager on other devices need.  Set **Reachable From** to **This Device Only** and restart to keep it on this device, at the cost of the Remote, the Manager and the media from other devices.  **Your Network** is the default.
 
 ## Install identity and state files
 

@@ -23,7 +23,7 @@ VPinFE only uses DOF for one thing of its own.  While you scroll the wheel, it t
 
 1. Open **Settings > Hardware > Output** and switch on **Enable DOF**.
 2. Paste the key into **DOF Config Tool API Key**.  The **DOF Config Tool** link beside it opens the site.  The key saves as you leave the field, and VPinFE never shows it back.
-3. Press **Check Now** beside **Last checked**.  It cannot be pressed until a key is entered.  When it finishes you get a notice that the DOF config was updated.
+3. Press **Check Now** beside "Last Checked".  It cannot be pressed until a key is entered.  When it finishes you get a notice that the DOF config was updated.
 4. In **Test Event**, enter an event such as E905 and press **Test**.  The button becomes **Stop**.  Watch the cabinet answer, then press **Stop**.
 
 A first test that worked looks like this: **Stop** is showing, nothing says "No boards connected", and something on the cabinet lights or moves.
@@ -41,9 +41,9 @@ If **Stop** shows and the page says "No boards connected", DOF started and found
 
 **Enable DOF** is off by default.  Turn it on and DOF starts at once, and starts again after each table.  Turn it off and DOF stops.  Nothing needs a restart.
 
-**Download Config** is how often VPinFE asks the DOF Config Tool for newer config.  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  It only downloads files when the tool has a newer version, and a check that fails is written to [Logs](Logs) and tried again later.  Most people leave it alone.  Pasting a different key makes a check due on the next round.
+**Download Config** is how often VPinFE asks the DOF Config Tool for newer config.  The choices are **Never**, **Daily**, **Weekly** and **Monthly**, and **Weekly** is the default.  It only downloads files when the tool has a newer version, and a check that fails is written to [Logs](Logs) and tried again later.  Most people leave it alone.Pasting a different key makes a check due on the next round.
 
-**Last checked** shows when the tool was last asked, or "Never".  Hover it for the exact time.  **Check Now** is different from the schedule.  It always downloads and shows in [Jobs](Jobs) as a **DOF config** job.  It ends one of two ways:
+"Last Checked" shows when the tool was last asked, or "Never".  Hover it for the exact time.  **Check Now** is different from the schedule.  It always downloads and shows in [Jobs](Jobs) as a **DOF config** job.  It ends one of two ways:
 
 - "DOF config updated", when a file is different afterwards.  A running DOF starts over to read the new files, unless a table is playing, in which case Visual Pinball reads them at its next start.
 - "Already up to date", the usual answer when nothing changed.
@@ -87,7 +87,6 @@ These are on **Settings > Hardware > Displays**, in the **Real DMD** section.  A
 | **Pixelcade Serial Port** | Not used by VPinFE.  Leave it empty |
 
 If both ZeDMD settings are filled, the serial port wins.  If both are empty, VPinFE leaves the panel software to look for a device itself, which is how most people start.
-
 ### Which picture or video plays
 
 A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling-Media](Filling-Media) can download the two pictures.  The videos are only ever files you add.
@@ -129,7 +128,7 @@ To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.pn
   - The DOF config is being downloaded already.  See [Jobs](Jobs).
   - The downloader that comes with release builds is missing.
 - The config came down but the lights do not change.  DOF reads the new files when it starts, and it is not restarted while a table plays.  Turn **Enable DOF** off and on, or let the next table start.
-- A scheduled check seems not to run.  Look at **Last checked**.  If it never moves, the key is empty or **Download Config** is **Never**.
+- A scheduled check seems not to run.  Look at "Last Checked".  If it never moves, the key is empty or **Download Config** is **Never**.
 - The panel stays dark.  **Enable Real DMD** is off, or the panel software could not start.  Nothing is said on a page, and [Logs](Logs) has the reason.
 - The panel shows the VPinFE logo for every game.  The games have no files of the four kinds, or the panel's software does not see the media.  Check the game's `medias` folder.
 - The wrong one of color and standard plays.  Change **Real DMD Media Priority**.  A video beats a picture whatever it is set to.

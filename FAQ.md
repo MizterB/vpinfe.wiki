@@ -64,7 +64,7 @@ Yes.  Add the folder under **Settings > Library > Folders** and VPinFE reads it 
 
 A folder named like "Name (Maker Year)" is what other tools expect and what the Virtual Pinball Spreadsheet match works from, but a folder with a single table in it works under any name.  The dialog for a new game offers to name the folder from the match.
 
-### I use PinballX, PinballY or PinUP Popper.  Can I bring my library?
+### I use PinballX, PinballY or PinUP Popper.  Can I import my library?
 
 Yes.  The importer reads that program's folder and makes a game folder for each table, with its media, ROMs and play history.  It copies by default, so your original library is left as it is.  [Importing-a-Library](Importing-a-Library) walks through it.
 
@@ -82,7 +82,7 @@ The file it keeps in each game's folder for itself is the game's metadata, which
 
 ### Where does VPinFE keep what it knows about a game?
 
-In the game's own folder, in its metadata file, which **Settings > Library > Metadata** checks.  There is no database to export from, so a game moved to another device takes what VPinFE knew about it along.
+In the game's own folder, in its info file.  A file VPinFE cannot read shows under **Needs You** on [Overview](Overview), from the **Unreadable Folders** check under **Settings > Library > Checks**.  There is no database to export from, so a game moved to another device takes what VPinFE knew about it along.
 
 ### What is Unmatched?
 
@@ -108,11 +108,11 @@ From VPinMediaDB for games matched to the Virtual Pinball Spreadsheet, from file
 
 ### Will a download replace my own pictures and videos?
 
-No.  A media refresh leaves a file of yours alone.
+No.  A download leaves a file of yours alone.
 
 ### How do I fill in the missing media?
 
-Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
+Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
 
 ### Can I record my own videos?
 
@@ -132,7 +132,7 @@ They say whose file fills a slot.  **This table** is a file named for one table,
 
 ### Which browser does the frontend need?
 
-The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
+The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.**Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
 
 ## Playing
 
@@ -142,7 +142,7 @@ Pick the game in the frontend's list, the wheel, and select it.  A keyboard, a c
 
 ### Can I play from my mobile device?
 
-Two different things share that question.  The Remote is a page in your phone's browser that picks and starts a game on VPinFE and works the wheel.  Playing the table on the device itself is VPX Mobile.  [The-Remote](The-Remote) and [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) cover the two.
+Two different things share that question.  The Remote is a page in your mobile device's browser that picks and starts a game on VPinFE and works the wheel.  Playing the table on the device itself is VPX Mobile.  [The-Remote](The-Remote) and [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) cover the two.
 
 ### How do I open the Remote?
 
@@ -186,7 +186,7 @@ Open **Settings > Hardware > Displays**.  It shows the parts a screen can serve,
 
 ### How do I open the Manager?
 
-The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the VPinFE device, and any other device on your network can use its address instead.
+The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the VPinFE device, and any other device on your network can use its address instead and sign in once with a code that shows on the VPinFE device.  [Signing-In](Signing-In) covers it.
 
 ### Do I need to turn on every part of the Manager?
 
@@ -234,7 +234,7 @@ Yes.  Each device runs its own copy of VPinFE and the copies find each other on 
 
 ### Can a device use a library held on another device?
 
-Yes.  Choose the other install under **Library** on **Settings > VPinFE > Network** and the device reads its game list from it.  The game files are not copied, so each game the device plays must also be on its own disk, in a folder listed under **Folders**.
+Yes.  Choose the other install under **Library** on **Settings > VPinFE > Network** and the device reads its game list from it.  The game files are not copied, so each game the device plays must also be on its own disk, in a folder listed under **Folders**.  The device signs in to the install holding the library once, with the code that shows on that install's screen.
 
 ### How do I see my other devices?
 

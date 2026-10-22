@@ -41,7 +41,7 @@ A table can use a picture of its own or one the whole game shares, and a slot ca
 | Word | Mark | What it means |
 |---|---|---|
 | **This table** | Solid | The file is named for one table, so only that table loads it, and it beats the game's. |
-| **All tables** | Hollow | The file is named for the game, so every table in it can use it. |
+| **This game** | Hollow | The file is named for the game, so every table in it can use it. |
 | **Stand-in** | A mark of its own | The kind has no file, and a different file or a named set is showing in its place. |
 | **Missing** | Dashed | Nothing fills the slot. |
 
@@ -106,7 +106,7 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 
 | Column | What it shows |
 |---|---|
-| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **Backglass File** is a picture made from the game's backglass file.  A catalog is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
+| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **Backglass File** is a picture made from the game's backglass file.  An online source is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
 | **VPS Match** | The Virtual Pinball Spreadsheet file the media is for.  Blank until someone says. |
 
 **Game**
@@ -121,7 +121,7 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 - The count shows how many media files there are and how many are missing, or how many a search or filter leaves showing.
 - Check rows and it shows how many you have selected.
 - The menu beside the count acts on whatever is checked.
-- The refresh button reads the library folders again.  You want it after copying files in by hand, and a new file that is not listed usually needs it.  Check too that its name follows the pattern in [Your-Game-Library](Your-Game-Library).
+- The refresh button reads the library folders again.  You want it after copying files in yourself, and a new file that is not listed usually needs it.  Check too that its name follows the pattern in [Your-Game-Library](Your-Game-Library).
 
 ## One file
 
@@ -139,7 +139,7 @@ A kind with pages shows its pages as a strip once it has two.  Each page is a ca
 |---|---|
 | **Enlarge** | Opens the viewer at that page. |
 | **Replace** | Puts a file in place of that page. |
-| **Remove** | Takes the page out after asking.  The pages after it move down a number, and for the game's own page every table without a file of its own loses it.  A page at the default tier belongs to every game, and cannot be removed from here. |
+| **Remove** | Takes the page out after asking.  The pages after it move down a number, and for the game's own page every table without a file of its own loses it.  A page held under its default name, such as `flyer.png`, goes the same way when the game has no pages of its own. |
 | **Move earlier** | Swaps it with the page before.  Gray on page 1. |
 | **Move later** | Swaps it with the page after.  Gray on the last page. |
 
@@ -147,19 +147,38 @@ A kind with pages shows its pages as a strip once it has two.  Each page is a ca
 
 ## Changing files
 
-The panel's buttons are **Replace**, **Record** and **Remove**, and the menu beside the arrows holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
+The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons that move a file between the game and its tables beside them, and the menu beside the arrows holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
 
 | Action | What it does |
 |---|---|
-| **Replace...** | Puts a file in the place of this one.  On a row with no file it reads **Add...**, and on a mix **Add or Replace...**.  With several rows it walks them one at a time, each numbered, such as 2 of 7. |
+| **Replace...** | Puts a file in the place of this one, and keeps the old one in [Backups](Backups) first.  On a row with no file it reads **Add...**, and on a mix **Add or Replace...**.  With several rows it walks them one at a time, each numbered, such as 2 of 7. |
 | **Download Missing Media...** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling-Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
 | **Record Media...** | Captures the kind from the running game, where that kind can be recorded.  [Filling-Media](Filling-Media) covers it. |
 | **Match to VPS...** | Ties the file to its Virtual Pinball Spreadsheet file, so a later update can tell which one it is.  Gray until the game itself is matched, and the hint says to match the game first. |
-| **Turn** | Offered on pictures and videos.  See below. |
-| **Give to All Tables** | Offered on a file named for one table.  Makes it the game's, so every table uses it.  A notice says every table in this game uses it now, or that it could not be moved. |
-| **Remove** | Deletes the file after asking.  See below. |
+| [**Turn**](#turn) | Offered on pictures and videos.  See below. |
+| **Move to a Table** or **Choose Tables...** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
+| **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |
+| [**Remove**](#remove) | Deletes the file after asking.  See below. |
 
 **Download Missing Media...** is not offered when none of the rows you selected is missing a file, and **Match to VPS...** stays gray until you match the game on [Games](Games).
+
+### Replace keeps the old file
+
+A file that takes the place of another goes through the same step whichever way it arrives: **Replace...**, a file dropped on the dialog, a picture chosen from a source, or a download.  The file it takes away is copied to [Backups](Backups) first, listed there with the reason **Replace**, and can be restored from there.  A slot with nothing in it keeps nothing, since there is nothing to take away.
+
+### Move a file between the game and its tables
+
+A picture, video or sound belongs to the game or to one table by its name.  These buttons change which, without you renaming anything.
+
+- **Move to Game** is on a file named for one table.  The file becomes the game's, so every table without a file of its own plays it.  If the game already had a file of that kind, the new one takes its place and the old one is kept in Backups, with the reason **Move**.  The notice says every table without its own uses it, and names the tables that now play a different file.
+- **Choose Tables...** is on a file the whole game shares.  It opens a dialog titled _Choose Tables for the Game_ and the kind, with the file at the top marked **This game** and a list headed **Used by**, a row for each table of the game.  A row is selected where the table plays the file now.  Select the tables that should have it and clear the others.  Under each table a line says what it will end up with, such as **Uses it now**, **Gets it as its own** or **Gets its own copy**.  A table that already has a file of its own says _Replaces its own_ with its size and date, and that the old one is kept in Backups.  A table that would be left with none says _Will have no_ and the kind, in a warning color.  **Save** stays gray until the choice changes, and while the choice would leave no table with the file, which is what **Remove** is for.
+- **Move to a Table** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
+
+A table the game folder is named for is in the list, with a box you cannot change, because it plays the game's file under its own name.  Where there is no table to choose, the button is gray and says why when you hover it.  While a table of the game is playing, a notice says so and nothing moves.
+
+![the Choose Tables for the Game Flyer dialog, with the flyer at the top marked This game and a row under Used by for each table of the game](images/move-to-a-table.png)
+
+When it is done a notice says what moved, such as "Moved the flyer to" and the table, and carries **Undo**.  **Undo** puts every file back where it was.  Several files of one game at once, selected on this page, open one dialog titled for the number of files.  Files from two games cannot have their tables chosen together, and two table files of one kind cannot go to the game together.  The button is gray and says so.
 
 ### Turn
 
@@ -196,7 +215,7 @@ A game's **Media** section on [Games](Games) shows the game's media as tiles.  T
 - The tiles are laid out like the machine: the topper at the top, then the backglass, the score display, the DMDs, the playfield, then the playfield for a full-screen table and the cab.  A still and its video share a row.  Audio and the other kinds that are not a screen come after a rule.
 - A tile shows the picture, or plays the video when you hover it.  Audio and the rule sheet show a symbol instead.
 - A dashed tile is empty.  A tile with a small cloud on it is empty and the spreadsheet holds a file for it.  The hover counts them.
-- A tile with a mark in its corner says whose it is.  The mark is left off the ordinary case, **All tables**, so only the exceptions show.
+- A tile with a mark in its corner says whose it is.  The mark is left off the ordinary case, **This game**, so only the exceptions show.
 - A small dot on a tile means a table in the game uses something other than what the game shows.  The hover says how many.
 - A tile with several pages says how many.
 - **Won't play** marks a file one of your devices cannot play.

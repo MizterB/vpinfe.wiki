@@ -46,7 +46,7 @@ This page appears when some games could not be settled on their own.  VPS is the
 
 - **Games to Match** lists the games VPinFE could not match on its own, each with the reason ("Two entries" or "IPDB says another entry") and the entry it would offer.
 - **Change...** picks another entry.
-- A Show All link with a count, and **Hide the Settled**, bring the settled rows in and out.
+- **Show All {count}** and **Hide the Settled** show and hide the settled rows.
 
 A game you leave is still imported, as **Not matched**, and you can match it afterward from [Games](Games).
 
@@ -76,8 +76,7 @@ A switch for each thing found, with the number of games it comes with: **ROMs**,
 
 This page appears when there are table files to carry.
 
-- **Copy them** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.
-- **Move them** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page warns "After moving, {source} won't find these tables".
+- **Copy them** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.- **Move them** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page warns "After moving, {source} won't find these tables".
 - **Library Folder** is where VPinFE keeps your games, with a folder for each table.  Copy and move both ask for it.  It starts with a suggested folder, says "VPinFE creates it" when the folder is new, and shows the space needed and what is free.  A moved table is not forced into your source's folder.
 
 A folder of loose tables you point at needs no copy.  Each table gets a folder where it lies.
@@ -122,7 +121,7 @@ The report opens from that notice, from **View Report** on the job in [Jobs](Job
 
 A strip of figures runs across the top: **Games Imported**, **Need Review**, **Already in VPinFE** and **Files Not Imported**.  Click one to jump to its section.  Each section is a card of rows in three columns: the game, a note, and what you can do about it.
 
-![the Import report with its strip of figures and the Needs a Look section](images/importing-report.png)
+![the Import report with its strip of figures and the Needs Review section](images/importing-report.png)
 
 It is a to-do list, in the order you would work down it.
 
@@ -148,7 +147,7 @@ You can run an import again.  Games already in VPinFE are left alone unless you 
 - **Import a Library** is missing.  The Library Importer extension is off, or the Library feature is.  See [Extensions](Extensions).
 - "Nothing this build can read is in that folder".  The folder is not one a supported frontend uses.  Pick the one holding `Databases` or `PUPDatabase.db`.
 - Tables came in with no media.  The media folder on the second page is empty or wrong.  Point it at the right folder.
-- Every game is **Not matched**.  The catalog may not be available, or matching may be off.  The summary says "Switched off, so no game is matched" or "VPS is not available, so no game is matched".
+- Every game is **Not matched**.  The Virtual Pinball Spreadsheet may not be available, or matching may be off.  The summary says "Switched off, so no game is matched" or "VPS is not available, so no game is matched".
 - "Needs {size}, but only {free} is free on {where}".  Choose a **Library Folder** with room.
 - A table came in without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
 - To import only a few tables, press **Select None** on the Tables page and select the ones you want.
@@ -156,7 +155,7 @@ You can run an import again.  Games already in VPinFE are left alone unless you 
 ## Less common cases
 
 - The old device's paths are read as the ones on your share when the library is on another device you reach across a network share, and the summary says so with a line that starts "Reading".
-- Matching games to the Virtual Pinball Spreadsheet needs the catalog.  Without it the import still runs and every game comes in unmatched, which [Games](Games) shows how to fix.
+- Matching games to the Virtual Pinball Spreadsheet needs the spreadsheet.  Without it the import still runs and every game comes in unmatched, which [Games](Games) shows how to fix.
 - A folder that does not look like the source you chose gets "That does not look like {source}", and you cannot go on.  A folder that cannot be reached says "That folder is not reachable from here".
 - When a device has no folders yet, **Import a Library** is in the notice that says so.
-- A [Games](Games) or [Tables](Tables) list with something open in the panel, a row selected or text in the search box keeps what you are doing when the import ends, and **Reload from Disk** brings the new games in.
+- A [Games](Games) or [Tables](Tables) list with something open in the panel, a row selected or text in the search box keeps what you are doing when the import ends, and **Reload from Disk** shows the new games.

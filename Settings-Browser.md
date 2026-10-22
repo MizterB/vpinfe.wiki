@@ -8,29 +8,36 @@ The frontend is a web page, and VPinFE shows it in a web browser it opens for yo
 | On Linux, function keys do nothing, focus is odd or full screen will not let go | [Leave Out](#leave-out) |
 | You want to see exactly how the windows are started | [Effective Options](#effective-options) |
 
-![Settings > Frontend > Browser with the status block and Effective Options in Breakdown view](images/settings-browser.png)
+![Settings > Frontend > Browser with the Video and Audio rows and Effective Options in Breakdown view](images/settings-browser.png)
 
-Most installs never touch it.  The note at the top says that wrong flags stop the frontend starting, and that changes take effect when the windows reopen.  Nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
+Most installs never touch it.The note at the top says that wrong flags stop the frontend starting.  A change takes effect when the windows reopen, and nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
 
 ## Do the videos play
 
-The **Browser** row at the top says what the frontend's browser is and what it can play.  The browser reports this itself when the frontend opens, so until a frontend has opened with the browser now chosen, the row says "Not checked yet".  Open the frontend once and come back.
+The **Video** and **Audio** rows say what the frontend's browser can play, with one chip for each format.  The browser reports this itself when the frontend opens, so until a frontend has opened with the browser now chosen, the chips are gray and a line under **Video** says "Not checked yet, filled in when the frontend next opens".  Open the frontend once and come back.
 
-Nearly every shared table video is H.264.  That is the thing to look for.
+Nearly every shared table video is H.264.  That is the chip to look at first.
 
-| What the row shows | What it means |
+| A chip is | It means |
 |---|---|
-| The browser's name | It plays H.264.  You are done. |
-| A chip "No H.264" | It plays VP9 but not H.264, so most shared videos will not play. |
-| A chip "Can't play video" | It plays neither. |
-| A chip "No browser" | VPinFE found no browser to start. |
-| A chip "Not checked yet" | No frontend has opened with this browser. |
+| Green | The browser plays that format. |
+| Amber, dashed | The browser does not play it. |
+| Red | The browser plays no video at all, and this is one of the two formats it needed, H.264 or VP9. |
+| Gray, dashed | No frontend has opened with this browser yet. |
 
-Once the browser has reported, three more rows appear.  **Plays** lists the formats it handles, out of H.264, HEVC, VP9, AV1, AAC, MP3, Vorbis and Opus.  **Doesn't play** lists the ones it does not.  **Checked** says how long ago it looked.  A report belongs to one browser, so choosing another sends the row back to "Not checked yet".
+**Video** lists H.264, HEVC, VP9 and AV1.  **Audio** lists AAC, MP3, Vorbis and Opus.  Hover a chip for the browser and how long ago it was checked.  A report belongs to one browser, so choosing another sends the chips back to gray.
 
-The same chips show for each device on [Devices](Devices).
+When the browser cannot play your videos, a line at the top of the page says so and what to do.  There are three:
 
-### If the row says No H.264
+| The line says | It means |
+|---|---|
+| "Most shared videos won't play in this browser" | It plays VP9 but not H.264. |
+| "This browser can't play video" | It plays neither. |
+| "VPinFE found no browser" | There is no browser to start. |
+
+On [Devices](Devices), each device's row carries the same warning as a chip: "No H.264", "Can't play video" or "No browser".
+
+### If the line says most shared videos won't play
 
 Google Chrome is the fix.  If Chrome is installed on this device and is not the one in use, a button **Use Google Chrome** appears beside the problem.  Press it, then reopen the frontend.  A notice with **Undo** on it for eight seconds says it is done, and **Undo** restores what **Browser Program** held before.  If saving fails, you get the reason.
 
@@ -42,9 +49,9 @@ If Chrome is not installed, the line says how to get it.
 
 The other fix is to record this device's media as VP9, which the browser does play.  A link to Recording appears under the problem for that.  Use it when you would rather keep the browser you have.
 
-### If the row says Can't play video, or No browser
+### If the line says the browser can't play video, or finds no browser
 
-"Can't play video" means the frontend cannot play any video with this browser.  The fix is a different browser, and Google Chrome is the one the page offers.  "No browser" says to install Google Chrome, or set **Browser Program** to the browser you want.
+"This browser can't play video" means the frontend cannot play any video with this browser.  The fix is a different browser, and Google Chrome is the one the page offers.  "VPinFE found no browser" says to install Google Chrome, or set **Browser Program** to the browser you want.
 
 ## Browser Program
 
@@ -111,7 +118,7 @@ Whether defaults are on or off, each window is started with the flags that put i
 
 **Leave Out** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
 
-When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not the cause, remove `--kiosk` from the list so it is used again.
+When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.If that is not the cause, remove `--kiosk` from the list so it is used again.
 
 The other reason is a flag that does not suit your hardware, such as `--ignore-gpu-blocklist` on a card that misbehaves with it.  Leave out the one you suspect and leave everything else alone.
 
@@ -148,15 +155,15 @@ The page checks the quoting and the window flags.  Chrome decides the rest, and 
 
 - A flag that changes how Chrome shows graphics, such as a graphics or platform option, can leave a window blank, black or not shown.
 - A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
-- A path that does not exist is logged as "Chromium binary not found:", and the status row shows "No browser".
+- A path that does not exist is logged as "Chromium binary not found:", and the page says "VPinFE found no browser".
 
-When a window will not come up, return the page to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.  The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
+When a window will not come up, return the page to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
 
 ## When something looks wrong
 
 - The frontend does not start after you changed anything here.  Read **Effective Options** for a flag you added, and remove it.  Then check **Browser Program** points at a program that is there.
-- The status row says "Not checked yet" for a long time.  The frontend has not opened since the browser changed, or it opened and could not report.  Open the frontend.
-- The row says "No H.264".  The videos on your tables cannot play.  Use Chrome, or record in VP9.
+- The chips stay gray for a long time.  The frontend has not opened since the browser changed, or it opened and could not report.  Open the frontend.
+- The page says "Most shared videos won't play in this browser".  The videos on your tables cannot play.  Use Chrome, or record in VP9.
 - A flag you added does nothing.  Look for "Replaced by yours" and "Yours" in the breakdown.  If yours is `--disable-features`, it is folded into the VPinFE line.  If Chrome ignores it, the page cannot see that.
 - A flag you left out is still there.  **Leave Out** removes defaults by name and does not touch the always-present flags or flags you added.
 - **Leave Out** will not take a choice.  **Default Options** is off.
@@ -165,11 +172,10 @@ When a window will not come up, return the page to a known state: clear **Additi
 
 ## Less common cases
 
-- On **Browser**: if the row says "Could not read what the browser plays", the Manager could not get the report from VPinFE.  Look in [Logs](Logs).
+- On **Video** and **Audio**: if the page says "Could not read what the browser plays", the Manager could not get the report from VPinFE.  Look in [Logs](Logs).
 - On **Browser Program**:
-  - On Linux, a Chromium that came from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  Set **Browser Program** to the Chrome you want.
-  - When VPinFE finds no browser, the field reads "Not found".  Hover it for what to do.  A slim build has no browser of its own.
-  - If a path you type has nothing there, VPinFE does not look elsewhere: the row shows "No browser" and the log says the path was not found.
+  - On Linux, a Chromium that came from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  Set **Browser Program** to the Chrome you want.  - When VPinFE finds no browser, the field reads "Not found".  Hover it for what to do.  A slim build has no browser of its own.
+  - If a path you type has nothing there, VPinFE does not look elsewhere: the page says "VPinFE found no browser" and the log says the path was not found.
 - On **Leave Out**:
   - Leaving out `--disable-features` removes the whole long line, not one of the three features in it.  To drop one feature, leave the line out and add your own with the features you want.
   - If the saved list holds a flag VPinFE does not have, the picker keeps it labeled "{option} (not a VPinFE option)", so you can see it and remove it.

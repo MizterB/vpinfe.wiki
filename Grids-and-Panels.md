@@ -2,7 +2,7 @@
 
 Learn one page of the Manager, VPinFE's library and settings pages, and you know most of them.  Every page under **Library** in the left menu has the same shape: a list on the left, called the grid, and a panel on the right that answers for whatever you selected.
 
-![the Games page with a row selected and its panel open](images/manager-tour.png)
+![the Games page with numbered marks on the menu down the left (1), the grid (2), the panel (3) and the panel sections (4)](images/manager-tour.png)
 
 The grid has one row per thing.  The panel shows the row you selected, and what it offers changes with the page.  Select several rows and the panel is about all of them.
 

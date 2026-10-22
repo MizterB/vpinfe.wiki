@@ -25,7 +25,6 @@ Each command is one line.  VPinFE splits the line into a program and its argumen
 The line is split the way a POSIX shell splits it, which takes an unquoted backslash to mean _use the next character as it is_.  So `C:\Scripts\dim.bat` turns into `C:Scriptsdim.bat` and nothing is found.  Write the path with forward slashes, `C:/Scripts/dim.bat`, or inside double quotes, `"C:\Scripts\dim.bat"`.  A network path loses one backslash even in double quotes, so write it with forward slashes, `//server/share/dim.bat`.
 
 A batch file works as a command on its own, so a start line can be just:
-
 ```
 C:/Scripts/dim.bat
 ```
@@ -78,8 +77,8 @@ There are three fields.
 | Field | What it does |
 |---|---|
 | **Give Each Command** | The limit, in seconds.  The table commands use it too. |
-| **When VPinFE Starts** | Commands to run as VPinFE starts, one per line. |
-| **When VPinFE Exits** | Commands to run last, one per line.  They run even if VPinFE is stopping because something went wrong. |
+| [**When VPinFE Starts**](#when-vpinfe-starts) | Commands to run as VPinFE starts, one per line. |
+| [**When VPinFE Exits**](#when-vpinfe-exits) | Commands to run last, one per line.  They run even if VPinFE is stopping because something went wrong. |
 
 **When VPinFE Starts** is read once, when VPinFE starts, so a change shows **Restart needed** beside it.  **When VPinFE Exits** is read on the way out, so a change you make today applies at the next exit.
 
@@ -105,10 +104,10 @@ These run around every table, whichever launcher plays it.  Changes take effect 
 
 | Field | What it does |
 |---|---|
-| **When Any Table Starts** | Runs before every table, and before that launcher's own commands. |
-| **When Any Table Exits** | Runs after every table.  They run whenever the ones above ran, even if the table never started. |
-| Names you can use | A list, closed until you open it.  Below. |
-| **A Failure Stops the Launch** | On, a command that fails before a table starts stops it launching.  Off, the failure is noted and the table starts anyway. |
+| [**When Any Table Starts**](#when-any-table-starts) | Runs before every table, and before that launcher's own commands. |
+| [**When Any Table Exits**](#when-any-table-exits) | Runs after every table.  They run whenever the ones above ran, even if the table never started. |
+| [Names you can use](#names-you-can-use) | A list, closed until you open it.  Below. |
+| [**A Failure Stops the Launch**](#a-failure-stops-the-launch) | On, a command that fails before a table starts stops it launching.  Off, the failure is noted and the table starts anyway. |
 
 ### The order
 

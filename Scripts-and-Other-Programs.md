@@ -46,7 +46,7 @@ Adding and removing games and tables is ordinary library work, so a Full Control
 A **Full Control** token can ask you to approve one change that needs a Confirm, such as running a program or installing an update.  You decide each time.  A **Play** token cannot ask, because it cannot edit the library either.
 
 1. The program sends the change it wants to make, as `method`, `path` and `body`, to `/api/v1/auth/asks`.  VPinFE answers with the ask's `id`.
-2. VPinFE shows **"<program>" wants to make a change**, with the change itself, in two places: a row in **Needs You** at the Manager, and a prompt on the VPinFE device's screen.  Choose **Approve** or **Decline**.
+2. VPinFE shows **“<program>” wants to make a change**, with the change itself, in two places: a row in **Needs You** at the Manager, and a prompt on the VPinFE device's screen.  Choose **Approve** or **Decline**.
 3. After **Approve**, the program sends the same request again, this time with the `id` in an `X-VPinFE-Approval` header.  VPinFE runs it.  The program can check where its ask stands at `/api/v1/auth/asks/<id>`.
 
 ![Needs You on Overview with a program asking to make one change, and Decline and Approve beside it](images/security-ask.png)

@@ -62,7 +62,8 @@ For Visual Pinball X the remaining sections are its settings, and they edit the 
 - **Displays**, **Input**, **Sound**, **Graphics** and **Plugins** hold the ones most people change.
 - **All Settings** lists every one.  A search filters by label, key and description, and a filter shows only the settings you have changed.  A setting that is not at its default has a dot beside it and a button to reset it.
 - A setting that some tables set for themselves says how many ("N tables set their own") and links to those tables on [Tables](Tables), so you can see what a change here will not reach.
-- **Settings file** shows the file and its backups.
+- **Settings File** shows the file and its backups.
+- Only the settings the build of Visual Pinball that last saved the file has are listed.  The file records that build, and a setting a newer build added is left out for a file an older build wrote, so you are not shown a setting that build cannot read.  A setting the program has dropped stays hidden.  A plugin the program has keeps its newer settings even for an older file, and when VPinFE cannot tell which build wrote the file, every setting is listed.
 
 While a table is being played the settings are read-only, because Visual Pinball rewrites its file when the table exits and a change made now would be lost.  Wait for the table to end.
 

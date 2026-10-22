@@ -15,7 +15,6 @@ Find the heading that matches what you see, and check the causes in the order gi
 1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Reopen needed**, and a line over the page reads "Waiting for a restart: {names}" or "Waiting for the windows to reopen: {names}" when something is queued.  The change has not happened yet.  Restart VPinFE, or press **Reopen Windows**, and look again.  [Settings](Settings) explains each wait.
 2. _Read the log._  Open **Logs** under **System** in the left menu of the Manager, choose **Warning** or **Error** under **All levels**, and read from the top.  Most failures name themselves there.  [Reading the logs](#reading-the-logs) below shows how.
 3. _Check which VPinFE you are looking at._  Open **About** under **System**.  It names the version, the folder VPinFE reads its settings from, and the log file it writes.  A lot of what looks like a bug is VPinFE reading a different folder than the one you edited.
-
 ## Starting VPinFE
 
 ### The Manager is not at the address you expected
@@ -28,7 +27,7 @@ Find the heading that matches what you see, and check the causes in the order gi
 
 ### Another device cannot open the Manager
 
-1. On the VPinFE device, allow port 8001 through its firewall.  It is the only port a browser on another device needs.  A device that reads its library from this one also needs port 8000 (see [A device shows no games, or games without pictures](#a-device-shows-no-games-or-games-without-pictures)), and port 8002 stays on the VPinFE device.
+1. On the VPinFE device, allow port 8001 through its firewall.  It is the only port another device needs, a browser or an install that reads its library from this one.  Port 8002 stays on the VPinFE device.
 2. Check that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.  That value makes the Manager answer the VPinFE device and nothing else.
 3. Use the VPinFE device's own address, not `localhost`, on the other device.  To reach it from another network, see [From-Another-Network](From-Another-Network).
 
@@ -48,13 +47,12 @@ The terminal ends with an error such as "Address already in use", or the Manager
 
 1. If the old copy's Manager still answers on port 8001, open it.  Use the power icon at the foot of the left menu, choose **Quit VPinFE**, and start VPinFE again.
 2. If nothing answers, find the leftover VPinFE process in Task Manager, Activity Monitor or `ps` and end it.
-3. If a different program holds the port, give VPinFE another one under **Settings > VPinFE > Network**.  [Installation](Installation) and [Settings-Network](Settings-Network) list the three ports.
+3. If a different program holds the port, give VPinFE another one under **Settings > VPinFE > Network**.  [Installation](Installation) and [Settings-Network](Settings-Network) list the two ports.
 
 Starting VPinFE twice by mistake is the usual cause, and quitting from the Manager is the clean way out.
-
 ### A port is refused, or the Manager does not open after a restart
 
-Each of the three ports must be free and different from the others.
+**Port** and **Window Port** must each be free, and different from each other.
 
 - A port that says it is in use is held by another program, or by an old copy of VPinFE that is still running.  Pick another number, or close the other program.
 - A port that says another setting already uses it names the setting.  Choose a different number for one of them.
@@ -88,18 +86,18 @@ Another device signs in with a six-digit code that VPinFE shows on the VPinFE de
 ### A browser asks for a code and none shows on the VPinFE device
 
 1. A table may be running there.  The code does not show while one plays.  Exit the table, or open the Manager on the VPinFE device or look in the terminal VPinFE started from.
-2. Choose **Show** when the window says a browser wants to sign in.  No code appears until you do.  If you chose **Ignore**, that device cannot ask again until VPinFE restarts.
+2. Choose **Show** when the window on the VPinFE device's screen or in its Manager says a browser wants to sign in.  No code appears until you do.  With neither up, the terminal prints the code at once and there is no **Show**.  If you chose **Ignore**, VPinFE stops showing requests from that browser's address until it restarts.
 3. If **Show Sign-In Codes on Game Room's Screen** is off, only an authenticator app signs a browser in.
 
 ### The code is refused, or the page asks you to wait
 
 - A code works for 10 minutes, and five wrong tries use it up.  Choose **Request a Code** again.
-- Codes can be asked for every 30 seconds, and the wait doubles after three go unused.  Wait, then ask once.
+- Codes can be asked for every 30 seconds, and the wait doubles once three in a row have been used up by wrong tries.  Wait, then ask once.
 - A browser signed in under one name or number is not signed in under another.  Use the same address each time.
 
 ### The authenticator app is lost or its digits are refused
 
-At the VPinFE device nothing asks for a code.  Open the Manager there, then switch the codes on the screen back on or choose **Remove** under **Authenticator**, and set up the new phone.  Browsers that are already signed in keep working.  Wrong digits make VPinFE wait longer each time, up to an hour.  [Signing-In](Signing-In) has the steps.
+At the VPinFE device nothing asks for a code.  Open the Manager there, then switch the codes on the screen back on or choose **Remove** under **Authenticator**, and set the app up again on the new mobile device.  Browsers that are already signed in keep working.  Wrong digits make VPinFE wait longer each time, up to an hour.  [Signing-In](Signing-In) has the steps.
 
 ### A change asks for a second code, or does not
 
@@ -181,8 +179,7 @@ The game's folder is **Read-only**.  Mount it writable.  Two devices playing two
 
 ### A game has no pictures or videos
 
-1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.
-2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
+1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
 3. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither downloaded nor counted.
 4. Check **Match New Games** if the game is new.  A game with no match and no backglass file has nothing to look up.
 5. Press **Download Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Search Another Game** tries another.
@@ -212,7 +209,7 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 
 1. If you changed **Settings > Frontend > Browser** just before, change it back.  Clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend, then add your changes back one at a time.
 2. Read **Effective Options** for a flag you added.  A quote in **Additional Options** that never closes shows "Unmatched quote - none of these are used", and the options are ignored.  A flag that changes how Chrome renders can leave a window blank, black or not shown.
-3. Check **Browser Program** points at a program that is there.  A path that does not exist shows "No browser" in the status block, and VPinFE does not look elsewhere.  Press the button after the path, or clear the field, to go back to the automatic choice, which the field then shows.
+3. Check **Browser Program** points at a program that is there.  A path that does not exist shows "VPinFE found no browser" at the top of the page, and VPinFE does not look elsewhere.  Press the button after the path, or clear the field, to go back to the automatic choice, which the field then shows.
 4. A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
 5. On Linux with Wayland, see [Windows go to the wrong screen on Wayland](#windows-go-to-the-wrong-screen-on-wayland).
 
@@ -221,7 +218,6 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 ### Full screen, focus or function keys behave oddly on Linux
 
 The frontend's windows open in kiosk mode, full screen with no address bar or frame, so they behave like a display and not like a browser window.  On Linux the desktop decides how such a window takes focus and handles keys, so a function key, Alt+Tab or a click on another program can act differently from what you are used to.
-
 1. Press **Reopen Windows** after any change on the Browser page, since the windows only pick it up then.
 2. Read **Effective Options** to see the flags the windows start with.
 3. [Settings-Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Leave Out** or switch **Default Options** off.
@@ -232,11 +228,11 @@ The frontend's windows open in kiosk mode, full screen with no address bar or fr
 Most shared videos are H.264, and a Chromium without it cannot play them.  The **Browser** page says which case you have.
 
 1. Open **Settings > Frontend > Browser** and open the frontend once.  "Not checked yet" means the frontend has not opened since the browser changed.
-2. If the browser's chip says "No H.264", Google Chrome is the fix.  If the page offers it, press **Use Google Chrome**, and reopen the windows.  "Using Google Chrome" appears with **Undo** for eight seconds.
+2. If the page says "Most shared videos won't play in this browser", Google Chrome is the fix.  If the page offers it, press **Use Google Chrome**, and reopen the windows.  "Using Google Chrome" appears with **Undo** for eight seconds.
 3. If Chrome is not installed, install it, and check that VPinFE will pick it.  On macOS, Chrome in Applications is used before VPinFE's own browser.  On Windows, a slim build finds Chrome in its usual folders, and a full build uses its own Chromium until you set **Browser Program** to Chrome.  On Linux, a Chromium from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  In that case, and anywhere else the wrong browser keeps opening, set **Browser Program** to the Chrome you want.
 4. The other fix is to record this device's media as VP9, which the browser plays.  The page links to Recording.
-5. "Can't play video" means the browser plays neither H.264 nor VP9.  Use a different browser.
-6. "No browser" means VPinFE found nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.
+5. "This browser can't play video" means the browser plays neither H.264 nor VP9.  Use a different browser.
+6. "VPinFE found no browser" means there is nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.
 7. "Could not read what the browser plays" means the Manager could not get the report.  Read the log.
 
 A slim build has no browser of its own and needs Google Chrome installed.  A full build carries a Chromium without H.264.  **Devices** shows the same state in its **Browser** column for each device.  [Installation](Installation) explains the two builds.
@@ -244,7 +240,6 @@ A slim build has no browser of its own and needs Google Chrome installed.  A ful
 ### Ubuntu's Chromium is a snap and things break
 
 On Ubuntu, the Chromium you get from the software store is a snap, and a snap is sandboxed.  VPinFE looks for a Chromium before it looks for Chrome, so that snap is the browser it finds, and the sandbox blocks the frontend's windows.  Linux Mint does not ship Chromium as a snap, so it does not have this trouble.
-
 1. Install Google Chrome from Google's own download, not from the store.
 2. On **Settings > Frontend > Browser**, press **Use Google Chrome** if it is offered, or set **Browser Program** to Chrome.  Reopen the windows.
 3. The slim build uses Chrome without any of this, which is why it is the one to take unless the device has no Chrome.  [Installation](Installation) compares the builds.
@@ -262,6 +257,7 @@ Its media priority is **Image**, or the game has no video, or that kind of media
 ### A theme did not change, or broke something
 
 - A new theme did nothing.  **Make Active** applies from the next time the frontend starts.
+- The theme is installed and the frontend plays the default one.  Its **Trust** reads **Not Accepted**, because it is not from the official VPinFE Theme List.  Choose **Accept** beside its **Status** on [Themes](Themes), and read the window before you agree.
 - **Uninstall** is missing.  The theme is active.
 - An update broke something.  Restore the earlier version from the panel's **Backups**.
 - The list is empty.  There are no sources, or none answered.  Press **Add the VPinFE Theme List**.  [Themes](Themes) covers each action.
@@ -278,7 +274,7 @@ Only the main window makes sound.  If that window is silent too, **Mute Frontend
 2. A part that says **Not connected** names a screen the device does not report now.
 3. A change to the backglass takes effect after VPinFE restarts.
 4. If Visual Pinball shows its windows elsewhere, open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
-5. Look at **Browser** for "Replaces what places each window".  An option you added can do that.  Remove the option it names.  [Screens](Screens) covers assigning each window.
+5. Look at **Browser** for "Replaces what positions each window".  An option you added can do that.  Remove the option it names.  [Screens](Screens) covers assigning each window.
 
 ### The playfield is on its side, or there are no arrows
 
@@ -296,7 +292,7 @@ A Wayland desktop decides where windows go, not the application.  Under **Window
 1. Check the row it is on with "Press anything", and check the windows have reopened since you changed it.
 2. A press that does two things is on two rows.  Hover the chip to see which.
 3. The wheel moving one game at a time means a key is bound to **Previous** or **Next** on one row and set as a hold on another.
-4. A controller button is missing.  VPinFE names buttons by position, so look for **South** and **East** rather than A and B.
+4. A controller button is missing.  The face buttons read as **Button 0** to **Button 3**, not A and B.
 5. **Take Picture** does nothing in play.  Read the note under its row.
 6. Nothing saves, and the page says "Read-only on this device".  The file cannot be written.
 
@@ -322,7 +318,6 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 1. Check the board is plugged in and powered, and that the cable is the one the config names.
 2. Open the Output page and check **Enable DOF** is on.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers the boards.
 3. A device whose only boards are a PinOne, a serial port, a Wemos or an Art-Net controller can see this notice while the lights work, since those boards give VPinFE nothing to count.
-
 ![the DOF Test panel with an event running and the No boards connected notice under the stop button](images/dof-test-no-boards.png)
 
 ### A notice says "Could not turn the event on"
@@ -363,7 +358,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 
 1. Press the refresh button once the device is on and running VPinFE.
 2. A device with **Device Management** off does not record others.
-3. A network that blocks multicast hides it, so add it by address.  A mobile device is always added by hand.
+3. A network that blocks multicast hides it, so add it by address.  A mobile device is always added manually.
 
 ### A device is Not answering, or Cannot be asked
 
@@ -373,7 +368,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 ### A device shows no games, or games without pictures
 
 - The device's **Library** list is empty.  No install with **Library** on has been heard from.  Type its address.
-- No pictures: **Theme Server Address** on the device that holds the library is still 127.0.0.1.  Set it to 0.0.0.0 there, restart that device, and let port 8000 through its firewall.  This shares read access to the library with the network, so do it on a network you trust.
+- No pictures: this device is not signed in to the install that holds the library, or that install's **Reachable From** is This Device Only.  Leave **Reachable From** at Your Network there, and sign this device in to it once with the code that shows on its screen.  [Signing-In](Signing-In) covers the code.
 - "No library chosen, and this device holds none of its own".  Choose a library, or turn **Library** on and add folders.
 - One game will not start, with "This game is not in any of this device's library folders".  The game is not on the device's disk.  Add the folder that holds it, mount the share, or copy the game.
 

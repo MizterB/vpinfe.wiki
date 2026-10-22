@@ -2,7 +2,7 @@
 
 The Manager is VPinFE's library and settings pages.  You can switch it between light and dark, make the pictures in its lists bigger or turn them off, and get dates in the order you read them.  These settings are the Manager's own on this device and do not change what the frontend, the part you play on, shows.  Find them in [Settings](Settings), under **VPinFE**.
 
-![Settings > VPinFE > Manager with Look, Thumbnails, Dates and Times, Measurements and Overview](images/settings-manager.png)
+![Settings > VPinFE > Manager with Appearance, Thumbnails, Dates and Times, Measurements and Overview](images/settings-manager.png)
 
 A change is saved as you make it and takes effect at once.  Nothing on this page waits for a restart.
 
@@ -17,11 +17,11 @@ A change is saved as you make it and takes effect at once.  Nothing on this page
 | **Dark** | A neutral dark Manager, with no purple, no glow and no backdrop. |
 | **Light** | A light Manager. |
 
-The tile in use has an edge around it.  Pick another and the Manager repaints in place, with no reload.  A tile is a choice and not a preview, so picking the earlier one again restores it.  The scheme applies to [The-Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
+The tile in use has an edge around it.  Pick another and the Manager repaints in place.  A tile is a choice and not a preview, so picking the earlier one again restores it.  The scheme applies to [The-Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
 
 ## Thumbnails
 
-These four settings decide the picture beside a name in the Manager's lists: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets) and [Collections](Collections).  [Players](Players) shows a person's picture as a circle at the height set here, whatever the shape says.  **Thumbnail Settings…** in the columns menu of a list opens this group.
+These five settings decide the picture beside a name in the Manager's lists, and the disk the small pictures may use: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets) and [Collections](Collections).  [Players](Players) shows a person's picture as a circle at the height set here, whatever the shape says.  **Thumbnail Settings…** in the columns menu of a list opens this group.
 
 ### Show
 
@@ -44,6 +44,10 @@ A taller row shows a bigger picture and fits fewer games on a screen.  Open [Tab
 ### Frame
 
 A switch, on at first.  On, each picture is on a dark tile of its own.  Off, the picture sits straight on the row.  You want it on with the **Light** look, where a pale wheel or a white backglass would vanish otherwise.
+
+### Thumbnail Cache Max (MB)
+
+The most disk the cache of resized pictures may use, in megabytes.  The default is 500.  Past that number, VPinFE deletes the thumbnails shown least recently, oldest first, until it fits.  A deleted thumbnail is made again the next time something asks for it, so a trim costs a moment and loses nothing.  The pictures in your game folders are never touched.  A change applies the next time a thumbnail is made.  A 0, or a number that is not whole, means no limit.
 
 ## Dates and Times
 
@@ -94,13 +98,19 @@ The Manager writes a length in two places.
 
 Both have a centimeters-or-inches switch beside the numbers, and it writes this same setting.
 
+## Links
+
+**Open Links In** is **A New Tab Each Time** or **One Tab I Keep Using**.  It covers every link in the Manager that goes to another website.  **A New Tab Each Time** opens each one in a new tab, which is how it worked before.  **One Tab I Keep Using** sends each link to the tab the last one opened in, so a run of links does not leave a pile of tabs.
+
+Your browser decides whether a new tab appears as a tab or a window.  A middle click and a click held with Shift, Ctrl or Command are left to the browser, and so is a link to another page of the Manager.
+
 ## Overview
 
-**Overview** has one switch for each row of **Needs You** on [Overview](Overview) that is about this install and not the library: **No Working Launcher**, **Media Fill Had Errors**, **A Newer VPinFE Is Out** and **Recordings to Review**.  All four start on.
+**Overview** has one switch for each row of **Needs You** on [Overview](Overview) that is about this install and not the library: **No Working Launcher**, **Media Fill Had Errors**, **A Newer VPinFE Is Available** and **Recordings to Review**.  All four start on.
 
 Turn one off and Overview stops looking for it, so the row is not shown and does not count.  That is the same as **Stop Checking** on the row itself.  The row then waits under _Dismissed_ on Overview, where **Check Again** turns it back on.
 
-Checks about the library, such as **Missing ROM** and **No Year**, are not here.  They are on the Audit page of [Settings-Library](Settings-Library).  [Settings-Reference](Settings-Reference) lists this setting as **Rows to Hide**.
+Checks about the library, such as **Missing ROMs** and **Games With No Year**, are not here.  They are on the **Checks** page of [Settings-Library](Settings-Library).  [Settings-Reference](Settings-Reference) lists this setting as **Rows to Hide**.
 
 ## Quick answers
 
@@ -110,6 +120,7 @@ Checks about the library, such as **Missing ROM** and **No Year**, are not here.
 - To always see a date and never "3 days ago", turn **Relative Dates** off.
 - To use a 12-hour clock, pick **2:05 PM (12-hour)**.
 - To enter a screen size in inches, set **Units** to **Inches (in)**.
+- To keep links to other websites in one tab, set **Open Links In** to **One Tab I Keep Using**.
 
 ## When something looks wrong
 
@@ -119,7 +130,7 @@ Checks about the library, such as **Missing ROM** and **No Year**, are not here.
 - A date reads the wrong way round.  Check **Date Format**.  "03/04/2026" is the 4th of March or the 3rd of April depending on it.
 - A date says "2 days ago" and not a date.  **Relative Dates** is on and the moment is less than a month old.  Hover it for the exact time.
 - A length is in the wrong unit.  **Units** is on **By region** and your device's country measures the other way.  Pick one.
-- A row on Overview is missing and you did not set it aside.  Its switch under **Overview** here, or on the Audit page for a library check, is off.
+- A row on Overview is missing and you did not set it aside.  Its switch under **Overview** here, or on the **Checks** page for a library check, is off.
 
 ## Less common cases
 

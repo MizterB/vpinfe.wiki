@@ -1,6 +1,6 @@
 # Network
 
-Most installs run on the defaults and never open Network.  You open it to:
+Most installs run on the defaults and never open Network.You open it to:
 
 - Reach the Manager, VPinFE's library and settings pages, from another device
 - Keep the Manager to the VPinFE device, the one VPinFE is installed on
@@ -15,7 +15,7 @@ A change here does nothing until VPinFE restarts.  After you change one, a **Res
 
 ## What reaches what
 
-The **Port** serves the Manager, the remote, the mobile pages, the HTTP API, and the themes and table media the frontend's own windows load.  The **Window Port** is how those windows talk to VPinFE, and it answers the VPinFE device only.
+The **Port** serves the Manager, the Remote, the mobile pages, the HTTP API, and the themes and table media the frontend's own windows load.  The **Window Port** is how those windows talk to VPinFE, and it answers the VPinFE device only.
 
 Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **Reachable From**, below.  [Signing-In](Signing-In) covers the code, and [Security](Security) covers who can do what.
 
@@ -25,7 +25,7 @@ Another device signs in to the Manager once, with a code that shows on the VPinF
 
 | Setting | Default | What it is for |
 |---|---|---|
-| **Port** | 8001 | The port for the Manager (at `/` and `/manager`), the remote (at `/remote`), the HTTP API, the mobile pages, and the themes and table media the frontend's windows load.  Browsers on any device you let in, and other installs, use it.  Under it, **From another device, open** gives the address to type on the other device. |
+| **Port** | 8001 | The port for the Manager (at `/` and `/manager`), the Remote (at `/remote`), the HTTP API, the mobile pages, and the themes and table media the frontend's windows load.  Browsers on any device you let in, and other installs, use it.  Under it, **From another device, open** gives the address to type on the other device. |
 | **Reachable From** | Your Network | Which devices can open VPinFE.  **Your Network** answers every device that can reach this one.  **This Device Only** answers the VPinFE device and keeps every other device out, the Remote included. |
 | **Window Port** | 8002 | The port the windows and the theme use to talk to VPinFE.  There is no setting to open it: it can start a game and power the device off, so it answers this device only. |
 
@@ -50,9 +50,9 @@ A port is checked when you leave the field.  One that fails is not written, and 
 
 The last one is skipped for a port this VPinFE is itself serving, so putting a field back to the number it is running on is not refused.  A port that cannot be used would otherwise only show up as an install that does not start again after the restart.
 
-An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.  Close it, or pick another number.
+An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.Close it, or pick another number.
 
-A port is checked again when VPinFE starts, for a number typed into the settings file by hand.  A start that cannot go ahead says which setting to change, in the terminal and in [Logs](Logs), for example "Port is set to 8001, and another program is using it.  Change Port (network.http_port) or close that program."  Two settings on one number are reported the same way.
+A port is checked again when VPinFE starts, for a number typed into the settings file manually.  A start that cannot go ahead says which setting to change, in the terminal and in [Logs](Logs), for example "Port is set to 8001, and another program is using it.  Change Port (network.http_port) or close that program."  Two settings on one number are reported the same way.
 
 ## Reaching the Manager from another device
 
@@ -65,14 +65,13 @@ To find the address:
 - **Linux**: type `ip addr` in a terminal, or look in your desktop's network settings.
 
 On a home network the address usually looks like 192.168.1.20.  It can change when the router restarts.  If you bookmark it, ask your router to always give the VPinFE device the same address, which most routers call an address reservation or a static lease.
-
 The page on [Devices](Devices) shows the address of every other install VPinFE has heard from, if you have more than one.
 
 If another device cannot connect, the cause is usually **Reachable From** set to This Device Only, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).
 
 ## Keeping the Manager to the VPinFE device
 
-Set **Reachable From** to This Device Only and restart.  The Manager, the API, the remote and the mobile pages then answer on the VPinFE device only, and another device or another install can no longer reach it.
+Set **Reachable From** to This Device Only and restart.  The Manager, the API, the Remote and the mobile pages then answer on the VPinFE device only, and another device or another install can no longer reach it.
 
 If you opened the Manager on the VPinFE device at 127.0.0.1 or localhost, the change is saved and waits for the restart.  If you opened it any other way, such as from another device or through the VPinFE device's own network address, saving would cut you off, so it asks first.  The question is "Change “Reachable From”?", with the line "After the restart, the Manager will be out of reach from this device."  **Change** saves it.  **Cancel** does not, and the page reverts to the address it had.
 
@@ -90,12 +89,7 @@ Change **Port**, restart, and open the new port.  The Manager that was open foll
 
 The list offers the installs on your network that have the **Library** feature, written "{name} - {address}".  [Devices](Devices) lists the same installs.  An install on another network, or one that does not announce itself, is typed in as an address.  Clear the field to go back to a library of its own.
 
-With a library set, the frontend's windows ask that install for its games, its media and its own theme server port.  This device's **HTTP Port** and **Theme Server Port** describe what this device serves, not what it reads from.  On the install that holds the library:
-
-- **HTTP Address** has to answer other devices, which the default does.
-- **Theme Server Address** has to be opened past 127.0.0.1, or the frontend's windows on the reading device have no pictures or videos to show.  That is the setting whose line warns that it shares read access to the library.
-
-Restart both installs.  Opening the theme server shares the library's media with the network, so do it on a network you trust.
+With a library set, this device asks that install for its games and fetches their pictures and videos through itself, signed in to that install as itself.  The install holding the library only has to answer this device: leave its **Reachable From** at Your Network, and sign this device in to it once with the code that shows on its screen.  [Signing-In](Signing-In) covers the code.  Restart this device after choosing the library.
 
 When **Frontend** is on and **Library** is off on [Settings-This-Device](Settings-This-Device), this field is required.  It reads "No library chosen, and this device holds none of its own", because a frontend with no games to launch has nothing to show.  Either choose a library here or turn **Library** on.
 
@@ -115,6 +109,6 @@ To work on a theme from another device, open the address under **Port** there.  
 - A port says another setting already uses it.  The two ports must differ.  The message names the one that has it.
 - The Manager does not open after a restart.  A changed **Port** or **Reachable From** moved it.
 - Another device cannot reach the Manager.  **Reachable From** is This Device Only, or a firewall on the VPinFE device is blocking the port.
-- A device shows its games with no pictures.  The install holding the library has **Theme Server Address** at 127.0.0.1.
+- A device shows its games with no pictures.  It is not signed in to the install holding the library, or that install's **Reachable From** is This Device Only.
 - A device shows no games at all.  **Library** is empty and this device has none of its own, or the install named there is off or unreachable.  [Devices](Devices) shows whether it answers.
 - A change seems to do nothing.  The **Restart needed** chip is still showing.  Restart VPinFE from the line over the page.

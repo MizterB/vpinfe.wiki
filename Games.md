@@ -1,6 +1,6 @@
 # Games
 
-Games lists every pinball machine in your library, one row each.  It is where you rate a game, hide it from the frontend (the part you play on), see which pictures and videos it has and fix what is wrong with it.  It is the first page under **Library** in the left menu of the [Manager](The-Manager).  A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the community's catalog of tables, which fills in the maker, year, type and themes and lets VPinFE look for media.  One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your-Game-Library](Your-Game-Library) explains how a game folder is laid out.
+Games lists every pinball machine in your library, one row each.  It is where you rate a game, hide it from the frontend (the part you play on), see which pictures and videos it has and fix what is wrong with it.  It is the first page under **Library** in the left menu of the [Manager](The-Manager).  A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the community's database of tables, which fills in the maker, year, type and themes and lets VPinFE look for media.  One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your-Game-Library](Your-Game-Library) explains how a game folder is laid out.
 
 ![the Games page with a game selected and its panel open](images/games-page.png)
 
@@ -12,12 +12,12 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 
 | View | What it answers | Columns after **Game** |
 |---|---|---|
-| **Details** | What the game is, and your rating, tags and collections | **Table Count**, **VPS Match**, **Game Rating**, **Tags**, **Collections**, **Type**, **Game Themes**, **Manufacturer**, **Year** |
-| **Media** | Which media each game has, and which is standing in | A column for each kind of media your library collects |
-| **Assets** | Which supporting files each game holds | A column for each kind of supporting file |
+| [**Details**](#details) | What the game is, and your rating, tags and collections | **Table Count**, **VPS Match**, **Game Rating**, **Tags**, **Collections**, **Type**, **Game Themes**, **Manufacturer**, **Year** |
+| [**Media**](#media-and-assets) | Which media each game has, and which is standing in | A column for each kind of media your library collects |
+| [**Assets**](#media-and-assets) | Which supporting files each game holds | A column for each kind of supporting file |
 | **No Tables** | Games waiting for a table, such as ones added from [Discovery](Discovery) | **Table Count**, **VPS Match**, **Type**, **Manufacturer**, **Year**, filtered to a count of 0 |
 | **Unmatched** | Games with no match on VPS, so nothing is looked up for them | **VPS Match**, **Manufacturer**, **Year**, filtered to the unmatched |
-| **Frontend** | Whether the frontend offers each game, and the collections it is in | **Collections**, **Frontend**, **Community** |
+| [**Frontend**](#frontend) | Whether the frontend offers each game, and the collections it is in | **Collections**, **Frontend**, **Community** |
 
 ### Details
 
@@ -36,13 +36,13 @@ A cell that names a problem is a shortcut.  Click **Unmatched**, **Hidden** or *
 
 ### Media and Assets
 
-In **Media**, a cell tells you whether the game has that kind of media and whose it is.  A solid mark is a file named for one table that only it uses.  A hollow mark is a file the whole game shares.  A mark of its own means something else is filling the slot, and a dashed mark means nothing is there.  A key over the grid shows the marks your library uses.  [Media](Media) explains the four words behind them: **This table**, **All tables**, **Stand-in** and **Missing**.  The filter on a media column offers those four.  Hover a cell to play a video, and click to enlarge a picture or video.
+In **Media**, a cell tells you whether the game has that kind of media and whose it is.  A solid mark is a file named for one table that only it uses.  A hollow mark is a file the whole game shares.  A mark of its own means something else is filling the slot, and a dashed mark means nothing is there.  A key over the grid shows the marks your library uses.  [Media](Media) explains the four words behind them: **This table**, **This game**, **Stand-in** and **Missing**.  The filter on a media column offers those four.  Hover a cell to play a video, and click to enlarge a picture or video.
 
 In **Assets**, a cell is checked where the game holds the file and blank where it does not.  The filter offers **Present** and **Missing**.  [Assets](Assets) covers what each kind is.
 
 ## Above and below the grid
 
-A line above the grid warns about games VPinFE could not read fully.  It goes away when every game reads.  **Show** opens **Metadata** under **Settings > Library**, which [Settings-Library](Settings-Library) covers, and the **Unreadable Folder** row on [Overview](Overview) opens the same page.
+A line above the grid appears when VPinFE could not read or write a game's folder, or a game is on an older format.  It says how many, such as "2 games are on an older format", and it goes away when none is left.  **Show** opens [Overview](Overview), where the same games are listed under **Needs You**, and the line counts only what Overview lists, so a check you turned off under **Choose Checks** is not in it.
 
 The foot has the count, the selection's menu and **Reload from Disk**.
 
@@ -72,12 +72,10 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 ### Matching to the spreadsheet
 
 A match is what fills the maker, year, type, themes and a game's online media, so the unmatched games are the first ones to fix.
-
 1. Filter to **Unmatched**, or open that view.
-2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.
-3. For each one left over, choose **Match to VPS...**.
+2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.3. For each one left over, choose **Match to VPS...**.
 
-The picker names the game and the Virtual Pinball Spreadsheet.  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is in no catalog and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.
+The picker names the game and the Virtual Pinball Spreadsheet.  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is not on VPS and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.
 
 When you pick an entry, VPinFE asks whether to use the new entry's details, and lists each field as **New** or **Changed**, all checked.  Uncheck what you want to keep and press **Use Selected**.
 
@@ -133,6 +131,8 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 **Media** is a tile for each kind, playing or showing its picture.  **Assets** lists the supporting files.  [Media](Media) and [Assets](Assets) cover what to do in each.
 
+Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables...** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
+
 ### Guides
 
 A matched game lists the guides the spreadsheet knows, with yours beside them and any rule sheet kept in the game folder.  With more than one, drag the handle on a row to put them in your order, or press Space on it and use the arrow keys.  **Hide** keeps a spreadsheet guide out of the list, and a **Hidden** line with a count opens the ones you hid, each with **Unhide**.  **Remove** takes away one you added.
@@ -157,7 +157,7 @@ A matched game lists the guides the spreadsheet knows, with yours beside them an
 
 ## Less common cases
 
-- The line above the grid names games on an older format, and a game that is not in your library, which means VPinFE could not read that game's folder.  A game with no table does not get a line here.  [Tables](Tables) has one, and the **No Tables** view is how you list them.
+- The line above the grid names games on an older format, games that are not in your library because VPinFE could not read their folder, and games it could not write.  A game with no table does not get a line here.  [Tables](Tables) has one, and the **No Tables** view is how you list them.
 - If the Virtual Pinball Spreadsheet has never been downloaded, the match picker says so and there is nothing to match against yet.
 - **Test** on the **DOF event** field says why it cannot turn the event on, for example that DOF is off or the config has not been downloaded.  If no board answers it says **No boards connected** and links to **DOF Setup**.
 - Where **Clear NVRAM on Exit** is on for the table, **High Scores** says the saved scores are wiped when the table exits.  A game whose tables use more than one ROM lists each under its table.

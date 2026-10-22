@@ -15,6 +15,9 @@ The reference lives with the code, in `docs/extensions/` in the repository, so i
 | Understand what VPinFE shows for you, what accepting means for your users, and how scopes and Private games work | [How it works](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/how-it-works.md) |
 | Make it feel like part of VPinFE before you give it to anyone | [Good extensions](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/good-extensions.md) |
 | See every key of `extension.json` | [The manifest](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/manifest.md) |
+| Import files, a folder or an archive into the library | [`ctx.uploads`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#ctxuploads) and [Importing a folder](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/cookbook.md#24-importing-a-folder) |
+| Offer files from your own service in the Online tab of Add and Replace, and in Discovery | [An Online source](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/offers.md#an-online-source) and [`ctx.sources`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#ctxsources) |
+| Look up a VPS entry and the releases it lists | [`vps_entry` and `vps_releases`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#offered-by-name) |
 | Put words on screen, and translate them | [Words](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/words.md) |
 | Know where it keeps settings, how it switches off and on, and what a user sees when it breaks | [Running one](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/running.md) |
 
@@ -60,6 +63,8 @@ The same page and window show **Reported Capabilities**.  It turns each scope an
 | `fs:read` | **Read Files** |
 | `fs:write` | **Write Files** |
 | `os:updates` | **Install System Updates on This Device** |
+
+A scope with no row here, such as `uploads:write` for importing files or `vps:read` for the VPS lookups, shows exactly as you wrote it.
 
 A scope that belongs to an extension is granted only while that extension is running.  Launching a game is its own permission, `launch:invoke`, and `games:write` does not grant it.
 

@@ -8,10 +8,10 @@ Where VPinFE keeps its settings, which folder to copy to a new device and what y
 
 | Folder | Linux | macOS | Windows |
 |---|---|---|---|
-| Config | `~/.config/vpinfe` | `~/Library/Application Support/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe` |
-| State | `~/.local/state/vpinfe` | `~/Library/Application Support/vpinfe/state` | `%LOCALAPPDATA%\vpinfe\vpinfe\State` |
-| Logs | `~/.local/state/vpinfe/log` | `~/Library/Logs/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Logs` |
-| Cache | `~/.cache/vpinfe` | `~/Library/Caches/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Cache` |
+| [Config](#config) | `~/.config/vpinfe` | `~/Library/Application Support/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe` |
+| [State](#state) | `~/.local/state/vpinfe` | `~/Library/Application Support/vpinfe/state` | `%LOCALAPPDATA%\vpinfe\vpinfe\State` |
+| [Logs](#logs) | `~/.local/state/vpinfe/log` | `~/Library/Logs/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Logs` |
+| [Cache](#cache) | `~/.cache/vpinfe` | `~/Library/Caches/vpinfe` | `%LOCALAPPDATA%\vpinfe\vpinfe\Cache` |
 
 `~` is your home folder.  `%LOCALAPPDATA%` is the per-user application folder on Windows, usually `C:\Users\<you>\AppData\Local`, and the config folder there has the name twice, `vpinfe\vpinfe`.  On Linux, `XDG_CONFIG_HOME`, `XDG_STATE_HOME` and `XDG_CACHE_HOME`, when set, replace `~/.config`, `~/.local/state` and `~/.cache`, and the logs follow the state variable.
 
@@ -44,6 +44,7 @@ The config folder is the setup.  It holds what you set, what you made and what y
 | `players.json`, `player_records/`, `player_pictures/` | Players, what each has done with each game, and their pictures |
 | `frontend_themes/` | Installed themes |
 | `extensions/`, `extension_settings/` | Installed extensions, and a settings file for each |
+| `secrets.json`, `accepted.json`, `sessions.json`, `tokens.json`, `connections.json` | Who can reach the Manager and what may run: this install's secrets, the themes and extensions you accepted, the browsers signed in, the tokens you made, and your trusted proxies and networks |
 | `backups/` | Backups, until **Backups Folder** names another place |
 | `ui-preferences.json` | How you arranged the Manager, such as column layouts |
 | `manufacturer_logos/` | Manufacturer logos, until **Manufacturer Logos Folder** names another place |
@@ -73,7 +74,7 @@ The logs folder holds the file [Logs](Logs) reads and the three earlier ones.  A
 
 The cache holds what VPinFE downloaded or worked out and can do again:
 
-- The Virtual Pinball Spreadsheet catalog
+- The Virtual Pinball Spreadsheet, as downloaded
 - The theme list
 - The ROM list
 - The result of the last check for a new release
@@ -113,7 +114,6 @@ Two kinds of entry in the config folder name a place on this device, so a copy t
 - _Find the file a bug report asks for._  Open [Logs](Logs) and download the log.
 - _Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder, and delete the folder afterward.
 - _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up...** on [Backups](Backups).
-
 ## When something looks wrong
 
 - VPinFE is reading a different folder than the one you edited.  Compare it with **Configuration** on [About](About).  A run started with `--configdir` or `VPINFE_CONFIG_DIR` uses that folder and none of the system ones.

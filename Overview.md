@@ -16,7 +16,7 @@ The card at the top is about one game.  Its caption reads **Last Played** while 
 - Behind the card is the game's backglass, or its playfield if it has no backglass.
 - While a table is running there is a **Quit Table** button.
 
-The card keeps itself current, so a game that starts or ends appears without a reload.
+The card changes by itself when a game starts or ends.
 
 A job that is running gets a **Now** card under the game, one per job, with its name, a progress bar and the last message it gave.  **Open in Jobs** takes you to [Jobs](Jobs).  The card is removed when the job ends, and the job moves to **Recent Jobs**.
 
@@ -29,37 +29,46 @@ The row holds the games before the one on the card.  With more than one Player o
 ## Needs You
 
 Each row has an icon, a name and a count in its own unit: games, tables, folders or recordings.  A row only appears while it has something to say, so a short list is a good sign.
+The rows are under a heading for whoever raised them.  **Library** holds what is wrong with your games, and **This Device** holds what is wrong with the device, such as a launcher that cannot start a table, an update or a recording waiting.  An extension that asks for something has a heading of its own, named for it.  A group with nothing to say has no heading.  The heading with the costliest row comes first.
 
-Rows come in the order of what leaving them costs, and the icon's color says the same: red for something that stops play, amber for something missing, blue for something ready for you, and gray for tidy-up.
+Inside a heading the rows come in the order of what leaving them costs, and the icon's color says the same: red for something that stops play, amber for something missing, blue for something ready for you, and gray for tidy-up.
 
 | Row | What it counts | A click opens |
 |---|---|---|
 | **Missing ROM** | Tables that declare a ROM which is not installed | [Tables](Tables), on the tables whose **ROM State** is **Not installed** |
 | **No Working Launcher** | No count.  Shows when this device runs the frontend and the launcher it would use has no program set, or none that can start a table | [Launchers](Launchers) |
-| **Unreadable Folder** | Game folders whose metadata file cannot be read | **Settings > Library > Metadata** |
+| **Unreadable Folder** | Game folders whose metadata file cannot be read | A list of the folders and why each failed, headed **Unreadable Folders** |
+| **Could Not Save** | Games whose metadata file could not be written, so what you changed lasts only until VPinFE restarts | A list of the folders and why each failed |
 | **Unmatched** | Games with no Virtual Pinball Spreadsheet match | [Games](Games), on the games whose **VPS Match** is unmatched |
 | **No Tables** | Games with no table, such as ones added from [Discovery](Discovery), or whose last table was removed | [Games](Games), on the **No Tables** view |
 | **No Playfield** | Games with no playfield picture | [Games](Games), on the games whose **Playfield** is **Missing** |
 | **No Backglass** | Games with no backglass picture | [Games](Games), on the games whose **Backglass** is **Missing** |
 | **No Media** | Games with no file of any kind you collect | [Games](Games), with every collected kind set to **Missing** |
 | **Media Fill Had Errors** | No count.  Shows when the last media fill ended Failed or Done with errors | [Jobs](Jobs), filtered to that run |
-| **VPinFE {version} Is Out** | No count.  Shows when a newer VPinFE is published | [About](About) |
-| **Newer on VPS** | Tables with a newer release on the Virtual Pinball Spreadsheet | [Tables](Tables), on the tables whose **Update** is **Newer on VPS** |
-| **Table Script Fixes** | Tables the community has published a script fix for | [Tables](Tables), on the tables whose **Script Fix** is **Has a Fix** |
-| **Recordings to Review** | Recordings waiting to be kept or discarded | The review, on this page |
+| **VPinFE {version} Is Available** | No count.  Shows when a newer VPinFE is published, and reads **A Newer VPinFE Is Available** when the version is not known | [About](About) |
+| **Older Format** | Games whose metadata file was written by an older build and can be upgraded | A list of the folders, with **Upgrade** under it |
+| **Written by a Newer VPinFE** | Games whose metadata file a later VPinFE wrote.  This build reads what it understands and leaves the rest alone | [About](About) |
+| [**Recordings to Review**](#recordings-to-review) | Recordings waiting to be kept or discarded | The review, on this page |
 | **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to accept it | [Themes](Themes) for a theme, and the extension's page under **Settings > Extensions** for an extension.  [Extensions](Extensions) explains accepting |
 | **“{program}” wants to make a change** | No count.  Shows while a program with a token waits for you to approve one change | Approve or decline it here.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) shows how |
 | **No Year** | Games with no year | [Games](Games), on the games whose **Year** is blank |
-| **Could Not Check Everything** | No count.  Shows when something the page reads could not be read | Reads it again |
+| [**Could Not Check Everything**](#could-not-check-everything) | No count.  Shows when something the page reads could not be read | Reads it again |
 
 A whole row is the target, not just its name, and **Enter** opens it from the keyboard.  Hover a name for a sentence on what the row means.
+
+### The folder rows
+
+Three rows open a list instead of a grid, because what is wrong is with a folder, and a folder VPinFE cannot read has no game to show.  **Unreadable Folders**, **Could Not Save** and **Older Format** each open a list over the page, with the name of each folder and, where VPinFE knows, why it failed.  Nothing in the list repairs a folder, because the fix is in the file, except **Upgrade** on **Older Format**.  A folder that cannot be read is not in your library.
+
+**Upgrade** brings every game to the current format after asking, and the metadata file of each game is copied first, so [Backups](Backups) can restore it.  It is also at the end of the **Older Format** row.  If some folders cannot be written, they are listed with the reason, and they stay under **Could Not Save**.
+
+The line above the [Games](Games) and [Tables](Tables) grids says the same in a sentence, counts only what this card lists, and **Show** on it opens this page.
 
 ### The fixes at the end of a row
 
 Some rows have a small download icon at the end.  A click on the icon does the fix and does not open the grid.
 
 - **Download Media** appears beside **No Playfield** and **No Backglass**.  It asks first, "Download Playfield media for 12 games?", or "Download Playfield media for 9 of 12 games?" when only some have media available, and says how many games are not matched and cannot be looked up.  Confirm with **Download Media**.  It downloads that one kind for those games, as [Filling-Media](Filling-Media) describes, and the page counts again when it ends.
-- **Download** appears beside **Table Script Fixes**.  It asks "Download fixes for 3 tables?" and runs as a job in [Jobs](Jobs), as [Tables](Tables) describes.
 - The update row has an icon that downloads the new version and restarts VPinFE, on builds that can replace themselves.  It asks which install it will replace first.
 
 ### Dismissing a row
@@ -73,11 +82,11 @@ Both say what they did, with **Undo** beside it.
 
 When a dismissed row has something new, it returns with a chip, "3 New".  A click on the chip opens the grid on just those games.  On the rows with **Download Media**, the menu also offers it for only the new ones.
 
-Dismissals belong to this install, and so does a stop on a row about the install.  A stop on a row about the library stays with the library, because it is the same switch as the one on **Settings > Library > Audit**.  [Settings-Library](Settings-Library) lists those, and [Settings-Manager](Settings-Manager) lists the others, under **Overview** on **Settings > VPinFE > Manager**.
+Dismissals belong to this install, and so does a stop on a row about the install.  A stop on a row about the library stays with the library, because it is the same switch as the one on **Settings > Library > Checks**.  [Settings-Library](Settings-Library) lists those, and [Settings-Manager](Settings-Manager) lists the others, under **Overview** on **Settings > VPinFE > Manager**.
 
 Everything you dismiss is in a collapsed block under the card, **Dismissed (3)**, with the number of rows in it.  Open it and each row has a chip for how it got there: **Dismissed**, **Skipped** for an update, or **Not Checked** for a stopped check.  **Show Again** shows a dismissed row again, and **Check Again** turns a stopped check back on.  **Could Not Check Everything** cannot be dismissed, because it is the page saying it does not know.
 
-When nothing needs you, the card says "Nothing needs you", with a **Choose Checks** button that opens **Settings > Library > Audit**.  That is the answer whether the library is clean, every row is dismissed, or every check is off, so the Dismissed block and **Choose Checks** are how you tell which.
+When nothing needs you, the card says "Nothing needs you", with a **Choose Checks** button that opens **Settings > Library > Checks**.  That is the answer whether the library is clean, every row is dismissed, or every check is off, so the Dismissed block and **Choose Checks** are how you tell which.
 
 ### Recordings to Review
 
@@ -95,25 +104,15 @@ Under **Games That Have** is a line for each kind of media you collect, with a b
 
 Kinds that no game has are folded into one line, "No game has these 4: Topper, Wheel and more", and hovering it names them all.  **Hide These Kinds** stops collecting them and opens **Settings > Library > Media**, where each can be switched back on.  Press it for a kind you will never have, so it stops showing as empty.
 
-## Is the library readable
-
-Every game folder holds a metadata file with its id, its match, your rating and your plays.  **Settings > Library > Metadata** checks those files, and it always says something, so "everything is current" is something you can read and not assume.  Open it from the **Unreadable Folder** row, or from the **Show** button on the line above the Games grid.
-
-- **Format** says "Every game is on the current format", or how many were written by an older build.  **Upgrade** brings them forward after asking, and each game's metadata file is copied first, so [Backups](Backups) can restore it.
-- **Readable** says "Every folder's metadata could be read", or how many could not be, with the folder and the reason for each.  Nothing on the page repairs one, because the fix is in the file.  A folder that cannot be read is not in your library.
-
-The line above the Games grid appears only when something here needs you, for example "2 games are not in your library" or "3 games are on an older format".
-
 ## Recent Jobs
 
 The last five jobs that ran on this device, newest first.  Each row has an icon for how it went, the job's name, a line of detail and how long ago it started, and a job that is running shows a progress bar.  A row opens [Jobs](Jobs), filtered to that job, and **All Jobs** opens every job that has run here.  A fresh install says "Nothing has run yet".
 
 ## When a row is not where you expect
 
-- _A gap is real and its row is missing._  The row may be dismissed, so open the Dismissed block and check.  Otherwise the check may be off under **Settings > Library > Audit**.  **No Playfield**, **No Backglass** and **No Media** also do not appear while their kinds are not collected under **Settings > Library > Media**.
+- _A gap is real and its row is missing._  The row may be dismissed, so open the Dismissed block and check.  Otherwise the check may be off under **Settings > Library > Checks**.  **No Playfield**, **No Backglass** and **No Media** also do not appear while their kinds are not collected under **Settings > Library > Media**.
 - _A dismissed row has not returned._  It returns only when something joins what it counted.  The same gap, unchanged, stays away.
 - _Missing ROM never shows._  VPinFE cannot check without a Visual Pinball X, so set one under [Setup](Setup).
-- _Table Script Fixes never shows._  Press **Check Scripts** on [Tables](Tables) first.
 - _Could Not Check Everything will not go._  The thing it names cannot be reached, for example an install with no network cannot ask whether an update is out.  The row stays while the read keeps failing.
 - _Media Fill Had Errors stays after you looked._  It follows the last media fill, and clears once a later fill ends without errors or starts running.  [Jobs](Jobs) shows that run.
 - _The top of the page shows another Player's games._  With more than one Player, the picker on **Recently Played** chooses whose plays it reads.
@@ -125,8 +124,9 @@ The last five jobs that ran on this device, newest first.  Each row has an icon 
 - A game with neither a backglass nor a playfield gets a plain card.  If the table cannot be closed, a message on **Quit Table** gives the reason.  A fresh install with nothing played has no card.
 - The **Recently Played** row shows as many tiles as fit the width, so a narrow window shows fewer, not smaller ones.  With one Player there is no picker, and a library where nothing came before the card has no row.
 - A game with no table cannot appear on the Tables grid, because that grid lists table files.  So the Tables page carries a line of its own above the grid, "3 games have no table", with a **Show** button that opens the same **No Tables** view.
-- **Missing ROM** counts only where VPinFE can tell, which needs a Visual Pinball X set under [Setup](Setup).  **Table Script Fixes** waits until you press **Check Scripts** on [Tables](Tables), and it stays away if the fix list cannot be reached.
+- **Missing ROM** counts only where VPinFE can tell, which needs a Visual Pinball X set under [Setup](Setup).
 - With no online source switched on and no backglass file in any game, **Download Media** says so and asks nothing.
 - If a table is running, the update row says that table will be closed, and its button reads **Stop the table and update**.  On a build that cannot replace itself, a click on the row opens [About](About).
-- The two rows that open a step instead of a grid, **Unreadable Folder** and **Recordings to Review**, have no "New" chip.
-- If some game folders cannot be written when you **Upgrade** their metadata, they are listed with the reason, and their changes last only until VPinFE restarts.  **Newer than this build** appears on **Metadata** only when some files were written by a later version of VPinFE: this build reads what it understands and leaves the rest alone.
+- The rows that open a step or a list instead of a grid, **Unreadable Folder**, **Older Format** and **Recordings to Review**, have no "New" chip.
+- **Could Not Save** and **Written by a Newer VPinFE** have no menu at the end of the row and cannot be dismissed.  They are facts about the library and not checks you can turn off.
+- A game whose metadata file a later VPinFE wrote is read for what this build understands, and the rest of the file is left as it is.  A click on **Written by a Newer VPinFE** opens [About](About).

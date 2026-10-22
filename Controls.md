@@ -10,7 +10,6 @@ Flipper and start buttons wired to a button board work the same way, because a b
 | Joystick-mode board, such as a Pinscape or a Zero Delay | A controller | Controller buttons |
 
 
-
 ![Settings > Hardware > Input with a row being changed](images/controls-input.png)
 
 These keys move around VPinFE.  The keys a table uses while you play it belong to Visual Pinball, and live on [Launchers](Launchers) under its **Input** page.
@@ -47,15 +46,15 @@ At the top of the page, **Press anything to see what it does** names the row a p
 | **Next** | Right Arrow, Right Shift | D-pad Right, Right Trigger |
 | **Page Previous** | Page Up, Up Arrow | D-pad Up, Left Shoulder |
 | **Page Next** | Page Down, Down Arrow | D-pad Down, Right Shoulder |
-| **Select** | Enter | South |
-| **Back** | Esc, B | East |
-| **Quit** | Esc held for 1.5 seconds, Q | East held for 1.5 seconds |
-| **Menu** | M | Start |
-| **Collection Menu** | C | Select |
+| **Select** | Enter | Button 0 |
+| **Back** | Esc, B | Button 1 |
+| **Quit** | Esc held for 1.5 seconds, Q | Button 1 held for 1.5 seconds |
+| **Menu** | M | Button 9 |
+| **Collection Menu** | C | Button 8 |
 | **Tutorial** | T | none |
-| **Take Picture** | none | none |
+| [**Take Picture**](#take-picture) | none | none |
 
-A controller button is named by where it is, **South** for the bottom face button and so on, because makers letter them differently.  The controller's own **Select** button opens the Collection Menu, and the action called **Select** is South.  What each action does is on [The-Frontend](The-Frontend).
+A controller's face buttons read by number, **Button 0** to **Button 3**, because makers letter them differently and the browser reports no names for them.  Select and Start read by number too, as **Button 8** and **Button 9** on a standard-layout controller.  The action called **Select** is Button 0.  What each action does is on [The-Frontend](The-Frontend).
 
 Hold **Previous**, **Next**, **Page Previous** or **Page Next** and the wheel keeps going, faster the longer you hold.
 
@@ -93,7 +92,7 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 - A key does nothing.  Check the row it is on with "Press anything", and check the windows have reopened since you changed it.
 - The wheel moves one game at a time.  A key that is a hold on another row is also **Previous** or **Next**.  Change the hold or the key.
 - A press does two things.  The key is on two rows.  Hover the chip to see which.
-- A controller button is missing.  VPinFE names buttons by position: look for **South** and **East** rather than A and B.
+- A controller button is missing.  The face buttons read as **Button 0** to **Button 3**, not A and B.
 - **Take Picture** does nothing in play.  Read the note under its row.
 - Nothing saves.  The page says it is read-only on this device when the file cannot be written.
 - Buttons wired to the VPinFE device do not register.  Open the Manager on that device and try them there.

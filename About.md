@@ -61,7 +61,7 @@ A browser lets a page write to the clipboard only on an address it trusts, which
 **What's New** opens a window with up to three parts, and a part with nothing in it is left out.  Step through them with **Next** and **Back**.  The last part ends with **Done**, and **Close** leaves at any point.
 
 - **What changed** gives the release notes of this version, in sections, each entry with its area tag on the left, such as Core, Frontend or Themes.
-- **What it did to your files** says what the update changed on disk: **Collection Order**, **Game Metadata** and **Last Played**.  A game whose metadata was changed has the copy it had before beside it.
+- **What it did to your files** says what the update changed on disk, one line for each kind of change, such as **Collection Order**, **Game Metadata**, **Last Played** and **Themes**.  A game whose metadata was changed has the copy it had before beside it.
 - **What needs you** lists a step an update asks you to take, each with its name and what to do.  It appears only when an update has one waiting.
 
 From **About** it shows this version alone.  When this version has nothing to say, it says "Nothing to show for this version" and opens no window.  Opening it from here never marks anything as read.

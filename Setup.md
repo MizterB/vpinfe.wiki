@@ -12,12 +12,12 @@ If VPinFE opens Setup in its own window, the first page also says "From another 
 
 | Step | What it decides |
 |---|---|
-| **How you play** | Desktop or cabinet |
-| **Appearance** | How the Manager looks |
-| **Screens** | Which screen is the playfield, backglass, DMD and topper (cabinet only) |
-| **Controls** | The keys and buttons that move around VPinFE |
-| **Visual Pinball** | Which program plays your tables |
-| **Tables** | Where your games are |
+| [**How you play**](#how-you-play) | Desktop or cabinet |
+| [**Appearance**](#appearance) | How the Manager looks |
+| [**Screens**](#screens) | Which screen is the playfield, backglass, DMD and topper (cabinet only) |
+| [**Controls**](#controls) | The keys and buttons that move around VPinFE |
+| [**Visual Pinball**](#visual-pinball) | Which program plays your tables |
+| [**Tables**](#tables) | Where your games are |
 
 The row of steps along the top shows where you are, with a mark on each one done.  A step that does not apply to you is left out.
 

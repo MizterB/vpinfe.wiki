@@ -46,7 +46,7 @@ At the foot of the left menu, in order:
 - The VPinFE mark and the build you are running.
 - **On your phone** opens a QR code that leads to the [Remote](The-Remote).
 - What the install is doing, described next.
-- The power icon, a menu for this install: **Restart VPinFE**, **Reopen the frontend windows**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the last two.
+- The power icon, a menu for this install: **Restart VPinFE**, **Reopen the Frontend Windows**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the last two.
 
 ### What the install is doing
 

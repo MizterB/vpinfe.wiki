@@ -1,6 +1,6 @@
 # Adding Tables
 
-You have a table you just downloaded, or one someone sent you, and you want it in the library.  There are three ways in: drop it on the [Manager](The-Manager) (VPinFE's library and settings pages, in your browser), use **Add Table…** on a game, or put the folder in yourself.  All of them end in the same place, a game you can see in [Games](Games) and [Tables](Tables).
+You have a table you just downloaded, or one someone sent you, and you want it in the library.  There are four ways in: drop it on the [Manager](The-Manager) (VPinFE's library and settings pages, in your browser), use **Add Table…** on a game, use **Import a File…** on a game in [Discovery](Discovery), or put the folder in yourself.  All of them end in the same place, a game you can see in [Games](Games) and [Tables](Tables).
 
 A downloaded table is usually a `.vpx` alone, or a zip with the table and its extras.  Either way it ends up in a game's folder, and the folder is the game.  If your tables are already in PinballX, PinballY or PinUP Popper, [Importing-a-Library](Importing-a-Library) imports the whole library at once.
 
@@ -9,14 +9,13 @@ A downloaded table is usually a `.vpx` alone, or a zip with the table and its ex
 ## Drop it on the Manager
 
 Drop the file, or the folder it came in, on the Manager.  Try this first, since nothing is written until you have seen the plan.
-
 What you drop it on decides where it goes:
 
 - Anywhere off a row, such as the empty space of a grid, it makes a new game.
 - On a game's row, it adds to that game.
 - On a media cell, it fills that one slot of that game, and nothing else is asked.
 
-A table dropped on a game's row joins the game as one more table and replaces nothing.
+A table dropped on a game's row joins the game as one more table, unless the game already has a table kept in its folder.  Then the plan asks whether it replaces one of them, as [below](#replace-or-keep-both) describes.
 
 A zip, 7z or rar is opened for you, and a folder is read in place.  What is inside is sorted by what it is, from the table and its backglass to a ROM, a PinUP pack and media.  Each goes where VPinFE keeps that kind of thing for a game, so you never choose a folder for a ROM or a backglass.  [Assets](Assets) covers each kind.
 
@@ -25,7 +24,7 @@ A zip, 7z or rar is opened for you, and a folder is read in place.  What is insi
 The dialog is titled by what you dropped, such as "Import from “{name}”" for one item, "Import {count} files" for several, or "Import into “{name}”" when a game is the target.  Under it is a row for each thing found:
 
 - Its kind and name.
-- "→" and where it will go in the game's folder, with "replaces" when something is already there.
+- "→" and where it will go in the game's folder, with "replaces" when something is already there.  A media file that is replaced is kept in [Backups](Backups) first, with the reason **Replace**.
 - Its size.
 
 Clear the check on a row to leave that file out.  A line over the buttons counts what is left, "{wanted} of {count} will be imported".  **Import** starts it, and stays gray while no row is checked.
@@ -33,6 +32,20 @@ Clear the check on a row to leave that file out.  A line over the buttons counts
 ![the import dialog for a dropped zip, with the folder name field and a row for each file](images/adding-import-plan.png)
 
 If you cancel, the files you dropped are discarded and nothing changes.  When it finishes it says "Imported {count} item(s)", and the grid reads the library again so the new game is there.
+
+### Replace or Keep Both
+
+When a game already has a table kept in its folder and you bring it another, the dialog opens with "{name} already has a table" and a choice of **Replace {old}** or **Keep Both**.  It starts on **Replace** when the new file has the same name as the table there, and on **Keep Both** otherwise.  The same choice opens from **Replace Table File...** on the table's row in [Tables](Tables), from **Update...** on a table in [Discovery](Discovery), and from **Use Instead...** on another release of the table.
+
+With **Replace** chosen the dialog is titled "Replace {old} with {new}?".  A game with more than one table has **Replace** to pick which.  Two cards read **Replace** and **With**, and under them is **Carry over to {new}**, a check for each file the old table has under its own name:
+
+- **Table INI**, **Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table.  **Use Instead...** starts with only **Backglass**, **Score View Layout** and **Nixie Layout** checked.
+- A kind the new file brings of its own starts unchecked and says "{new} brings its own".
+- Anything not carried goes to [Backups](Backups) with the old table, and the line under the checks says so.
+
+When tables were made from the old one, a line says "Made from it: {names}", so you know before its base goes.
+
+Clear the check on the table's own row and the old table stays as it is.  **Replace** does the swap and **Keep Both** adds the file as another table, as a drop always did.  When it is done it says "Replaced {old} with {new}", with **Undo**, which puts the old table back and says "Back to {old}".  The table keeps its plays, rating and collections.  A game that is running refuses the swap until it has closed.
 
 ### A new game's folder
 
@@ -56,9 +69,13 @@ Use this when you have the table file but want to say which game it belongs to, 
 
 The new table appears in the game's list, marked as new for a few seconds.
 
+## From Discovery
+
+You found the game on [Discovery](Discovery), a game VPS lists that you may not have yet, and you have its table file.  Select the game, open its **Table** section and choose **Import a File…** at the foot.  The file goes through the same plan as a drop, and a file you drop on one of VPS's releases is tied to that release.  If the game is not in your library, the first file you import adds it, in the folder new games go in.  Nothing is written until you have seen the plan.
+
 ## Put it in the folder yourself
 
-Copy a game folder into your library folder, named Name (Maker Year).  A folder holding only a `.vpx` is enough.  VPinFE finds it when it next reads the library.  **Reload from Disk** on [Games](Games) does that at once, and **Re-Read the Library Every** under **Settings > Library > Automatic** does it on a schedule.
+Copy a game folder into your library folder, named Name (Maker Year).  A folder holding only a `.vpx` is enough.  VPinFE finds it when it next reads the library.  **Reload from Disk** on [Games](Games) does that at once, and the **Reload from Disk** schedule under **Settings > Library > Automatic** does it every hour, every 6 hours or daily.
 
 A library that lives somewhere else can stay there.  **Add a Folder** under **Settings > Library > Folders** points VPinFE at it, and its games appear as the others do.
 
@@ -81,7 +98,7 @@ A game that could not be matched is **Unmatched**, and [Games](Games) is where y
 - A file is under "Not imported".  Its reason is beside it.
 - The dialog asks **Where should this game go?** every time.  Check **Always use this one, do not ask again**.
 - "There is nowhere to put a new game".  No library folder can take one.  **Add a Folder** under **Settings > Library > Folders**.
-- The game is there but has no media.  It is probably **Unmatched**, and the online sources need the game's VPS ID.  See [Filling-Media](Filling-Media).
+- The game is there but has no media.  It is probably **Unmatched**, and the sources under **Settings > Library > Discovery** need the game's VPS ID.  See [Filling-Media](Filling-Media).
 - A table you copied into the folder is not in the grid.  Press **Reload from Disk** on [Games](Games).
 
 ## Less common cases

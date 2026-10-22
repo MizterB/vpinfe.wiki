@@ -32,7 +32,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 | View | What it shows |
 |---|---|
 | **Everything** | Every tag, carried or only written down |
-| **Two Spellings** | One word spelled more than one way, side by side, with **Spelled As** beside the tag.  Ordered by the word they share, then by how many games carry each |
+| [**Two Spellings**](#two-spellings-of-one-word) | One word spelled more than one way, side by side, with **Spelled As** beside the tag.  Ordered by the word they share, then by how many games carry each |
 | **Unused** | Tags on no game and no table, because they were never used or are no longer used |
 
 ### The columns

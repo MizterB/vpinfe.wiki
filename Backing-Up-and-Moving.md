@@ -19,7 +19,7 @@ You take and restore those copies on [Backups](Backups), under **System** in the
 
 Each game carries its id in its own folder.  Collections and each player's history are tied to that id, which is why your library folders and a backup fit together after a move.
 
-## Take a copy
+## Make a copy
 
 On [Backups](Backups), open the plus menu and choose **Back Up Now...**.  Pick **What** to keep:
 
@@ -27,10 +27,9 @@ On [Backups](Backups), open the plus menu and choose **Back Up Now...**.  Pick *
 - **VPinFE's records** keeps settings, collections, tags, players and devices.
 - **A launcher's settings file** keeps one launcher's settings.  It appears once a launcher exists.
 - **Everything** keeps all of them.  If you only do one, do this one.
-
 **Name** is filled in for you and can be changed.  **Note** is optional, and is the place for "before the move".  Press **Back Up**.  One press makes one backup, one zip and one row on the page.  A game's panel and the Games menu offer **Back Up Now...** for just that game.
 
-VPinFE never deletes a backup you take to make room, and you can edit its **Note** later.  Copies VPinFE takes on its own, before an upgrade or an edit, are kept differently: [Backups](Backups) says how.
+VPinFE never deletes a backup you make to free room, and you can edit its **Note** later.  Copies VPinFE makes on its own, before an upgrade or an edit, are kept differently: [Backups](Backups) says how.
 
 ## Restore it
 
@@ -46,7 +45,7 @@ To restore one part, open the backup, search under **Search this backup**, and r
 
 Backups go in the config folder at first, so a disk that fails takes them with the setup.  Under **Settings > VPinFE > Backups**, **Backups Folder** names another place, such as a share on another device.  VPinFE asks first whether to move the backups already made.  **Move** carries them.  **Leave them** keeps them where they are, and Backups stops listing them.  A backup whose name is already in the new folder is skipped.
 
-A folder that is missing or cannot be written to is refused, so a share that is not connected never fills the wrong disk.
+A folder that is missing or cannot be written to is refused, so a share that is not connected never fills the wrong disk.  [Backups](Backups) then says what is wrong in red under the toolbar, with **Change** beside it, and **Settings** in the left menu carries a red mark until the folder works again.
 
 ## Carry it to another device
 
@@ -58,7 +57,7 @@ A folder that is missing or cannot be written to is refused, so a share that is 
 6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore replaced the paths you added with the ones the old device had.  Set them to where the folders are on this device.
 7. Reinstall your themes on [Themes](Themes).  If you made your own themes, extensions or player pictures, copy those folders over from the old config folder.
 
-The new device is a new install.  It has an identity of its own, because the state folder does not travel, and the devices list restored from a backup keeps this device's own entry.  Do not copy the state folder to make it the same install twice.
+The new device is a new install.  It has an identity of its own, because the state folder does not travel, and the devices list restored from a backup keeps this device's own entry.Do not copy the state folder to make it the same install twice.
 
 ### Between devices of the same kind
 
@@ -71,4 +70,4 @@ A new release has its own page: see [Upgrading](Upgrading).  It uses the same Ba
 ## When a backup will not take
 
 - "There is nothing to put in a backup".  What you chose held nothing, such as a launcher with no settings yet.
-- "Could not back up".  The reason is under it.
+- "Could not back up".  The reason is under it, and a backups folder that cannot be written to is one reason.

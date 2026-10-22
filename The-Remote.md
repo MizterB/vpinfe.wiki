@@ -12,7 +12,7 @@ There are three ways to the address, and they open the same page:
 
 - On the frontend's Main Menu, the **Remote** QR code.  Point the phone's camera at it.  The code appears when the frontend has an address a phone can reach.
 - In the Manager, the **On your phone** entry in the side drawer shows the same address as a code, headed "VPinFE on your phone", with the address written under it for when a camera is not the way.
-- By typing the Manager's address followed by `/remote`.  The address is the one other devices use for the Manager, not `localhost`.  Its port is **HTTP Port** under **Settings > VPinFE > Network**, 8001 unless you changed it.
+- By typing the Manager's address followed by `/remote`.  The address is the one other devices use for the Manager, not `localhost`.  Its port is **Port** under **Settings > VPinFE > Network**, 8001 unless you changed it.
 
 The Remote is separate from the VPX Mobile pages in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device).
 
@@ -63,7 +63,7 @@ A game's sheet comes up from the bottom of the screen:
 
 ## Recording
 
-The phone can start a recording of a game's media on the device, and judge the result.  The sheet names what the game lacks, and the device offers only the kinds it can record.  **Missing Only** records the kinds the game does not have, and **Replace** records them again and keeps each result for a decision rather than deleting what it replaces.
+The phone can start a recording of a game's media on the device, and judge the result.  The sheet names what the game lacks, and the device offers only the kinds it can record.  **Missing Only** records the kinds the game does not have, and **Replace** records them again and keeps each result for a decision rather than replacing what is there at once.
 
 When a run has results waiting, **Now** says how many and offers **Review**.  The recording plays on the frontend, on the screen it belongs to, and the phone is the controller.  Nothing asks for confirmation, since you choose while watching.
 
@@ -135,6 +135,6 @@ Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing 
 - **Add to Collection** cannot be pressed when you keep no collections yourself, and says so.  Where the device cannot record, **Record Media** cannot be pressed and has the reason beneath it.
 - **Control** says what stops it rather than showing buttons that do nothing:
   - "The frontend is closed".
-  - "The wheel is not listening while a table is up", over the card for the table, since the frontend stops listening for the length of a launch.
+  - "The wheel is not listening while a table is running", over the card for the table, since the frontend stops listening for the length of a launch.
   - "{name} plays tables but does not run VPinFE, so there is nothing here to drive", for a device that only plays tables for VPX Mobile.
   - "Nothing to drive from here", on an install with no frontend feature, with no pad at all.

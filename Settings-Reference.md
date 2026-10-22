@@ -8,8 +8,8 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Port** | `network.http_port` | `8001` | Port this device answers on: the Manager, the Remote, the HTTP API and the frontend's windows. |
-| **Reachable From** | `network.http_bind` | `0.0.0.0` | Which devices can open VPinFE. This Device Only keeps every other device out, the Remote included. |
+| **Port** | `network.http_port` | `8001` | Where the Manager, the Remote, the API and the frontend's windows connect. |
+| **Reachable From** | `network.http_bind` | `0.0.0.0` | Which devices can open VPinFE. This Device Only shuts out the Remote too. Choices: `0.0.0.0` (Your Network), `127.0.0.1` (This Device Only). |
 | **Window Port** | `network.ws_port` | `8002` | Port the frontend windows and the theme use to talk to VPinFE. Reachable from this device only. |
 | **Library** | `network.library_url` | empty | Which device this one reads its library from. Empty means it holds its own. Devices on your network are offered; type an address for one that is not. |
 | **Verify Shared Library** | `network.verify_shared_library` | `false` | On startup, check that the library this device reads is the one on disk here, by comparing file hashes. Reports what does not match, and changes nothing. |
@@ -36,6 +36,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Shape** | `manager.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
 | **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
 | **Frame** | `manager.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
+| **Thumbnail Cache Max (MB)** | `manager.thumb_cache_max_mb` | `500` | Disk space the Manager may use for the small pictures in its lists. |
 | **Date Format** | `manager.dates` | `language` | How a day is written, wherever the Manager shows one. Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
 | **Time Format** | `manager.times` | `24h` | How a time of day is written, where the Manager shows one. Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
 | **Relative Dates** | `manager.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
@@ -139,22 +140,26 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Playfield Media** | `media.playfield_variant` | `table` | Which playfield media this library holds: table.png, or fss.png for captures made in Visual Pinball's Full Single Screen mode. Choices: `table` (Standard), `fss` (Full Single Screen). |
-| **Playfield Resolution** | `media.playfield_resolution` | `4k` | Choices: `4k` (4K), `1k` (1K). |
-| **Playfield Video Resolution** | `media.playfield_video_resolution` | `1k` | Choices: `4k` (4K), `1k` (1K). |
-| **Wheel Set** | `media.wheelset` | empty | An alternate wheel style, kept in a folder under medias/wheels/ in the game's folder. A game without it keeps its own wheel. A theme can override this. |
-| **Thumbnail Cache Max (MB)** | `media.thumb_cache_max_mb` | `500` |  |
+| **Playfield Media** | `media.playfield_variant` | `table` | Which playfield picture your library uses: the standard one, or the one captured in Full Single Screen mode. Choices: `table` (Standard), `fss` (Full Single Screen). |
+| **Playfield Resolution** | `media.playfield_resolution` | `4k` | The size of playfield pictures VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
+| **Playfield Video Resolution** | `media.playfield_video_resolution` | `1k` | The size of playfield videos VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
+| **Wheel Set** | `media.wheelset` | empty | Shows an alternate wheel style, from a folder under medias/wheels/ in each game. A game without it keeps its own wheel. A theme can override this. |
 
 ### Library > Automatic
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Match New Games** | `updates.match_new_games` | `true` | When VPinFE finds a new game, match it to the spreadsheet from its folder name. |
-| **Download Media for New Games** | `updates.get_media_for_new_games` | `true` | Downloads the media a new game is missing, online once matched or from its backglass file, and never replaces any. For games already here, use Download missing media. |
-| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | When VPinMediaDB replaces media VPinFE downloaded for you. Media you added or changed is never touched. |
-| **Update Game Details** | `updates.update_game_details` | `never` | How often to copy name, year, type, themes and guides from the spreadsheet onto matched games. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
-| **Re-Read the Library Every** | `updates.refresh_minutes` | `0` | How often to re-read the library from disk. It also reads media and assets, not just tables. A read walks every game folder, so it is slow over a network share. |
-| **Download Spreadsheet** | `updates.download_spreadsheet` | `daily` | How often to download the spreadsheet. Matching and release lists read this copy. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Reload from Disk** | `updates.refresh_minutes` | `0` | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own. Slow over a network share. Choices: `0` (Never), `60` (Hourly), `360` (Every 6 Hours), `1440` (Daily). |
+| **Match New Games** | `updates.match_new_games` | `true` | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
+| **Update Game Details** | `updates.update_game_details` | `false` | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. Your own edits stay. |
+| **Download Media for New Games** | `updates.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file. Never replaces your media. |
+| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | Once a day, replaces media VPinFE downloaded when VPinMediaDB has a newer version. Never touches media you added or changed. |
+
+### Library > Discovery
+
+| Setting | Key | Default | What it does |
+|---|---|---|---|
+| **Virtual Pinball Spreadsheet** | `updates.download_spreadsheet` | `daily` | Downloads the latest copy on this schedule. Matching, game details and new releases all read it. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
 
 ## Frontend
 
@@ -222,14 +227,14 @@ These are read from the configuration file, or set by a feature that draws them 
 |---|---|---|---|
 | **Media Kinds to Hide** | `library.hidden_media_kinds` | empty | Kinds of media this library does not collect. VPinFE stops showing and counting them; the files stay where they are. |
 | **Asset Kinds to Hide** | `library.hidden_asset_kinds` | empty | Kinds of supporting file this library does not collect - an all-EM library has no ROMs. A table that will not launch still says so. |
-| **Online Sources to Hide** | `library.hidden_sources` | empty | Online sources VPinFE does not search for media. |
+| **Online Sources to Hide** | `library.hidden_sources` | empty | Online sources VPinFE does not search for files. |
 | **Checks to Hide** | `library.hidden_checks` | empty | Library checks that stay quiet. A check left on reports every table it finds a gap in. |
 | **Switched-Off Extensions** | `extensions.switched_off` | empty | Extensions that stay unloaded. One installed later starts switched on. |
 | **Device Name** | `device.name` | empty | What to call this device where one is listed. Defaults to its hostname. |
 | **Features** | `device.features` | `library,frontend,devices,overview` | What this device is for. Each one you add appears in the Manager. |
 | **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |
 | **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
-| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file goes to the device in place of its own settings. |
+| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file is sent to the device instead of its own settings. |
 | **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device. Copy a table's settings file, add the word before .ini, and the device gets that copy. |
 
 ## Kept by VPinFE

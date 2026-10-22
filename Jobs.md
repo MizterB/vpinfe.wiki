@@ -24,8 +24,8 @@ One row for each job, newest first, up to the last 500.
 | **What ran** | The kind of work, or the name a job gives itself.  It stays in view when you scroll sideways. | Text, "Contains" |
 | **Started** | When the job began, in your time | None |
 | **Duration** | How long it ran, or how long so far while it runs: "Under a second", "{seconds} s", "{minutes} min {seconds} s" or "{hours} h {minutes} min" | None |
-| **Outcome** | How it went | A list of the five outcomes to check, each with a count |
-| **Detail** | What went wrong, what it is doing now, or what it did.  It ends in a **View Report** link on a job that kept a report. | Text, "Contains" |
+| [**Outcome**](#outcome) | How it went | A list of the five outcomes to check, each with a count |
+| [**Detail**](#detail) | What went wrong, what it is doing now, or what it did.  It ends in a **View Report** link on a job that kept a report. | Text, "Contains" |
 
 Hover a header for what its column holds.  The tooltip on **Outcome** lists the five outcomes with a line each.
 
@@ -117,8 +117,7 @@ The left menu tells you about a job without the Jobs page open.
 
 ## When something looks wrong
 
-- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).
-- A job is no longer listed.  The list holds the last 500 jobs, and only an import's report survives a restart.
+- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).- A job is no longer listed.  The list holds the last 500 jobs, and only an import's report survives a restart.
 - **Done with errors** and no report.  Read **Detail** for the count, then [Logs](Logs) for each record.
 - A row has no **View Report** link.  Only an import keeps a report, and one past the last 20 has been cleared.
 - An empty grid with a filter you did not set.  Check **All outcomes**, **Find** and the header filters. 

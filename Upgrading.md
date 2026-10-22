@@ -6,9 +6,9 @@ You run an earlier VPinFE and want to move to 3.x.  Start 3.x and it reads what 
 
 1. Update the earlier install to the newest release first, at least `2.6.0`, even if you plan to stay on 3.x.  If you go back, only `2.6.0` or newer knows how to restore 3.x's backups.  Earlier releases do not look for them.
 2. Close the earlier VPinFE.
-3. Get 3.x as [Installation](Installation) describes, and start it.
+3. Download 3.x as [Installation](Installation) describes, and start it.
 
-The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Manager opens.  It happens once.
+The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Manager opens.It happens once.
 
 Setup does not run for an upgraded install, because your answers are already there.  **Settings > VPinFE > This Device > Setup > Open** asks the same questions when you want them.
 
@@ -77,4 +77,5 @@ Once you are sure you are staying, **Clean up...** on the same page lists **2.x 
 - The first start is slow.  It is writing one file for every game, once.
 - A collection that matched games by their first letter shows none.  Save its filter again against `#` if the letter was a digit or symbol.
 - **Go back to 2.x...** is missing.  There are no copies from the earlier line to go back to.  They may have been cleaned up.
+- A game is listed as **Older Format** under **Needs You** on [Overview](Overview).  Its metadata is still on an earlier format.  Press **Upgrade** and confirm "Upgrade every game to the current format?".  Each game's metadata file is copied first, with the reason **Upgrade**.
 - A setting looks different.  Your old settings file is where it was, and **Settings** shows the values VPinFE now uses.

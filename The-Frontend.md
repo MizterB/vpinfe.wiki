@@ -96,4 +96,4 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 
 ## Windows come and go
 
-Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the frontend windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window yourself ends VPinFE, and it never asks first.
+Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the Frontend Windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window yourself ends VPinFE, and it never asks first.

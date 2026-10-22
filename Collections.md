@@ -97,11 +97,11 @@ A smart collection's rules are rows, and a game must satisfy all of them.  A sen
 
 An empty collection offers two ways to fill it: **Add Games** to pick them yourself, or **Add a Rule** to have it fill itself.  Under them, **Start from** offers ready-made rules, each a starting point you can change before saving:
 
-- **Recently played**: **Played** is **Yes**, ordered by **Last Played**, newest first, with **Show at most** set to 20.
+- **Recently Played**: **Played** is **Yes**, ordered by **Last Played**, newest first, with **Show at most** set to 20.
 - **Favorites**: **Favorite** is **Yes**.
-- **Never played**: **Played** is **No**.
-- **Top rated**: **Rating** is **At least** 4, ordered by **Rating**, highest first.
-- **A manufacturer…**: a **Manufacturer** rule for you to fill.
+- **Never Played**: **Played** is **No**.
+- **Top Rated**: **Rating** is **At least** 4, ordered by **Rating**, highest first.
+- **A Manufacturer…**: a **Manufacturer** rule for you to fill.
 - One for each list that a source like [Community](Community) has imported, named for the list.  It asks for the tag that list puts on its tables.  A list that has tagged nothing yet is offered too, and fills the collection when it does.
 
 ### A draft until you save
@@ -137,10 +137,10 @@ A notice says how many games were added and how many were already in it.
 
 ## Making the ones people usually want
 
-- _One maker's games._  Press the plus button, name it, and add a rule on **Manufacturer**, or choose **A manufacturer…** under **Start from**.
+- _One maker's games._  Press the plus button, name it, and add a rule on **Manufacturer**, or choose **A Manufacturer…** under **Start from**.
 - _A party list._  Make a hand-picked collection, select the games on [Games](Games) and **Add to Collection**, then pick **Custom Order** and drag them into the running order.
-- _A list that keeps itself_, such as the games you have played lately.  Choose **Recently played** under **Start from** and **Save Rules**.
-- _Freeze a list_ such as Top rated.  **Convert to Hand-Picked** keeps the games it shows at that moment and stops it following the rules.
+- _A list that keeps itself_, such as the games you have played lately.  Choose **Recently Played** under **Start from** and **Save Rules**.
+- _Freeze a list_ such as Top Rated.  **Convert to Hand-Picked** keeps the games it shows at that moment and stops it following the rules.
 - _Change what the frontend opens on._  Open the collection, press **Use This Collection**, then restart VPinFE.
 - _Hide a collection without losing it._  Turn **Show in Menu** off.
 

@@ -1,13 +1,12 @@
 # Settings
 
-Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.
+Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.  When a change alters what else on the page shows, only that part updates, and focus and what you have typed stay on the control you were using.
 
 Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings-Reference](Settings-Reference).
 
 ![Settings with the groups listed on the left and a page open](images/settings-page.png)
 
 Most installs run on the defaults for **Network**, **Tools** and **Browser** and never open them.
-
 ## When a change takes effect
 
 Most settings apply the moment you change them.  A few cannot, and a chip beside the setting says which wait for what:
@@ -29,7 +28,7 @@ The install itself.
 | **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
 | **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
-| **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already made.  See also [Backups](Backups). |
+| **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already made.  A red mark on it means the folder cannot be written to.  See also [Backups](Backups). |
 | **Manager** | How the Manager looks here.  [Settings-Manager](Settings-Manager) |
 | **Commands** | Commands to run when VPinFE starts and when it exits.  [Settings-Commands](Settings-Commands) |
 | **Tools** | The programs VPinFE runs for a job.  [Settings-Tools](Settings-Tools) |
@@ -48,11 +47,11 @@ The install itself.
 | Page | What is on it |
 |---|---|
 | **Folders** | Where this device finds your games. |
-| **Media** | The **Kinds** you collect and the **Online Sources** searched for them. |
+| **Media** | The **Kinds** you collect, and the playfield and wheel pictures you use. |
 | **Assets** | The kinds of supporting file you keep. |
-| **Audit** | What the library is checked for. |
+| **Checks** | What the library is checked for. |
 | **Automatic** | What VPinFE does without asking. |
-| **Metadata** | Whether your games' info files can be read, and whether they are on the current format. |
+| **Discovery** | Where VPinFE looks online, and how often. |
 
 All six are on [Settings-Library](Settings-Library).  **Folders** is the same list that [Your-Game-Library](Your-Game-Library) walks through.
 
@@ -77,7 +76,7 @@ Each extension has a page of its own.  See [Extensions](Extensions).
 - To keep the Manager to this device, set **Reachable From** to This Device Only on **Network** and restart.
 - To stop the frontend asking before it quits, turn off **Ask Before Quitting or Powering Off** under **Frontend > Behaviors**.
 - To download media for new games in the background, turn on **Download Media for New Games** under **Library > Automatic**.
-- To stop hearing about a check you do not care about, turn it off under **Library > Audit**.
+- To stop hearing about a check you do not care about, turn it off under **Library > Checks**.
 
 ## When something looks wrong
 

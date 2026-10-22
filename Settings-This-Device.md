@@ -28,15 +28,15 @@ The page has three headings: **Identity**, **Features** and **Setup**.
 
 Give each device a name of its own if you have more than one.  The name shows on [Devices](Devices), in the **Identity** group of this device's own panel, and wherever another install lists this one.  A device is renamed on that device, not from another.
 
-**Language** is **Auto**, which follows the operating system, or **English**.  Picking one reloads the page, and it takes effect after VPinFE restarts.  Your library's own words, such as table names, are never translated, so "Medieval Madness" stays as it is in every language.
+**Language** is **Auto**, which follows the operating system, or **English**.  Picking one saves it at once and shows **Restart needed**, because the language is read when VPinFE starts.  Your library's own words, such as table names, are never translated, so "Medieval Madness" stays as it is in every language.
 
 ### Features
 
-This is what the device is for.  Each switch you turn on adds its pages to the Manager.  Turning a switch on or off reloads the page.
+This is what the device is for.  Each switch you turn on adds its pages to the Manager.  Turning a switch on or off adds or removes them in the left menu and in Settings at once, and the page you are on stays where it is.
 
 | Switch | What it is for | What it adds |
 |---|---|---|
-| **Library** | Curating the game library on this device. | The library places in the left menu: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections) and Tags.  In Settings, the **Library** group's **Media**, **Assets**, **Audit**, **Automatic** and **Metadata** pages. |
+| **Library** | Curating the game library on this device. | The library places in the left menu: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections) and Tags.  In Settings, the **Library** group's **Media**, **Assets**, **Checks**, **Automatic** and **Discovery** pages. |
 | **Frontend** | Launching games on this device. | [Players](Players), [Launchers](Launchers) and [Themes](Themes) in the left menu.  In Settings, the **Hardware** group (**Displays**, **Input**, **Output** and **Recording**) and the **Frontend** group (**Presentation**, **Behaviors**, **Themes**, **Commands** and **Browser**). |
 | **Device Management** | Managing the other devices on your network. | [Devices](Devices) under System, and other installs recorded as they announce themselves. |
 | **Overview** | Seeing what needs you and what has been happening on this device. | The [Overview](Overview) page at the top of the left menu.  It is also the page the Manager opens on when it has no page of yours to go back to. |
@@ -45,7 +45,7 @@ This is what the device is for.  Each switch you turn on adds its pages to the M
 
 An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **Settings > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
 
-A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
+A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 
 All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
 
@@ -57,7 +57,7 @@ A device that plays games and holds no library of its own reads it from another 
 
 ## Logging
 
-This page decides how much VPinFE writes down.  Both settings take effect after VPinFE restarts.  [Logs](Logs) reads the file this writes.
+Logging decides how much VPinFE writes down.  Both settings take effect after VPinFE restarts.  [Logs](Logs) reads the file this writes.
 
 | Setting | What it does |
 |---|---|
@@ -87,6 +87,8 @@ The path is saved when you leave the field or press Enter.  A check mark or a cr
 
 The path is kept either way.  The cross only tells you what is wrong with it.
 
+A folder that is missing, not connected, not a folder or read-only cannot take a backup, so **Settings** in the left menu and **Backups** in the list of Settings pages carry a red mark until it is fixed.  A folder you have not changed counts as fine before it exists, because the first backup makes it.
+
 ### Moving the copies
 
 Changing the folder asks what to do with the copies already made, unless the old folder holds none.  A backup named like one already in the new folder is skipped and stays put.
@@ -97,7 +99,7 @@ The buttons are **Move**, **Leave them** and **Cancel**.
 - **Leave them** changes the folder and leaves the old copies where they are.  They stop being listed.  Change the folder back and they are listed again.
 - **Cancel** changes nothing, and the field reverts to the folder it had.
 
-If the new folder cannot hold them, the question says so and offers only **Leave them** and **Cancel**.  [Backups](Backups) shows the folder in use in its "Kept in" line, with **Change** beside it, which comes back to this page.
+If the new folder cannot hold them, the question says so and offers only **Leave them** and **Cancel**.  [Backups](Backups) shows the folder in use in its "Kept in" line, and puts **Change** beside it only when the folder has a problem, which comes back to this page.
 
 ## When something looks wrong
 
@@ -106,4 +108,5 @@ If the new folder cannot hold them, the question says so and offers only **Leave
 - The terminal is silent but the file has records.  **Log to Terminal** is off.
 - The name shows the host name.  **Name** is empty.  Type one.
 - The backups are missing after changing the folder.  You chose **Leave them**.  Change **Backups Folder** back and they are listed again.
+- A red mark on **Settings** or **Backups**.  The backups folder cannot be written to.  The cross beside **Backups Folder** says why.
 - The folder will not take the path.  The cross beside it says why, and [Backups](Backups) shows the folder in use.

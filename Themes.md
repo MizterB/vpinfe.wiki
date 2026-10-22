@@ -6,7 +6,7 @@ A _theme_ is how the frontend, the part you play on, looks and what it shows.  O
 
 ## The grid
 
-Each row shows the theme's picture, its name with the author and version beneath, its **Status**, **Last Updated** and **Made For**.  **Author**, **List** and **Repository** can be added from the column menu.
+Each row shows the theme's picture, its name with the author and version beneath, its **Status**, **Trust**, **Last Updated** and **Made For**.  **Author**, **List** and **Repository** can be added from the column menu.
 
 | Status | What it means |
 |---|---|
@@ -15,26 +15,31 @@ Each row shows the theme's picture, its name with the author and version beneath
 | **Not installed** | Offered by a list and not downloaded |
 | **Update available** | A newer version is out |
 
+**Trust** is empty for a theme from the VPinFE Theme List.  A theme from anywhere else shows **Unofficial**, and **Not Accepted** while it is installed and you have not accepted it.  The frontend plays the default theme in place of one that is not accepted.  Hover the chip for the reason.
+
 **View** narrows the list.  **Everything** is every theme, with the active one first.  **Installed** is those on this device, including the active one and any waiting on an update.  **Updates** is the installed themes with a newer version out, and **Available** is the ones you could install.  **Search themes** filters as you type, and the count says "N themes", or "N of M themes" when something is hiding some.
 
 The refresh button beside the count is **Check for updates**.  It asks every source again at once.  If you do not press it, VPinFE checks on its own as often as **Check Sources** under **Settings > Frontend > Themes** says: **Daily**, **Weekly**, **Monthly** or **Never**.
 
 ## Installing a theme
 
-Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
+Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  A theme from outside the VPinFE Theme List asks the first time, in a window headed "Install an Unofficial Theme?", that says where it comes from and that themes can run programs on this device.  **Accept and Install** goes ahead.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
+
+A theme that is installed and not accepted shows **Accept** beside its **Status**.  The window it opens is headed "Use an Unofficial Theme?", and **Accept** in it lets the theme run.  **Make Active** on such a theme asks the same.
 
 **Make Active** chooses the theme the frontend plays.  Nothing restarts by itself.  The theme plays once VPinFE restarts, and **Restart needed** shows until then.  Only one theme is active at a time.
 
 **Uninstall** deletes an unused theme's files and any settings you gave it, after asking.  You can install it again from here, but the settings are lost.  You cannot uninstall the active theme, and a default theme VPinFE needs stays installed too.
 
-A theme can ask for a newer VPinFE than the one you run, and then it will not install, and says which version it needs and which you have.  A host that limits downloads says "The host is limiting downloads - try again later", and the fix is to try again later.
+A theme can ask for a newer VPinFE than the one you run, and then it will not install, and says which version it needs and which you have.  A host that limits downloads says "{host} asked VPinFE to wait until {time}", with the host and the time filled in, and the fix is to try again after that.
 
 ## The panel
 
 The panel for a theme shows:
 
-- A large picture, which **Enlarge** opens full size, and what the theme says it is.
+- A picture, or a pair side by side when the theme has a layout for the cabinet and one for the desktop, captioned **Cabinet** and **Desktop**.  **Enlarge** opens one full size.  Under it is what the theme says it is.
 - **Status**, with the one action it is waiting on beside it: **Install**, **Update** or **Make Active**.
+- **Trust**, for a theme that is not from the VPinFE Theme List, with where it comes from beside it.
 - **Version**, **Author** and **Last Updated**, which is when the author last changed the release you would get.
 - **Made For**: **Cabinet**, **Desktop** or **Cabinet or desktop**, as the author says.
 - **List** and **Repository**, which link to where the theme is published.  A theme no source offers shows **Repository** as none, and says it gets no updates.
@@ -72,4 +77,5 @@ When a source cannot be read, the Themes page says so above the grid, "N theme s
 - _A new theme changed nothing._  **Make Active** applies after VPinFE restarts.
 - _Uninstall is missing._  The theme is active, and the active theme cannot be uninstalled.  Make another one active first.
 - _A theme has no updates._  No source offers it, which its panel says.
+- _The frontend plays the default theme._  The one you chose is not accepted.  Its **Trust** reads **Not Accepted**, so choose **Accept** in its panel.
 - _An update broke something._  Restore the earlier version from the panel's **Backups**.

@@ -35,7 +35,7 @@ The panel shows what the selection holds.  If every selected row has the same va
 **Tags** reads two ways:
 
 - A tag every selected row carries is a chip in the field.  Remove it there and it comes off all of them.
-- A tag only some carry appears beside the field with its count, such as "37 of 141".  Click it to give it to all, or use its cross to take it away from the ones that have it.
+- A tag only some carry appears beside the field with its count, such as "37 of 141".  Click it to add it to all, or use its cross to remove it from the ones that have it.
 
 Type in the field to add a tag, or pick one from the list.  Every selected row gets it, and a row that already had it is left as it was.
 

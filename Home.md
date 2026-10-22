@@ -24,7 +24,7 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 
 - [Installation](Installation) - download, unpack, start.
 - [Setup](Setup) - the first run: how you play, Visual Pinball and where your games are.
-- [Importing-a-Library](Importing-a-Library) - bring a library in from another frontend.
+- [Importing-a-Library](Importing-a-Library) - import a library from another frontend.
 - [Upgrading](Upgrading) - what to expect when you move to 3.0.
 - [Your-Game-Library](Your-Game-Library) - how games are kept on disk.
 
@@ -39,7 +39,7 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 
 ## The Manager
 
-[The-Manager](The-Manager) is the tour, and [Grids-and-Panels](Grids-and-Panels) explains the grid and panel most of its pages share.  The pages it opens are [Overview](Overview), [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags), [Players](Players), [Launchers](Launchers), [Themes](Themes), [Settings](Settings), [Devices](Devices), [Metrics](Metrics), [Logs](Logs), [Jobs](Jobs), [Backups](Backups) and [About](About).  [Community](Community) joins them when an extension offers a list, and [Extensions](Extensions) is on Settings.
+[The-Manager](The-Manager) is the tour, and [Grids-and-Panels](Grids-and-Panels) explains the grid and panel most of its pages share.  The pages it opens are [Overview](Overview), [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags), [Discovery](Discovery), [Players](Players), [Launchers](Launchers), [Themes](Themes), [Settings](Settings), [Devices](Devices), [Metrics](Metrics), [Logs](Logs), [Jobs](Jobs), [Backups](Backups) and [About](About).  [Community](Community) joins them when an extension offers a list, and [Extensions](Extensions) is on Settings.
 
 ## The frontend
 
@@ -50,7 +50,7 @@ It runs on Linux, Windows and macOS (Apple silicon).  A laptop with a keyboard i
 - [Screens](Screens) - one display for each part of the frontend.
 - [Controls](Controls) - keyboard, encoder and flipper buttons.
 - [DOF-and-Real-DMD](DOF-and-Real-DMD) - solenoids, shakers, lights and a real DMD.
-- [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network) - the name, features and addresses of each device.
+- [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network) - the name and features of each device, and the port and who can reach it.
 - [Several-Devices](Several-Devices) - one device that holds the library and another you play on.
 - [Shutdown-and-Reboot](Shutdown-and-Reboot) - power off and restart from the frontend.
 

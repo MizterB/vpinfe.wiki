@@ -55,7 +55,7 @@ After **Name** and **Kind**, each view shows:
 
 ### Unused and Orphan are different
 
-An orphan names a table the folder no longer has, so nothing will ever look for it and it is dead.  An unused file is named correctly but something more specific wins, such as a folder-named script when the table also carries its own.  A **Point of View** named for the folder is unused for every table, because Visual Pinball never looks for it, and moving or renaming it is the way to make it work.  Removing an unused file gives up a fallback, so look before you clear it.
+An orphan names a table the folder no longer has, so nothing will ever look for it and it is dead.  An unused file is named correctly but something more specific wins, such as a folder-named script when the table also carries its own.  A **Point of View** named for the folder is unused for every table, because Visual Pinball never looks for it, and **Choose Tables...** on it, which gives it to the tables you pick, is the way to make it work.  Removing an unused file gives up a fallback, so look before you clear it.
 
 When a game shows a file and the table does not use it, look at **Used by**: 0 and a reason of **Unused** means something more specific wins.
 
@@ -96,6 +96,16 @@ Select a row and the panel shows the file.  Use the arrows at the top to move to
 
 A file nothing reads, an orphan or an unused one, can be removed and cannot be replaced, since there is nothing in its place to put a file into.
 
+### Move to a Table, Choose Tables and Move to Game
+
+A backglass, a table INI or a Score View Layout is the game's when it is named for the folder and one table's when it is named for that table.  The move buttons change which, without renaming anything yourself.
+
+- **Move to Game** is on a file named for one table.  It becomes the game's, so every table without a file of its own uses it.  Where the game already had one of that kind, the new one takes its place and the old is kept in [Backups](Backups).
+- **Choose Tables...** is on a file the game shares.  It asks which tables are to have the file, and each table's line says what it ends with.  **Move to a Table** is the same button where the game has just one table to choose, and it moves the file at once.
+- Both end in a notice with **Undo**.
+
+A **Table Script** and a **Point of View** have no **Move to Game**.  **Choose Tables...** on one named for the folder gives it to the tables you choose.  [Media](Media) describes the dialog in full, and it is the same for assets.
+
 ### A backglass
 
 A **Backglass** shows its picture in the panel's stage, with the lamps the file defines.  **Lamps** has **Off**, **On** and **Every Lamp**, and changes this preview only, not the table.  A file that holds both versions is marked **Two Versions**, meaning Authentic and Fantasy share the file, and the preview has a **Version** choice for them.  A file with no lamps is marked **Still Picture**, meaning On and Off look the same.
@@ -124,6 +134,7 @@ Check rows and the menu "Actions for the selected files" acts on all of them.  R
 |---|---|
 | **Add...**, **Replace...** or **Add or Replace...** | Opens one dialog for each file, one after another, with the position "{index} of {total}", **Skip** and **Stop**.  The name is **Add or Replace...** when the selection holds both. |
 | **Remove** | Asks once, "Remove {count} files?", lists the first few by name and says tables that used them go to the next file they can find, or without one.  A row with no file is left out. |
+| **Move to a Table**, **Choose Tables...** or **Move to Game** | On the files of one game.  Several files of a game open one dialog, and files of two games are not moved together. |
 | **Delete** | On the table scripts in the selection.  Asks "Delete the scripts beside {count} tables?" and then says the tables run their own scripts.  On a selection where no table has a script of its own it says there is nothing to remove at this level. |
 
 A row of a kind without these actions has no menu.

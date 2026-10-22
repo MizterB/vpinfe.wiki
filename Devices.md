@@ -11,9 +11,9 @@ You can also update a device, close the table it is playing or restart it from h
 
 ![the Devices page with a device open on its Details section](images/devices-page.png)
 
-Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.  [Several-Devices](Several-Devices) explains how devices are meant to work together.
+Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.[Several-Devices](Several-Devices) explains how devices are meant to work together.
 
-The first time you act on another device, it asks for a pairing code.  That device shows six digits on its screen, headed **Pairing Code**, and you type them under **Pair**.  For a device with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Signing-In](Signing-In) and [Security](Security) cover both.
+The first time you act on another device, it asks for a pairing code.  That device shows six digits on its screen and in its terminal, headed **Pairing Code**, with the name of the device that is asking, and you type them under **Pair**.  For a device with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Signing-In](Signing-In) and [Security](Security) cover both.
 
 ## The grid
 
@@ -87,7 +87,7 @@ Some installs cannot update themselves from here, and the page says why instead 
 
 Only a device that offers to share its log has this section.  [Logs](Logs) reads this install's log in full.  "Nothing has been written to the log on this device" means a quiet device, which is good news.  A device that is not answering shows its state and **Try Again**, and one too old to share its log says so.
 
-## Forgetting a device, and adding one by hand
+## Forgetting a device, and adding one yourself
 
 **Forget** removes a device's entry from the list.  It asks first, and nothing on the device changes.  An install that appears on the network again is listed again.  A mobile device you added manually stays out until you add it again.  You cannot forget the device you are using, since it would announce itself at once.  With several selected, it asks about all of them.
 
@@ -99,7 +99,7 @@ A mobile device has its own panel.  It lists what the device is **Carrying**, wi
 
 The menu for a device, or for several selected, runs a command on it:
 
-- **Reopen the frontend windows**, **Open the frontend windows** and **Close the frontend windows**.  VPinFE keeps running.
+- **Reopen the Frontend Windows**, **Open the Frontend Windows** and **Close the Frontend Windows**.  VPinFE keeps running.
 - **Restart VPinFE** and **Quit VPinFE**.  After a quit, VPinFE has to be started again on that device.
 - **Reboot** and **Power off** act on the whole device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers them.
 

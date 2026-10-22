@@ -14,7 +14,7 @@ You run VPinFE on more than one device, and you want to manage the library on on
 
 1. Decide where the library lives.  Usually it is the device you work at.
 2. Share the game folder from that device with the operating system's own file sharing, and mount it on the playing device.  On Windows that is a shared folder, on macOS File Sharing in System Settings, and on Linux Samba or NFS.  VPinFE cannot do this step for you.  Mount it somewhere the playing device's account can write, because a game folder keeps its scores and table settings in itself.
-3. On the library device, leave **Library** on, and set **Theme Server Address** in [Settings-Network](Settings-Network) to 0.0.0.0.  Left at 127.0.0.1, the playing device shows its games with no pictures or videos.  Setting it to 0.0.0.0 gives the network read access to the library.  Restart VPinFE there.
+3. On the library device, leave **Library** on and **Reachable From** at Your Network in [Settings-Network](Settings-Network), so the playing device can reach it.  The pictures and videos come through the playing device, signed in to the library device, so nothing else is opened on the library device.
 4. On the playing device, turn **Frontend** on and **Library** off under **Features** on [Settings-This-Device](Settings-This-Device).  Under **Library** on [Settings-Network](Settings-Network), choose the library device.  The list offers the installs the network is announcing, written "{name} - {address}".  If yours is not there, type `http://<address>:8001`.
 5. Add the mounted folder under **Folders** on [Settings-Library](Settings-Library).
 6. Restart the playing device.  **Library** is read when VPinFE starts.
@@ -61,7 +61,6 @@ A folder that is **Read-only** cannot keep what is learned.  Its chip reads "Sco
 The playing device launches a game from its own folders, by the game's id, not from the library device.  A game that is not in one fails with "This game is not in any of this device's library folders".  A folder on a share that is not mounted yet shows **Not connected**, and the wheel fills by itself when it appears, as [The-Frontend](The-Frontend) describes.
 
 Turn on **Verify Shared Library** next to **Library** on [Settings-Network](Settings-Network), and the playing device compares the library device's games with its own disk, by table id and file hash, once as VPinFE starts.  It changes nothing.  [Logs](Logs) gets "Shared library verified: {count} tables match" when all is well, and otherwise a warning with the counts of tables that match, are missing here, differ, or could not be checked.  A table that differs launches an older or newer file than the library device shows.  It is worth turning on the first time you set this up.
-
 ## How devices find each other
 
 Each install announces itself on the local network: its name, which features are on, its version and its port, and nothing about the games.  A device with **Device Management** on records what it hears in [Devices](Devices).  Finding is best effort.  A network that filters multicast traffic, such as a guest network, some routers and some virtual machines, hides the other devices, and nothing else is lost.  Type the library device's address instead.  Devices cannot add an install by address, only a mobile device running VPX Mobile.
@@ -103,7 +102,7 @@ _Find which device a problem is on._  Open [Devices](Devices), then a device's *
 - A device is listed as **Not answering**.  Its VPinFE is stopped, the device is asleep or off, or a firewall blocks its web port.  **Forget** removes it.
 - A device is listed as **Cannot be asked**.  It was recorded before it said which port it uses, and becomes reachable once it appears on the network again.
 - The playing device's **Library** list is empty.  No install with **Library** on is being announced.  Type its address.
-- The playing device shows its games and no pictures.  **Theme Server Address** on the library device is still 127.0.0.1.  Set it to 0.0.0.0 and restart that device.
+- The playing device shows its games and no pictures.  It is not signed in to the library device, or **Reachable From** there is This Device Only.  Sign in to it, or set **Reachable From** to Your Network.
 - The playing device shows no games and says no library is chosen.  Its **Library** field is empty and its **Library** feature is off.  Choose a library, or turn **Library** on and add folders.
 - A game will not start and the message says it is not in any of this device's library folders.  It is not on the playing device's disk.  Add the folder that holds it under **Folders**, mount the share, or copy the game.  Its game folder needs its `.info` file, which is how the game is found by id.
 - The list of games you scroll through, the wheel, is empty and says "Waiting for your tables".  The folders are on a drive or share that is not connected.  It fills when they appear.

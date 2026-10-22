@@ -12,6 +12,7 @@ VPinFE opens each of your theme's pages in a Chromium window, one window per scr
 
 - A theme is shown on the screens of the VPinFE device.  Players move through it with keys or controller buttons and not a pointer, so big type and few words suit it.
 - You do not read files, open ports or decode anything.  You ask `vpin` for a table and it answers with plain data.
+- Your theme's files and the media for every table are served from the same port as the Manager, **Port** under **Settings > VPinFE > Network**, 8001 by default.  Build an address from `vpin.endpoints.files` and never from a host and port of your own, because the player can change the port.
 - Several windows run your files at the same time, one on each screen.  Only one takes the buttons, and the others follow it.
 
 For a theme that says `min_vpinfe` `3.0`, VPinFE also does the jobs every theme would repeat, and a theme turns any of them off in `config.json` to do the job itself:
@@ -90,7 +91,7 @@ The full reference is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/vpin
 |---|---|
 | Start a page and connect it to VPinFE | [HTML Files](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#html-files) and [theme.js](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#themejs) |
 | Read the tables, their games and their play history | [Entry Data Object](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#entry-data-object) and [Contract 2 payload](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#contract-2-payload) |
-| Show a picture, a video or play a sound for a game | [Media Files](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#media-files), [Video Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#video-support) and [Audio Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#audio-support) |
+| Show a picture, a video or play a sound for a game, and find where the files are served from | [Media Files](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#media-files), [Video Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#video-support) and [Audio Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#audio-support) |
 | React when the selection moves or a game starts and ends | [Event Types](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#event-types) |
 | Answer the player's buttons | [Input Actions](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#input-actions) |
 | See what VPinFE does for you, and how to take any of it back | [What core does for you](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#what-core-does-for-you) |
