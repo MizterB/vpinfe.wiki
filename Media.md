@@ -52,7 +52,7 @@ Two more words describe a file that is here and serves nobody:
 - **Orphan** is named for a table the folder does not have, so nothing can use it.  Hover it for the same sentence.
 - **Unused** is named correctly, but a more specific file wins for every table.  If the more specific file is removed, this one is used again.  Deleting it gives up a fall-back, which is not the same as tidying.
 
-A line under a file's name says the same in a sentence, such as that only this table uses it, or, from a table's side, that it has none of its own and uses what the game shares.  For a stand-in it names the source, a set or another kind.
+**Used by** on a file's panel is a chip with the same words: **This table**, **This game** or **Library default**.  A stand-in keeps its chip on the **Kind** row, and **Used by** then names what it stands in for, such as the "Colorful" set or the backglass.
 
 ## Finding things
 
@@ -125,7 +125,9 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 
 ## One file
 
-Select a row and the panel shows the file: its name, a button to copy it, its size and age, and for a picture its dimensions or for a video or sound its length.  Under that it says who uses it and its **Source**.  A video or sound plays in the panel.
+Select a row and the panel shows the file.  The file is named once, on **Path**, which is cut from the start so the end stays readable.  Hover it for the full path, and use the copy button beside it.  Then come its size and age, and for a picture its dimensions or for a video or sound its length.  The **Edit** toolbar sits above a picture, with **Cancel** and **Save** on the same row.  **Used by** and **Source** follow.  A video or sound plays in the panel.
+
+On a game's media card, **Open in Media** is a button beside the card's other actions and opens the file's panel here.  The game's name is in that panel's header.
 
 A table that shows a different picture than the one you added is usually this case: a file named for that table beats the game's.  Look for a row with **Scope** **Table** for the same kind.  The one that loses reads **Unused**, with a **Used by** of 0.
 

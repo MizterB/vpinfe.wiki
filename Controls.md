@@ -24,6 +24,8 @@ Click a row.  It says "Press what should do {row}" and listens.  Press the key o
 
 Changes take effect when the frontend windows reopen.  Nothing needs a restart.
 
+**How Mapping Works** on the page says the same in three steps: click an action to listen, press the button or key, and repeat for each.  Buttons show as numbers, like Button 2, because that is how your device reports them, and you never need to know the number.
+
 ### Chords and holds
 
 - A _chord_ is two keys pressed together, such as a modifier and a letter.  The row shows it as the two names joined with a plus.  A modifier such as Shift can also be a button on its own, and the shipped defaults use Left Shift and Right Shift that way.
@@ -33,6 +35,10 @@ Changes take effect when the frontend windows reopen.  Nothing needs a restart.
 ### When a key already does something
 
 Press a key that another row already uses and the page asks whether to move it to this row.  Pressing **Move** takes it off the other row and puts it on this one.  Cancel leaves both alone.  The chip of a key that more than one row uses is marked, and hovering it says which rows share it.
+
+### Mapping another device's buttons
+
+When the Manager is open on one device and the buttons are wired to another, the page has a switch named for that device, **Use <device>'s Buttons**.  Under it a closed **What does this do?** says what it does.  While the switch is on, the other device redirects its buttons to the one you are using instead of acting on them, so you can map them from where you sit.  It pauses while a table plays on the other device and turns itself off after 2 minutes without a press.
 
 ### Trying a key
 
