@@ -30,23 +30,21 @@ Pick the look of the Manager from four miniatures: **System**, which follows you
 
 ### Screens
 
-On a cabinet, say which screen is the playfield, the backglass, the DMD and the topper.  The step shows the screens VPinFE found, and below them the DMD and where the windows go.  The same controls are on **Settings > Hardware > Displays**, and [Screens](Screens) explains each part.  The step shows VPinFE's screens only.  Visual Pinball's own are asked about after the **Visual Pinball** step.  If you chose **Desktop**, this step is left out.
+On a cabinet, say which screen is the playfield, the backglass, the DMD and the topper.  The step shows the screens VPinFE found, and below them the DMD and where the windows go.  The same controls are on **Settings > Hardware > Displays**, and [Screens](Screens) explains each part.  If you chose **Desktop**, this step is left out.
 
 ![the Which screen is which? step on a three-screen setup](images/setup-screens.png)
 
 ### Controls
 
-The step keeps **How Mapping Works** open above the rows.  Click a row, then press the key or gamepad button that should do it.  Two pressed together make a chord, and keeping one down makes a hold.  This step covers moving around VPinFE.  The keys for moving around VPinFE are on **Settings > Hardware > Input**, and [Controls](Controls) has the rest.  The keys for playing a table come in a later step, and live on **Launchers** under Visual Pinball X.
+Click a row, then press the key or gamepad button that should do it.  Two pressed together make a chord, and keeping one down makes a hold.  This step covers moving around VPinFE.  The keys for moving around VPinFE are on **Settings > Hardware > Input**, and [Controls](Controls) has the rest.  The keys for playing a table come in a later step, and live on **Launchers** under Visual Pinball X.
 
 ### Visual Pinball
 
 This step has up to three pages:
 
-1. **Which Visual Pinball?** when VPinFE finds several, **Where is Visual Pinball?** for one or none.  VPinFE looks in the usual places for your system and says where it looked.  On macOS that is Applications and the PATH, on Linux `/opt/vpinball` and the PATH, and on Windows PinballX, Popper, `C:\Visual Pinball`, `\vPinball` on each drive and the PATH.  It also reads the settings of PinballX and PinUP Popper if they are installed.  Each program it finds is listed with where it was found, such as **In Applications**, **On the PATH** or **From PinballX's settings**, and with the date it was last updated.  Pick one, choose **Somewhere else** to browse for it, or **Not installed yet** if you have none.  Nothing plays until you have it, and **Where to Download It** opens the download.  The rest of this step waits for it.  You can finish it later on the **Launchers** page, under Visual Pinball X.
-2. **Your playfield screen**: on a cabinet, give the size of the lit picture and its angle.  Visual Pinball shows each table at real size from them.  **Screen Size** is a list of where the size came from: **Your screen reports**, **Already set in Visual Pinball**, **I measured it** and **Leave Visual Pinball's own size**.  The one Visual Pinball already holds is picked when the page opens, so Next changes nothing.  Two sizes within 1 cm count as one, and Visual Pinball's built-in size counts as not set.  To measure, enter the **Long side** and **Short side** of the visible picture, not the frame around it, longer side first even if the screen is rotated.  **Screen Angle** is how far the screen slopes from level, and 0° is flat.  Lay a mobile device's level app on the screen, not on the glass above it.  The page says what a typical cabinet's angle is, and an angle you have not measured shows **Not measured**.  Each question has a picture, and the page says you can change the answers later under **Launchers > Visual Pinball X > Displays**.
+1. **Which Visual Pinball?** when VPinFE finds several, **Where is Visual Pinball?** for one or none.  VPinFE looks in the usual places for your system and says where it looked.  On macOS that is Applications and the PATH, on Linux `/opt/vpinball` and the PATH, and on Windows PinballX, Popper, `C:\Visual Pinball`, `\vPinball` on each drive and the PATH.  It also reads the settings of PinballX and PinUP Popper if they are installed.  Each program it finds is listed with where it was found, such as **In Applications**, **On the PATH** or **From PinballX's settings**, and with the date it was last updated.  Pick one, choose **Somewhere else** to browse for it, or **Not installed yet** if you have none.  Nothing plays until you have it, and **Where to Download It** opens the download.  **Get the 10.8.1 Preview** opens the 10.8.1 preview builds, and downloading one asks you to sign in to GitHub.  The rest of this step waits for it.  You can finish it later on the **Launchers** page, under Visual Pinball X.
+2. **Your playfield screen**: on a cabinet, give the size of the lit picture and its angle.  Visual Pinball sizes each table to the screen from these.  **Screen Size** has a **cm** and **in** switch and these choices: **Your screen reports** where VPinFE can read the size from the screen, **Already set in Visual Pinball** where a size is kept there, **I measured it** with a **Long side** and a **Short side** to type, the longer one first, and **Leave Visual Pinball's own size** where Visual Pinball has one to offer.  Measure the lit picture, not the bezel.  **Screen Angle** is how far the screen slopes from level, and 0° is flat.  Lay a mobile device's level app on the screen, not on the glass above it.  Until you enter one it says **Not measured** and offers a typical cabinet angle.
 3. **Playing a table**: the keys Visual Pinball uses while a table plays.  They are on **Launchers** under Visual Pinball X.
-
-After you confirm the program, Setup fills in the screens Visual Pinball leaves unset.  If it sets some of them differently from VPinFE's, one dialog asks once, **Change Visual Pinball's screens?**, and names those parts.  **Leave as Is** keeps Visual Pinball's, and **Match VPinFE** moves them to where VPinFE has them.
 
 ### Tables
 
@@ -61,6 +59,8 @@ Say where your games are:
 ![the Where are your tables? step with the three answers](images/setup-tables.png)
 
 When an import is needed, Setup closes once it has started and the import carries on in **Jobs**, where you can watch it.
+
+On a beta release, the last page also says "You're on a beta release", with a **Tell Me About New Beta Releases** switch, switched on, so each new beta is offered as soon as it is published.  Switch it off to stay on Stable.  It is the same setting as **Channel** in [Settings-This-Device](Settings-This-Device#version).
 
 ## Go through it again
 

@@ -29,21 +29,22 @@ Screens are numbered the way a person counts them, from 1.  The numbers are the 
 
 ### My screen is sideways
 
-The playfield screen of a cabinet is often a monitor mounted on its side, and the picture has to turn to match.  How it turns depends on two things: how the screen is mounted, and whether the operating system already turns the display.
+The playfield screen of a cabinet is often a monitor mounted on its side, and the picture has to turn to match.  The panel under the screen list asks **Is the Playfield Rotated Correctly?**, and you answer by looking at the screen.
 
-With **Cabinet Mode** on, the picture asks **Is the Playfield Rotated Correctly?** under the screens, and the way to answer it is a test card.
+1. Press **Show Test Card**.  A card opens on the playfield screen, with **TOP** at one edge and **BOTTOM** at the other.
+2. Stand where you play.  **TOP** should be toward the backglass.
+3. If it is not, press **Turn Left**, **Turn Around** or **Turn Right** and watch the card turn.
+4. When **TOP** is toward the backglass, press **Looks Right**.  The panel says **Rotated Correctly**, and **Check Again** starts over.  **Close Test Card** takes the card down without answering.
 
-1. Look at the playfield screen from where you play, and press **Show Test Card**.  A card opens on that screen with **TOP** at one edge.  **TOP** should be toward the backglass.
-2. If it is not, press **Turn Left**, **Turn Around** or **Turn Right** until it is.  Each is a quarter turn to the left, a half turn, or a quarter turn to the right, on top of any turn your device already makes.
-3. Press **Looks Right**.  The check ends and the open windows reopen, so the playfield turns at once.
+![the Is the Playfield Rotated Correctly? panel while checking, with the three turns](images/screens-rotation-check.png)
 
-A key or a click on the card closes it.  The panel then asks **Did the card face the right way up?**, with **Show Test Card Again** to open the card as you left it and **Check Again** to start over.  **Close Test Card** takes the card down without saving an answer.  Once a turn is saved, a chip beside the question says how the screen is turned: **Turned Left**, **Turned Around** or **Turned Right**.
+Each turn adds to the one before, and **Turn Right** is a quarter turn clockwise.  Once the playfield is turned, a chip beside the question says **Turned Right**, **Turned Around** or **Turned Left**, and the playfield's box in the picture carries a small card turned the same way.  With no chip the screen is not turned.
 
-If your system's own display settings already turn the monitor so the desktop is upright on it, leave the card as it opens and press **Looks Right**, and VPinFE adds no turn of its own.  If the desktop is sideways on that monitor, turn the card until **TOP** is toward the backglass and VPinFE turns the frontend.  VPinFE turns only its own playfield window.
+The card opens with whatever turn is already set.  With none, it follows your system's display settings: if they already turn the monitor so the desktop is upright on it, the card is upright and there is nothing to do, and if the desktop is sideways on that monitor, turn the card until **TOP** is toward the backglass.  VPinFE turns only its own playfield window.
 
-Press **Looks Right** and **Rotation** and **Mounting** are set for you.  If the saved turn is waiting on a VPinFE restart rather than on the windows reopening, **Looks Right** leaves it, and the **Restart needed** tag stays until VPinFE restarts.
+The turn sets **Rotation** and **Mounting** for you.
 
-![the numbers and the arrow on the playfield screen of a cabinet](images/screens-show-numbers.png)
+![the numbers on the screens of a cabinet](images/screens-show-numbers.png)
 
 ## A window's place
 
@@ -51,11 +52,11 @@ Press **Looks Right** and **Rotation** and **Mounting** are set for you.  If the
 
 ## Visual Pinball's screens
 
-Visual Pinball keeps screens of its own for the same parts.  Each launcher for Visual Pinball X, the entry that starts it, has them on its **Displays** page, which says "The same as VPinFE's screens until one is changed here or in Visual Pinball", and where VPinFE's are.  It shows the same picture, with an extra choice on a part's menu, **In the playfield**, for a part that is inside the playfield's window instead of on a screen of its own.  A **Screen Size** row holds the playfield screen's **Long side** and **Short side**, and **Screen Angle** is how far that screen slopes from level, with 0° flat.  Its tooltip says Inclination in Visual Pinball, which is the name Visual Pinball's own settings use.  A **Not measured** chip marks an angle you have not measured, and a mobile device's level app laid on the screen, not on the glass, gives it.
+Visual Pinball keeps screens of its own for the same parts.  Each launcher for Visual Pinball X, the entry that starts it, has them on its **Displays** page, which says "The same as VPinFE's screens until one is changed here or in Visual Pinball", and where VPinFE's are.  It shows the same picture, with an extra choice on a part's menu, **In the playfield**, for a part that is inside the playfield's window instead of on a screen of its own.  A **Screen Size** row holds the playfield screen's **Long side** and **Short side**.
 
 Three things keep the two in step:
 
-- Setup sets Visual Pinball's to match, including the **Topper**.  It fills in the parts Visual Pinball leaves unset, and after you confirm the Visual Pinball program it asks once, **Change Visual Pinball's screens?**, before it changes a part Visual Pinball already sets differently.  **Leave as Is** keeps Visual Pinball's, and **Match VPinFE** moves them.
+- Setup sets Visual Pinball's to match, including the **Topper**.
 - When you change VPinFE's screens, each launcher that still matched moves with them.  One you set apart on purpose stays where you put it.
 - Where a launcher differs, its page says **Different from VPinFE**, names the parts, and offers **Match VPinFE**, which moves the launcher's screens to where VPinFE has them.  A part that differs is marked in the picture.
 
@@ -83,7 +84,7 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 
 | To | Do this |
 |---|---|
-| Set up the screens | Open **Settings > Hardware > Displays**, press **Show Numbers**, and drag each screen onto the part it sits behind.  Then check the playfield's rotation with **Show Test Card**. |
+| Set up the screens | Open **Settings > Hardware > Displays**, press **Show Numbers**, and drag each screen onto the part it sits behind.  Then press **Show Test Card** and turn the card until **TOP** is toward the backglass. |
 | Swap the backglass and the score view | Drag one onto the other. |
 | Use a screen for something else | Drag it onto the part.  The one that was there swaps to where it came from. |
 | Take a topper out of use | Click its box and pick **No screen**. |
@@ -93,16 +94,17 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 ## When a screen is wrong
 
 - A window opens on the wrong screen.  Press **Show Numbers** and compare.  The numbers are the device's order, and a screen can take another number when the cabling changes.
-- The playfield is on its side or upside down.  Turn **Cabinet Mode** on, press **Show Test Card** and turn the card until **TOP** is toward the backglass, then press **Looks Right**.
+- The playfield is on its side or upside down.  Press **Show Test Card** and turn the card until **TOP** is toward the backglass.
 - A part says **Not connected**.  The screen it names is not reported by the device now.
 - A change to the backglass does nothing yet.  It takes effect after VPinFE restarts.
 - Visual Pinball shows its windows elsewhere.  Open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
-- No rotation question.  It shows only with **Cabinet Mode** on.
+- No **Is the Playfield Rotated Correctly?** panel.  It shows only with a screen on the playfield.
 - On Wayland the windows will not go where you put them.  See **Window Placement** above.
 
 ## Less common cases
 
 - A part shows **Not connected** when it was given a screen the device no longer reports, such as a screen that is switched off.  Nothing is lost: turn the screen back on, or put the part on another.  The playfield has screen 1 unless you say otherwise, and opens on the first screen when its own is missing.  The other windows stay closed while their screen is missing, and [Logs](Logs) says so.
+- If the device cannot open the card, **Show Test Card** says "Could not show the test card" and gives the reason.  The card closes itself when the Manager page is closed.
 - If the device cannot show the numbers, **Show Numbers** says "Could not show the numbers on the screens" and gives the reason.
 - Setup leaves a part of Visual Pinball's screens where it was, and says why, when Visual Pinball has no name for that screen yet or the playfield has no screen to hold a part.
 - On Windows, VPinFE minimizes its windows when a table starts so that Visual Pinball gets the foreground, and shows them again when the table ends.

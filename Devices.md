@@ -11,7 +11,7 @@ You can also update a device, close the table it is playing or restart it from h
 
 ![the Devices page with a device open on its Details section](images/devices-page.png)
 
-Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.[Several-Devices](Several-Devices) explains how devices are meant to work together.
+Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.  [Several-Devices](Several-Devices) explains how devices are meant to work together.
 
 The first time you act on another device, it asks for a pairing code.  That device shows six digits on its screen and in its terminal, headed **Pairing Code**, with the name of the device that is asking, and you type them under **Pair**.  For a device with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Signing-In](Signing-In) and [Security](Security) cover both.
 
@@ -23,7 +23,7 @@ Each device is a row with its **Name**, **Kind** (VPinFE, or a mobile device), *
 |---|---|
 | **Answering** | It is there |
 | **Not answering** | It was asked and there was no reply |
-| **Cannot be asked** | It has never said which port it uses |
+| **Cannot Be Asked** | It has never said which port it uses |
 
 The views narrow the list:
 
@@ -34,7 +34,7 @@ The views narrow the list:
 | **Not answering** | Devices that did not answer, the longest silent first |
 | **Everything** | Every device, every column |
 
-**Browser** tells you whether the browser a device's frontend runs in plays the videos VPinFE shows.  Most rows just show a browser name.  Three are worth checking: **No browser**, **No H.264** and **Can't play video**.  Each means the frontend there will show gaps where videos should be.  **Not checked yet** and "Checked when its frontend next opens" mean nobody has opened that frontend yet, so there is nothing to report.
+**Browser** tells you whether the browser a device's frontend runs in plays the videos VPinFE shows.  Most rows just show a browser name.  Three are worth checking: **No Browser**, **No H.264** and **Can't Play Video**.  Each means the frontend there will show gaps where videos should be.  **Not Checked Yet** and "Checked when its frontend next opens" mean nobody has opened that frontend yet, so there is nothing to report.
 
 ### How devices are found
 
@@ -99,18 +99,18 @@ A mobile device has its own panel.  It lists what the device is **Carrying**, wi
 
 The menu for a device, or for several selected, runs a command on it:
 
-- **Reopen the Frontend Windows**, **Open the Frontend Windows** and **Close the Frontend Windows**.  VPinFE keeps running.
+- **Open the Frontend**, **Close the Frontend** and **Restart the Frontend** open, close or reopen the frontend's windows, and VPinFE keeps running.  A device with the windows closed offers **Open the Frontend**, and one with them open offers **Close the Frontend** and **Restart the Frontend**.
 - **Restart VPinFE** and **Quit VPinFE**.  After a quit, VPinFE has to be started again on that device.
 - **Reboot** and **Power off** act on the whole device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers them.
 
-Restart, Quit, Reboot and Power off ask first.  The question says which device it will happen on, and that it happens now.  Reopening the frontend windows does not ask.  With several devices selected it asks once for all of them, for example "VPinFE quits on 3 devices. It has to be started again on each."  If one fails it is reported by name, and the rest carry on.
+**Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off** ask first.  The question says which device it will happen on, and that it happens now.  The three Frontend commands do not ask.  With several devices selected it asks once for all of them, for example "VPinFE quits on 3 devices. It has to be started again on each."  If one fails it is reported by name, and the rest carry on.
 
 ## When something looks wrong
 
 - A device is not in the list.  Press the refresh button once it is on and running VPinFE.  A mobile device has to be added manually.
 - **Not answering** for a device that is on.  Press **Try Again** on its panel.
 - **Certificate changed**.  The device shows a different certificate than when you paired.  Pair again to trust the one it shows now.  [HTTPS](HTTPS) covers certificates.
-- **Cannot be asked**.  The entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
+- **Cannot Be Asked**.  The entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
 - There is no _Update To_ for a device.  Read the note under **Version**.  The install may run from source, or there may be no release for its hardware.
 - A command is missing from the menu.  **Capabilities** shows whether that device offers it.
 - You want to see why a device misbehaves without going over to it.  Select it and open **Logs**.

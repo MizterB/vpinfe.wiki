@@ -6,6 +6,7 @@ These are the settings that belong to the device itself.  They are three pages o
 |---|---|
 | Turn on a part of VPinFE this install does not show yet | [Features](#features) |
 | Rename the device so it is easy to pick out from another device | [Identity](#identity) |
+| See which version is running, or be offered beta releases | [Version](#version) |
 | Run the first-run questions again | [Setup](#setup) |
 | Change how much VPinFE writes down | [Logging](#logging) |
 | Change where backups go | [Backups](#backups) |
@@ -16,11 +17,11 @@ These are the settings that belong to the device itself.  They are three pages o
 
 A change is saved as you make it.  There is no Save button.  A text field is written when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Reopen needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
+A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Frontend restart needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
 
 ## This Device
 
-The page has three headings: **Identity**, **Features** and **Setup**.
+The page has four headings: **Identity**, **Version**, **Features** and **Setup**.
 
 ### Identity
 
@@ -29,6 +30,14 @@ The page has three headings: **Identity**, **Features** and **Setup**.
 Give each device a name of its own if you have more than one.  The name shows on [Devices](Devices), in the **Identity** group of this device's own panel, and wherever another install lists this one.  A device is renamed on that device, not from another.
 
 **Language** is **Auto**, which follows the operating system, or **English**.  Picking one saves it at once and shows **Restart needed**, because the language is read when VPinFE starts.  Your library's own words, such as table names, are never translated, so "Medieval Madness" stays as it is in every language.
+
+### Version
+
+**Version** shows the VPinFE this device runs.  When a newer release is out, a warning beside it names the release and the button **Update To {latest}** offers it.  **Last checked** says when VPinFE last asked GitHub, and **Check Now** asks again instead of waiting for the next automatic check.  [Devices](Devices) explains the update itself, which is the same one it offers for any device.
+
+**Channel** decides which releases are offered.  **Stable** is for everyday use.  **Beta** also offers the beta releases, which come out often and may be unstable, and gets updates first.  A change is saved at once.
+
+On a beta release, the last page of [Setup](Setup) and of **What's New** offers the same choice as a **Tell Me About New Beta Releases** switch, switched on.  It is the same setting, so the switch and **Channel** always agree.  Turn it off there, or here, to go back to Stable.
 
 ### Features
 
@@ -45,7 +54,7 @@ This is what the device is for.  Each switch you turn on adds its pages to the M
 
 An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **Settings > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
 
-A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
+A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 
 All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
 

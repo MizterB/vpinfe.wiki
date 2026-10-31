@@ -56,9 +56,9 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 **Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
 
-Beside the menu there are two QR codes.  **Remote** opens [The-Remote](The-Remote) on a mobile device.  **Join** opens the Remote on its Join screen, for a visitor to play as a guest.
+Beside the menu there are three QR codes, set well apart so a scan cannot catch its neighbour.  **Manager** shows the Manager's address in text beside its code, so you can open it from a mobile device or type it into a browser.  **Remote** opens [The-Remote](The-Remote) on a mobile device.  **Join** opens the Remote on its Join screen, for a visitor to play as a guest.  The codes carry the device's IP address where one is usable, which a mobile device can open without help.  The address list shows the device's name followed by `.local` where the device answers to that.  The Manager's panel is missing while VPinFE answers only to this device.
 
-![the Main Menu with the Remote and Join codes](images/frontend-main-menu.png)
+![the Main Menu with the Manager, Remote and Join codes](images/frontend-main-menu.png)
 
 ## The Collection Menu
 
@@ -96,4 +96,4 @@ A library on a drive or a share that is not connected yet leaves the wheel empty
 
 ## Windows come and go
 
-Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Reopen the Frontend Windows** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window yourself ends VPinFE, and it never asks first.
+Changes to the playfield screen, the theme or the browser flags show once the frontend windows reopen, and the Manager, VPinFE's library and settings pages, says so beside each one.  The backglass, score view and topper screens wait for VPinFE to restart, as [Screens](Screens) says.  **Restart the Frontend** on [Devices](Devices) does that without stopping VPinFE.  Closing a frontend window yourself ends VPinFE, and it never asks first.

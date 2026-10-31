@@ -8,7 +8,7 @@ You run an earlier VPinFE and want to move to 3.x.  Start 3.x and it reads what 
 2. Close the earlier VPinFE.
 3. Download 3.x as [Installation](Installation) describes, and start it.
 
-The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Manager opens.It happens once.
+The first start writes one file for every game, so a big library takes a while and the disk is busy.  Leave it until the Manager opens.  It happens once.
 
 Setup does not run for an upgraded install, because your answers are already there.  **Settings > VPinFE > This Device > Setup > Open** asks the same questions when you want them.
 
@@ -19,6 +19,8 @@ The first time you open the Manager, a window called **What's New** opens over i
 - **What changed** is the release notes for the version you are now running.
 - **What it did to your files** says what VPinFE changed in your library, with a count for each, such as "N games' metadata upgraded to the current format" under **Game Metadata**.  A game whose metadata was changed has the copy it had before beside it.
 - **What needs you** lists any step an update asks you to take, when it has one.
+
+On a beta release, the last part also carries the **Tell Me About New Beta Releases** switch, switched on, which offers each new beta as soon as it is published.  Switch it off to stay on Stable.  [Settings-This-Device](Settings-This-Device#version) covers **Channel**, the same setting.
 
 A part with nothing to say is left out.  However you close the window, it counts as read and does not open again.  To see it again, press **What's New** on [About](About).  The frontend's own window never shows it, since nobody playing is reading notes.
 

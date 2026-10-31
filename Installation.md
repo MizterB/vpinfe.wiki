@@ -4,7 +4,7 @@ VPinFE is the center of your virtual pinball experience: it lists your tables an
 
 ## What you need
 
-- Visual Pinball 10.8.0, or a recent 10.8.1 prerelease.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts Visual Pinball to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.
+- Visual Pinball 10.8.0, or a recent 10.8.1 prerelease.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts the Visual Pinball you already have to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.  Get Visual Pinball to start a table on its own first, because a table that will not start from Visual Pinball will not start from VPinFE either.
 - Google Chrome, if you take the slim build below.
 - On Windows, a Visual Pinball install that uses the standalone directory structure.
 - Your games on the device you install VPinFE on, or on a share it can reach.  Setup asks for the folder.
@@ -20,7 +20,7 @@ Each release comes in two builds for every platform.  The file name says which: 
 
 The two differ only in the browser the frontend's windows open in.  Everything else is the same.
 
-Most shared table videos use the H.264 format, and Chrome plays H.264.  The Chromium inside the full build does not, so those videos will not play.  A device with Chrome installed wants the slim build.Take the full build only for a device that has no Chrome and will not get one, and expect to record your media as VP9, which [Settings-Browser](Settings-Browser) explains, or add Chrome later.
+Most shared table videos use the H.264 format, and Chrome plays H.264.  The Chromium inside the full build does not, so those videos will not play.  A device with Chrome installed wants the slim build.  Take the full build only for a device that has no Chrome and will not get one, and expect to record your media as VP9, which [Settings-Browser](Settings-Browser) explains, or add Chrome later.
 
 What the full build does depends on the system:
 
@@ -29,7 +29,7 @@ What the full build does depends on the system:
 
 **Browser Program**, on **Settings > Frontend > Browser**, shows the browser VPinFE would use until you set one.  [Settings-Browser](Settings-Browser) covers the page.
 
-On Ubuntu, a Chromium installed from the Snap store is sandboxed, which stops it opening VPinFE's windows.  Chrome from Google is the way round it.[Troubleshooting](Troubleshooting) has the details.
+On Ubuntu, a Chromium installed from the Snap store is sandboxed, which stops it opening VPinFE's windows.  Chrome from Google is the way round it.  [Troubleshooting](Troubleshooting) has the details.
 
 ## Download
 
@@ -43,10 +43,24 @@ On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.ar
 |---|---|
 | Linux | Unpack the release, open a terminal in the folder and run `./vpinfe`. |
 | Windows | Unpack the release and double-click `vpinfe.bat`.  From a terminal, run `vpinfe.bat` in the folder.  Always use the batch file.  Starting it any other way causes window focus problems. |
-| macOS | The zip holds a disk image.  Open it and drag VPinFE to Applications.  Apple has not notarized the app, so macOS asks you to allow it before it opens.  A community [written guide](https://www.majorfrenchy.com/blog/2026/03/05/vpinfe-macos/) and a [video](https://www.youtube.com/watch?v=YD4eZIqHypw) walk through it. |
+| macOS | The zip holds a disk image.  Open it and drag VPinFE to Applications, then read [On a Mac](#on-a-mac) below.  A community [written guide](https://www.majorfrenchy.com/blog/2026/03/05/vpinfe-macos/) and a [video](https://www.youtube.com/watch?v=YD4eZIqHypw) walk through it too. |
+
+### On a Mac
+
+Apple has not notarized the app, so the first start takes a few steps.  Until you allow it, macOS holds the app for about a minute and then stops it, which can look like it never finishes.
+
+1. Open VPinFE from Applications and let macOS refuse it.
+2. Open System Settings > Privacy & Security and press **Open Anyway** beside VPinFE.
+3. Sign in when macOS asks.
+
+After that VPinFE starts in about a second.  If another VPinFE is already running, close it first.  macOS opens the app again once you approve it, and a second copy quietly exits, so it can look as if nothing happened.  If it still does not start, [Getting-Help](Getting-Help) covers what to send.
 
 On Linux, if the shell says permission denied, the unzip dropped the executable bit.  Run `chmod +x vpinfe` in the folder and start it again.
+
+To run VPinFE without the frontend's windows, start it with `--headless`.  It runs the Manager and its services only, which suits a device that looks after the library or one you reach from another device.  The **Power** menu in the Manager offers **Open the Frontend** while the windows are closed, and **Close the Frontend** and **Restart the Frontend** while they are open, so the windows can still be opened when you want them.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the menu and [Command-Line-Options](Command-Line-Options) the option.
+
 VPinFE has no start-at-boot switch of its own.  A device that should start when the power comes on starts it from the system's startup applications, pointing at `vpinfe` on Linux or `vpinfe.bat` on Windows.
+
 ## The Manager
 
 The first time VPinFE starts, it opens the Manager on [Setup](Setup).  Setup asks how you play, how the Manager should look, which screen is which on a cabinet, your controls, which Visual Pinball to run and where your games are.  It takes a few minutes, and you can change every answer later under [Settings](Settings).
@@ -61,7 +75,7 @@ Open that address on the VPinFE device (`http://localhost:8001` by default), or 
 
 ## Reaching it from another device
 
-Port 8001 is the one a browser on another device needs.  If a device on your network cannot open it, the firewall on the VPinFE device is the usual reason.Allow port 8001 there.
+Port 8001 is the one a browser on another device needs.  If a device on your network cannot open it, the firewall on the VPinFE device is the usual reason.  Allow port 8001 there.
 
 VPinFE listens on two ports:
 
@@ -71,6 +85,7 @@ VPinFE listens on two ports:
 Another device signs in to the Manager once, with a code that shows on the VPinFE device, so keep it on a network you trust.  To make it answer the VPinFE device alone, set **Reachable From** to This Device Only under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) covers the rest.
 
 If VPinFE will not start, a copy that never closed may still be holding port 8001.  Close that one first.
+
 ## Keeping your settings somewhere else
 
 By default VPinFE keeps what you set in the folder your operating system gives that kind of file.  To keep everything in one folder of your choice, such as a portable copy or a separate profile, set the `VPINFE_CONFIG_DIR` environment variable or start VPinFE with `--configdir` and the folder.  If you set both, the environment variable wins.  [Command-Line-Options](Command-Line-Options) lists the rest.
@@ -92,5 +107,5 @@ To move to a new device, unpack the release there, then bring your settings acro
 - The Manager is not at the address you expected.  Read the line the terminal printed when VPinFE started.
 - Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.
 - On Windows the frontend's windows lose focus.  Start it from `vpinfe.bat`, not from the program directly.
-- macOS refuses to open it.  The app is not notarized, so follow the written guide above to allow it.
+- macOS refuses to open it.  The app is not notarized, so press **Open Anyway** under System Settings > Privacy & Security, as [On a Mac](#on-a-mac) describes.
 - The frontend opens with no picture or no video.  See "If videos will not play" above.

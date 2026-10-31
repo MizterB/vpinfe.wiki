@@ -12,9 +12,10 @@ Find the heading that matches what you see, and check the causes in the order gi
 
 ## Start here
 
-1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Reopen needed**, and a line over the page reads "Waiting for a restart: {names}" or "Waiting for the windows to reopen: {names}" when something is queued.  The change has not happened yet.  Restart VPinFE, or press **Reopen Windows**, and look again.  [Settings](Settings) explains each wait.
+1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Frontend restart needed**, and a line over the page reads "Changes will be applied after VPinFE restarts" or "Changes will be applied after the Frontend restarts" when something is queued.  The change has not happened yet.  Restart VPinFE, or press **Restart Frontend**, and look again.  [Settings](Settings) explains each wait.
 2. _Read the log._  Open **Logs** under **System** in the left menu of the Manager, choose **Warning** or **Error** under **All levels**, and read from the top.  Most failures name themselves there.  [Reading the logs](#reading-the-logs) below shows how.
 3. _Check which VPinFE you are looking at._  Open **About** under **System**.  It names the version, the folder VPinFE reads its settings from, and the log file it writes.  A lot of what looks like a bug is VPinFE reading a different folder than the one you edited.
+
 ## Starting VPinFE
 
 ### The Manager is not at the address you expected
@@ -50,6 +51,7 @@ The terminal ends with an error such as "Address already in use", or the Manager
 3. If a different program holds the port, give VPinFE another one under **Settings > VPinFE > Network**.  [Installation](Installation) and [Settings-Network](Settings-Network) list the two ports.
 
 Starting VPinFE twice by mistake is the usual cause, and quitting from the Manager is the clean way out.
+
 ### A port is refused, or the Manager does not open after a restart
 
 **Port** and **Window Port** must each be free, and different from each other.
@@ -77,7 +79,7 @@ You can also run it whenever you like from the Setup section of **Settings > VPi
 
 ### A change did nothing
 
-Look for **Restart needed** or **Reopen needed** beside the setting, and for the "Waiting for a restart" or "Waiting for the windows to reopen" line over the page.  **Undo Changes** there returns the waiting settings to what VPinFE is running with.  Restart VPinFE from that line, or press **Reopen Windows** when only the windows wait.
+Look for **Restart needed** or **Frontend restart needed** beside the setting, and for the "Changes will be applied after VPinFE restarts" or "Changes will be applied after the Frontend restarts" line over the page.  **Undo Changes** there returns the waiting settings to what VPinFE is running with.  Restart VPinFE from that line, or press **Restart Frontend** when only the windows wait.
 
 ## Signing in and access
 
@@ -179,10 +181,11 @@ The game's folder is **Read-only**.  Mount it writable.  Two devices playing two
 
 ### A game has no pictures or videos
 
-1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
+1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.
+2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
 3. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither downloaded nor counted.
 4. Check **Match New Games** if the game is new.  A game with no match and no backglass file has nothing to look up.
-5. Press **Download Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Search Another Game** tries another.
+5. Press **Download Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Change Match** can point the game at the right entry.
 6. A source that "could not be reached" means the device may be offline.  The fill reports it and fills the rest.
 
 [Filling-Media](Filling-Media) covers the routes in full.
@@ -193,7 +196,7 @@ A file named for a table beats the game's own.  On [Media](Media), look for a ro
 
 ### A video does not play
 
-This is nearly always the browser the frontend runs in.  See [Videos do not play in the frontend](#videos-do-not-play-in-the-frontend) below.  If the video plays in the frontend and is wrong in the Manager's workbench, a chip "Won't play on {device}" on [Media](Media) names the device whose browser cannot play it.
+This is nearly always the browser the frontend runs in.  See [Videos do not play in the frontend](#videos-do-not-play-in-the-frontend) below.  If the video plays in the frontend and is wrong in the Manager's workbench, a chip "Won't play on {device} (H.264)" on [Media](Media) names the device whose browser cannot play it.
 
 ### Recording fails, or Record is gray
 
@@ -207,7 +210,7 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 
 ### The frontend does not start, or a window is blank
 
-1. If you changed **Settings > Frontend > Browser** just before, change it back.  Clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend, then add your changes back one at a time.
+1. If you changed **Settings > Frontend > Browser** just before, change it back.  Clear **Additional Options**, turn **Default Options** on and clear **Skip**.  Close and reopen the frontend, then add your changes back one at a time.
 2. Read **Effective Options** for a flag you added.  A quote in **Additional Options** that never closes shows "Unmatched quote - none of these are used", and the options are ignored.  A flag that changes how Chrome renders can leave a window blank, black or not shown.
 3. Check **Browser Program** points at a program that is there.  A path that does not exist shows "VPinFE found no browser" at the top of the page, and VPinFE does not look elsewhere.  Press the button after the path, or clear the field, to go back to the automatic choice, which the field then shows.
 4. A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
@@ -218,9 +221,10 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 ### Full screen, focus or function keys behave oddly on Linux
 
 The frontend's windows open in kiosk mode, full screen with no address bar or frame, so they behave like a display and not like a browser window.  On Linux the desktop decides how such a window takes focus and handles keys, so a function key, Alt+Tab or a click on another program can act differently from what you are used to.
-1. Press **Reopen Windows** after any change on the Browser page, since the windows only pick it up then.
+
+1. Press **Restart Frontend** after any change on the Browser page, since the windows only pick it up then.
 2. Read **Effective Options** to see the flags the windows start with.
-3. [Settings-Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Leave Out** or switch **Default Options** off.
+3. [Settings-Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Skip** or switch **Default Options** off.
 4. On Wayland, windows that go to the wrong screen have a section of their own below.
 
 ### Videos do not play in the frontend
@@ -240,6 +244,7 @@ A slim build has no browser of its own and needs Google Chrome installed.  A ful
 ### Ubuntu's Chromium is a snap and things break
 
 On Ubuntu, the Chromium you get from the software store is a snap, and a snap is sandboxed.  VPinFE looks for a Chromium before it looks for Chrome, so that snap is the browser it finds, and the sandbox blocks the frontend's windows.  Linux Mint does not ship Chromium as a snap, so it does not have this trouble.
+
 1. Install Google Chrome from Google's own download, not from the store.
 2. On **Settings > Frontend > Browser**, press **Use Google Chrome** if it is offered, or set **Browser Program** to Chrome.  Reopen the windows.
 3. The slim build uses Chrome without any of this, which is why it is the one to take unless the device has no Chrome.  [Installation](Installation) compares the builds.
@@ -276,9 +281,9 @@ Only the main window makes sound.  If that window is silent too, **Mute Frontend
 4. If Visual Pinball shows its windows elsewhere, open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
 5. Look at **Browser** for "Replaces what positions each window".  An option you added can do that.  Remove the option it names.  [Screens](Screens) covers assigning each window.
 
-### The playfield is on its side, or there are no arrows
+### The playfield is on its side or upside down
 
-Pick the arrow that matches how the top of the picture points, with **Cabinet Mode** on.  The arrows show only with **Cabinet Mode** on.
+Open **Settings > Hardware > Displays** and press **Show Test Card** under **Is the Playfield Rotated Correctly?**.  Press **Turn Left**, **Turn Around** or **Turn Right** until **TOP** is toward the backglass, then **Looks Right**.  The question shows only with a screen on the playfield.  [Screens](Screens) has the steps.
 
 ### Windows go to the wrong screen on Wayland
 
@@ -318,6 +323,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 1. Check the board is plugged in and powered, and that the cable is the one the config names.
 2. Open the Output page and check **Enable DOF** is on.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers the boards.
 3. A device whose only boards are a PinOne, a serial port, a Wemos or an Art-Net controller can see this notice while the lights work, since those boards give VPinFE nothing to count.
+
 ![the DOF Test panel with an event running and the No boards connected notice under the stop button](images/dof-test-no-boards.png)
 
 ### A notice says "Could not turn the event on"
@@ -363,7 +369,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 ### A device is Not answering, or Cannot be asked
 
 - **Not answering** means its VPinFE is stopped, the device is asleep or off, or a firewall blocks its web port.  Its row stays.  **Try Again** on its panel asks once more, and **Forget** removes it.
-- **Cannot be asked** means the entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
+- **Cannot Be Asked** means the entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
 
 ### A device shows no games, or games without pictures
 

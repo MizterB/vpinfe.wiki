@@ -8,7 +8,7 @@ The page reads the list again every two seconds, so a running job updates while 
 
 ## The bar
 
-- **All outcomes** is a list.  Choose **Running**, **Done**, **Done with errors**, **Failed** or **Stopped** and the grid shows only jobs that ended that way.  Choose **All outcomes** to see them all again.
+- **All outcomes** is a list.  Choose **Running**, **Done**, **Done with Errors**, **Failed** or **Stopped** and the grid shows only jobs that ended that way.  Choose **All outcomes** to see them all again.
 - **Find** narrows the grid to the rows that contain what you type in any column.  The clear button at its end empties it.
 
 The two combine with each other and with the filters in the column headers.
@@ -37,7 +37,7 @@ Click a header to sort by it, and click again to turn the order around.  Drag a 
 |---|---|
 | **Running** | In progress |
 | **Done** | Finished |
-| **Done with errors** | Finished, and some were not imported |
+| **Done with Errors** | Finished, and some were not imported |
 | **Failed** | An error stopped it |
 | **Stopped** | Ended early, because you stopped it |
 
@@ -68,7 +68,6 @@ A library scan started by something specific can carry a name of its own, and **
 - "Startup Library Read", when VPinFE reads the library as it starts.
 - "Reload from Disk".
 - "Auto-Match".
-- "Table Script Fixes".
 - "Upgrade Game Metadata" and "Restore Game Metadata".
 - "Restore a Backup".
 
@@ -104,7 +103,7 @@ The left menu tells you about a job without the Jobs page open.
 - _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.  An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.  A recording asks "Stop recording?" and says the game being recorded is discarded, and what the run recorded before it stays.  Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
 - _A recording left waiting._  When no job is running and a recording run is paused, the line reads "Recording paused at {at} of {of}", or "Recording stopped at {at} of {of}", with **Resume** and **Discard**.  Hovering it says why.
 - _A failure._  When no job is running and one failed since the page opened, its line shows what the job said, or "Failed", and hovering it gives the error.  Opening **Jobs** clears it.
-- _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with errors** since this browser last opened **Jobs**.  Hover it to see the first few.  Opening **Jobs** clears it.
+- _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with Errors** since this browser last opened **Jobs**.  Hover it to see the first few.  Opening **Jobs** clears it.
 - _An import that ends while you are elsewhere._  A notice says "Import finished", "Import finished - not imported: {count}" or "Import stopped", with **View report** beside it.  You do not get it while the import's own dialog is open.
 
 ## Finding things
@@ -113,12 +112,13 @@ The left menu tells you about a job without the Jobs page open.
 - _Why did it fail?_  Choose **Failed** under **All outcomes** and read **Detail**.
 - _What did an import do?_  Double-click its row.
 - _Every job of one kind._  Type its name into **Find**.
-- _Only the jobs that need review._  Check **Failed** and **Done with errors** in the **Outcome** filter.
+- _Only the jobs that need review._  Check **Failed** and **Done with Errors** in the **Outcome** filter.
 
 ## When something looks wrong
 
-- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).- A job is no longer listed.  The list holds the last 500 jobs, and only an import's report survives a restart.
-- **Done with errors** and no report.  Read **Detail** for the count, then [Logs](Logs) for each record.
+- A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).
+- A job is no longer listed.  The list holds the last 500 jobs, and only an import's report survives a restart.
+- **Done with Errors** and no report.  Read **Detail** for the count, then [Logs](Logs) for each record.
 - A row has no **View Report** link.  Only an import keeps a report, and one past the last 20 has been cleared.
 - An empty grid with a filter you did not set.  Check **All outcomes**, **Find** and the header filters. 
 - A refusal reading "That is already running".  The same kind of work is in progress.  Find it in the list and wait for it, or stop it from the left menu.

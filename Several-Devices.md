@@ -61,6 +61,7 @@ A folder that is **Read-only** cannot keep what is learned.  Its chip reads "Sco
 The playing device launches a game from its own folders, by the game's id, not from the library device.  A game that is not in one fails with "This game is not in any of this device's library folders".  A folder on a share that is not mounted yet shows **Not connected**, and the wheel fills by itself when it appears, as [The-Frontend](The-Frontend) describes.
 
 Turn on **Verify Shared Library** next to **Library** on [Settings-Network](Settings-Network), and the playing device compares the library device's games with its own disk, by table id and file hash, once as VPinFE starts.  It changes nothing.  [Logs](Logs) gets "Shared library verified: {count} tables match" when all is well, and otherwise a warning with the counts of tables that match, are missing here, differ, or could not be checked.  A table that differs launches an older or newer file than the library device shows.  It is worth turning on the first time you set this up.
+
 ## How devices find each other
 
 Each install announces itself on the local network: its name, which features are on, its version and its port, and nothing about the games.  A device with **Device Management** on records what it hears in [Devices](Devices).  Finding is best effort.  A network that filters multicast traffic, such as a guest network, some routers and some virtual machines, hides the other devices, and nothing else is lost.  Type the library device's address instead.  Devices cannot add an install by address, only a mobile device running VPX Mobile.
@@ -80,7 +81,7 @@ Every install serves its Manager and API on **Port** 8001, on every interface by
 - Read its logs
 - Open its own Manager in a new tab with **Open Its Settings**
 
-The Devices entry in the left menu is marked when a device has an update waiting.  [The-Remote](The-Remote) has a device picker, to drive the frontend of any device that runs one.  [Media](Media) marks a file "Won't play on {device}" when one of your devices has a browser that cannot play it.  [Overview](Overview) is for the device it is on and does not summarize the others.
+The Devices entry in the left menu is marked when a device has an update waiting.  [The-Remote](The-Remote) has a device picker, to drive the frontend of any device that runs one.  [Media](Media) marks a file "Won't play on {device} (H.264)" when a device that plays this library has a browser that cannot play it.  A device that plays another library is not counted.  [Overview](Overview) is for the device it is on and does not summarize the others.
 
 A mobile device running VPX Mobile is added manually under **Add VPX Mobile**.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it.
 
@@ -100,7 +101,7 @@ _Find which device a problem is on._  Open [Devices](Devices), then a device's *
 
 - A device is missing from [Devices](Devices).  A device with **Device Management** off does not record others.  A network that blocks multicast hides it.  It may simply not be running.  Open Devices again to read the list afresh.  The refresh button asks the devices already listed whether they answer, and does not search for new ones.
 - A device is listed as **Not answering**.  Its VPinFE is stopped, the device is asleep or off, or a firewall blocks its web port.  **Forget** removes it.
-- A device is listed as **Cannot be asked**.  It was recorded before it said which port it uses, and becomes reachable once it appears on the network again.
+- A device is listed as **Cannot Be Asked**.  It was recorded before it said which port it uses, and becomes reachable once it appears on the network again.
 - The playing device's **Library** list is empty.  No install with **Library** on is being announced.  Type its address.
 - The playing device shows its games and no pictures.  It is not signed in to the library device, or **Reachable From** there is This Device Only.  Sign in to it, or set **Reachable From** to Your Network.
 - The playing device shows no games and says no library is chosen.  Its **Library** field is empty and its **Library** feature is off.  Choose a library, or turn **Library** on and add folders.

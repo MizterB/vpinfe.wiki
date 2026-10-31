@@ -22,7 +22,7 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 ### Details
 
 - **Table Count** is how many `.vpx` files the game's folder holds.
-- **VPS Match** says **Unmatched** where the game has no entry on the spreadsheet and is blank where it does.  **How Matched** is off at first and reads **Auto-matched** (from the folder name), **Matched on import** or **Matched by you**.
+- **VPS Match** reads **Matched** with a tick where the game has an entry on the spreadsheet, **Cleared** where you took the match off, and **Unmatched**, in amber, where it has none.  **How Matched** is off at first and reads **Auto-Matched** (from the folder name), **Matched on Import** or **Matched by You**, with **Unmatched** as its blank row.  **VPS Entry** reads **Shared**, in amber, where another game of yours is matched to the same entry.
 - **Game Rating** is your own 0 to 5 stars.  The stars are the control, so you rate in the cell.
 - **Tags** and **Collections** are chips.  Drag a row from the **Game** column onto a collection to add the game to it.  [Tags](Tags) and [Collections](Collections) cover them.
 - **Type** is solid state, electro-mechanical, mechanical or an original, and **Game Themes** is what the machine is about, from the spreadsheet.
@@ -72,8 +72,10 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 ### Matching to the spreadsheet
 
 A match is what fills the maker, year, type, themes and a game's online media, so the unmatched games are the first ones to fix.
+
 1. Filter to **Unmatched**, or open that view.
-2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.3. For each one left over, choose **Match to VPS...**.
+2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.
+3. For each one left over, choose **Match to VPS...**.
 
 The picker names the game and the Virtual Pinball Spreadsheet.  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is not on VPS and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.
 
@@ -83,9 +85,11 @@ When you pick an entry, VPinFE asks whether to use the new entry's details, and 
 
 The header names the game, or says it is not matched.  Headings show a count, such as how many of the media kinds the game has, and how many are borrowed from another table's file.
 
+A game's tab says each problem once.  A ROM missing from several sets, a folder that is away, a table that cannot be played or a base file gone from several patches is one notice with the tables named under it, not one per table.  A bulk action that fails on several games says so once, with the count and the reasons, rather than a message for each.
+
 ### Game
 
-Under **VPS Match** the panel says where the game stands: **Not matched**, **No match** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows the entry with a link and a chip for who matched it.  **Change Match** opens the picker.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
+Under **VPS Match** the panel says where the game stands: **Not matched**, **Cleared** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows the entry with a link and a chip for who matched it.  **Change Match** opens the picker.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
 
 When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the spreadsheet's.  **Use What the Spreadsheet Says** takes all of them at once.
 
@@ -130,6 +134,8 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 ### Media and Assets
 
 **Media** is a tile for each kind, playing or showing its picture.  **Assets** lists the supporting files.  [Media](Media) and [Assets](Assets) cover what to do in each.
+
+**Assets** has a section for each kind of file the library collects, in alphabetical order, with **Add** in its heading and a row for each file the game holds.  A game can hold several of any kind: more than one ROM, or more than one PUP pack.  A file's card has **Add**, **Replace** and **Remove**, says whether the file is **This Game**'s or **This Table**'s, and for a ROM names the tables that read it.  [Assets](Assets) says how each works.
 
 Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables...** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
 

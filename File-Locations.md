@@ -114,6 +114,7 @@ Two kinds of entry in the config folder name a place on this device, so a copy t
 - _Find the file a bug report asks for._  Open [Logs](Logs) and download the log.
 - _Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder, and delete the folder afterward.
 - _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up...** on [Backups](Backups).
+
 ## When something looks wrong
 
 - VPinFE is reading a different folder than the one you edited.  Compare it with **Configuration** on [About](About).  A run started with `--configdir` or `VPINFE_CONFIG_DIR` uses that folder and none of the system ones.

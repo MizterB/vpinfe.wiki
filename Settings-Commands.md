@@ -25,6 +25,7 @@ Each command is one line.  VPinFE splits the line into a program and its argumen
 The line is split the way a POSIX shell splits it, which takes an unquoted backslash to mean _use the next character as it is_.  So `C:\Scripts\dim.bat` turns into `C:Scriptsdim.bat` and nothing is found.  Write the path with forward slashes, `C:/Scripts/dim.bat`, or inside double quotes, `"C:\Scripts\dim.bat"`.  A network path loses one backslash even in double quotes, so write it with forward slashes, `//server/share/dim.bat`.
 
 A batch file works as a command on its own, so a start line can be just:
+
 ```
 C:/Scripts/dim.bat
 ```

@@ -1,6 +1,6 @@
 # Network
 
-Most installs run on the defaults and never open Network.You open it to:
+Most installs run on the defaults and never open Network.  You open it to:
 
 - Reach the Manager, VPinFE's library and settings pages, from another device
 - Keep the Manager to the VPinFE device, the one VPinFE is installed on
@@ -50,7 +50,7 @@ A port is checked when you leave the field.  One that fails is not written, and 
 
 The last one is skipped for a port this VPinFE is itself serving, so putting a field back to the number it is running on is not refused.  A port that cannot be used would otherwise only show up as an install that does not start again after the restart.
 
-An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.Close it, or pick another number.
+An old copy of VPinFE that is still running holds its ports, which is the usual cause of the last message.  Close it, or pick another number.
 
 A port is checked again when VPinFE starts, for a number typed into the settings file manually.  A start that cannot go ahead says which setting to change, in the terminal and in [Logs](Logs), for example "Port is set to 8001, and another program is using it.  Change Port (network.http_port) or close that program."  Two settings on one number are reported the same way.
 
@@ -65,6 +65,7 @@ To find the address:
 - **Linux**: type `ip addr` in a terminal, or look in your desktop's network settings.
 
 On a home network the address usually looks like 192.168.1.20.  It can change when the router restarts.  If you bookmark it, ask your router to always give the VPinFE device the same address, which most routers call an address reservation or a static lease.
+
 The page on [Devices](Devices) shows the address of every other install VPinFE has heard from, if you have more than one.
 
 If another device cannot connect, the cause is usually **Reachable From** set to This Device Only, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).

@@ -1,6 +1,6 @@
 # Discovery
 
-You want to know whether a game you have heard about is in your library, and which files you hold for it and which you are missing.  Discovery lists every game the Virtual Pinball Spreadsheet (VPS) knows, and every release of every file kind it lists, and sets your library against them.It is in the left menu after **Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
+You want to know whether a game you have heard about is in your library, and which files you hold for it and which you are missing.  Discovery lists every game the Virtual Pinball Spreadsheet (VPS) knows, and every release of every file kind it lists, and sets your library against them.  It is in the left menu after **Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
 
 ![the Discovery page on the All Games tab with a game you hold selected, its Table section open beside the list](images/discovery-page.png)
 
@@ -14,8 +14,8 @@ Home is the tab Discovery opens on.  Each shelf on it answers one question about
 
 | Shelf | The question | A tile | **See All** |
 |---|---|---|---|
-| **Updates for Your Games** | Which of my games has a newer version of something I hold? | The game, with a line for each later version, such as a table going from one version to another.  After two lines it says how many more.  A **Fetch Script Fix** button sits on a script-fix line.  Opens the game's pane, or [Games](Games) for a game matched to no VPS entry. | [Games](Games), on the games with an update |
-| [**New on VPS**](#new-on-vps) | What did VPS add lately? | One release: its kind, the game, who made it and how long ago, and its version.  **Mod** marks a mod and **Have** a release you hold.  Opens the game's pane. | **Releases**, on the same window and kind |
+| **Updates for Your Games** | Which of my games has a newer version of something I hold? | The game, with a line for each later version, such as a table going from one version to another.  After two lines it says how many more.  Opens the game's pane, or [Games](Games) for a game matched to no VPS entry. | [Games](Games), on the games with an update |
+| [**New on VPS**](#new-on-vps) | What did VPS add lately? | One release: its kind, the game, who made it and how long ago, and its version.  **Mod** marks a mod and **Have**, beside the name, a release you hold.  Opens the game's pane. | **Releases**, on the same window and kind |
 | **Wanted** | What have I marked as wanted? | A release or a game you marked.  Opens the pane. | A grid of everything on your Wanted list |
 | [**Missing from Your Games**](#missing-from-your-games) | Which of my games lacks something VPS lists or a source can supply? | The game, with "{count} on VPS" and "{count} from a source".  A **Take** button fills the empty slot from the source when one has a picture ready.  Opens the pane. | [Games](Games), on the games the kind counts |
 | [**Games You Don't Have**](#games-you-dont-have-and-other-versions-of-your-games) | Which games on VPS could I add? | The game, its maker and year, and "Tables by {count} authors".  Opens the pane, where **Add to Library** is. | **All Games**, on a view of the same name |
@@ -83,6 +83,7 @@ Right-click a tile, or press and hold it, for the choices that fit it, such as *
 - Before the first comparison, **All Games** is VPS's list and nothing says which games you own.  **In Library**, the file cells and **Matched** are blank, the foot reads "{count} games", and the shelves on Home that need a comparison stay empty.
 
 The result is a snapshot.  Files you add or remove outside this page show at the next comparison, and a game you add from this page updates its row on its own.
+
 VPS's own list is downloaded on a schedule, which **Settings > Library > Discovery** sets, with **Check Now** beside it.  [Settings-Library](Settings-Library) covers it.
 
 Only a game that is matched to VPS can be found in VPS.  A table that is not matched to its VPS game does not count as one you have, so the game reads as one you do not have.  Match it on [Games](Games) and it stops counting as missing.  **Games to Match** on Home lists the likeliest ones.
@@ -151,7 +152,7 @@ A column of a few values filters by a list of checkboxes, each with its count.
 
 ## Search and filters
 
-Type in the search box on the tab row.  As you type, a list under it offers what the letters could mean, under **Authors**, **Makers**, **Themes** and **Games**.  An author, a maker or a theme shows how many releases it has.  Move with the arrow keys and press Enter, or press a name.
+Type in the search box on the tab row.  As you type, a list under it offers what the letters could mean, under **Authors**, **Makers**, **Themes** and **Games**.  An author, a maker or a theme shows how many releases it has, and a game shows its maker and year, so two games of one name can be told apart.  Move with the arrow keys and press Enter, or press a name.
 
 - Choosing a game selects it, and its pane opens.
 - Choosing an author, a maker or a theme opens its own page, below.
@@ -203,14 +204,14 @@ The menu at the top of the pane has **Add to Library**, **Add to Wanted** or **R
 
 ### A kind's section
 
-![the Wheel section of a game you hold, with a card for the file it has, its Replace, Match to VPS and Remove buttons, and the releases VPS lists below under Available](images/discovery-pane-kind.png)
+![the Wheel section of a game you hold, with a card for the file it has, its Replace, Match to VPS and Remove buttons, and the releases VPS lists below under Online](images/discovery-pane-kind.png)
 
-Each other section has two parts, **Have** and **Available**, each with a count.  A table can have any number of files, so the **Table** section can list several files you have.
+Each other section has two parts, **Have** and **Online**, each with a count.  A table can have any number of files, so the **Table** section can list several files you have.
 
 - **Have** is a card for each file the game holds: its name and size, then the release it is matched to, such as "Matched to 1.0 · Skully63", with a link to the release on its site.  A file tied to nothing says "Not matched to VPS".  A **Source** line shows only where VPinFE knows a source supplied the file, such as VPinMediaDB.  When VPS lists a later version of the release it is tied to, "Newer: {version}" sits beside it.
 - The card has **Replace...**, which opens the same dialog as in [Games](Games), **Change Match** (**Match to VPS** while the file is tied to nothing), and **Remove**, which asks before it deletes the file.  A table has no **Replace...** or **Remove** here, and has **Update...** instead where VPS lists a later version of its release.  Delete a table or swap its file from [Tables](Tables).  A media file kept under its default name, such as the `wheel.png` VPinMediaDB writes, can be removed too when the game has no file of its own, and the question says every table loses it.
 - A kind the game holds nothing of shows a dashed box that says **None** and **Drop a file here**, with **Import a File…**.  Where a kind holds one file, **Replace...** on its card does the same job.
-- **Available** is a row for each release VPS lists that the game does not hold: its version, its authors, the date VPS added it, the site it is on, and its features.  The release a file you have is matched to is not listed again here.  The link at the end of a row opens the release's page on its site.
+- **Online** is a row for each release VPS lists that the game does not hold: its version, its authors, the date VPS added it, the site it is on, and its features.  The release a file you have is matched to is not listed again here.  A mod sits straight after the release it is based on, indented one step, and **Previous** and **Next** on the card follow the list in that order.  The link at the end of a row opens the release's page on its site.
 - Where a long list needs it, a filter box sits above it.
 
 The button at the top right of the pane that gives it the whole window also shows a card beside what you hold, with every file the game holds on the left.  The right card shows the release you pressed, with a larger picture and all of its authors.  The arrows step through the releases, and an author's name opens that author's page.
@@ -223,7 +224,7 @@ Where the releases a source hosts show no picture, **Show Pictures** above the l
 
 A table card under **Have** with "Newer: {version}" beside its release has **Update...**.  It opens "Get {version}", which says **Get the file**: "1. Download it from" the release's site, with a link, then "2. Then import it here".  Drop the file on the dialog or press **Choose a File**, and the plan that follows asks whether to replace the table, as [Adding-Tables](Adding-Tables#replace-or-keep-both) describes.  The table keeps its plays, rating and collections, and its old file is kept in [Backups](Backups).  When the swap is done the table is tied to the release you took it from.
 
-On a release under **Available** in the **Table** section, the icon **Use Instead...** replaces your table with that release, for when the table you hold is the wrong one.  It opens the same dialog, titled for that release, and replaces the game's default table.  It carries less over, only the backglass, score view layout and Nixie layout.  A game with no table kept in its folder says "Only a table kept in the game's folder can be replaced".  [Tables](Tables) has the other ways to swap a file.
+On a release under **Online** in the **Table** section, the icon **Use Instead...** replaces your table with that release, for when the table you hold is the wrong one.  It opens the same dialog, titled for that release, and replaces the game's default table.  It carries less over, only the backglass, score view layout and Nixie layout.  A game with no table kept in its folder says "Only a table kept in the game's folder can be replaced".  [Tables](Tables) has the other ways to swap a file.
 
 ### Import a File…
 
@@ -250,6 +251,7 @@ Select a game that reads **No** under **In Library** and choose **Add to Library
 **Add to Library** is gray until the library has been compared with VPS, or when every game you selected is already in your library.  Hover it and it says "Already in your library" when that is the reason.
 
 If **Download Media for New Games** is on, the media fill is asked for the new game straight away.  [Settings-Library](Settings-Library) covers the switch and [Filling-Media](Filling-Media) the fill.  A game added this way is in the **No Tables** view on [Games](Games), counted by the **No Tables** row on [Overview](Overview) and by the line above [Tables](Tables), until you give it a table.  Drop a table file on the game, or use **Add Table…** in its panel, and [Adding-Tables](Adding-Tables) takes it from there.  Add the same game by uploading a table later and it uses this folder instead of making a second one.
+
 ## Less common cases
 
 - With no source switched on under **Settings > Library > Discovery**, a media kind lists no pictures to download.  VPS's releases and your own files still show.

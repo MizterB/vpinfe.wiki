@@ -7,12 +7,13 @@ Only the groups for what this install does are listed.  A device that only plays
 ![Settings with the groups listed on the left and a page open](images/settings-page.png)
 
 Most installs run on the defaults for **Network**, **Tools** and **Browser** and never open them.
+
 ## When a change takes effect
 
 Most settings apply the moment you change them.  A few cannot, and a chip beside the setting says which wait for what:
 
 - **Restart needed** is for ports, addresses and the like.  It waits for VPinFE to restart.
-- **Reopen needed** is for the browser, the screens and the keys the frontend listens for.  It waits for the frontend windows to reopen.
+- **Frontend restart needed** is for the browser, the screens and the keys the frontend listens for.  It waits for the Frontend to restart.
 
 A bar over the page asks for the restart or the reopen.  The chip stays until the change has taken effect, and goes away if you change the setting back.  That chip is how you tell a setting that has not applied yet from one that did nothing.  A command, and a setting a table reads as it opens, take effect the next time a table starts and show neither chip nor bar, because the setting's label already says when it runs.
 
@@ -80,7 +81,7 @@ Each extension has a page of its own.  See [Extensions](Extensions).
 
 ## When something looks wrong
 
-- A change has not happened.  Look for **Restart needed** or **Reopen needed** beside it.
+- A change has not happened.  Look for **Restart needed** or **Frontend restart needed** beside it.
 - A setting or a whole group is missing.  The feature it belongs to is off, under **Features** on **This Device**.
 - A port is refused.  Another program has it, or another VPinFE setting does.  Choose a different number.
 - The frontend does not start after you changed **Browser**.  Check **Effective Options** for a flag you added, and remove it.

@@ -74,6 +74,7 @@ server {
 The `Upgrade` and `Connection` lines keep the Manager's live updates working.  Replace the name, the certificate paths, the address and the port with your own.
 
 Proxies change between versions, so check these two recipes against the proxy's own documentation.
+
 ## A paired VPinFE
 
 A VPinFE you manage from another one remembers the certificate the other device showed when you paired them.  If that device later shows a different one, its row on [Devices](Devices) says **Certificate changed**, and pairing again trusts the new certificate.

@@ -10,6 +10,7 @@ The grid has one row per thing.  The panel shows the row you selected, and what 
 
 - _Sort_ by clicking a column header.  Click again to reverse.
 - _Filter_ with the funnel on a header.  A column of a few values, such as **Manufacturer** or **Type**, gives you a list to check.  A column of text or numbers gives you a condition and a value, from the table below.  Filters on several columns combine.
+- _State columns_ answer one question about each row, such as whether a ROM is installed or a game is matched, and every grid draws them the same way.  A green tick means in place, a question mark means VPinFE does not know yet, and anything else is a word.  Amber is something VPinFE needs you to fix, red is something that stops play, and grey is a choice you made or a gap that costs nothing.  A blank cell means the question does not apply to that row.  Hover a header to read what each state means, and open the funnel to check the states you want, each with how many rows hold it and a last row for the blanks, such as **No ROM** or **Not Set**.  Rows sort from most in place to least.
 - _Search_ above the grid narrows the rows by the words their columns show, across every column.
 - _Pin_ a column so it stays on screen while you scroll sideways.  Right-click a header for **Pin Left**, or **Unpin** when it is already pinned, and for **Hide Column**.
 - _Move and resize_ by dragging a header, or its edge.

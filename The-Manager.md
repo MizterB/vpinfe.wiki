@@ -44,9 +44,13 @@ The icon at the top of the left menu shrinks it to icons, with every place still
 At the foot of the left menu, in order:
 
 - The VPinFE mark and the build you are running.
-- **On your phone** opens a QR code that leads to the [Remote](The-Remote).
+- **On your mobile device** opens a QR code that leads to the [Remote](The-Remote).
 - What the install is doing, described next.
-- The power icon, a menu for this install: **Restart VPinFE**, **Reopen the Frontend Windows**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the last two.
+- The power icon, a menu for this install: **Restart VPinFE**, **Restart the Frontend**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  On a browser another device signed in, **Sign Out** is the last entry, under its own rule.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the last two.
+
+### Back and Forward
+
+The browser's Back and Forward buttons walk the places you have been.  A click in the left menu, a Settings page, a Logs view or a Discovery tab is a step.  Moving between rows or a panel's sections is not, so Back goes to the page before and not through every game you arrowed past.  Discovery's tab is in the address, so a reload keeps it, and Back asks first when a page has changes you have not saved.
 
 ### What the install is doing
 
@@ -104,7 +108,7 @@ Each install has four features, **Library**, **Frontend**, **Device Management**
 
 ## Settings that are waiting
 
-Some settings save at once and take effect later.  A line over the page then says "Waiting for a restart: {names}", or "Waiting for the windows to reopen: {names}" when the windows are all it needs, with a button to do it: **Restart VPinFE** or **Reopen Windows**.  **Undo Changes** returns the settings to what VPinFE is running with, and the cross hides the line until something new waits.
+Some settings save at once and take effect later.  A line over the page then says "Waiting for a restart: {names}", or "Waiting for the windows to reopen: {names}" when the windows are all it needs, with a button to do it: **Restart VPinFE** or **Restart Frontend**.  **Undo Changes** returns the settings to what VPinFE is running with, and the cross hides the line until something new waits.
 
 A restart asks first.  Once you confirm, the page follows VPinFE back when it answers, even at a new port.  With the line put away, the same action leads the power menu, with how many changes wait.
 

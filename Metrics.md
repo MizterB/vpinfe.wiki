@@ -7,6 +7,7 @@ Open **Metrics** when a table stutters, the device feels slow or a disk is filli
 The page reports on the device that runs VPinFE, not the one holding the browser.  Open it from a laptop and you see the VPinFE device's readings.  The page only shows readings, and you cannot change anything from it.  The tiles refresh every two seconds, and the Processor, Memory and Graphics Processor tiles show the last ten minutes beneath the number.
 
 Nothing is measured while nobody is looking, so the history is made of the times someone had the page open.  Leave it open while you play and it has something to show afterward.  The history starts over when VPinFE restarts.
+
 ## The tiles
 
 A tile with no reading shows a dash.

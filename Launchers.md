@@ -65,6 +65,16 @@ For Visual Pinball X the remaining sections are its settings, and they edit the 
 - **Settings File** shows the file and its backups.
 - Only the settings the build of Visual Pinball that last saved the file has are listed.  The file records that build, and a setting a newer build added is left out for a file an older build wrote, so you are not shown a setting that build cannot read.  A setting the program has dropped stays hidden.  A plugin the program has keeps its newer settings even for an older file, and when VPinFE cannot tell which build wrote the file, every setting is listed.
 
+A program that has not written its settings file yet shows "{program} has no settings file yet. Run it once and its settings appear here", with **Create Settings File**.  It runs the program once, which makes it write its settings file and exit.  When that version cannot be asked for one, the page says "{program} will generate settings after it has been run for the first time", and you run it yourself.  It will not run while a table is playing.
+
+### Settings left behind
+
+After an upgrade, a program may no longer read a setting where VPinFE had put it, such as a renamed plugin setting or a DMD box that now lives in the backglass file.  The launcher's page then shows a line, "N settings this version no longer reads", with **Review**, and Overview shows a **Settings Left Behind** row that opens it.  Review lists each one, and:
+
+- **Move** puts these settings where the program reads them now.  The notice carries an **Undo**.  Where a backglass file could not be written, the DMD stays in the settings and the notice says so.
+- **Not Now** shrinks the line until an upgrade leaves more behind.
+- **Turn On**, beside a setting, switches it on again, with its own **Undo**.
+
 While a table is being played the settings are read-only, because Visual Pinball rewrites its file when the table exits and a change made now would be lost.  Wait for the table to end.
 
 ## The menu

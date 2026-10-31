@@ -5,6 +5,7 @@ Open **Logs** when something did not work and you want to know why, or when a bu
 ![the Logs page on Stream, with the file, view and level selectors, Find and the follow button along the top](images/logs-page.png)
 
 If you only want to send a report, pick **VPinFE** in the first selector, choose **Download** from the menu and attach the file.  [About](About) holds the version and paths a report also asks for.
+
 ## What you are reading
 
 The page shows the newest 500 records of one file.  A record is one thing that happened, and it has three parts:

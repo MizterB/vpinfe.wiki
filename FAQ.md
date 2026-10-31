@@ -112,7 +112,7 @@ No.  A download leaves a file of yours alone.
 
 ### How do I fill in the missing media?
 
-Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
+Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
 
 ### Can I record my own videos?
 
@@ -132,7 +132,7 @@ They say whose file fills a slot.  **This table** is a file named for one table,
 
 ### Which browser does the frontend need?
 
-The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.**Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
+The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
 
 ## Playing
 
@@ -206,9 +206,9 @@ On [Jobs](Jobs), which lists what has run on this device and how each went, and 
 
 There is none.  A change saves as you make it: a text field when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-### What do Restart needed and Reopen needed mean?
+### What do Restart needed and Frontend restart needed mean?
 
-The setting is saved but has not taken effect yet.  **Restart needed** waits for VPinFE to restart, and **Reopen needed** waits for the frontend windows to reopen.  The tag goes when the change has taken effect, or when you change the setting back.
+The setting is saved but has not taken effect yet.  **Restart needed** waits for VPinFE to restart, and **Frontend restart needed** waits for the Frontend to restart.  The tag goes when the change has taken effect, or when you change the setting back.
 
 ### Which ports does VPinFE use?
 

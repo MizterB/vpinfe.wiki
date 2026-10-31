@@ -10,7 +10,7 @@ Open on a different collection, show a picture where a video plays, take the qui
 
 ![Settings > Frontend > Behaviors with its four groups of settings](images/settings-frontend-behaviors.png)
 
-Every setting on these pages saves as you change it.  Several take effect only when the frontend windows reopen or VPinFE restarts, and once you have changed one it carries a **Reopen needed** or **Restart needed** tag, as [Settings](Settings) describes.
+Every setting on these pages saves as you change it.  Several take effect only when the frontend windows reopen or VPinFE restarts, and once you have changed one it carries a **Frontend restart needed** or **Restart needed** tag, as [Settings](Settings) describes.
 
 ## Presentation
 
@@ -102,7 +102,7 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 
 ## When something looks wrong
 
-- A change has not happened.  Look for **Reopen needed** or **Restart needed** beside it.
+- A change has not happened.  Look for **Frontend restart needed** or **Restart needed** beside it.
 - The frontend opens on **All Games** and not the collection chosen.  The collection was deleted, or its name no longer matches.  Choose another under **Open On**.
 - A screen shows a picture and not a video.  Its media priority is **Image**, or the game has no video, or that kind of media is switched off under **Media** in [Settings-Library](Settings-Library).
 - A source shows a chip.  Hover it for the reason.

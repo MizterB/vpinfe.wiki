@@ -216,7 +216,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 |---|---|---|---|
 | **Browser Program** | `chromium.path` | empty | The browser the frontend's windows open in. |
 | **Default Options** | `chromium.defaults` | `true` | Full screen, autoplay, no Chrome prompts. Off leaves only what positions a window. |
-| **Leave Out** | `chromium.options_exclude` | empty | Built-in options to drop, named without their value. |
+| **Skip** | `chromium.options_exclude` | empty | Built-in options to drop, named without their value. |
 | **Additional Options** | `chromium.options` | empty | Added after the defaults. Where one sets the same option, yours is used. For example, --ozone-platform=x11. |
 
 ## Settings no page offers

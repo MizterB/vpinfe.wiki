@@ -7,7 +7,7 @@ Two come with VPinFE.  Both are on from the start, and neither needs setting up.
 - VPinPlay shows the games other players rate and play, under **Community** in the Manager, VPinFE's library and settings pages, so you can find something good to play next.  When you turn **Share** on for a player, VPinPlay sends that player's plays, ratings and high scores to its online service, and until then it sends nothing.  [Community](Community) and [Players](Players) cover it.
 - Library Importer imports your library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, and shows you what it will do before it does anything.  [Importing-a-Library](Importing-a-Library) walks through it.
 
-Those are the two so far.You switch each one on or off on its own page, under **Extensions** in [Settings](Settings), and everything it added is removed when you switch it off.
+Those are the two so far.  You switch each one on or off on its own page, under **Extensions** in [Settings](Settings), and everything it added is removed when you switch it off.
 
 The catch is that an extension runs inside VPinFE with the same access VPinFE has.  It can read and change files, start other programs and reach the internet.  So VPinFE asks first.  The two that come with VPinFE are part of the project, so they just run.  Any other extension stays off until you accept it, and before you do, VPinFE shows you what its author says it needs.  VPinFE cannot check that the extension sticks to that list, so add one only if you trust where it came from.
 
@@ -43,7 +43,8 @@ It does not run yet.  A row under **Needs You** on [Overview](Overview) says the
 
 Every extension except the two that come with VPinFE is marked Unofficial, and stays off until you accept it.  Themes that do not come from the official VPinFE Theme List work the same way, as [Themes](Themes) describes.
 
-1. Open its page.  A **Not Accepted** chip is beside the name, and a block under the header says the extension is waiting for you to accept it.  Its author and version are under the name, and **About** says where it came from.2. Read **Reported Capabilities** in **About**, which [below](#reported-capabilities) explains.  Accept only an extension you trust.
+1. Open its page.  A **Not Accepted** chip is beside the name, and a block under the header says the extension is waiting for you to accept it.  Its author and version are under the name, and **About** says where it came from.
+2. Read **Reported Capabilities** in **About**, which [below](#reported-capabilities) explains.  Accept only an extension you trust.
 3. Choose **Accept** on the page.  A window asks you to confirm.  It shows the extension's author, version, source and the folder VPinFE found it in, and the same list, headed **Reported Capabilities**.  **A Remote Can Open** lists anything it puts in front of a phone running [The-Remote](The-Remote).
 4. Choose **Accept** in the window.  The extension starts.
 

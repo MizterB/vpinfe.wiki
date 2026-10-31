@@ -6,7 +6,6 @@ A _table_ is one Visual Pinball file for a game, usually a `.vpx` in the game's 
 - Whether a newer version is out
 - Whether the ROM is installed
 - Which launcher, the program that starts a table, plays it
-- Whether the community has a script fix for it
 
 A game with a desktop build and a VR build has two rows here and one on [Games](Games), so use Games for anything about the game itself, such as its rating, its match or its media.
 
@@ -39,26 +38,24 @@ The columns menu groups them as **Game**, **Table**, **In this library**, **Asse
 - **Settings** counts what the table's settings file changes, such as "2 of its own" or "1 from This Game".  Its filter keeps **Has Settings of Its Own**, **Point of View**, **From This Game** or **Same as All Tables**, and **Own Settings** shows them as chips.  A click on either opens the panel at **Settings**.
 - **Default Table** reads **Automatic** on the table the frontend plays because it is the newest you added, and **Locked** on one you chose.  A game with one table is blank.
 - **Hidden** is checked where the frontend does not offer the table, and **Missing** where the file is not on disk.
-- **Script Fix** reads **Has a Fix** where the community has a script fix for the table.  It is blank until the daily check has run, and is under **Table** in the columns menu.
 - **File** is the table file, last and widest.
 
 The **Assets** view has a column for each kind of file a table can hold of its own: **B2S**, **Table INI**, **Table Script**, **Point of View** and **Score View Layout**.  Only the kinds your library collects are listed.  A solid mark is a file named for this table, a hollow mark is one the whole game shares, and no mark means none.  The filter offers **This table**, **This game**, **Stand-in** and **Missing**.  [Media](Media) explains those four words, and [Assets](Assets) what each kind is.
 
-The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the script** or **Not used**, and **Not parsed yet** until the scan reaches that table.
+The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the Script** or **Not used**, and **Not Parsed Yet** until the scan reaches that table.
 
 Rearrange the columns and filters and keep the result as a view of your own with **Save As…**, which [Grids-and-Panels](Grids-and-Panels) covers.
 
 ## Lines above the grid
 
-Up to three notices can show above the grid.
+Up to two notices can show above the grid.
 
 - The metadata line, the same as on [Games](Games).  It names the games VPinFE could not read or write and the games on an older format, and **Show** opens [Overview](Overview), where **Needs You** lists them.
 - "{count} games have no table".  A game with no table has no row here, because this grid lists files.  **Show** opens [Games](Games) on **No Tables**, and a game added from [Discovery](Discovery) starts there.
-- The script fix notice, below.
 
 ## Which table does a game play?
 
-A game with several tables offers one to the frontend.  VPinFE picks the newest you added and marks it **Automatic**.  Choose **Make Default** on another to change it, and **Lock to this table** to stop a newer one you add later from taking over.**Unlock: VPinFE picks the newest** hands it back.
+A game with several tables offers one to the frontend.  VPinFE picks the newest you added and marks it **Automatic**.  Choose **Make Default** on another to change it, and **Lock to this table** to stop a newer one you add later from taking over.  **Unlock: VPinFE picks the newest** hands it back.
 
 Right-click a row for the menu, or select rows and use the menu in the foot.  The heading names the game and table.
 
@@ -82,20 +79,6 @@ A table that plays from outside the game folder can be copied in from its row in
 ## Is there a newer version?
 
 Choose **Updates**.  Every row is a table the spreadsheet lists a newer version of.  Open one and the first block in **Table** says "VPS lists {theirs}, up from {ours} when this table was tied".  **Update...** beside it opens "Get {theirs}", with a link to the release's page.  Download the file there and drop it on the dialog or choose it on your device, and [Adding-Tables](Adding-Tables#replace-or-keep-both) shows what the swap will do before it happens.  The table keeps its plays, rating and collections, and the old file is kept in [Backups](Backups).  A table kept outside the game's folder has a link to the release's page in place of **Update...**.  **Update** stays blank for a table that is not matched to the spreadsheet, so a blank everywhere means the games are unmatched.  Match them on [Games](Games).
-
-## Script fixes
-
-The community publishes script fixes that let a table run under Standalone, which is Visual Pinball Standalone, the build that runs on Linux and macOS.  A fix is a `.vbs` the launcher runs in place of the script inside the table, the same kind of file **Extract Script** makes.  VPinFE matches a fix to the script a table really runs and not to its name, so you are only offered a fix that fits.
-
-Once a day, in the background, VPinFE asks the community index whether it has fixes for your tables and keeps the answer.  This page reads the kept answer and goes online for nothing.  The check has a switch of its own under **Settings > Library > Discovery**, and with it off nothing is offered.  It checks one table of each game, the one the game starts.  A table whose script nothing has read yet has nothing to match and is not counted as checked.  If the index cannot be reached, or no table has been read yet, the last answer stands and VPinFE tries again within the hour.
-
-When the check finds fixes, a notice shows above the grid, such as "3 of 40 can take a published fix: Attack from Mars, Medieval Madness, Twilight Zone", with **Show** and **Download**.  It names the first three, then "and more".  With none found there is no notice.
-
-**Show** opens Tables on the tables with a fix, one row per game.  Clear the **Script Fix** filter to see the whole list again.  **Download** asks "Download fixes for 3 tables?" first, then runs as a job named **Table Script Fixes** in [Jobs](Jobs).  It downloads for the games the check offered and no others, saves each fix as a `.vbs` beside its table, and leaves a table that already has one alone.  A game whose folder cannot be written is skipped, and the job says so.
-
-Once the download starts, the notice is hidden.  When the job ends, VPinFE counts the tables again from the index it already holds, so the tables just fixed drop out.  To take a fix for a table that runs its own `.vbs`, use **Delete Script** on it first and wait for the next daily check.  **Delete Script** on a fixed table also undoes the fix.
-
-[Discovery](Discovery) shows the tables with a fix on its **Updates for Your Games** shelf, with **Fetch Script Fix** on each.
 
 ## The panel
 
@@ -129,6 +112,7 @@ At the top, a block lists what is wrong with this table, one line each, and an e
 Below it: **VPS Match** shows what the table is matched to, or **Not matched** with **Match to VPS...**.  **Table File** has the **Filename**, **Version**, **Author** and a **Hash**, and a **Path** for a table outside your library folders.  **Features** has a chip for each add-on, green where the script uses it.  **Yours** has a **Table Rating** and **Tags** of the table's own.  **Launch** answers whether it will run: **Will run** reads **Ready** when the file is on disk and any ROM it names is installed, **Blocked** when not, and **Unknown** before it has been read.
 
 If a table is **Blocked** on a ROM, use **Add** beside it, or open **Assets**, and it becomes **Ready** once the file is there.  If **ROM State** is **Unknown** across the board, set a Visual Pinball X in [Setup](Setup).
+
 ### Settings
 
 **Launcher** starts on the one that plays the table.  A table that picked its own shows a dot and a clear button, and clearing it reverts to the default.  [Launchers](Launchers) covers adding one.  **Clear NVRAM on Exit** removes the machine's NVRAM file each time the table exits.

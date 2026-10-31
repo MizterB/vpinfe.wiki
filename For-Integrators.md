@@ -136,7 +136,7 @@ The state folder carries the identity of the install it came from, so a copied f
 
 ## Browser options and log lines
 
-**Additional Options** is the setting `chromium.options`, and **Leave Out** is `chromium.options_exclude`.  **Use XWayland** adds `--ozone-platform=x11` to the options.  Two lines in the log are worth searching for:
+**Additional Options** is the setting `chromium.options`, and **Skip** is `chromium.options_exclude`.  **Use XWayland** adds `--ozone-platform=x11` to the options.  Two lines in the log are worth searching for:
 
 - `Ignoring invalid chromium.options value: No closing quotation` is a quote that never closes.
 - `Chromium binary not found:` is a **Browser Program** path that does not exist.

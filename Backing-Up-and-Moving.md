@@ -27,6 +27,7 @@ On [Backups](Backups), open the plus menu and choose **Back Up Now...**.  Pick *
 - **VPinFE's records** keeps settings, collections, tags, players and devices.
 - **A launcher's settings file** keeps one launcher's settings.  It appears once a launcher exists.
 - **Everything** keeps all of them.  If you only do one, do this one.
+
 **Name** is filled in for you and can be changed.  **Note** is optional, and is the place for "before the move".  Press **Back Up**.  One press makes one backup, one zip and one row on the page.  A game's panel and the Games menu offer **Back Up Now...** for just that game.
 
 VPinFE never deletes a backup you make to free room, and you can edit its **Note** later.  Copies VPinFE makes on its own, before an upgrade or an edit, are kept differently: [Backups](Backups) says how.
@@ -57,7 +58,7 @@ A folder that is missing or cannot be written to is refused, so a share that is 
 6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore replaced the paths you added with the ones the old device had.  Set them to where the folders are on this device.
 7. Reinstall your themes on [Themes](Themes).  If you made your own themes, extensions or player pictures, copy those folders over from the old config folder.
 
-The new device is a new install.  It has an identity of its own, because the state folder does not travel, and the devices list restored from a backup keeps this device's own entry.Do not copy the state folder to make it the same install twice.
+The new device is a new install.  It has an identity of its own, because the state folder does not travel, and the devices list restored from a backup keeps this device's own entry.  Do not copy the state folder to make it the same install twice.
 
 ### Between devices of the same kind
 

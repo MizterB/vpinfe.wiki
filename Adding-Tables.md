@@ -9,6 +9,7 @@ A downloaded table is usually a `.vpx` alone, or a zip with the table and its ex
 ## Drop it on the Manager
 
 Drop the file, or the folder it came in, on the Manager.  Try this first, since nothing is written until you have seen the plan.
+
 What you drop it on decides where it goes:
 
 - Anywhere off a row, such as the empty space of a grid, it makes a new game.
@@ -62,7 +63,7 @@ Use this when you have the table file but want to say which game it belongs to, 
 ![the Add a Table dialog with its three tabs](images/adding-add-table.png)
 
 - **Upload** takes a table dropped on it, or **Choose Files** or **Choose a Folder** on the device you are using.  Its extras can be added with it: the dialog says so, "Its backglass, INI, script and point of view can be added with it".  What you send goes through the same plan as a drop.
-- The tab named for the device VPinFE runs on browses that device's folders.  Use it when the table is already on that device, or on a share it can see.  It has two ways to take the file:
+- The tab named for the device VPinFE runs on browses that device's folders: **This Device** when you are on it, **On** and its name from another device.  It opens where the last table came from, with **Last Used** and **Downloads** under **Places**.  Use it when the table is already on that device, or on a share it can see.  It has two ways to take the file:
   - **Copy Into This Game** puts the file in the game's folder, so the game is complete on its own.  It moves, backs up and exports as one folder.
   - **Use It Where It Is** plays the file from where it is, on a share, another drive, or one file two games use.  It won't play while that place is away, and it doesn't travel with the game.
 - **Without a File** is for a game whose program starts it from an ID rather than a file, such as a MAME ROM name or a store's game ID.  Give the ID, choose the launcher if more than one can use it, and press **Add**.  The ID is only checked when you play.  With no launcher that plays from an ID, the tab says so and offers **Add a Launcher…**, which opens [Launchers](Launchers).

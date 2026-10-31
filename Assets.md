@@ -20,12 +20,14 @@ The other four belong to the folder as a whole and have no name to match, so a r
 
 - **PUP Pack** is a folder of PinUP Player screens and videos for the table.
 - **Alt Color** is colorized DMD files, in two forms that **Settings > Library > Assets** lists as **Serum Color** and **VNI/PAL Color**.
-- **Alt Sound** is replacement sounds for a table that runs a ROM.
+- **AltSound** is replacement sounds for a table that runs a ROM.
 - **Music** is the music files.
 
 Folder kinds can be added, replaced and removed.  Only the four named text files open in the editor.
 
-Supporting files of other kinds, such as a ROM, a table patch or the author's notes, belong to a game and not to this list.  A game's own panel in [Games](Games) shows them, and the **Assets** view of the Games grid has a column for each folder kind, checked where a game has one.
+A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.  A ROM's card lists the tables that read it under **Details**, directly or as the parent set a clone names, and a quiet **Unused** chip marks one that no table reads.  **Add** takes several files at once, **Replace** keeps the new file's own name, because that is how a table finds its ROM, and **Remove** asks first when a table still reads the file.  A ROM a table wants and the folder lacks stays under **This Table** as **Not Installed**, with **Add**, and reads **Unknown** where VPinFE could not check.  Files in the folder that are not zips are not listed.
+
+Supporting files of other kinds, such as a table patch or the author's notes, belong to a game and not to this list.  A game's own panel in [Games](Games) shows them, and the **Assets** view of the Games grid has a column for each folder kind, checked where a game has one.
 
 **Settings > Library > Assets** switches kinds off for a library that does not collect them, so an all-EM library does not carry rows of missing backglasses it never wanted.  It has a switch for each kind here, with **Alt Color** split into **Serum Color** and **VNI/PAL Color**.  Five more switches cover files that show as columns and in a game's own panel instead: **ROM**, **Table Patch**, **Author's Notes**, **Metadata** and **Media**.  A kind that is off is not shown or counted, and its files stay where they are.  [Settings-Library](Settings-Library) covers the page.
 
@@ -46,10 +48,10 @@ After **Name** and **Kind**, each view shows:
 
 | View | Columns |
 |---|---|
-| **Have** | **Path**, **Source**, **Used by**, **Unused reason** |
-| **Missing** | **Unused reason** |
-| **Orphans** | **Path**, **Unused reason** |
-| **Unused** | **Path**, **Used by**, **Unused reason** |
+| **Have** | **Path**, **Source**, **Used by**, **In Use** |
+| **Missing** | **In Use** |
+| **Orphans** | **Path**, **In Use** |
+| **Unused** | **Path**, **Used by**, **In Use** |
 | **Sources** | **Path**, **Source**, **Used by**, **VPS Match**, sorted by **Source** and then **Name** |
 | **Everything** | every column |
 
@@ -57,7 +59,7 @@ After **Name** and **Kind**, each view shows:
 
 An orphan names a table the folder no longer has, so nothing will ever look for it and it is dead.  An unused file is named correctly but something more specific wins, such as a folder-named script when the table also carries its own.  A **Point of View** named for the folder is unused for every table, because Visual Pinball never looks for it, and **Choose Tables...** on it, which gives it to the tables you pick, is the way to make it work.  Removing an unused file gives up a fallback, so look before you clear it.
 
-When a game shows a file and the table does not use it, look at **Used by**: 0 and a reason of **Unused** means something more specific wins.
+When a game shows a file and the table does not use it, look at **Used by**: 0 and a reading of **Unused** under **In Use** means something more specific wins.
 
 ### The columns
 
@@ -67,13 +69,13 @@ A row is one file, or one gap where a file should be.  The columns sit in three 
 - **Scope** is **Game** when every table of the game can use the file, and **Table** when it is named for a single table.  A file for one table beats the game's.
 - **Kind** says what the file is for.  A **Not saved** mark appears here while an editor holds changes you have not saved.
 - **Used by** is how many of the game's tables load the file.  0 means nothing loads it, and blank means there is no file.
-- **Unused reason** is blank while the file is the one used.  **Missing** means no file at all.  **Orphan** means it is named for a table that is not here.  **Unused** means it is correctly named and nothing resolves to it.
+- **In Use** says whether the file is the one used, and reads **In Use** while it is.  **Missing** means no file at all.  **Orphan** means it is named for a table that is not here.  **Unused** means it is correctly named and nothing resolves to it.
 - **Path** is where the file sits, relative to the game folder.
 - **Source** says who put the file here, as far as anything recorded it, and **Unknown** where nothing did.
 - **VPS Match** is the Virtual Pinball Spreadsheet file this is, and is blank until someone has said.
 - **Manufacturer** and **Year** are the game's, for sorting and filtering.  **Manufacturer** filters by checkbox, as on [Games](Games), and **Year** sorts as a number with a blank year last.
 
-The funnel on a header filters by that column: **Scope**, **Kind**, **Unused reason** and **Source** offer their values as a list, and **Name** and **Path** take what you type.  Sorting, pinning, moving columns and the columns menu work as [Grids-and-Panels](Grids-and-Panels) describes.
+The funnel on a header filters by that column: **Scope**, **Kind**, **In Use** and **Source** offer their values as a list, and **Name** and **Path** take what you type.  Sorting, pinning, moving columns and the columns menu work as [Grids-and-Panels](Grids-and-Panels) describes.
 
 The foot counts the files and the gaps, or how many the view, a filter or the search leaves showing, or how many rows you have checked.  A menu beside the count appears when rows are checked and acts on all of them.  The button at the end rereads the library folders.  Use it after copying files in yourself, because they do not appear until you do.
 
@@ -85,8 +87,11 @@ Select a row and the panel shows the file.  Use the arrows at the top to move to
 
 - The file's name, with a copy button for its full path.  Hover for the path on disk.
 - A line under it with the file's format, its size and when it changed, such as "DIRECTB2S · 60.8 MB · 22 Jul 2026".  For a folder it says how many files are in it.
-- A sentence saying who uses it: "Only this table uses it", "Every table in this game uses it", "Used by the tables that have no file of their own" where some tables carry their own, or what is wrong with it: "Named for a table this folder does not have, so nothing can use it", "Launchers read this kind only when it is named for a table".
+- A chip beside the name saying whose file it is, **This Game** or **This Table**.
+- A sentence under it only where something needs saying: that some of the game's tables read another file, or what is wrong with the file, such as "Named for a table this folder does not have, so nothing can use it" or "Launchers read this kind only when it is named for a table".
 - **Source: {name}** where something recorded where the file came from, and a link to its page when there is one.
+- The VPS release the file is matched to, or "Not matched", and a **Match to VPS** button to say which one it is.  A match made for a ROM is kept under the ROM's own file name.
+- A thin line, then **Details**: size, and for a backglass, a script or a ROM, the facts that go with it.  The line is drawn only where there is a file.
 
 ### Add, Replace, Remove and Delete
 

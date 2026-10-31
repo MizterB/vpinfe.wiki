@@ -11,7 +11,6 @@ You start VPinFE with no options and it opens as usual.  Add one of these on the
 | `--listunknown` | List the games in your library that VPinFE cannot match to the Virtual Pinball Spreadsheet. |
 | `--configdir DIR` | Keep your settings in the folder DIR instead of the usual place for your system, with the cache in DIR/cache, the state in DIR/state and the logs in DIR/logs. Setting VPINFE_CONFIG_DIR to DIR does the same. |
 | `--buildmeta` | Build the .info file, which holds a game's details, in each game folder. |
-| `--vpxpatch` | Write a script fix next to each table that needs one. |
 | `--gamepadtest` | Open the gamepad button tester. |
 | `--headless` | Run VPinFE's servers and services only, with no frontend windows. |
 

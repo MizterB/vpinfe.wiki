@@ -10,7 +10,7 @@ The frontend is a web page, and VPinFE shows it in a web browser it opens for yo
 
 ![Settings > Frontend > Browser with the Video and Audio rows and Effective Options in Breakdown view](images/settings-browser.png)
 
-Most installs never touch it.The note at the top says that wrong flags stop the frontend starting.  A change takes effect when the windows reopen, and nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
+Most installs never touch it.  The note at the top says that wrong flags stop the frontend starting.  A change takes effect when the windows reopen, and nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
 
 ## Do the videos play
 
@@ -116,9 +116,9 @@ Whether defaults are on or off, each window is started with the flags that put i
 
 ### Leave Out
 
-**Leave Out** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
+**Skip** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
 
-When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.If that is not the cause, remove `--kiosk` from the list so it is used again.
+When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not the cause, remove `--kiosk` from the list so it is used again.
 
 The other reason is a flag that does not suit your hardware, such as `--ignore-gpu-blocklist` on a card that misbehaves with it.  Leave out the one you suspect and leave everything else alone.
 
@@ -157,7 +157,7 @@ The page checks the quoting and the window flags.  Chrome decides the rest, and 
 - A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
 - A path that does not exist is logged as "Chromium binary not found:", and the page says "VPinFE found no browser".
 
-When a window will not come up, return the page to a known state: clear **Additional Options**, turn **Default Options** on and clear **Leave Out**.  Close and reopen the frontend.  Then add your changes one at a time.The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
+When a window will not come up, return the page to a known state: clear **Additional Options**, turn **Default Options** on and clear **Skip**.  Close and reopen the frontend.  Then add your changes one at a time.  The frontend logs "Frontend browser:" once per browser and state, with a warning when there is a problem.  See [Logs](Logs).
 
 ## When something looks wrong
 
@@ -165,21 +165,22 @@ When a window will not come up, return the page to a known state: clear **Additi
 - The chips stay gray for a long time.  The frontend has not opened since the browser changed, or it opened and could not report.  Open the frontend.
 - The page says "Most shared videos won't play in this browser".  The videos on your tables cannot play.  Use Chrome, or record in VP9.
 - A flag you added does nothing.  Look for "Replaced by yours" and "Yours" in the breakdown.  If yours is `--disable-features`, it is folded into the VPinFE line.  If Chrome ignores it, the page cannot see that.
-- A flag you left out is still there.  **Leave Out** removes defaults by name and does not touch the always-present flags or flags you added.
-- **Leave Out** will not take a choice.  **Default Options** is off.
+- A flag you left out is still there.  **Skip** removes defaults by name and does not touch the always-present flags or flags you added.
+- **Skip** will not take a choice.  **Default Options** is off.
 - A window opens on the wrong screen or at the wrong size.  Look for "Replaces what positions each window" and remove the option it names.
-- Function keys or focus act strangely on Linux.  See **Leave Out** above, and [Troubleshooting](Troubleshooting).
+- Function keys or focus act strangely on Linux.  See **Skip** above, and [Troubleshooting](Troubleshooting).
 
 ## Less common cases
 
 - On **Video** and **Audio**: if the page says "Could not read what the browser plays", the Manager could not get the report from VPinFE.  Look in [Logs](Logs).
 - On **Browser Program**:
-  - On Linux, a Chromium that came from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  Set **Browser Program** to the Chrome you want.  - When VPinFE finds no browser, the field reads "Not found".  Hover it for what to do.  A slim build has no browser of its own.
+  - On Linux, a Chromium that came from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  Set **Browser Program** to the Chrome you want.
+  - When VPinFE finds no browser, the field reads "Not found".  Hover it for what to do.  A slim build has no browser of its own.
   - If a path you type has nothing there, VPinFE does not look elsewhere: the page says "VPinFE found no browser" and the log says the path was not found.
-- On **Leave Out**:
+- On **Skip**:
   - Leaving out `--disable-features` removes the whole long line, not one of the three features in it.  To drop one feature, leave the line out and add your own with the features you want.
   - If the saved list holds a flag VPinFE does not have, the picker keeps it labeled "{option} (not a VPinFE option)", so you can see it and remove it.
 - On **Additional Options**:
   - An added `--disable-features` is handled differently from the rest.  Chrome keeps only the last of them, so an added one would wipe out the defaults' list.  VPinFE adds your features to its own line instead, and marks them "Yours" in the breakdown.  If **Default Options** is off, or `--disable-features` is left out, your line is used as written.  An added `--enable-features` is a plain added option.
   - An added option with the same name as a flag that positions a window replaces it, and the page says so: "Replaces what positions each window: {options}".  A window in a place of your choosing instead of the one set up in Displays can break the layout, so treat that line as a prompt to check.
-  - A quote that is never closed makes none of the added options usable.  The page says "Unmatched quote - none of these are used".  The defaults are unaffected, and the frontend starts anyway.  The message in the log names which setting the bad value came from, **Additional Options** or **Leave Out**.
+  - A quote that is never closed makes none of the added options usable.  The page says "Unmatched quote - none of these are used".  The defaults are unaffected, and the frontend starts anyway.  The message in the log names which setting the bad value came from, **Additional Options** or **Skip**.

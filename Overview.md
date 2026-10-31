@@ -29,6 +29,7 @@ The row holds the games before the one on the card.  With more than one Player o
 ## Needs You
 
 Each row has an icon, a name and a count in its own unit: games, tables, folders or recordings.  A row only appears while it has something to say, so a short list is a good sign.
+
 The rows are under a heading for whoever raised them.  **Library** holds what is wrong with your games, and **This Device** holds what is wrong with the device, such as a launcher that cannot start a table, an update or a recording waiting.  An extension that asks for something has a heading of its own, named for it.  A group with nothing to say has no heading.  The heading with the costliest row comes first.
 
 Inside a heading the rows come in the order of what leaving them costs, and the icon's color says the same: red for something that stops play, amber for something missing, blue for something ready for you, and gray for tidy-up.
@@ -39,6 +40,7 @@ Inside a heading the rows come in the order of what leaving them costs, and the 
 | **No Working Launcher** | No count.  Shows when this device runs the frontend and the launcher it would use has no program set, or none that can start a table | [Launchers](Launchers) |
 | **Unreadable Folder** | Game folders whose metadata file cannot be read | A list of the folders and why each failed, headed **Unreadable Folders** |
 | **Could Not Save** | Games whose metadata file could not be written, so what you changed lasts only until VPinFE restarts | A list of the folders and why each failed |
+| **Settings Left Behind** | Settings an upgrade left where their program no longer reads them | [Launchers](Launchers#settings-left-behind), on the first launcher that has some |
 | **Unmatched** | Games with no Virtual Pinball Spreadsheet match | [Games](Games), on the games whose **VPS Match** is unmatched |
 | **No Tables** | Games with no table, such as ones added from [Discovery](Discovery), or whose last table was removed | [Games](Games), on the **No Tables** view |
 | **No Playfield** | Games with no playfield picture | [Games](Games), on the games whose **Playfield** is **Missing** |

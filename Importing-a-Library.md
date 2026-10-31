@@ -76,7 +76,8 @@ A switch for each thing found, with the number of games it comes with: **ROMs**,
 
 This page appears when there are table files to carry.
 
-- **Copy them** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.- **Move them** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page warns "After moving, {source} won't find these tables".
+- **Copy them** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.
+- **Move them** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page warns "After moving, {source} won't find these tables".
 - **Library Folder** is where VPinFE keeps your games, with a folder for each table.  Copy and move both ask for it.  It starts with a suggested folder, says "VPinFE creates it" when the folder is new, and shows the space needed and what is free.  A moved table is not forced into your source's folder.
 
 A folder of loose tables you point at needs no copy.  Each table gets a folder where it lies.
@@ -96,7 +97,7 @@ The last page is the whole import in rows, so read it before you press the butto
 - **Reads As** and **Folder**: what the import took your source to be, and where.
 - A row for each kind of thing, with the folder it reads from or "not being imported", and **Missing ROMs** where tables need one that is not there.
 - **VPS Matching**: how the matching went.  If some games did not match, **Not Matched to VPS** says how many were not found, how many could be two entries, and how many have an entry IPDB disagrees with.
-- **Already Here**: how many existing games are given what they are missing, and how many are left alone.  **Left Out** counts the new ones you did not select.
+- **Already Here**: how many existing games are given what they are missing, and how many are left alone.  **Skipped** counts the new ones you did not select.
 - **How** and **Going Into**: copied, moved or put in a folder where they lie, and where to.  **Space Needed** shows the room.  The import will not start without enough: "Needs {size}, but only {free} is free on {where}".
 - **What Is Imported**: **Games**, **Tables**, **Media Files**, **Backglasses and Settings**, **Games with Play History** and **Matched to VPS**.
 - **Files Not Imported**: the media folders your source has that VPinFE has no slot for, each with how many files.  Pages after the first, and videos in a folder that takes pictures only, are counted here too.

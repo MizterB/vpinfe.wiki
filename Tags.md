@@ -44,8 +44,8 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 | **Games** | How many games carry it |
 | **Tables** | How many tables carry it of their own, apart from their game's |
 | **From** | Filled only when an extension puts the tag on, and named by the extension and its list |
-| **Unused** | Whether the tag is on no game and no table.  Filter by **Unused** or **In use** |
-| **Two Spellings** | Whether another tag is the same word.  Filter by **Two Spellings** or **One spelling** |
+| **Unused** | Whether the tag is on no game and no table.  Filter by **Unused** or **In Use** |
+| **Two Spellings** | Whether another tag is the same word.  Filter by **Two Spellings** or **One Spelling** |
 | **Spelled As** | The word with case and spacing set aside, which is the form two spellings share |
 
 **Unused** and **Two Spellings** are there to filter and sort by, and are hidden until you show them from the columns menu.  **Spelled As** shows in the **Two Spellings** view and is otherwise hidden.  Click a header to sort and use the funnel to filter, as on every list.

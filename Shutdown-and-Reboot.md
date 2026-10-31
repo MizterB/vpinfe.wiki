@@ -8,7 +8,7 @@ You want to turn the VPinFE device off after a night's play, restart it when som
 
 - On the VPinFE device, open **Menu**.  **Shutdown** powers the device off and **Quit** closes VPinFE and leaves the device on.  [The-Frontend](The-Frontend) describes the menu and [Controls](Controls) lists the keys.
 - From another room, open the Manager on another device at the VPinFE device's address, then use the power icon at the foot of the left menu.  It offers **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off**.  The Main Menu has no reboot, so this is the way to get one.
-- From the Remote, the red **Quit VPinFE** button on **Control** closes VPinFE.  The Remote cannot power the device off.  [The-Remote](The-Remote) covers it.
+- From the Remote, **Quit VPinFE** in the three-dot menu closes VPinFE, and **Power off** under **The Device** turns the device off.  Both are there for a browser signed in to the Manager, not for a mobile device that joined with the Remote code.  [The-Remote](The-Remote) covers it.
 
 Close the table first if one is running.  The next section says why.
 
@@ -25,11 +25,11 @@ A running table also owns the VPinFE device's buttons.  While it is up, **Menu**
 The icon at the foot of the left menu has the tooltip "Power".  Its menu is headed by the name of this install and acts on the install that serves the Manager.  Open the Manager from another device at the VPinFE device's address and the icon is the VPinFE device's.
 
 - **Restart VPinFE** closes and starts VPinFE again, and the Manager follows it back up, even to a new port.
-- **Reopen the Frontend Windows** closes and reopens the frontend's screens without restarting anything else.  A headless install leaves this one out.
+- **Restart the Frontend** closes and opens the frontend's screens again without restarting anything else.  **Open the Frontend** and **Close the Frontend** do either half of it, and whichever does not apply is left out, so a headless install shows **Open the Frontend** until you open the windows.
 - **Quit VPinFE** closes VPinFE, and it has to be started again manually.
 - **Reboot** and **Power off**, under a rule and in red, act on the whole device.  **Power off** needs switching on again manually.
 
-The Manager asks first before all of these except reopening the windows, with a question that names the entry and the device and a **Cancel**.  If you have the page open on another device, every other window shows a notice that the device is going, so nobody is left clicking at a dead page.  The icon is missing if the install can do none of these.
+The Manager asks first before all of these except restarting the Frontend, with a question that names the entry and the device and a **Cancel**.  If you have the page open on another device, every other window shows a notice that the device is going, so nobody is left clicking at a dead page.  The icon is missing if the install can do none of these.
 
 [The-Manager](The-Manager) describes the rest of the left menu.
 
@@ -41,7 +41,7 @@ The Manager asks first before all of these except reopening the windows, with a 
 
 The Manager always asks before **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off**.  The frontend's own menu only asks if you tell it to.
 
-**Ask Before Quitting or Powering Off**, under **Settings > Frontend > Behaviors**, makes the frontend ask before **Shutdown** or **Quit** in the Main Menu, and before the **Quit** keys and the Remote's button.  It is off by default, so **Shutdown** powers the device off at once.  If other people can press its buttons, turn it on.When it asks, **Select** says yes and **Back** says no, on the VPinFE device's buttons and on the Remote.
+**Ask Before Quitting or Powering Off**, under **Settings > Frontend > Behaviors**, makes the frontend ask before **Shutdown** or **Quit** in the Main Menu, and before the **Quit** keys and the Remote's button.  It is off by default, so **Shutdown** powers the device off at once.  If other people can press its buttons, turn it on.  When it asks, **Select** says yes and **Back** says no, on the VPinFE device's buttons and on the Remote.
 
 **Hide Quit from the Main Menu**, in the same place, takes **Quit** out of the menu.  **Shutdown** stays, and the Esc, Q and controller bindings for **Quit** still work.  It keeps a visitor from closing VPinFE, not from powering the device off.
 
@@ -57,10 +57,10 @@ To turn off the room lights or another device along with VPinFE, put a command i
 - **Reboot** works and **Power off** does not, or the other way round.  The system treats them as separate permissions.
 - **Shutdown** powered off with no question.  **Ask Before Quitting or Powering Off** is off.
 - The Main Menu has no **Quit**.  **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.
-- The Remote has no **Quit VPinFE** button.  While a table is up, **Control** shows the playing card with **Quit Table** instead, and while the frontend windows are closed it says the frontend is closed.  Close the table, or reopen the windows from [Devices](Devices), and the button is back.
+- The Remote's three-dot menu has no **Quit VPinFE**.  A mobile device that joined with the Remote code can only close the table, with **Quit Table** on **Now**.  Open the Remote from a browser signed in to the Manager and the entry is there.
 - The Remote's **Quit VPinFE** seems to do nothing.  The question is on the VPinFE device's screen, waiting for **Select** or **Back**, which work on the Remote too.
 - There is no power icon in the Manager.  This install cannot do any of the entries.
-- There is no **Reopen the Frontend Windows**.  The install is headless and has no windows.
+- There is no **Restart the Frontend** until the windows are open.  The install is headless and starts with no windows, and **Open the Frontend** opens them.
 - A game's play was not counted after a power off with a table up.  Close the table first next time.
 - The Manager says a device could not do it.  The request failed, usually because the device could not be reached, and the reason is beneath.
 - You want to know who asked.  Open [Logs](Logs) and look for a line such as "Power off, asked for by frontend".  The name after "by" says what asked, such as the frontend, the API or a signal.

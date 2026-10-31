@@ -109,7 +109,7 @@ Each switch is a check that looks for a gap across the library, and a check left
 | Game Folders | **Games With No Tables** | A game has no table file.  "Drop a table file on the game, or search for one on Virtual Pinball Spreadsheet". |
 | Game Folders | **Older Format** | A game's info file was written by an older VPinFE.  Overview offers **Upgrade** beside it. |
 | Matching | **Unmatched Games** | A game has no Virtual Pinball Spreadsheet match, so "its data is not applied to these games". |
-| Matching | **Tables With No Release Picked** | A table of a game on the Virtual Pinball Spreadsheet has no release picked, so VPinFE cannot tell when it is updated. |
+| Matching | **Tables With No VPS Release Matched** | A table of a game on the Virtual Pinball Spreadsheet has no release picked, so VPinFE cannot tell when it is updated. |
 | Matching | **Games With No Year** | A game has no year, so sorting and filtering by year place it arbitrarily. |
 | Media | **Games With No Playfield** | A game has no playfield picture, so the frontend has nothing to show on the playfield screen.  **Download Media** is beside it. |
 | Media | **Games With No Backglass** | A game has no backglass picture, so that screen is empty.  **Download Media** is beside it. |
@@ -127,6 +127,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 ## Automatic
 
 **Automatic** is what VPinFE does without being asked.  One is a schedule and four are switches, and none of them removes a game.  Most libraries leave them as they are.
+
 | Setting | Default | What it does |
 |---|---|---|
 | **Reload from Disk** | **Never** | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own.  The choices are **Never**, **Hourly**, **Every 6 Hours** and **Daily**. |
@@ -137,7 +138,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ### Reading the library
 
-**Reload from Disk** is how often the library is read from disk again.  It also reads media and assets, not just tables.  The library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Library scan** under [Jobs](Jobs).
+**Reload from Disk** is how often the library is read from disk again.  It also reads media and assets, not just tables.  The library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Scan the Library** under [Jobs](Jobs).
 
 ### Matching and media
 
@@ -151,7 +152,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ## Discovery
 
-**Discovery** decides what the Home tab of [Discovery](Discovery) shows, and where VPinFE looks online: the Virtual Pinball Spreadsheet, and every place media can be downloaded from.The page has three groups: **Updates**, **Home Shelves** and **Sources**.
+**Discovery** decides what the Home tab of [Discovery](Discovery) shows, and where VPinFE looks online: the Virtual Pinball Spreadsheet, and every place media can be downloaded from.  The page has three groups: **Updates**, **Home Shelves** and **Sources**.
 
 ![Settings > Library > Discovery with the Home Shelves list, one shelf switched off, Reset showing and a shelf's Move menu open](images/settings-library-discovery.png)
 
@@ -192,7 +193,7 @@ With every source off, no download goes online.  [Filling-Media](Filling-Media) 
 - "Last Checked" keeps saying never.  The schedule is **Never**, or the first download has not happened.  Press **Check Now**.  If it says **Could not check**, the spreadsheet host cannot be reached from this device.
 - Details did not change after **Update Game Details** was turned on.  The game is unmatched, its fields already agree with the spreadsheet, or the spreadsheet has not changed since the last copy.
 - A folder shows **Not connected** or **Not answering**.  A share dropped.  Adding a game asks where it goes until it is back.
-- A change has not taken effect.  Look for **Restart needed** or **Reopen needed** beside it.
+- A change has not taken effect.  Look for **Restart needed** or **Frontend restart needed** beside it.
 - A page is missing from Settings.  The pages are there when this device curates a library, and **Folders** is also there on a device that only plays games.  Turn on the **Library** feature under **Features** on **This Device**, as [Settings-This-Device](Settings-This-Device) describes.
 
 ## Less common cases

@@ -35,7 +35,9 @@ Quiet lines under the rows say what will not happen.  A game that is not matched
 **Download Missing Media...** only fills empty slots, and only for games that are matched or have a backglass file.  It never replaces a file you have, and it never guesses a match.
 
 It runs as a job, a task VPinFE works through in the background.  The footer shows it while it works and [Jobs](Jobs) lists it with how many games were filled, unmatched and failed.  Only one fill runs at a time, and a second request waits until the first is done.
-It fills one game at a time, so the time depends on your connection.  A few games take seconds.  A whole library of a few hundred takes a while, and the usual advice is to start it, leave the Manager open or closed as you like, and come back.Closing VPinFE stops the run.  Whatever was downloaded stays, and asking again continues with what is still empty.
+
+It fills one game at a time, so the time depends on your connection.  A few games take seconds.  A whole library of a few hundred takes a while, and the usual advice is to start it, leave the Manager open or closed as you like, and come back.  Closing VPinFE stops the run.  Whatever was downloaded stays, and asking again continues with what is still empty.
+
 If a source is away, the fill skips it, reports it, and fills what it can from the rest.  When it ends, the Manager says how many files arrived and how many failed, or that no media was found.  If some downloads failed, ask again later for the rest.  If the whole job failed, the reason is under the message.
 
 From the Media page the dialog is shorter, a question with **Download Media**.  From Overview it asks about that one kind, and says how many of the games have something available.
@@ -45,7 +47,8 @@ From the Media page the dialog is shorter, a question with **Download Media**.  
 The Manager says why in a notice instead of opening the dialog:
 
 - No online sources are switched on, and no game has a backglass file.  Turn a source on under **Settings > Library > Discovery**, which [Settings-Library](Settings-Library) covers, or make backglass pictures from backglass files.
-- No source has media of that kind for these games.  Sources are searched by the game's VPS match, so this almost always means the games are unmatched.- Nothing selected is missing, from the Media page, when the rows you chose all have files.
+- No source has media of that kind for these games.  Sources are searched by the game's VPS match, so this almost always means the games are unmatched.
+- Nothing selected is missing, from the Media page, when the rows you chose all have files.
 - The check itself failed, and the reason is given.
 
 ## Fill new games on their own
@@ -79,15 +82,17 @@ They are ordered by distance from you, closest first, and each loads only when y
 
 | Tab | What it offers |
 |---|---|
-| **Upload** | A file from the device you are using.  Drop it, or use **Choose a File**. |
+| **Upload** | A file from the device you are using.  Drop it, or use **Choose a File**.  On the device VPinFE runs on, this tab and the device's own files are one tab, **This Device**. |
 | **Backglass File** | The picture made from the game's backglass file, as one candidate, noted where the grill has been cut away.  Only on kinds that can use it. |
 | **Its Games** | Media from one of the games the slot belongs to, for a slot shared by a group, such as a manufacturer's logo. |
-| The device's name | A folder browser on the VPinFE device, for files that are not on yours.  A file that already serves the slot is tagged as such. |
+| **On** and the device's name | A folder browser on the VPinFE device, for files that are not on yours.  Opened from another device it is named for the VPinFE device, so it is clear whose files they are.  A file that already serves the slot is tagged as such. |
 | [**Online**](#the-online-tab) | What every online source has for this game. |
 | **Without a File** | For a table that has no file and starts from an ID. |
 | [**Record**](#record-it) | Record this kind from the table running, on a device that can. |
 
 **Upload** takes one file at a time, and says which extensions the kind accepts.
+
+The folder browser opens in the folder the last file of this kind came from.  **Places** lists it first as **Last Used**, then **Downloads**.  A folder that is gone, such as an unplugged drive, opens at the game's folder and says why.
 
 ### The Online tab
 
@@ -95,11 +100,9 @@ The tab opens on the files found for the game.  Each row shows a picture, the so
 
 On a media slot the tab asks VPinMediaDB and every other source you switched on under **Settings > Library > Discovery**.  On any other slot, such as a table or a ROM, it asks only the sources an extension adds, and shows what each one offers, with a note or a link under it when the source has one.
 
-When the files found are for the wrong game, or the game has no match, press **Search Another Game** under the files.  The view that opens takes the whole dialog and holds the game's name.  Edit it and press Enter to find any game VPS knows.  That fixes a wrong match, and it is also how you borrow media from a mod's parent table.  If nothing matches, it says so.
+The top of the tab says which VPS game this is under **Game on VPS**.  When it is the wrong one, or the game has no match, press **Change Match**.  It opens **Find a Match**, where you type a name, a maker or a year and choose **Match to This** on the right game.  If nothing matches, it says so.  A game with no match shows what VPinFE thinks it is, with **Match** beside it, and the files below wait for a match.
 
-Pick a result and the dialog goes back to the files, headed with that game's name, with **Back To {name}** under the files to return to the game you are filling.  **Back** leaves the search without choosing.
-
-![the Search Another Game view on a wheel slot, holding the game's name with a few results below](images/filling-search-another-game.png)
+Under it the tab lists the files the game has for this slot, headed "You Have" with the kind, and then the others on offer.  Choosing a VPS release marks the next file you bring as that release, and a strip above the tabs says so, with **Change** and **Clear**.
 
 A game with no VPS ID has nothing to look up, and the tab says so, and suggests searching another game to take media from one that has one.  When no source is on, it says so, and when a source has nothing for the game, it names the source.
 
@@ -121,7 +124,7 @@ Some media only exists once you make it: a playfield video, or a picture of a ta
 
 Where the device cannot record at all, the button is gray and hovering says why.  "When recording will not start", below, has the reasons and what fixes each.
 
-Recording runs a real table in real time, so it is the slowest route here.  Allow a minute or two for each game, and start a big batch when you will not be playing.The dialog's **Estimate** gives the figure for your selection.
+Recording runs a real table in real time, so it is the slowest route here.  Allow a minute or two for each game, and start a big batch when you will not be playing.  The dialog's **Estimate** gives the figure for your selection.
 
 ### The dialog
 
@@ -129,7 +132,7 @@ The title says what it is about: one game by name, several games, or the missing
 
 | Section | What it shows |
 |---|---|
-| **Media** | A check box for each kind: **Playfield**, **Playfield Video**, **Backglass**, **Backglass Video**, **DMD**, **DMD Video**, **Topper**, **Topper Video** and **Audio**.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
+| **Media** | A check box for each kind: **Playfield**, **Playfield Video**, **Backglass**, **Backglass Video**, **DMD**, **DMD Video**, **Topper**, **Topper Video** and **Table Audio**.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
 | **Existing Files** | What to do about files already there, below. |
 | A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces. |
 | **Estimate** | How long it will take, in minutes |
@@ -147,6 +150,7 @@ If a table is already running on the device, a notice says a table is running on
 | **Replace Downloaded Media** | Also replaces what VPinFE downloaded, and leaves your own files |
 
 Most people leave **Existing Files** on **Fill Empty Slots**.
+
 The kinds you check are remembered in this browser.
 
 When the choice would replace files, **Record** asks first.  The question lists what is replaced, and says each is copied into [Backups](Backups), then replaced when its recording is placed.  The button is **Record and Replace**.
@@ -247,12 +251,12 @@ Also on **Settings > Library > Media**:
 
 Where VPinFE looks online is **Settings > Library > Discovery**, with a switch for each source.  All of them are used until you turn one off.  **Manufacturer Logos Folder**, where one image per manufacturer lives, named for the manufacturer, is under **Settings > Library > Folders**.  **Thumbnail Cache Max (MB)**, the most disk the Manager's small pictures may use, is under **Settings > VPinFE > Manager**.  [Settings-Library](Settings-Library) and [Settings-Manager](Settings-Manager) cover them.
 
-A picture or video at the wrong angle can be turned from the Media page with **Turn and Keep Copies** or **Turn Without Copies**.
+A picture or video at the wrong angle can be turned from the Media page with **Rotate and Keep Copies** or **Rotate Without Copies**.
 
 ## When something looks wrong
 
 - **Download Missing Media... says nothing is available.**  The games are probably **Unmatched**.  Match them on [Games](Games).
-- "No media found".  The sources have nothing for these games.  Open the slot, choose **Online** and use **Search Another Game**.
+- "No media found".  The sources have nothing for these games.  Open the slot, choose **Online** and use **Change Match**.
 - A source "could not be reached".  The device may be offline, or the source is away.  The fill reports it and fills the rest, so ask again later.
 - Downloaded media does not show.  The notice says when the saved file is not what the view is showing.  Switch to the other view.
 - **Record** is gray.  Hover for the reason.  Usually FFmpeg is missing, or a table is running.

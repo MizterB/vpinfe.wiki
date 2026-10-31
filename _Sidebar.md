@@ -84,6 +84,7 @@
 - [Command Line Options](Command-Line-Options)
 - [File Locations](File-Locations)
 - [Troubleshooting](Troubleshooting)
+- [Getting Help](Getting-Help)
 - [FAQ](FAQ)
 - [Release Notes](Release-Notes)
 

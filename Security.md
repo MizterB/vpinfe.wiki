@@ -24,6 +24,7 @@ A home network needs nothing more.  If other people share yours, these are worth
 - If people can see the VPinFE device's screen, they can read a sign-in code there too.  Set up an authenticator app and switch off the codes on the screen, and only the app signs a browser in.  [Signing-In](Signing-In)
 
 If you are unsure, leave everything as it is.
+
 ## Reaching VPinFE some other way
 
 - To reach VPinFE from outside your home, use a VPN.  [From-Another-Network](From-Another-Network)

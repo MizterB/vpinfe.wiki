@@ -42,6 +42,10 @@ Where this install keeps its things:
 
 [File-Locations](File-Locations) says what is in each.
 
+_Displays And Layout_
+
+What the desktop reports about the screens, beside how VPinFE and Visual Pinball are set to use them.  It names the session, then each screen with its size and position, which part of VPinFE or Visual Pinball sits on it, and any screen the desktop reports that VPinFE did not find.  _Findings_ lists where the two disagree, such as a rotation that was not applied or a screen that is not there.  No finding is not proof that nothing is wrong, because a check with a missing fact says nothing.  [Screens](Screens) covers assigning each window.  The screens are asked of the desktop again after half a minute and when you press **Refresh**, so a screen turned or unplugged while VPinFE runs shows up.  It is part of what **Copy** puts on the clipboard and what a support package holds.
+
 A long path is cut short at the start so its end stays in view, and hovering it shows the whole path.  Each has a **Copy Path** button beside it, which copies that path alone and says "Copied".
 
 ## The three buttons

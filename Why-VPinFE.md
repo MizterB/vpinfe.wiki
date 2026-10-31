@@ -45,7 +45,7 @@ VPinFE connects to the things the hobby already has instead of rebuilding them:
 
 - The Virtual Pinball Spreadsheet gives each game its name, details and update notices.  The folder name is matched to the spreadsheet, and a match you made yourself stays when matching runs again.
 - VPinMediaDB supplies pictures and videos, and anything you added or changed yourself is kept.  [Filling-Media](Filling-Media) shows how.
-- Visual Pinball, DOF, ZeDMD and the other real DMDs: VPinFE starts the tables and drives the extras.  Visual Pinball is the program it starts most often, and a launcher can start any other program.  [Launchers](Launchers) covers it.  On Linux and macOS, the script fixes the community publishes are matched to the script a table really runs, not to its file name.
+- Visual Pinball, DOF, ZeDMD and the other real DMDs: VPinFE starts the tables and drives the extras.  Visual Pinball is the program it starts most often, and a launcher can start any other program.  [Launchers](Launchers) covers it.
 - VPinPlay shares plays and scores, and it comes with VPinFE as an extension.  [Community](Community) covers it.
 
 It also speaks the hobby's own language.  A *game* and a *table* mean what the Virtual Pinball Spreadsheet means by them, and the screens carry the names you know: **Playfield**, **Backglass**, **Score View** and **Topper**.  [Key-Concepts](Key-Concepts) teaches the vocabulary in one sitting.
@@ -68,7 +68,8 @@ VPinFE takes care of what it did not make:
 
 ## Good to know
 
-- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.- The frontend's windows open in Google Chrome.  The full build carries a Chromium for devices with no Chrome, and that Chromium cannot play H.264 video, so most people take the slim build.  [Installation](Installation) helps you choose.
+- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.
+- The frontend's windows open in Google Chrome.  The full build carries a Chromium for devices with no Chrome, and that Chromium cannot play H.264 video, so most people take the slim build.  [Installation](Installation) helps you choose.
 - Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Run it on a network you trust.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the details.
 - The screens are in English for now.  Every word comes from a translation catalog, so another language is a file added to the catalog.
 - The HTTP API is marked unstable and can change between releases.  If you build on it, pin to a release.

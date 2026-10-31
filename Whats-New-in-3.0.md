@@ -28,7 +28,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Releases.  Say which release of a game a table is, and see which tables have a newer version on the spreadsheet.  [Tables](Tables)
 - What a script uses.  The Tables page shows which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
 - Layered launcher settings.  A launcher's settings can apply to all tables, one game or one table, and the Manager shows which layer each value comes from.  [Tables](Tables)
-- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it, and download the script fixes the community publishes.  [Tables](Tables)
+- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it.  [Tables](Tables)
 - Patches.  Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder and writes the result as a new table beside it.  [Release-Notes](Release-Notes)
 - ROM check.  The Manager shows whether the ROM a table names is installed before you launch it.  [Tables](Tables)
 - Ratings and plays.  Rate a game or a table, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)

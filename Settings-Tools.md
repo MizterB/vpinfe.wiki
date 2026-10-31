@@ -5,6 +5,7 @@ VPinFE leans on a few other programs for jobs it cannot do itself, such as unpac
 ![Settings > VPinFE > Tools with a found program and the Download FFmpeg block](images/settings-tools.png)
 
 Most people never type anything here, because VPinFE looks on its own.
+
 ## How a tool is found
 
 VPinFE looks in the places programs normally live on your system, and on macOS and Windows it checks its own folder for FFmpeg too.  Each field on this page is an _override_.  Leave it blank and VPinFE uses what it found.  Type a path and VPinFE uses that instead.

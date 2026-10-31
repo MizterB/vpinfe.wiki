@@ -63,7 +63,7 @@ Set it up under **Authenticator** on **VPinFE > Security**:
 
 ![the Authenticator step: a code to scan with an authenticator app and a box for the six digits it shows](images/security-authenticator.png)
 
-VPinFE offers it once, right after your first sign-in.  **Not Now** skips it, and you can set it up any time under **Authenticator**.  After an upgrade, **What's New** lists it as a step until you set it up.  **What's New** is also under About.
+VPinFE does not ask for it at your first sign-in or after an upgrade.  Set it up any time under **Authenticator**.
 
 When the app is set up:
 
@@ -77,7 +77,7 @@ If you lose the mobile device, browsers that are already signed in keep working.
 
 ## A mobile device on the Remote
 
-A mobile device joins with the Remote code instead of a sign-in code.  Scan it from **Remote** on the frontend's main menu or **On your phone** at the foot of the Manager's left menu.  The code carries a pass that lets the mobile device browse and play, and nothing else.  A visitor joins the same way, with **Join**.
+A mobile device joins with the Remote code instead of a sign-in code.  Scan it from **Remote** on the frontend's main menu or **On your mobile device** at the foot of the Manager's left menu.  The code carries a pass that lets the mobile device browse and play, and nothing else.  A visitor joins the same way, with **Join**.
 
 **New Remote Code**, on the same **VPinFE on your phone** sheet, makes the old code stop working and signs out the mobile devices that used it.  A mobile device that opens the Manager instead is a browser like any other, and signs in with a code.  [The-Remote](The-Remote) shows what a mobile device can do.
 

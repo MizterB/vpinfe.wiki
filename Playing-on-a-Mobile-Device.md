@@ -46,6 +46,7 @@ A table's settings file mixes two kinds of thing, and Visual Pinball does not ma
 | What belongs to the device that saved it | The point of view, screen outputs, sound devices and plugins |
 
 So a plain **Send** leaves the device's settings alone.  A view you tuned on the device survives a resend, so try a plain **Send** first.
+
 Choose **Send with Settings** to send the settings file Visual Pinball would read at home.  It replaces the device's copy.
 
 A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm tells you how many of the games do this.

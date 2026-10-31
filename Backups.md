@@ -36,7 +36,7 @@ The views narrow the list by what the copy is of:
 | **Everything** | Every copy VPinFE keeps |
 | **Games** | Each game's info, kept before an upgrade, an import or a restore |
 | **Launchers** | Each launcher's settings file |
-| **Media** | Pictures and videos kept before a turn, a move, a new file or a restore replaced them |
+| **Media** | Pictures and videos kept before a rotation, a conversion, a move, a new file or a restore replaced them |
 | **Tables** | A table file kept before another file took its place or before it was deleted, with its plays, rating and tags |
 | **Assets** | Scripts, settings and notes kept before an edit, a move or a restore replaced them |
 | **Themes** | The version of a theme kept before an update |
@@ -57,7 +57,8 @@ The views narrow the list by what the copy is of:
 | **Replace** | Made before a new file replaced this one |
 | **Reset** | Made before a reset replaced it |
 | **Restore** | Made before a restore replaced it, which is how a restore can be undone |
-| **Turn** | Made before a picture or video was turned |
+| **Rotate** | Made before a picture or video was rotated |
+| **Convert** | Made before a file was converted to another format |
 | **Update** | Made before an update replaced a theme |
 | **Upgrade** | Made before VPinFE upgraded the file to the current format |
 | **Yours** | A backup you made |
@@ -75,7 +76,7 @@ Select a copy and its panel says how long, under **Kept**.
 - A backup you made stays until you delete it.
 - A copy made by an older VPinFE stays until the file is upgraded again.
 
-The one to remember is the first.  An automatic copy is replaced by the next one of the same file, so it covers the last change and not the one before it.Make a backup of your own when you want something kept.
+The one to remember is the first.  An automatic copy is replaced by the next one of the same file, so it covers the last change and not the one before it.  Make a backup of your own when you want something kept.
 
 ## The panel
 
