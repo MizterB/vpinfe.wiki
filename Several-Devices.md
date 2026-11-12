@@ -1,6 +1,6 @@
 # Several Devices
 
-You run VPinFE on more than one device, and you want to manage the library on one and play it on another.  Each device runs its own copy of VPinFE, and the copies find each other on the network.  The settings are on [Settings-This-Device](Settings-This-Device) and [Settings-Network](Settings-Network).
+You run VPinFE on more than one device, and you want to manage the library on one and play it on another.  Each device runs its own copy of VPinFE, and the copies find each other on the network.  The settings are on [This Device](Settings-This-Device) and [Network](Settings-Network).
 
 ![Devices listing this device, a second VPinFE device and a VPX Mobile device, all Answering, with this device marked as the one in use](images/several-devices.png)
 
@@ -13,17 +13,19 @@ You run VPinFE on more than one device, and you want to manage the library on on
 ## What to do first
 
 1. Decide where the library lives.  Usually it is the device you work at.
-2. Share the game folder from that device with the operating system's own file sharing, and mount it on the playing device.  On Windows that is a shared folder, on macOS File Sharing in System Settings, and on Linux Samba or NFS.  VPinFE cannot do this step for you.  Mount it somewhere the playing device's account can write, because a game folder keeps its scores and table settings in itself.
-3. On the library device, leave **Library** on and **Reachable From** at Your Network in [Settings-Network](Settings-Network), so the playing device can reach it.  The pictures and videos come through the playing device, signed in to the library device, so nothing else is opened on the library device.
-4. On the playing device, turn **Frontend** on and **Library** off under **Features** on [Settings-This-Device](Settings-This-Device).  Under **Library** on [Settings-Network](Settings-Network), choose the library device.  The list offers the installs the network is announcing, written "{name} - {address}".  If yours is not there, type `http://<address>:8001`.
-5. Add the mounted folder under **Folders** on [Settings-Library](Settings-Library).
+2. Share the game folder from that device with the operating system's own file sharing, and mount it on the playing device.
+   - On Windows that is a shared folder, on macOS File Sharing in System Settings, and on Linux Samba or NFS.  VPinFE cannot do this step for you.
+   - Mount it somewhere the playing device's account can write, because a game folder keeps its scores and table settings in itself.
+3. On the library device, leave **Library** on and **Reachable From** at Your Network in [Network](Settings-Network), so the playing device can reach it.  The pictures and videos come through the playing device, signed in to the library device, so nothing else is opened on the library device.
+4. On the playing device, turn **Frontend** on and **Library** off under **Features** on [This Device](Settings-This-Device).  Under **Library** on [Network](Settings-Network), choose the library device.  The list offers the installs the network is announcing, written "{name} - {address}".  If yours is not there, type `http://<address>:8001`.
+5. Add the mounted folder under **Folders** on [Library Settings](Settings-Library).
 6. Restart the playing device.  **Library** is read when VPinFE starts.
 
 If the games are on the playing device's own disk instead, put **Library** on there and reverse the roles.  If you only want to watch or update one device from another, you need none of the above: leave **Device Management** on, open [Devices](Devices) on the one you work at, and the other appears.
 
 ## What each device is for
 
-Every device running VPinFE is an _install_, with a name that is the device's own until you change it.  Four switches under **Features** on [Settings-This-Device](Settings-This-Device) decide what it does:
+Every device running VPinFE is an _install_, with a name that is the device's own until you change it.  Four switches under **Features** on [This Device](Settings-This-Device) decide what it does:
 
 | Switch | What the device does with it |
 |---|---|
@@ -50,25 +52,31 @@ Each game is a folder, and what is learned about it is kept in that folder.
 
 So a game that both devices open from one shared folder is one game with one history.  Both read and write that one file, and VPinFE does not arrange for two of them writing at the same moment.  Two devices with their own copies are two games with two histories that never merge.
 
-Launchers are per device, because the path of Visual Pinball differs from one device to the next.  **Copy to Devices** on [Launchers](Launchers) copies one to another device, as it is at that moment.  It is offered when **Device Management** is on for the device you copy from.  Players are per install too, so add them on the playing device and they are on the playing device.  An account on a service moves between installs as a card, with **Save Card** on the device that has it and **Use a Card** on the other.  [Players](Players) covers cards.  Saving a filter as a collection from the playing device creates it on the library device, because the wheel's collections are the library's.
+Launchers are per device, because the path of Visual Pinball differs from one device to the next.  **Copy to Devices…** on [Launchers](Launchers) copies one to another device, as it is at that moment.  It is offered when **Device Management** is on for the device you copy from.
+
+Players are per install too, so add them on the playing device and they are on the playing device.  An account on a service moves between installs as a card, with **Save Card** on the device that has it and **Use a Card** on the other.  [Players](Players) covers cards.
+
+Saving a filter as a collection from the playing device creates it on the library device, because the wheel's collections are the library's.
 
 A folder that is **Read-only** cannot keep what is learned.  Its chip reads "Scores and table settings may not be kept".  The playing device can still launch the games, but its scores and the table settings it changes are lost, so mount the share writable.
 
-[Backing-Up-and-Moving](Backing-Up-and-Moving) covers backups, which are per device too.
+[Backing Up and Moving](Backing-Up-and-Moving) covers backups, which are per device too.
 
 ## Checking that the files match
 
-The playing device launches a game from its own folders, by the game's id, not from the library device.  A game that is not in one fails with "This game is not in any of this device's library folders".  A folder on a share that is not mounted yet shows **Not connected**, and the wheel fills by itself when it appears, as [The-Frontend](The-Frontend) describes.
+The playing device launches a game from its own folders, by the game's id, not from the library device.  A game that is not in one fails with "This game is not in any of this device's library folders".  A folder on a share that is not mounted yet shows **Not connected**, and the wheel fills by itself when it appears, as [The Frontend](The-Frontend) describes.
 
-Turn on **Verify Shared Library** next to **Library** on [Settings-Network](Settings-Network), and the playing device compares the library device's games with its own disk, by table id and file hash, once as VPinFE starts.  It changes nothing.  [Logs](Logs) gets "Shared library verified: {count} tables match" when all is well, and otherwise a warning with the counts of tables that match, are missing here, differ, or could not be checked.  A table that differs launches an older or newer file than the library device shows.  It is worth turning on the first time you set this up.
+Turn on **Verify Shared Library** next to **Library** on [Network](Settings-Network), and the playing device compares the library device's games with its own disk, by table id and file hash, once as VPinFE starts.  It changes nothing.  [Logs](Logs) gets "Shared library verified: {count} tables match" when all is well, and otherwise a warning with the counts of tables that match, are missing here, differ, or could not be checked.  A table that differs launches an older or newer file than the library device shows.  It is worth turning on the first time you set this up.
 
 ## How devices find each other
 
 Each install announces itself on the local network: its name, which features are on, its version and its port, and nothing about the games.  A device with **Device Management** on records what it hears in [Devices](Devices).  Finding is best effort.  A network that filters multicast traffic, such as a guest network, some routers and some virtual machines, hides the other devices, and nothing else is lost.  Type the library device's address instead.  Devices cannot add an install by address, only a mobile device running VPX Mobile.
 
-Two lists are fed in different ways.  The **Library** list on [Settings-Network](Settings-Network) is what the network is announcing now.  [Devices](Devices), the device picker in the Remote and the targets for **Copy to Devices** read what **Device Management** has recorded, so without it they hold only this device and any mobile device added manually.
+Two lists are fed in different ways.  The **Library** list on [Network](Settings-Network) is what the network is announcing now.  [Devices](Devices), the device picker in the Remote and the targets for **Copy to Devices…** read what **Device Management** has recorded, so without it they hold only this device and any mobile device added manually.
 
-Every install serves its Manager and API on **Port** 8001, on every interface by default.  A device signs in to each of the others once, with a code that shows on that device's screen, and a device you manage from another is paired with a code the same way.  [Signing-In](Signing-In) covers both, and [Security](Security) covers the rest.  Anyone who can open a device's address can ask for that code, so keep these devices on a network you trust.  A folder picker in the Manager shows the folders of the device VPinFE runs on, not of the one holding the browser, so use the Manager of the device whose disk you want.
+Every install serves its Manager and API on **Port** 8001, on every interface by default.  A device signs in to each of the others once, with a code that shows on that device's screen, and a device you manage from another is paired with a code the same way.  [Signing In](Signing-In) covers both, and [Security](Security) covers the rest.  Anyone who can open a device's address can ask for that code, so keep these devices on a network you trust.
+
+A folder picker in the Manager shows the folders of the device VPinFE runs on, not of the one holding the browser, so use the Manager of the device whose disk you want.
 
 ## Managing a device from another
 
@@ -81,9 +89,9 @@ Every install serves its Manager and API on **Port** 8001, on every interface by
 - Read its logs
 - Open its own Manager in a new tab with **Open Its Settings**
 
-The Devices entry in the left menu is marked when a device has an update waiting.  [The-Remote](The-Remote) has a device picker, to drive the frontend of any device that runs one.  [Media](Media) marks a file "Won't play on {device} (H.264)" when a device that plays this library has a browser that cannot play it.  A device that plays another library is not counted.  [Overview](Overview) is for the device it is on and does not summarize the others.
+The Devices entry in the left menu is marked when a device has an update waiting.  [The Remote](The-Remote) has a device picker, to drive the frontend of any device that runs one.  [Media](Media) marks a file "Won't play on {device} (H.264)" when a device that plays this library has a browser that cannot play it.  A device that plays another library is not counted.  [Overview](Overview) is for the device it is on and does not summarize the others.
 
-A mobile device running VPX Mobile is added manually under **Add VPX Mobile**.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it.
+A mobile device running VPX Mobile is added manually under **Add VPX Mobile**.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers it.
 
 ## Setups people ask for
 
@@ -91,7 +99,7 @@ _Run two playing devices from one library._  Do the steps above on each, naming 
 
 _Give a device only the library._  Turn **Frontend** off and leave **Library** on.  A playing device can read from it.
 
-_Move a launcher to the other device._  Open [Launchers](Launchers), open the launcher's menu and choose **Copy to Devices**.  Pick the devices, and whether to copy the tables that use it.
+_Move a launcher to the other device._  Open [Launchers](Launchers), open the launcher's menu and choose **Copy to Devices…**.  Pick the devices, and whether to copy the tables that use it.
 
 _Update every device from one._  Open [Devices](Devices), where each device with an update waiting is marked, and update them from there.
 

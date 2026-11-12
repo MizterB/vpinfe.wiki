@@ -10,15 +10,15 @@ Do not forward VPinFE's port on your router, which means telling the router to p
 |---|---|
 | Away from home, on a hotel, work or mobile connection | A VPN, set up below |
 | At home, on a guest or other separate Wi-Fi that cannot reach the VPinFE device | The same VPN, or a rule on your router that lets that Wi-Fi reach port 8001 on the VPinFE device.  The router's settings are outside VPinFE |
-| On the same network | Nothing.  [Signing-In](Signing-In) is all you need |
-| You never want it reachable from anywhere else | Set **Reachable From** to This Device Only in [Settings-Network](Settings-Network).  No network reaches VPinFE then, a VPN included |
+| On the same network | Nothing.  [Signing In](Signing-In) is all you need |
+| You never want it reachable from anywhere else | Set **Reachable From** to This Device Only in [Network](Settings-Network).  No network reaches VPinFE then, a VPN included |
 
 ## Setting up a VPN
 
 Tailscale is the easy one.  It runs on every system VPinFE does and on iOS and Android, needs no router setup, and gives each device a name you can type.  Another VPN works the same way, as long as it puts your device on the VPinFE device's network or gives the VPinFE device a name you can reach.
 
 1. Install the VPN on the VPinFE device and on the device you will carry, and sign both in.
-2. While you are still at home, open the VPinFE device's VPN name in the browser, such as `http://game-room.example.ts.net:8001`, and sign in.  [Signing-In](Signing-In) walks through it.
+2. While you are still at home, open the VPinFE device's VPN name in the browser, such as `http://game-room.example.ts.net:8001`, and sign in.  [Signing In](Signing-In) walks through it.
 3. Set up an authenticator app, under **Authenticator** on **VPinFE > Security** in [Settings](Settings).  Away from home you cannot read a code off the VPinFE device's screen, and the app answers for it.
 4. Away from home, connect the VPN and open the same name.
 
@@ -31,7 +31,7 @@ Some changes ask for a second code, a Confirm.  Your authenticator app answers i
 1. Open **VPinFE > Security** in [Settings](Settings), and find **Encrypted Connections**.
 2. Under **Trusted Networks**, choose **Add Tailscale** if that is your VPN.  For another VPN, choose **Add Network** and type the range of addresses your VPN gives its devices.  The VPN's documentation names it.  VPinFE takes a range up to a /24, so if the VPN's range is wider, type the smaller range your devices use.
 
-Changes from the VPN then go through without a code.  An entry trusts every device on that network, so list only the VPN and not a plain one such as your home Wi-Fi.  [Confirming-a-Change](Confirming-a-Change) lists the changes that ask and explains the entry.
+Changes from the VPN then go through without a code.  An entry trusts every device on that network, so list only the VPN and not a plain one such as your home Wi-Fi.  [Confirming a Change](Confirming-a-Change) lists the changes that ask and explains the entry.
 
 ## A certificate
 

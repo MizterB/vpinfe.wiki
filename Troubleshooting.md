@@ -8,11 +8,29 @@ You are here because something is not doing what you expected.  It is one of thr
 
 Find the heading that matches what you see, and check the causes in the order given.  Each entry names the page that covers the thing in full, and most of those pages end with a "When something looks wrong" list that goes further than the summary here.
 
+| Section | What it covers |
+|---|---|
+| [Three checks first](#three-checks-first) | Do these before anything else |
+| [Starting VPinFE](#starting-vpinfe) | The Manager does not open, an old copy is running, a port is refused, Setup reopens |
+| [Signing in and access](#signing-in-and-access) | A code does not show or is refused, a script or program is refused |
+| [The library and games](#the-library-and-games) | A game is missing, an import finds nothing, a table is Blocked, scores are not kept |
+| [Media](#media) | A game has no pictures or videos, a wrong picture, a video that will not play, Record is gray |
+| [The frontend and its windows](#the-frontend-and-its-windows) | A blank window, no video or sound, a theme that did not change |
+| [Screens and input](#screens-and-input) | Windows on the wrong screen, a screen on its side, a key does nothing |
+| [Feedback devices and DOF](#feedback-devices-and-dof) | Test is gray, no boards, the Real DMD panel is dark |
+| [Several devices](#several-devices) | A device is missing, does not answer, or does not follow a change |
+| [Backups and moving](#backups-and-moving) | A restore does not go through, VPinFE reads the wrong folder |
+| [Tools and downloads](#tools-and-downloads) | A tool is Not found, a download fails, a job is stuck |
+| [Reading the logs](#reading-the-logs) | Where the log is and what to look for |
+| [Before you ask for help](#before-you-ask-for-help) | What to have ready |
+
 ![the About page with the Copy, What's New and Refresh buttons and the Locations group showing the Log file path](images/troubleshooting-about-copy.png)
 
-## Start here
+## Three checks first
 
-1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Frontend restart needed**, and a line over the page reads "Changes will be applied after VPinFE restarts" or "Changes will be applied after the Frontend restarts" when something is queued.  The change has not happened yet.  Restart VPinFE, or press **Restart Frontend**, and look again.  [Settings](Settings) explains each wait.
+1. _Look for a tag beside the setting._  A change that waits shows **Restart needed** or **Frontend restart needed**, and a line over the page reads "Changes will be applied after VPinFE restarts" or "Changes will be applied after the Frontend restarts" when something is queued.
+   - The change has not happened yet.
+   - Restart VPinFE, or press **Restart Frontend**, and look again.  [Settings](Settings) explains each wait.
 2. _Read the log._  Open **Logs** under **System** in the left menu of the Manager, choose **Warning** or **Error** under **All levels**, and read from the top.  Most failures name themselves there.  [Reading the logs](#reading-the-logs) below shows how.
 3. _Check which VPinFE you are looking at._  Open **About** under **System**.  It names the version, the folder VPinFE reads its settings from, and the log file it writes.  A lot of what looks like a bug is VPinFE reading a different folder than the one you edited.
 
@@ -24,13 +42,13 @@ Find the heading that matches what you see, and check the causes in the order gi
 2. If you changed **Port** or **Reachable From** under **Settings > VPinFE > Network**, the Manager moved with them, and any bookmark or open tab needs the new address.
 3. If nothing prints an address, VPinFE did not finish starting.  Read the terminal for the last thing it said, and then read the log.
 
-[Installation](Installation) and [Settings-Network](Settings-Network) cover the ports.
+[Installation](Installation) and [Network](Settings-Network) cover the ports.
 
 ### Another device cannot open the Manager
 
 1. On the VPinFE device, allow port 8001 through its firewall.  It is the only port another device needs, a browser or an install that reads its library from this one.  Port 8002 stays on the VPinFE device.
 2. Check that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.  That value makes the Manager answer the VPinFE device and nothing else.
-3. Use the VPinFE device's own address, not `localhost`, on the other device.  To reach it from another network, see [From-Another-Network](From-Another-Network).
+3. Use the VPinFE device's own address, not `localhost`, on the other device.  To reach it from another network, see [From Another Network](From-Another-Network).
 
 ### The Manager says "Could not load the Manager"
 
@@ -40,7 +58,7 @@ The page loaded but VPinFE did not answer its first question.  The reason sits u
 2. If it fails again, check that VPinFE is still running in its terminal.  A VPinFE that is starting up, restoring a backup or reading a very large library can be slow to answer for a while.
 3. If it keeps failing, read the log for the lines near the time you pressed it.
 
-[The-Manager](The-Manager) covers the Manager.
+[The Manager](The-Manager) covers the Manager.
 
 ### VPinFE will not start because an old copy is still running
 
@@ -48,7 +66,7 @@ The terminal ends with an error such as "Address already in use", or the Manager
 
 1. If the old copy's Manager still answers on port 8001, open it.  Use the power icon at the foot of the left menu, choose **Quit VPinFE**, and start VPinFE again.
 2. If nothing answers, find the leftover VPinFE process in Task Manager, Activity Monitor or `ps` and end it.
-3. If a different program holds the port, give VPinFE another one under **Settings > VPinFE > Network**.  [Installation](Installation) and [Settings-Network](Settings-Network) list the two ports.
+3. If a different program holds the port, give VPinFE another one under **Settings > VPinFE > Network**.  [Installation](Installation) and [Network](Settings-Network) list the two ports.
 
 Starting VPinFE twice by mistake is the usual cause, and quitting from the Manager is the clean way out.
 
@@ -60,7 +78,7 @@ Starting VPinFE twice by mistake is the usual cause, and quitting from the Manag
 - A port that says another setting already uses it names the setting.  Choose a different number for one of them.
 - If you changed **Port** or **Reachable From**, the Manager is at the new address now.
 
-[Settings-Network](Settings-Network) has the port settings.
+[Network](Settings-Network) has the port settings.
 
 ### On Windows, the frontend's windows lose focus
 
@@ -83,7 +101,7 @@ Look for **Restart needed** or **Frontend restart needed** beside the setting, a
 
 ## Signing in and access
 
-Another device signs in with a six-digit code that VPinFE shows on the VPinFE device.  The VPinFE device itself never asks.  [Signing-In](Signing-In) explains the code, and [Security](Security) explains the rest.
+Another device signs in with a six-digit code that VPinFE shows on the VPinFE device.  The VPinFE device itself never asks.  [Signing In](Signing-In) explains the code, and [Security](Security) explains the rest.
 
 ### A browser asks for a code and none shows on the VPinFE device
 
@@ -99,11 +117,11 @@ Another device signs in with a six-digit code that VPinFE shows on the VPinFE de
 
 ### The authenticator app is lost or its digits are refused
 
-At the VPinFE device nothing asks for a code.  Open the Manager there, then switch the codes on the screen back on or choose **Remove** under **Authenticator**, and set the app up again on the new mobile device.  Browsers that are already signed in keep working.  Wrong digits make VPinFE wait longer each time, up to an hour.  [Signing-In](Signing-In) has the steps.
+At the VPinFE device nothing asks for a code.  Open the Manager there, then switch the codes on the screen back on or choose **Remove** under **Authenticator**, and set the app up again on the new mobile device.  Browsers that are already signed in keep working.  Wrong digits make VPinFE wait longer each time, up to an hour.  [Signing In](Signing-In) has the steps.
 
 ### A change asks for a second code, or does not
 
-[Confirming-a-Change](Confirming-a-Change) lists the changes that ask.  A Confirm lasts 30 minutes from the last change you made, so it asks again after a break.  It never asks on the VPinFE device itself, or from a network you listed under **Trusted Networks**.
+[Confirming a Change](Confirming-a-Change) lists the changes that ask.  A Confirm lasts 30 minutes from the last change you made, so it asks again after a break.  It never asks on the VPinFE device itself, or from a network you listed under **Trusted Networks**.
 
 ### A script or program is refused
 
@@ -111,7 +129,7 @@ At the VPinFE device nothing asks for a code.  Open the Manager there, then swit
 - A refusal on a call that runs something, or that makes a token, means neither kind can.  Let the program ask first, or do it at the Manager.
 - A program that stopped working may have had its token revoked.  Look under **Tokens**.
 
-[Scripts-and-Other-Programs](Scripts-and-Other-Programs) covers tokens.  [HTTPS](HTTPS) covers a certificate or proxy that will not work.
+[Scripts and Other Programs](Scripts-and-Other-Programs) covers tokens.  [HTTPS](HTTPS) covers a certificate or proxy that will not work.
 
 ## The library and games
 
@@ -133,11 +151,11 @@ The library folders are on a drive or a share that is not connected.  The wheel,
 
 - "There is nowhere to put a new game" means no library folder can take one.  Press **Add a Folder** under **Settings > Library > Folders**.
 - "This game already has a file by that name" means the game has a table with that filename.  Rename the file you are adding, or leave it out of the plan.
-- A rar will not open.  The Manager names the tool it needs and the setting that points at one.  A zip or 7z needs nothing.  The setting is on [Settings-Tools](Settings-Tools).
+- A rar will not open.  The Manager names the tool it needs and the setting that points at one.  A zip or 7z needs nothing.  The setting is on [Tools](Settings-Tools).
 - A file sits under "Not imported".  Its reason is beside it.
 - The dialog asks **Where should this game go?** every time.  Check **Always use this one, do not ask again**.
 
-[Adding-Tables](Adding-Tables) covers each way in.
+[Adding Tables](Adding-Tables) covers each way in.
 
 ### Importing a library finds nothing
 
@@ -147,11 +165,11 @@ The library folders are on a drive or a share that is not connected.  The wheel,
 - "Needs {size}, but only {free} is free on {where}".  Choose a **Library Folder** with room.
 - A table was imported without its ROM.  The report lists it under **Need a ROM**, and **Add the ROM** opens where to put it.
 
-[Importing-a-Library](Importing-a-Library) has the wizard step by step.
+[Importing a Library](Importing-a-Library) has the wizard step by step.
 
 ### The year or maker is blank, or games stay unmatched
 
-1. The game is probably unmatched.  Open it and use **Match to VPS...** to search by name.
+1. The game is probably unmatched.  Open it and use **Match to VPS…** to search by name.
 2. The picker saying "VPS has not been downloaded yet" means there is nothing to match against until the spreadsheet is downloaded.  Press **Check Now** under **Settings > Library**, and if it says "Could not check", the spreadsheet host cannot be reached from this device.
 3. **Auto-Match** saying games were skipped means their folders cannot be written to, so VPinFE could not record a match there.  Fix the folder's permissions.
 
@@ -165,11 +183,11 @@ The library folders are on a drive or a share that is not connected.  The wheel,
 
 1. Check which launcher the table names on [Tables](Tables), and which **Settings File** that launcher has.  A table can also override a setting for itself.
 2. Open **Logs**, pick **Visual Pinball**, and read the end of the file.  What the program said about a missing font or a script error is there and not in the VPinFE log.
-3. If a message says a command did not work, **A Failure Stops the Launch** is on and a start command failed.  The log line "A command before the table failed, so it will not start:" names it.  The commands are on [Settings-Commands](Settings-Commands).
+3. If a message says a command did not work, **A Failure Stops the Launch** is on and a start command failed.  The log line "A command before the table failed, so it will not start:" names it.  The commands are on [Commands](Settings-Commands).
 
 ### Scores or table settings are not kept
 
-The game's folder is **Read-only**.  Mount it writable.  Two devices playing two copies of one game keep two histories.  [Several-Devices](Several-Devices) explains why.
+The game's folder is **Read-only**.  Mount it writable.  Two devices playing two copies of one game keep two histories.  [Several Devices](Several-Devices) explains why.
 
 ### A collection, tag or table list looks wrong
 
@@ -181,14 +199,16 @@ The game's folder is **Read-only**.  Mount it writable.  Two devices playing two
 
 ### A game has no pictures or videos
 
-1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.  A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).  [Adding-Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.
-2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your-Game-Library](Your-Game-Library) shows the pattern.
+1. Check the game folder's name first.  VPinFE matches a game to the Virtual Pinball Spreadsheet from it, in the form Name (Maker Year), and the online sources need that match.
+   - A game that shows **Unmatched** has nothing to look up, so match it on [Games](Games).
+   - [Adding Tables](Adding-Tables) and [Tables](Tables) cover how a folder gets its name and its match.
+2. If you copied your own pictures in, check their names.  A file is found by its exact name, capitals aside, in the game's `medias` folder and then in the game folder itself.  A file named for a table that is no longer there shows as **Orphan** on [Media](Media).  [Your Game Library](Your-Game-Library) shows the pattern.
 3. Check the kind is on, under **Settings > Library > Media**.  A kind that is off is neither downloaded nor counted.
 4. Check **Match New Games** if the game is new.  A game with no match and no backglass file has nothing to look up.
-5. Press **Download Missing Media...**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Change Match** can point the game at the right entry.
+5. Press **Download Missing Media…**.  "No media found" means the sources have nothing for these games, and the **Online** tab with **Change Match** can point the game at the right entry.
 6. A source that "could not be reached" means the device may be offline.  The fill reports it and fills the rest.
 
-[Filling-Media](Filling-Media) covers the routes in full.
+[Filling Media](Filling-Media) covers the routes in full.
 
 ### A file is there and the table shows another picture
 
@@ -201,10 +221,10 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 ### Recording fails, or Record is gray
 
 - Hover **Record** for the reason.  Usually FFmpeg is missing, or a table is running.
-- A message under "Couldn't record" names the reason.  [Filling-Media](Filling-Media) lists each one.
+- A message under "Couldn't record" names the reason.  [Filling Media](Filling-Media) lists each one.
 - "FFmpeg here can't write" with a format means this FFmpeg has no encoder for it.  Choose another **Video Format**, or point **FFmpeg Path** at another FFmpeg.
 - Run **Test** on the Recording page to check the commands.
-- Turning a video does nothing when FFmpeg is not available, and the Manager says so.  FFmpeg is set on [Settings-Tools](Settings-Tools).
+- Turning a video does nothing when FFmpeg is not available, and the Manager says so.  FFmpeg is set on [Tools](Settings-Tools).
 
 ## The frontend and its windows
 
@@ -216,7 +236,7 @@ This is nearly always the browser the frontend runs in.  See [Videos do not play
 4. A window that cannot be launched logs "Could not launch the" and the window's name.  The other windows still open.
 5. On Linux with Wayland, see [Windows go to the wrong screen on Wayland](#windows-go-to-the-wrong-screen-on-wayland).
 
-[Settings-Browser](Settings-Browser) describes every option on that page.
+[Browser](Settings-Browser) describes every option on that page.
 
 ### Full screen, focus or function keys behave oddly on Linux
 
@@ -224,22 +244,26 @@ The frontend's windows open in kiosk mode, full screen with no address bar or fr
 
 1. Press **Restart Frontend** after any change on the Browser page, since the windows only pick it up then.
 2. Read **Effective Options** to see the flags the windows start with.
-3. [Settings-Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Skip** or switch **Default Options** off.
+3. [Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Skip** or switch **Default Options** off.
 4. On Wayland, windows that go to the wrong screen have a section of their own below.
 
 ### Videos do not play in the frontend
 
-Most shared videos are H.264, and a Chromium without it cannot play them.  The **Browser** page says which case you have.
+Most shared videos are H.264, and a browser without it cannot play them.  The **Browser** page says which case you have.
 
 1. Open **Settings > Frontend > Browser** and open the frontend once.  "Not checked yet" means the frontend has not opened since the browser changed.
 2. If the page says "Most shared videos won't play in this browser", Google Chrome is the fix.  If the page offers it, press **Use Google Chrome**, and reopen the windows.  "Using Google Chrome" appears with **Undo** for eight seconds.
-3. If Chrome is not installed, install it, and check that VPinFE will pick it.  On macOS, Chrome in Applications is used before VPinFE's own browser.  On Windows, a slim build finds Chrome in its usual folders, and a full build uses its own Chromium until you set **Browser Program** to Chrome.  On Linux, a Chromium from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.  In that case, and anywhere else the wrong browser keeps opening, set **Browser Program** to the Chrome you want.
+3. If Chrome is not installed, install it, and check that VPinFE will pick it.
+   - On macOS, Chrome in Applications is used before VPinFE's own browser.
+   - On Windows, a slim build finds Chrome in its usual folders, and a full build uses its own Chromium until you set **Browser Program** to Chrome.
+   - On Linux, a Chromium from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.
+   - In that case, and anywhere else the wrong browser keeps opening, set **Browser Program** to the Chrome you want.
 4. The other fix is to record this device's media as VP9, which the browser plays.  The page links to Recording.
 5. "This browser can't play video" means the browser plays neither H.264 nor VP9.  Use a different browser.
 6. "VPinFE found no browser" means there is nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.
 7. "Could not read what the browser plays" means the Manager could not get the report.  Read the log.
 
-A slim build has no browser of its own and needs Google Chrome installed.  A full build carries a Chromium without H.264.  **Devices** shows the same state in its **Browser** column for each device.  [Installation](Installation) explains the two builds.
+A slim build has no browser of its own and needs Google Chrome installed.  A full build carries a Chromium that plays H.264 and not HEVC.  **Devices** shows the same state in its **Browser** column for each device.  [Installation](Installation) explains the two builds.
 
 ### Ubuntu's Chromium is a snap and things break
 
@@ -257,25 +281,25 @@ On Ubuntu, the Chromium you get from the software store is a snap, and a snap is
 
 ### A screen shows a picture and not a video
 
-Its media priority is **Image**, or the game has no video, or that kind of media is off under **Media** in [Settings-Library](Settings-Library).
+Its media priority is **Image**, or the game has no video, or that kind of media is off under **Media** in [Library Settings](Settings-Library).
 
 ### A theme did not change, or broke something
 
 - A new theme did nothing.  **Make Active** applies from the next time the frontend starts.
-- The theme is installed and the frontend plays the default one.  Its **Trust** reads **Not Accepted**, because it is not from the official VPinFE Theme List.  Choose **Accept** beside its **Status** on [Themes](Themes), and read the window before you agree.
+- The theme is installed and the frontend plays the default one.  Its **Trust** reads **Not Trusted**, because it is not from the official VPinFE Theme List.  Choose **Trust** beside its **Status** on [Themes](Themes), and read the window before you agree.
 - **Uninstall** is missing.  The theme is active.
 - An update broke something.  Restore the earlier version from the panel's **Backups**.
 - The list is empty.  There are no sources, or none answered.  Press **Add the VPinFE Theme List**.  [Themes](Themes) covers each action.
 
 ### There is no sound from the backglass, or the Main Menu has no Quit
 
-Only the main window makes sound.  If that window is silent too, **Mute Frontend Audio** under **Settings > Frontend > Behaviors** is on.  It silences the frontend and takes effect at once.  **Quit** is hidden when **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way to close VPinFE.
+Only the main window makes sound.  If that window is silent too, **Mute Frontend Audio** under **Settings > Frontend > Behaviors** is on.  It silences the frontend and takes effect at once.  **Quit** is hidden when **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.  [Shutdown and Reboot](Shutdown-and-Reboot) lists each way to close VPinFE.
 
 ## Screens and input
 
 ### Windows go to the wrong screen
 
-1. Open **Settings > Hardware > Displays** and press **Show Numbers**.  The numbers are the device's order, and a screen can take another number when the cabling changes.
+1. Open **Settings > Hardware > Displays** and press **Identify Screens**.  The numbers are the device's order, and a screen can take another number when the cabling changes.
 2. A part that says **Not connected** names a screen the device does not report now.
 3. A change to the backglass takes effect after VPinFE restarts.
 4. If Visual Pinball shows its windows elsewhere, open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
@@ -321,7 +345,7 @@ The reason is beside it.
 You pressed **Test**, the button turned into **Stop**, and the page says "No boards connected".  DOF started and found no board to drive.  On a game's own **Test**, the notice carries a **DOF Setup** link back to **Settings > Hardware > Output**.
 
 1. Check the board is plugged in and powered, and that the cable is the one the config names.
-2. Open the Output page and check **Enable DOF** is on.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers the boards.
+2. Open the Output page and check **Enable DOF** is on.  [DOF and Real DMD](DOF-and-Real-DMD) covers the boards.
 3. A device whose only boards are a PinOne, a serial port, a Wemos or an Art-Net controller can see this notice while the lights work, since those boards give VPinFE nothing to count.
 
 ![the DOF Test panel with an event running and the No boards connected notice under the stop button](images/dof-test-no-boards.png)
@@ -356,7 +380,7 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 - A video does not play and the picture shows.  Read the log.
 - Visual Pinball shows nothing on the panel.  Choose the panel again under **Which panel** and open the launcher's Plugins page.  On Windows VPinFE does not write this.
 
-[DOF-and-Real-DMD](DOF-and-Real-DMD) has the full setup.
+[DOF and Real DMD](DOF-and-Real-DMD) has the full setup.
 
 ## Several devices
 
@@ -374,17 +398,17 @@ You pressed **Test**, the button turned into **Stop**, and the page says "No boa
 ### A device shows no games, or games without pictures
 
 - The device's **Library** list is empty.  No install with **Library** on has been heard from.  Type its address.
-- No pictures: this device is not signed in to the install that holds the library, or that install's **Reachable From** is This Device Only.  Leave **Reachable From** at Your Network there, and sign this device in to it once with the code that shows on its screen.  [Signing-In](Signing-In) covers the code.
+- No pictures: this device is not signed in to the install that holds the library, or that install's **Reachable From** is This Device Only.  Leave **Reachable From** at Your Network there, and sign this device in to it once with the code that shows on its screen.  [Signing In](Signing-In) covers the code.
 - "No library chosen, and this device holds none of its own".  Choose a library, or turn **Library** on and add folders.
 - One game will not start, with "This game is not in any of this device's library folders".  The game is not on the device's disk.  Add the folder that holds it, mount the share, or copy the game.
 
 ### A device does not follow a change made on another
 
-Settings, launchers and players are per install.  A change reaches another device only as a copy you make, or by changing that device's own Manager.  [Several-Devices](Several-Devices) explains what travels and what does not.
+Settings, launchers and players are per install.  A change reaches another device only as a copy you make, or by changing that device's own Manager.  [Several Devices](Several-Devices) explains what travels and what does not.
 
 ### Sending to a mobile device fails
 
-"Could not send to" a device means it slept or left the network.  Wake it and send again.  On weak wifi, lower **Chunk Size**.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers sending.
+"Could not send to" a device means it slept or left the network.  Wake it and send again.  On weak wifi, lower **Chunk Size**.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers sending.
 
 ## Backups and moving
 
@@ -392,21 +416,21 @@ If you are moving up from an earlier release, [Upgrading](Upgrading) has what to
 
 ### A restore or backup does not go through
 
-- No copies: the page says VPinFE keeps one when it upgrades, restores or resets something, and **Back Up Now...** keeps one on request.
-- **Restore...** is gray when the original is missing, or a table is playing.
+- No copies: the page says VPinFE keeps one when it upgrades, restores or resets something, and **Back Up Now…** keeps one on request.
+- **Restore…** is gray when the original is missing, or a table is playing.
 - A restore that asks to restart includes VPinFE's records, and restores them as VPinFE closes.
 - "There is nothing to put in a backup" means the choice held nothing, such as a launcher with no settings file yet.  "Could not back up" gives its reason under it.
 - Backups are missing after you changed the folder.  You chose **Leave them**.  Change **Backups Folder** back to see them again.
 
-[Backups](Backups) and [Backing-Up-and-Moving](Backing-Up-and-Moving) cover each case.
+[Backups](Backups) and [Backing Up and Moving](Backing-Up-and-Moving) cover each case.
 
 ### VPinFE is reading the wrong folder
 
-Compare the folder with **Configuration** on **About**.  A copy started with a configuration folder of its own uses that folder and none of the system ones.  [File-Locations](File-Locations) lists where each folder is.
+Compare the folder with **Configuration** on **About**.  A copy started with a configuration folder of its own uses that folder and none of the system ones.  [File Locations](File-Locations) lists where each folder is.
 
 ### A copied setup shows things as Not found
 
-Paths on the old device do not exist on the new one.  Point each library folder at its place with **Change Folder...**.  Launchers show **Program Missing** until you do the same.  If you also copied the install's state, the copy is the same install twice.  [File-Locations](File-Locations) says which folder that is and how to give the copy an identity of its own.
+Paths on the old device do not exist on the new one.  Point each library folder at its place with **Change Folder…**.  Launchers show **Program Missing** until you do the same.  If you also copied the install's state, the copy is the same install twice.  [File Locations](File-Locations) says which folder that is and how to give the copy an identity of its own.
 
 ## Tools and downloads
 

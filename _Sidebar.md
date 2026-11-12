@@ -1,6 +1,7 @@
 ### Start here
 
 - [Home](Home)
+- [Start Here](Start-Here)
 - [Why VPinFE](Why-VPinFE)
 - [What's New in 3.0](Whats-New-in-3.0)
 - [Key Concepts](Key-Concepts)
@@ -17,6 +18,7 @@
 
 - [Adding Tables](Adding-Tables)
 - [Filling Media](Filling-Media)
+- [Converting Media](Converting-Media)
 - [Changing Many Tables](Changing-Many-Tables)
 - [Players and High Scores](Players-and-High-Scores)
 - [Playing on a Mobile Device](Playing-on-a-Mobile-Device)

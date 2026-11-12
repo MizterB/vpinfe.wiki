@@ -118,7 +118,9 @@ Whether defaults are on or off, each window is started with the flags that put i
 
 **Skip** drops built-in flags you do not want.  Pick a flag in the list and VPinFE stops using it.  The placeholder reads "Nothing left out".  You can only use it while **Default Options** is on, since otherwise there is nothing to leave out.
 
-When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.  Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not the cause, remove `--kiosk` from the list so it is used again.
+When would you use it?  Mostly for one reason on Linux: `--kiosk`.  Kiosk mode makes the windows full screen with nothing around them, and the desktop then decides how such a window takes focus and handles keys.  The result can be function keys that Chrome will not take, Alt+Tab or clicks on another program acting oddly, or full screen and focus that misbehave when something else overrides them.
+
+Leave out `--kiosk` and the windows behave more like ordinary program windows, so the desktop treats them in the usual way.  Reopen the windows and try the keys again.  If that is not the cause, remove `--kiosk` from the list so it is used again.
 
 The other reason is a flag that does not suit your hardware, such as `--ignore-gpu-blocklist` on a card that misbehaves with it.  Leave out the one you suspect and leave everything else alone.
 
@@ -181,6 +183,9 @@ When a window will not come up, return the page to a known state: clear **Additi
   - Leaving out `--disable-features` removes the whole long line, not one of the three features in it.  To drop one feature, leave the line out and add your own with the features you want.
   - If the saved list holds a flag VPinFE does not have, the picker keeps it labeled "{option} (not a VPinFE option)", so you can see it and remove it.
 - On **Additional Options**:
-  - An added `--disable-features` is handled differently from the rest.  Chrome keeps only the last of them, so an added one would wipe out the defaults' list.  VPinFE adds your features to its own line instead, and marks them "Yours" in the breakdown.  If **Default Options** is off, or `--disable-features` is left out, your line is used as written.  An added `--enable-features` is a plain added option.
+  - An added `--disable-features` is handled differently from the rest.  Chrome keeps only the last of them, so an added one would wipe out the defaults' list.
+    - VPinFE adds your features to its own line instead, and marks them "Yours" in the breakdown.
+    - If **Default Options** is off, or `--disable-features` is left out, your line is used as written.
+    - An added `--enable-features` is a plain added option.
   - An added option with the same name as a flag that positions a window replaces it, and the page says so: "Replaces what positions each window: {options}".  A window in a place of your choosing instead of the one set up in Displays can break the layout, so treat that line as a prompt to check.
   - A quote that is never closed makes none of the added options usable.  The page says "Unmatched quote - none of these are used".  The defaults are unaffected, and the frontend starts anyway.  The message in the log names which setting the bad value came from, **Additional Options** or **Skip**.

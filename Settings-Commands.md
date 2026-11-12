@@ -2,14 +2,14 @@
 
 Use commands to get the room ready before the game is.  Dim the lights when VPinFE starts, mount a network drive before a table, switch a power strip off when you are done.  A _command_ is a program VPinFE runs for you at a set moment.
 
-There are two **Commands** pages in [Settings](Settings), and they work the same way:
+[Settings](Settings) has a **Commands** page and a **Table Commands** page, and they work the same way:
 
 - **Settings > VPinFE > Commands** runs commands when VPinFE itself starts and when it exits.
-- **Settings > Frontend > Commands** runs commands around every table, whichever launcher plays it.
+- **Settings > Frontend > Table Commands** runs commands around every table, whichever launcher plays it.
 
 A single launcher can add its own commands as well, on its page in [Launchers](Launchers).  They are described near the end.
 
-![Settings > Frontend > Commands with the Names you can use list open](images/settings-commands.png)
+![Settings > Frontend > Table Commands with the Names you can use list open](images/settings-commands.png)
 
 ## Writing a command
 
@@ -40,7 +40,7 @@ Put the pipes and redirects inside the script, as above.
 
 ### Who they run as
 
-Both pages carry the same warning: "These run as whoever VPinFE is running as, so anyone who can reach this page can run anything that account can."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Manager and change these fields can run a program on the VPinFE device, so treat access to this page that way.  [Settings-Network](Settings-Network) covers who can reach the Manager.
+Both pages carry the same warning: "These run as whoever VPinFE is running as, so anyone who can reach this page can run anything that account can."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Manager and change these fields can run a program on the VPinFE device, so treat access to this page that way.  [Network](Settings-Network) covers who can reach the Manager.
 
 ### Waiting, and the limit
 
@@ -99,7 +99,7 @@ A command that fails here is logged and the rest still run.  There is nothing le
 
 The names listed further down are for table commands.  A VPinFE start or exit has no table, so there is nothing to put in them, and one used by mistake is refused.
 
-## Settings > Frontend > Commands
+## Settings > Frontend > Table Commands
 
 These run around every table, whichever launcher plays it.  Changes take effect the next time a table starts.
 
@@ -141,7 +141,9 @@ These run once the table has ended, whether the player quit it, it finished or i
 
 Two things decide whether they run at all.
 
-- They run only if at least one start command ran.  An exit command with no start command beside it never runs, however it is written.  If you only want something after a table, put a harmless start command in the start box.  On macOS and Linux that is `true`, a program that does nothing.  On Windows use `cmd /c exit 0`, or a script that exits at once.
+- They run only if at least one start command ran.  An exit command with no start command beside it never runs, however it is written.
+  - If you only want something after a table, put a harmless start command in the start box.
+  - On macOS and Linux that is `true`, a program that does nothing.  On Windows use `cmd /c exit 0`, or a script that exits at once.
 - They run even if the table never started.  A start command that ran and a table that then failed to open still gets its exit commands, so what was switched on is switched off.
 
 ### Names you can use

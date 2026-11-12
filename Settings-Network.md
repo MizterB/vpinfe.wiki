@@ -11,13 +11,13 @@ It is a page of [Settings](Settings), under **VPinFE**.
 
 ![Settings > VPinFE > Network with Connections and Shared Library](images/settings-network.png)
 
-A change here does nothing until VPinFE restarts.  After you change one, a **Restart needed** chip appears beside it, and the Manager keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
+A change here does nothing until VPinFE restarts.  After you change one, a **Restart needed** chip appears beside it, and the Manager keeps a line over the page with **Restart VPinFE**.  The chip goes when the restart has happened, or when you change the setting back.  [The Manager](The-Manager) covers that line.
 
 ## What reaches what
 
 The **Port** serves the Manager, the Remote, the mobile pages, the HTTP API, and the themes and table media the frontend's own windows load.  The **Window Port** is how those windows talk to VPinFE, and it answers the VPinFE device only.
 
-Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **Reachable From**, below.  [Signing-In](Signing-In) covers the code, and [Security](Security) covers who can do what.
+Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Anyone who can reach the address can ask for that code, so keep it on a network you trust, or keep it to the VPinFE device with **Reachable From**, below.  [Signing In](Signing-In) covers the code, and [Security](Security) covers who can do what.
 
 ## The settings
 
@@ -56,7 +56,7 @@ A port is checked again when VPinFE starts, for a number typed into the settings
 
 ## Reaching the Manager from another device
 
-Leave **Reachable From** at Your Network.  The line under **Port** gives the address to open on the other device, such as `http://<address>:8001`.  If it is not shown, find the VPinFE device's address on your network and open `http://<address>:8001`.  [The-Manager](The-Manager) covers the ways in.
+Leave **Reachable From** at Your Network.  The line under **Port** gives the address to open on the other device, such as `http://<address>:8001`.  If it is not shown, find the VPinFE device's address on your network and open `http://<address>:8001`.  [The Manager](The-Manager) covers the ways in.
 
 To find the address:
 
@@ -68,7 +68,7 @@ On a home network the address usually looks like 192.168.1.20.  It can change wh
 
 The page on [Devices](Devices) shows the address of every other install VPinFE has heard from, if you have more than one.
 
-If another device cannot connect, the cause is usually **Reachable From** set to This Device Only, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From-Another-Network](From-Another-Network).
+If another device cannot connect, the cause is usually **Reachable From** set to This Device Only, or a firewall on the VPinFE device blocking the port.  To reach the VPinFE device from outside your network, see [From Another Network](From-Another-Network).
 
 ## Keeping the Manager to the VPinFE device
 
@@ -90,19 +90,19 @@ Change **Port**, restart, and open the new port.  The Manager that was open foll
 
 The list offers the installs on your network that have the **Library** feature, written "{name} - {address}".  [Devices](Devices) lists the same installs.  An install on another network, or one that does not announce itself, is typed in as an address.  Clear the field to go back to a library of its own.
 
-With a library set, this device asks that install for its games and fetches their pictures and videos through itself, signed in to that install as itself.  The install holding the library only has to answer this device: leave its **Reachable From** at Your Network, and sign this device in to it once with the code that shows on its screen.  [Signing-In](Signing-In) covers the code.  Restart this device after choosing the library.
+With a library set, this device asks that install for its games and fetches their pictures and videos through itself, signed in to that install as itself.  The install holding the library only has to answer this device: leave its **Reachable From** at Your Network, and sign this device in to it once with the code that shows on its screen.  [Signing In](Signing-In) covers the code.  Restart this device after choosing the library.
 
-When **Frontend** is on and **Library** is off on [Settings-This-Device](Settings-This-Device), this field is required.  It reads "No library chosen, and this device holds none of its own", because a frontend with no games to launch has nothing to show.  Either choose a library here or turn **Library** on.
+When **Frontend** is on and **Library** is off on [This Device](Settings-This-Device), this field is required.  It reads "No library chosen, and this device holds none of its own", because a frontend with no games to launch has nothing to show.  Either choose a library here or turn **Library** on.
 
 **Verify Shared Library** matters only with a **Library** set.  On startup VPinFE compares the files on this device's disk with the games that library lists, by hashes.  A mismatch is the difference between a game that launches and one that fails for want of a file.  Turn it on, restart, and read the line in [Logs](Logs): it says how many tables match when all is well, and warns with the counts missing, different and not checkable when it is not.  It changes nothing.
 
-[Several-Devices](Several-Devices) explains how devices are meant to work together.
+[Several Devices](Several-Devices) explains how devices are meant to work together.
 
 ## Other things you may want
 
-To open the mobile pages to a mobile device, use **Port** and **Reachable From**, because the pages are on it.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) and [The-Remote](The-Remote) say how to open them.
+To open the mobile pages to a mobile device, use **Port** and **Reachable From**, because the pages are on it.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) and [The Remote](The-Remote) say how to open them.
 
-To work on a theme from another device, open the address under **Port** there.  A device you have signed in can load the themes and the library's media, and a device that has not signed in cannot.  [For-Theme-Authors](For-Theme-Authors) covers theme work.
+To work on a theme from another device, open the address under **Port** there.  A device you have signed in can load the themes and the library's media, and a device that has not signed in cannot.  [For Theme Authors](For-Theme-Authors) covers theme work.
 
 ## When something looks wrong
 

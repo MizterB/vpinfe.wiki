@@ -28,7 +28,9 @@ Changes take effect when the frontend windows reopen.  Nothing needs a restart.
 ### Chords and holds
 
 - A _chord_ is two keys pressed together, such as a modifier and a letter.  The row shows it as the two names joined with a plus.  A modifier such as Shift can also be a button on its own, and the shipped defaults use Left Shift and Right Shift that way.
-- A _hold_ is a key kept down.  Keep the key down while you bind and the row keeps it as a hold.  The chip shows its length, and clicking the chip opens a menu to change it: **No hold**, 0.5s, 1s, 1.5s, 2s or 3s.  **No hold** turns it back into an ordinary press.  A binding has one hold length, whatever else it does.
+- A _hold_ is a key kept down.  Keep the key down while you bind and the row keeps it as a hold.
+  - The chip shows its length, and clicking the chip opens a menu to change it: **No hold**, 0.5s, 1s, 1.5s, 2s or 3s.
+  - **No hold** turns it back into an ordinary press.  A binding has one hold length, whatever else it does.
 - Holds exist for actions where a short press would be an accident.  **Quit** is the shipped example: Esc held for 1.5 seconds, so a press of Esc alone only goes **Back**.
 
 ### When a key already does something
@@ -55,7 +57,7 @@ At the top of the page, **Press anything to see what it does** names the row a p
 | **Tutorial** | T | none |
 | [**Take Picture**](#take-picture) | none | none |
 
-A controller's face buttons read by number, **Button 0** to **Button 3**, because makers letter them differently and the browser reports no names for them.  Select and Start read by number too, as **Button 8** and **Button 9** on a standard-layout controller.  The action called **Select** is Button 0.  What each action does is on [The-Frontend](The-Frontend).
+A controller's face buttons read by number, **Button 0** to **Button 3**, because makers letter them differently and the browser reports no names for them.  Select and Start read by number too, as **Button 8** and **Button 9** on a standard-layout controller.  The action called **Select** is Button 0.  What each action does is on [The Frontend](The-Frontend).
 
 Hold **Previous**, **Next**, **Page Previous** or **Page Next** and the wheel keeps going, faster the longer you hold.
 
@@ -75,7 +77,7 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 
 ## From a mobile device
 
-[The-Remote](The-Remote) has a **Wheel** tab with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
+[The Remote](The-Remote) has a **Wheel** tab with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
 
 ## Fixes by task
 

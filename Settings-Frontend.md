@@ -6,7 +6,7 @@ The frontend is the part of VPinFE you play on.  The **Frontend** group in [Sett
 - How the wheel, the list of games you scroll through, behaves
 - Which theme the frontend uses, which sets its whole appearance
 
-Open on a different collection, show a picture where a video plays, take the quit option away or add a source for themes, all from here.  [The-Frontend](The-Frontend) shows what each setting changes on screen.
+Open on a different collection, show a picture where a video plays, take the quit option away or add a source for themes, all from here.  [The Frontend](The-Frontend) shows what each setting changes on screen.
 
 ![Settings > Frontend > Behaviors with its four groups of settings](images/settings-frontend-behaviors.png)
 
@@ -16,7 +16,10 @@ Every setting on these pages saves as you change it.  Several take effect only w
 
 These settings choose what the frontend shows on each screen.  A theme may not offer everything here, so a setting that does nothing in your theme is not broken.  All but **Real DMD Media Priority** take effect when the windows reopen.
 
-- **Cabinet Mode** presents VPinFE for playing standing at a cabinet: larger text and targets, and no controls that need a mouse.  Turn it off on a desktop or laptop and on for a cabinet played with flipper buttons.  It does not rotate anything: the picture is turned by **Playfield Media Rotation**, and the screen's own orientation is set on **Displays** ([Screens](Screens)).  [Setup](Setup) asks how you play and sets this switch for you.
+- **Cabinet Mode** presents VPinFE for playing standing at a cabinet: larger text and targets, and no controls that need a mouse.
+  - Turn it off on a desktop or laptop and on for a cabinet played with flipper buttons.
+  - It does not rotate anything: the picture is turned by **Playfield Media Rotation**, and the screen's own orientation is set on **Displays** ([Screens](Screens)).
+  - [Setup](Setup) asks how you play and sets this switch for you.
 - **Playfield Media Rotation** turns playfield media so it fills the screen: **Auto**, **0°**, **90°**, **180°** or **270°**.  **Auto** turns the picture by 0 or 90 degrees to suit the way the playfield screen is oriented.  The other four are fixed turns, for media recorded the other way up.
 - **Playfield Media Priority**, **Backglass Media Priority** and **Score View Media Priority** each choose **Video** or **Image** for that screen.  The default is **Video**.  Choose **Image** on a device that struggles to play video, and it will show the picture instead.
 - **Real DMD Media Priority** chooses **Color** or **Standard** media for the Real DMD.  The default is **Color**.  If the game has only the other kind, that is used.
@@ -62,7 +65,9 @@ With nobody playing, the wheel moves on its own, and the first button press only
 The theme that stays active and the places VPinFE looks for new ones are set here.  Installing, choosing and updating a theme happen on [Themes](Themes).
 
 - **Active Theme** is the theme the frontend runs.  Beside it are its author and version, and the link **Change on the Themes Page**, since the choice is made there, where you can see what a theme looks like.  It takes effect after VPinFE restarts, and **Make Active** on the Themes page waits for the same restart.
-- **Sources** is where VPinFE looks for themes.  A source is the address of a _theme list_, which offers many themes, or of a single theme's repository.  Single themes come first and the lists after them, and where two sources offer the same theme, the one nearer the top is used.  Each row shows its name and a detail line, such as how many themes a list holds or the version of a single theme.  A row has a state chip only when something is wrong.
+- **Sources** is where VPinFE looks for themes.  A source is the address of a _theme list_, which offers many themes, or of a single theme's repository.
+  - Single themes come first and the lists after them, and where two sources offer the same theme, the one nearer the top is used.
+  - Each row shows its name and a detail line, such as how many themes a list holds or the version of a single theme.  A row has a state chip only when something is wrong.
 - **Check Sources** is how often VPinFE reads the sources again for new themes and updates: **Never**, **Daily**, **Weekly** or **Monthly**.  The default is **Daily**.  A scheduled check updates the list of what each source offers and installs nothing.
 - "Last Checked" says when the sources were last read, and **Check Now** reads them at once instead of waiting.
 
@@ -104,7 +109,7 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 
 - A change has not happened.  Look for **Frontend restart needed** or **Restart needed** beside it.
 - The frontend opens on **All Games** and not the collection chosen.  The collection was deleted, or its name no longer matches.  Choose another under **Open On**.
-- A screen shows a picture and not a video.  Its media priority is **Image**, or the game has no video, or that kind of media is switched off under **Media** in [Settings-Library](Settings-Library).
+- A screen shows a picture and not a video.  Its media priority is **Image**, or the game has no video, or that kind of media is switched off under **Media** in [Library Settings](Settings-Library).
 - A source shows a chip.  Hover it for the reason.
 - "Last Checked" does not move.  **Check Sources** is **Never**, or the check fails and the page says it could not check.
 - A theme you added is not installed.  Only themes the official VPinFE Theme List marks for it are installed on their own.  Choose the rest on [Themes](Themes).
@@ -112,7 +117,7 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 ## Less common cases
 
 - A page that this device will not let you change says "Read-only on this device" at the top.
-- [Setup](Setup) preselects Cabinet when the device has two or more screens.  Changing **Cabinet Mode** here alone leaves what Setup wrote for Visual Pinball alone.
+- [Setup](Setup) asks "How do you play?" and sets **Cabinet Mode** and Visual Pinball's View Mode together, as the [presets](Screens#presets) do.  Changing **Cabinet Mode** here alone leaves Visual Pinball's View Mode alone.
 - With **Letter, Year or Rating**, a page jump falls back to a count for an order with no groups.  **Games per Page** never moves more than half the list.
 - Until a collection has been shown, **Last Collection** opens on the whole library.  If the collection is renamed, **Open On** follows the new name.  If it is deleted, **Open On** reverts to **All Games**.
 - If **Select the Last Table Played** is off, nothing has been saved, or the table is not in the collection it opens on, the frontend opens on the first game.

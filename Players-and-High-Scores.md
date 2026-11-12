@@ -17,9 +17,9 @@ The owner is the first player and cannot be removed.  The owner's plays and rati
 
 ## Say who is up
 
-In the frontend, **Who's Up** on the Main Menu picks the player, and appears once there is more than one.  The menu shows "Player: " and the name, or "Players: " and the names when more than one is up, so you can see who the next game will count for.  See [The-Frontend](The-Frontend).
+In the frontend, **Who's Up** on the Main Menu picks the player, and appears once there is more than one.  The menu shows "Player: " and the name, or "Players: " and the names when more than one is up, so you can see who the next game will count for.  See [The Frontend](The-Frontend).
 
-From a phone, the Remote's header opens a sheet that asks **Who is this?**  A kept player taps their name and then **I'm Up** on a game.  Someone who isn't a kept player uses **Join as a guest**.  [The-Remote](The-Remote) shows both.
+From a phone, the Remote's header opens a sheet that asks **Who is this?**  A kept player taps their name and then **I'm Up** on a game.  Someone who isn't a kept player uses **Join as a guest**.  [The Remote](The-Remote) shows both.
 
 On [Players](Players), **Up** is the same thing as a button, and the next game counts for them.  The owner counts when nobody else is up.
 

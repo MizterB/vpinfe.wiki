@@ -8,14 +8,14 @@ On the VPinFE device itself, nothing asks you for anything.
 
 Do this the first time you open the Manager, VPinFE's library and settings pages, from another device.
 
-1. Open the VPinFE device's address in the browser, such as `http://192.168.1.50:8001`.  The terminal VPinFE started from prints it, and [Settings-Network](Settings-Network) shows the port.
+1. Open the VPinFE device's address in the browser, such as `http://192.168.1.50:8001`.  The terminal VPinFE started from prints it, and [Network](Settings-Network) shows the port.
 2. Choose **Request a Code**.
 3. On the VPinFE device, choose **Show** when it says who wants to sign in, such as “Safari on iPad at ipad.lan wants to sign in”.  Check that it names your device before you do.  If nothing there can show a code, VPinFE prints it in the terminal at once and there is no **Show**.
 4. Type the six digits in the other browser and choose **Sign In**.
 
 ![the window on the VPinFE device's screen headed Sign-In Code: the six digits, who is asking, and how long the code and the sign-in last](images/security-code.png)
 
-The page you opened is titled **Sign In to Game Room**, with the VPinFE device's own name, so you can tell which install you are signing in to.  Name it under **Name** on [Settings-This-Device](Settings-This-Device) if you run more than one.
+The page you opened is titled **Sign In to Game Room**, with the VPinFE device's own name, so you can tell which install you are signing in to.  Name it under **Name** on [This Device](Settings-This-Device) if you run more than one.
 
 ### Where the code shows
 
@@ -42,7 +42,8 @@ If you cannot get to any of these, sign in with an authenticator app instead.
 Everything about who is signed in is in the **Sign In** section of **VPinFE > Security** in [Settings](Settings).
 
 - **Waiting** shows while a browser is asking for a code, with its address and how long ago it asked.  It is only a notice.  **Show** and **Ignore** stay on the VPinFE device's screen, beside the code.
-- **Signed In** says how many browsers are signed in and when one last signed in.  Choose it to open the list.  Each browser shows its name and address, how it signed in (**Owner** with a code from the VPinFE device, **Remote** from a mobile device that scanned the Remote's code), the day it first signed in and when it was last used.
+- **Signed In** says how many browsers are signed in and when one last signed in.  Choose it to open the list.
+  - Each browser shows its name and address, how it signed in (**Owner** with a code from the VPinFE device, **Remote** from a mobile device that scanned the Remote's code), the day it first signed in and when it was last used.
 - **Sign Out** in the list ends the browsers you picked, and **Sign Out Everywhere** ends all of them.  Each asks for a new code to sign in again.  Signing out the browser you are using asks first, then takes you back to the sign-in page.
 
 ![Settings > Security with the Sign In section: a summary of three browsers signed in and when one last signed in](images/security-signed-in.png)
@@ -67,7 +68,7 @@ VPinFE does not ask for it at your first sign-in or after an upgrade.  Set it up
 
 When the app is set up:
 
-- Its six digits sign you in from any browser, at any address, and answer a Confirm.  [Confirming-a-Change](Confirming-a-Change) explains the Confirm.
+- Its six digits sign you in from any browser, at any address, and answer a Confirm.  [Confirming a Change](Confirming-a-Change) explains the Confirm.
 - Typing wrong digits from the app makes VPinFE wait longer each time, up to an hour.
 - **Show Sign-In Codes on Game Room's Screen** is a switch under **Authenticator**, with the VPinFE device's own name.  Switch it off once the app works, and only the app signs a browser in.  Confirm codes still show.  If you lose the app with the switch off, no other device can sign in.
 - **Set Up Again** is for a new mobile device.  The old app keeps working until the new one's first code is accepted.
@@ -79,7 +80,7 @@ If you lose the mobile device, browsers that are already signed in keep working.
 
 A mobile device joins with the Remote code instead of a sign-in code.  Scan it from **Remote** on the frontend's main menu or **On your mobile device** at the foot of the Manager's left menu.  The code carries a pass that lets the mobile device browse and play, and nothing else.  A visitor joins the same way, with **Join**.
 
-**New Remote Code**, on the same **VPinFE on your phone** sheet, makes the old code stop working and signs out the mobile devices that used it.  A mobile device that opens the Manager instead is a browser like any other, and signs in with a code.  [The-Remote](The-Remote) shows what a mobile device can do.
+**New Remote Code**, on the same **VPinFE on your phone** sheet, makes the old code stop working and signs out the mobile devices that used it.  A mobile device that opens the Manager instead is a browser like any other, and signs in with a code.  [The Remote](The-Remote) shows what a mobile device can do.
 
 ## Another VPinFE
 

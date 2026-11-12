@@ -90,7 +90,7 @@ On a failure, a notice gives the reason.  FFmpeg is kept in a folder of its own 
 
 ### Import a RAR archive and get "no tool"
 
-**RAR Tool Path** says "Not found".  Install unar (macOS: `brew install unar`; Linux: your package manager), or 7-Zip or WinRAR on Windows, then come back.  The field fills itself, and any one of them is enough.  See [Importing-a-Library](Importing-a-Library).
+**RAR Tool Path** says "Not found".  Install unar (macOS: `brew install unar`; Linux: your package manager), or 7-Zip or WinRAR on Windows, then come back.  The field fills itself, and any one of them is enough.  See [Importing a Library](Importing-a-Library).
 
 ### Record media with no FFmpeg
 

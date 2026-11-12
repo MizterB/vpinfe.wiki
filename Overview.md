@@ -4,7 +4,7 @@ You open Overview to see what you played last, to put it on again, or to find ou
 
 ![the Overview page with the Last Played card on top, Recently Played under it, Needs You over Recent Jobs on the left and Library on the right](images/overview.png)
 
-Overview is one of the four features on **Settings > VPinFE > This Device**, and a new install has it on.  [Settings-This-Device](Settings-This-Device) describes the switch.
+Overview is one of the four features on **Settings > VPinFE > This Device**, and a new install has it on.  [This Device](Settings-This-Device) describes the switch.
 
 ## The game you played last
 
@@ -51,8 +51,8 @@ Inside a heading the rows come in the order of what leaving them costs, and the 
 | **Older Format** | Games whose metadata file was written by an older build and can be upgraded | A list of the folders, with **Upgrade** under it |
 | **Written by a Newer VPinFE** | Games whose metadata file a later VPinFE wrote.  This build reads what it understands and leaves the rest alone | [About](About) |
 | [**Recordings to Review**](#recordings-to-review) | Recordings waiting to be kept or discarded | The review, on this page |
-| **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to accept it | [Themes](Themes) for a theme, and the extension's page under **Settings > Extensions** for an extension.  [Extensions](Extensions) explains accepting |
-| **“{program}” wants to make a change** | No count.  Shows while a program with a token waits for you to approve one change | Approve or decline it here.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) shows how |
+| **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to trust it | [Themes](Themes) for a theme, and the extension's page under **Settings > Extensions** for an extension.  [Extensions](Extensions) explains accepting |
+| **“{program}” wants to make a change** | No count.  Shows while a program with a token waits for you to approve one change | Approve or decline it here.  [Scripts and Other Programs](Scripts-and-Other-Programs) shows how |
 | **No Year** | Games with no year | [Games](Games), on the games whose **Year** is blank |
 | [**Could Not Check Everything**](#could-not-check-everything) | No count.  Shows when something the page reads could not be read | Reads it again |
 
@@ -70,7 +70,8 @@ The line above the [Games](Games) and [Tables](Tables) grids says the same in a 
 
 Some rows have a small download icon at the end.  A click on the icon does the fix and does not open the grid.
 
-- **Download Media** appears beside **No Playfield** and **No Backglass**.  It asks first, "Download Playfield media for 12 games?", or "Download Playfield media for 9 of 12 games?" when only some have media available, and says how many games are not matched and cannot be looked up.  Confirm with **Download Media**.  It downloads that one kind for those games, as [Filling-Media](Filling-Media) describes, and the page counts again when it ends.
+- **Download Media** appears beside **No Playfield** and **No Backglass**.  It asks first, "Download Playfield media for 12 games?", or "Download Playfield media for 9 of 12 games?" when only some have media available, and says how many games are not matched and cannot be looked up.
+  - Confirm with **Download Media**.  It downloads that one kind for those games, as [Filling Media](Filling-Media) describes, and the page counts again when it ends.
 - The update row has an icon that downloads the new version and restarts VPinFE, on builds that can replace themselves.  It asks which install it will replace first.
 
 ### Dismissing a row
@@ -84,7 +85,7 @@ Both say what they did, with **Undo** beside it.
 
 When a dismissed row has something new, it returns with a chip, "3 New".  A click on the chip opens the grid on just those games.  On the rows with **Download Media**, the menu also offers it for only the new ones.
 
-Dismissals belong to this install, and so does a stop on a row about the install.  A stop on a row about the library stays with the library, because it is the same switch as the one on **Settings > Library > Checks**.  [Settings-Library](Settings-Library) lists those, and [Settings-Manager](Settings-Manager) lists the others, under **Overview** on **Settings > VPinFE > Manager**.
+Dismissals belong to this install, and so does a stop on a row about the install.  A stop on a row about the library stays with the library, because it is the same switch as the one on **Settings > Library > Checks**.  [Library Settings](Settings-Library) lists those, and [Manager Settings](Settings-Manager) lists the others, under **Overview** on **Settings > VPinFE > Manager**.
 
 Everything you dismiss is in a collapsed block under the card, **Dismissed (3)**, with the number of rows in it.  Open it and each row has a chip for how it got there: **Dismissed**, **Skipped** for an update, or **Not Checked** for a stopped check.  **Show Again** shows a dismissed row again, and **Check Again** turns a stopped check back on.  **Could Not Check Everything** cannot be dismissed, because it is the page saying it does not know.
 
@@ -92,7 +93,7 @@ When nothing needs you, the card says "Nothing needs you", with a **Choose Check
 
 ### Recordings to Review
 
-A recording that has been made but not decided on waits on the device.  A click on the row opens the review, one game at a time, each recording beside the file its slot holds now, with **Use This** and **Discard**.  [Filling-Media](Filling-Media) describes the review.  When it closes, the page counts again.
+A recording that has been made but not decided on waits on the device.  A click on the row opens the review, one game at a time, each recording beside the file its slot holds now, with **Use This** and **Discard**.  [Filling Media](Filling-Media) describes the review.  When it closes, the page counts again.
 
 ### Could Not Check Everything
 

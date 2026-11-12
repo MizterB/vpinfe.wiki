@@ -69,7 +69,7 @@ Until there are two readings a tile says "collecting" in place of the bars.
 
 ## Finding things
 
-- _A table stutters._  Open **Metrics** on another device, start the table from there or from [The-Remote](The-Remote), and watch **Processor**, **Graphics Processor** and **Memory** while it plays.  A mark shows when it launched.
+- _A table stutters._  Open **Metrics** on another device, start the table from there or from [The Remote](The-Remote), and watch **Processor**, **Graphics Processor** and **Memory** while it plays.  A mark shows when it launched.
 - _A scan or media fill slowed things down._  Start it and read the marks.  A job's mark is on the same bars as the climb.
 - _A disk is full._  Read **Free Space** and find the tile whose title names the folder.
 - _The processor is busy with nothing running._  Read **What's Busy**.  Something other than VPinFE may be the answer.

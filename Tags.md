@@ -10,7 +10,9 @@ You tag a game from the **Yours** group of the **Game** section of its panel on 
 
 Tags are case sensitive, so sci-fi and Sci-Fi are two tags, and a collection that matches one misses the other.  Spaces are tidied: leading and trailing spaces are dropped and a run of spaces becomes one.  This page finds the pairs that differ only in case or spacing and joins them.
 
-When a pair exists, a card appears above the list headed "These look like the same tag".  Each row lists the spellings with their counts, such as "sci-fi (14) · Sci-Fi (3)", and has a **Merge** button.  The most-used spelling is the one that is kept, and when two have the same count the one that sorts first wins.  Press **Merge** and a confirm lists each spelling that is removed, with its count.  **Merge** confirms, and Enter does not, because this cannot be undone.  The notice afterward gives the number of games whose tags changed, and the card is removed when no pair is left.
+When a pair exists, a card appears above the list headed "These look like the same tag".  Each row lists the spellings with their counts, such as "sci-fi (14) · Sci-Fi (3)", and has a **Merge** button.  The most-used spelling is the one that is kept, and when two have the same count the one that sorts first wins.
+
+Press **Merge** and a confirm lists each spelling that is removed, with its count.  **Merge** confirms, and Enter does not, because this cannot be undone.  The notice afterward gives the number of games whose tags changed, and the card is removed when no pair is left.
 
 The **Two Spellings** view shows the same pairs side by side in the list.  Tags that an [extension](Extensions) supplies are never on the card.
 
@@ -21,11 +23,11 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 ### The bar
 
 - **View** picks which rows the list shows.
-- The button beside it is the columns menu.  It saves a view of your own, hides and shows columns, and sets how the picture beside each name looks, as [Grids-and-Panels](Grids-and-Panels) describes.
+- The button beside it is the columns menu.  It saves a view of your own, hides and shows columns, and sets how the picture beside each name looks, as [Grids and Panels](Grids-and-Panels) describes.
 - **Search tags** narrows any view as you type, across the columns that are showing.
 - The line under the bar gives the view's description and the count.  The count shows how many tags are showing, or how many are selected.
 - The menu beside the count, "Actions for the selected tags", appears once rows are checked and acts on all of them.  Its last entry is **Clear Selection**.
-- **New tag...** is at the end of the bar.
+- **New tag…** is at the end of the bar.
 
 ### The views
 
@@ -52,7 +54,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 
 ## Adding a tag
 
-**New tag...** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
+**New tag…** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
 
 A tag written down this way has 0 **Games** and is in **Unused** until a game gets it.  Writing the words down first is a good way to settle on a vocabulary before you start tagging, because the picker on a game offers the words that exist.
 
@@ -79,7 +81,9 @@ A tag's row menu, the panel's menu and the menu for a selection offer the same a
 
 Renaming, merging and deleting change every game and table that carries the tag.  A rename keeps the tag's description and color, and deleting removes them.
 
-**Rename…** asks for the new name in a field labelled **Tag**, and **Rename** or Enter confirms.  If the name you give is already a tag, a confirm asks "Merge into “{into}”?"  Say yes and the two become one, and the kept tag keeps its own description and color, or takes the renamed tag's if it had none.  Say no and nothing changes.  If you checked several tags, each gets its own dialog in turn, headed "2 of 5" and so on, with **Skip** and **Stop** in place of Cancel.  **Skip** leaves that tag as it was and goes on, and **Stop** ends the run.  Tags already done stay done.
+**Rename…** asks for the new name in a field labelled **Tag**, and **Rename** or Enter confirms.  If the name you give is already a tag, a confirm asks "Merge into “{into}”?"  Say yes and the two become one, and the kept tag keeps its own description and color, or takes the renamed tag's if it had none.  Say no and nothing changes.
+
+If you checked several tags, each gets its own dialog in turn, headed "2 of 5" and so on, with **Skip** and **Stop** in place of Cancel.  **Skip** leaves that tag as it was and goes on, and **Stop** ends the run.  Tags already done stay done.
 
 **Merge Into** offers every other tag alphabetically.  Pick one and every game carrying any of the checked tags carries that one instead.  One confirm lists each tag that is deleted with its count, however many you checked, and it cannot be undone.  Afterward the panel follows to the tag you merged into.
 
@@ -95,9 +99,11 @@ A rename, merge or delete changes every game it touches, or none of them.  If an
 
 ## Tags elsewhere
 
-- On [Games](Games), **Tags** in the **Yours** group of the **Game** section takes the game's own tags.  The picker offers the tags that exist, in their colors, as you type, and a word nothing has used yet is added on Enter.  Tags that an extension put on the game appear beside yours with a mark, and hovering one says where it came from.
+- On [Games](Games), **Tags** in the **Yours** group of the **Game** section takes the game's own tags.
+  - The picker offers the tags that exist, in their colors, as you type, and a word nothing has used yet is added on Enter.
+  - Tags that an extension put on the game appear beside yours with a mark, and hovering one says where it came from.
 - On [Tables](Tables), **Yours** has **Tags** of its own, apart from the game's.
-- With several rows checked, **Tags** in the panel gives or takes a tag for all of them at once.  [Changing-Many-Tables](Changing-Many-Tables) has it.
+- With several rows checked, **Tags** in the panel gives or takes a tag for all of them at once.  [Changing Many Tables](Changing-Many-Tables) has it.
 - A smart collection's **Tags** rule offers **Is any of** and **Is none of**, from the tags the library has.
 
 ## Small things that confuse

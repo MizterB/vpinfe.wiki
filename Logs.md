@@ -63,9 +63,10 @@ Only a file still being written can be followed, which means the current VPinFE 
 
 ### The More menu
 
-- **Wrap Long Lines**, which is on at first and then reads **Stop Wrapping**.  With wrapping off, a long line keeps to one row and scrolls sideways.
+- **Wrap Lines**, which is checked while it is on, and is on at first.  With wrapping off, a long line keeps to one row and scrolls sideways.
 - **Copy Path**, for the path of the file on disk.  It says "Copied", and where the browser refuses it opens the same window About does.  [About](About) describes it.
 - **Download**, to save the file.
+- **Create Support Package**, which opens the same steps as [Getting Help](Getting-Help).
 
 **Copy Path** and **Download** appear once the page knows which file it is reading.  **Download** saves the whole file under its own name as plain text, not only the 500 records on screen.  A file larger than 32 MB is refused, and a download that fails says "Could not do that" with the reason under it.
 

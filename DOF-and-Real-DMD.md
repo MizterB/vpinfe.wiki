@@ -72,7 +72,7 @@ A real DMD panel shows a picture or video for the selected game, and a VPinFE lo
 
 [Setup](Setup) asks on its Screens step.  Turn on **DMD panel**, described as an LED panel of its own, rather than a screen.  **Which panel** then offers **PIN2DMD**, **Pixelcade** and **ZeDMD**.  It writes the settings below and tells Visual Pinball's launchers which kind to look for.  [Launchers](Launchers) covers that page.  On Windows VPinFE does not write that part, so set the launcher's DMDUtil plugin yourself.
 
-If FFmpeg is not found, Setup warns that videos need it.  FFmpeg is on [Settings-Tools](Settings-Tools).
+If FFmpeg is not found, Setup warns that videos need it.  FFmpeg is on [Tools](Settings-Tools).
 
 ### The settings
 
@@ -90,7 +90,7 @@ If both ZeDMD settings are filled, the serial port wins.  If both are empty, VPi
 
 ### Which picture or video plays
 
-A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling-Media](Filling-Media) can download the two pictures.  The videos are only ever files you add.
+A game can carry up to four files for the panel in its `medias` folder.  [Media](Media) lists the kinds and [Filling Media](Filling-Media) can download the two pictures.  The videos are only ever files you add.
 
 | Kind | File |
 |---|---|
@@ -113,7 +113,7 @@ To give a game its own lights, enter an event in **DOF event** on the game, such
 
 To point the frontend at a ZeDMD over Wi-Fi, open **Settings > Hardware > Displays**, switch on **Enable Real DMD**, empty **ZeDMD Serial Port** and enter the panel's address in **ZeDMD Wi-Fi Address**.  Then choose **ZeDMD** in Setup under **Which panel**, so Visual Pinball knows the kind.
 
-To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.png` in its `medias` folder, or download it with [Filling-Media](Filling-Media).
+To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.png` in its `medias` folder, or download it with [Filling Media](Filling-Media).
 
 ## When it does not answer
 
@@ -135,4 +135,4 @@ To see a game's own picture on the panel, put `realdmd.png` or `realdmd-color.pn
 - The wrong one of color and standard plays.  Change **Real DMD Media Priority**.  A video beats a picture whatever it is set to.
 - Visual Pinball shows nothing on the panel.  Setup has not told its launcher the kind, or the system is Windows.  Choose the panel again under **Which panel** and open the launcher's Plugins page.
 
-Programs that want to fire an event or read the config themselves will find the routes in [For-Integrators](For-Integrators#dof).
+Programs that want to fire an event or read the config themselves will find the routes in [For Integrators](For-Integrators#dof).

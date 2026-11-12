@@ -24,7 +24,7 @@ A router can hand a device a new address.  Its panel lets you edit **Address** a
 
 Send from Games, or from the device's own panel.
 
-**From the library**, select games on [Games](Games) and choose **Send to Device...** from the menu.  It is also on one game's own row menu and panel menu.  If no mobile device is added yet, the dialog says "No mobile devices yet" and offers **Add VPX Mobile** in place.
+**From the library**, select games on [Games](Games) and choose **Send to Device…** from the menu.  It is also on one game's own row menu and panel menu.  If no mobile device is added yet, the dialog says "No mobile devices yet" and offers **Add VPX Mobile** in place.
 
 **From the device**, open it on [Devices](Devices), find **Carrying**, and use **Send a game**.  Type to find a game, pick it, and it goes at once.  Games already on the device are marked and cannot be picked again.
 
@@ -71,4 +71,4 @@ Under **Carrying**, the device's panel has **Sending**, with the note "Shared by
 - Sends fail partway on weak wifi.  Lower **Chunk Size**.
 - A table looks wrong on the device.  The view belongs to the device, so set it on the device, or send a copy of the settings made for mobile devices.
 
-[Backing-Up-and-Moving](Backing-Up-and-Moving) covers carrying a whole setup to another device, which is a different job.
+[Backing Up and Moving](Backing-Up-and-Moving) covers carrying a whole setup to another device, which is a different job.

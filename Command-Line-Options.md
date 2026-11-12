@@ -7,6 +7,7 @@ You start VPinFE with no options and it opens as usual.  Add one of these on the
 | `--version` | Show the app version. |
 | `--listres` | List your screens, with the number, name, position and size of each. |
 | `--check-extension DIR` | Check the extension in the folder DIR the way VPinFE would load it, and report what it declares, what it reads and any on-screen word it has no entry for. Nothing is sent, saved or run. |
+| `--support-package DIR` | Gather your system report and logs into a zip in the folder DIR, or here, with private details replaced and every file unzipped beside it so you can read it before you send it. Nothing is sent anywhere. |
 | `--listmissing` | List the games the Virtual Pinball Spreadsheet has that your library does not. |
 | `--listunknown` | List the games in your library that VPinFE cannot match to the Virtual Pinball Spreadsheet. |
 | `--configdir DIR` | Keep your settings in the folder DIR instead of the usual place for your system, with the cache in DIR/cache, the state in DIR/state and the logs in DIR/logs. Setting VPINFE_CONFIG_DIR to DIR does the same. |

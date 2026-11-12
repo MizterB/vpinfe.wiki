@@ -23,12 +23,12 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 - The frontend's windows step aside while the table runs, and buttons do nothing in the frontend until it exits, so a flipper press does not move the wheel behind the game.
 - When it exits the windows return, and the wheel shows the play, how long it lasted and any new high score straight away.
-- A game started from [The-Remote](The-Remote) does the same.
+- A game started from [The Remote](The-Remote) does the same.
 - A table that cannot start leaves the wheel where it is, and the reason is in [Logs](Logs).
 
 ## Behaviors
 
-**Settings > Frontend > Behaviors** holds the choices, and [Settings-Reference](Settings-Reference) lists each with its default.  Each one says when it takes effect, and a change shows on the screens once the frontend windows reopen, as the last section says.  Startup and Exit:
+**Settings > Frontend > Behaviors** holds the choices, and [Settings Reference](Settings-Reference) lists each with its default.  Each one says when it takes effect, and a change shows on the screens once the frontend windows reopen, as the last section says.  Startup and Exit:
 
 | Group | Setting | At first |
 |---|---|---|
@@ -46,17 +46,23 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 | Item | What it does |
 |---|---|
-| **Rating** | Rate the game on the wheel from one to five stars, with **Clear**, **Cancel** and **Save**.  With more than one player up it asks **Whose rating?** first |
-| **Player** or **Players** | Choose **Who's Up**.  It appears only when there is more than one player.  [Players-and-High-Scores](Players-and-High-Scores) covers them |
+| **Rating** | Rate the game on the wheel from a half star to five stars, a half star at a time, with **Clear**, **Cancel** and **Save**.  With more than one player up it asks **Whose rating?** first |
+| **Player** or **Players** | Choose **Who's Up**.  It appears only when there is more than one player.  [Players and High Scores](Players-and-High-Scores) covers them |
 | **Record Media** | Records media for the game on the wheel.  It appears only where this device can record for the game, and its label says whether anything is missing |
 | Frontend Audio | Shows whether the frontend's sound is On or Off, and a press switches it |
 | **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** downloads what is missing.  Matches you picked, and media you added, stay |
-| **Shutdown** | Powers off this device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers it |
+| **Shutdown** | Powers off this device.  [Shutdown and Reboot](Shutdown-and-Reboot) covers it |
 | **Quit** | Closes VPinFE |
 
 **Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
 
-Beside the menu there are three QR codes, set well apart so a scan cannot catch its neighbour.  **Manager** shows the Manager's address in text beside its code, so you can open it from a mobile device or type it into a browser.  **Remote** opens [The-Remote](The-Remote) on a mobile device.  **Join** opens the Remote on its Join screen, for a visitor to play as a guest.  The codes carry the device's IP address where one is usable, which a mobile device can open without help.  The address list shows the device's name followed by `.local` where the device answers to that.  The Manager's panel is missing while VPinFE answers only to this device.
+Beside the menu there are three QR codes, set well apart so a scan cannot catch its neighbour.
+
+- **Manager** shows the Manager's address in text beside its code, so you can open it from a mobile device or type it into a browser.
+- **Remote** opens [The Remote](The-Remote) on a mobile device.
+- **Join** opens the Remote on its Join screen, for a visitor to play as a guest.
+
+The codes carry the device's IP address where one is usable, which a mobile device can open without help.  The address list shows the device's name followed by `.local` where the device answers to that.  The Manager's panel is missing while VPinFE answers only to this device.
 
 ![the Main Menu with the Manager, Remote and Join codes](images/frontend-main-menu.png)
 
@@ -65,7 +71,7 @@ Beside the menu there are three QR codes, set well apart so a scan cannot catch 
 **Collection Menu** opens the list of ways to narrow the wheel:
 
 - **Collections** switches to one of your collections, or **All Games**.
-- **Starting Letter**, **Theme**, **Type**, **Manufacturer**, **Year** and **Rating** each narrow the wheel to games that match.  **Rating Mode** says whether a rating means **Exact** or **Or Higher**.
+- **Starting Letter**, **Theme**, **Type**, **Manufacturer**, **Year** and **Rating** each narrow the wheel to games that match.  **Rating** moves in half-star steps, and **Rating Mode** says whether a rating means **Exact** or **Or Higher**.
 - **Sort By** puts the wheel in order by Title, Year, Date Added, Last Played, Play Count, Play Time or Rating, and **Order By** makes it Ascending or Descending.
 
 The menu shows how many games the wheel now holds.  **Close** puts it away.
@@ -75,7 +81,7 @@ The menu shows how many games the wheel now holds.  **Close** puts it away.
 Once you have narrowed or sorted the wheel, **Save as Collection** appears.  It keeps what you chose as a **Smart** collection that stays up to date as your library changes.
 
 - On a cabinet, one press saves it at once under a name made from your choices, such as **Starting with T, Williams**, and the menu says "Saved as" and the name.  Rename it later on [Collections](Collections).
-- On a desktop, **Save as Collection...** asks for a name, with **Save** and **Cancel**.
+- On a desktop, **Save as Collection…** asks for a name, with **Save** and **Cancel**.
 
 If the same choices are already a collection, the menu says "Already saved as" and its name.  A name that is taken is refused and the field stays for another try.  Whether you are on a cabinet or a desktop follows the **Cabinet Mode** setting under **Presentation**.
 

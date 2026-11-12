@@ -25,7 +25,7 @@ For a theme that says `min_vpinfe` `3.0`, VPinFE also does the jobs every theme 
 
 ## The folder
 
-A theme is a folder under `frontend_themes` in your config folder.  [File-Locations](File-Locations) says where that is on each system.
+A theme is a folder under `frontend_themes` in your config folder.  [File Locations](File-Locations) says where that is on each system.
 
 ```
 Sample/

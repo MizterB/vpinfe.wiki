@@ -41,11 +41,11 @@ Type in the field to add a tag, or pick one from the list.  Every selected row g
 
 ### Settings across tables
 
-On **Tables**, the **Settings** section works the same way a single table's does.  Its heading names the launcher, such as **Visual Pinball X for These Tables**, and says the change applies to all the selected tables.  It lists each setting any of the tables sets for itself, and **Add a Setting** or **Show Every Setting** adds more.  A setting that differs reads **Varies**.  Change it and all of them get the value.  Its reset clears it from each table that set its own, so they follow the launcher again.
+On **Tables**, the **Settings** section works the same way a single table's does.  Its heading names the launcher, such as **Visual Pinball X for These Tables**, and says the change applies to all the selected tables.  It lists each setting any of the tables sets for itself, and **Add or Change Settings** opens a card with every setting they can hold.  A setting that differs reads **Varies**.  Change it and all of them get the value.  Its reset clears it from each table that set its own, so they follow the launcher again.
 
 This section needs every selected table on one launcher.  With several launchers the panel lists each with how many tables use it, and a link keeps only those tables.  It is read-only while a table is playing.
 
-**Move to All Tables** appears next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's All Tables value and clears it from each selected table that set its own.  It asks first, saying how many selected tables stop setting their own and how many others follow All Tables and change with it.  When the selection spans launchers it is gray, because All Tables belongs to one launcher.  Like any change here, it has **Undo**.
+**Move to Launcher** appears next to a setting the whole selection holds as one value, where at least one table set it for itself.  It makes that value the launcher's own and clears it from each selected table that set its own.  It asks first, saying how many selected tables stop setting their own and how many others follow the launcher and change with it.  When the selection spans launchers it is gray, because the value belongs to one launcher.  Like any change here, it has **Undo**.
 
 ## What happens to the rows
 
@@ -63,7 +63,7 @@ Undo only reaches the rows that were written.  If it cannot restore some, it say
 
 ## After an import
 
-The report of an import has an **Imported** line with a link reading "Show All", a count and "in Tables".  It opens **Tables** on the tables that import made.  Check them all, and what they hold as one value shows, what differs reads **Varies**, and a setting can be reset for all at once.  [Importing-a-Library](Importing-a-Library) has the report.
+The report of an import has an **Imported** line with a link reading "Show All", a count and "in Tables".  It opens **Tables** on the tables that import made.  Check them all, and what they hold as one value shows, what differs reads **Varies**, and a setting can be reset for all at once.  [Importing a Library](Importing-a-Library) has the report.
 
 ## When something looks wrong
 

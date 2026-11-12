@@ -2,7 +2,7 @@
 
 You have a table you just downloaded, or one someone sent you, and you want it in the library.  There are four ways in: drop it on the [Manager](The-Manager) (VPinFE's library and settings pages, in your browser), use **Add Table…** on a game, use **Import a File…** on a game in [Discovery](Discovery), or put the folder in yourself.  All of them end in the same place, a game you can see in [Games](Games) and [Tables](Tables).
 
-A downloaded table is usually a `.vpx` alone, or a zip with the table and its extras.  Either way it ends up in a game's folder, and the folder is the game.  If your tables are already in PinballX, PinballY or PinUP Popper, [Importing-a-Library](Importing-a-Library) imports the whole library at once.
+A downloaded table is usually a `.vpx` alone, or a zip with the table and its extras.  Either way it ends up in a game's folder, and the folder is the game.  If your tables are already in PinballX, PinballY or PinUP Popper, [Importing a Library](Importing-a-Library) imports the whole library at once.
 
 ![a game lit in the Games list as the place a dragged zip will go](images/adding-drop.png)
 
@@ -36,11 +36,11 @@ If you cancel, the files you dropped are discarded and nothing changes.  When it
 
 ### Replace or Keep Both
 
-When a game already has a table kept in its folder and you bring it another, the dialog opens with "{name} already has a table" and a choice of **Replace {old}** or **Keep Both**.  It starts on **Replace** when the new file has the same name as the table there, and on **Keep Both** otherwise.  The same choice opens from **Replace Table File...** on the table's row in [Tables](Tables), from **Update...** on a table in [Discovery](Discovery), and from **Use Instead...** on another release of the table.
+When a game already has a table kept in its folder and you bring it another, the dialog opens with "{name} already has a table" and a choice of **Replace {old}** or **Keep Both**.  It starts on **Replace** when the new file has the same name as the table there, and on **Keep Both** otherwise.  The same choice opens from **Replace Table File…** on the table's row in [Tables](Tables), from **Update** on a table in [Discovery](Discovery), and from **Use Instead** on another release of the table.
 
 With **Replace** chosen the dialog is titled "Replace {old} with {new}?".  A game with more than one table has **Replace** to pick which.  Two cards read **Replace** and **With**, and under them is **Carry over to {new}**, a check for each file the old table has under its own name:
 
-- **Table INI**, **Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table.  **Use Instead...** starts with only **Backglass**, **Score View Layout** and **Nixie Layout** checked.
+- **Table INI**, **Backglass**, **B2S Pro Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table.  **Use Instead** starts with only **Backglass**, **B2S Pro Backglass**, **Score View Layout** and **Nixie Layout** checked.
 - A kind the new file brings of its own starts unchecked and says "{new} brings its own".
 - Anything not carried goes to [Backups](Backups) with the old table, and the line under the checks says so.
 
@@ -50,7 +50,7 @@ Clear the check on the table's own row and the old table stays as it is.  **Repl
 
 ### A new game's folder
 
-For a new game the dialog also names the folder.  The note beside it reads "The files keep their names. Only the folder is named here."  Edit the name, or press **Match** to find the game in the Virtual Pinball Spreadsheet.  The picker asks "Which one is this?".  Pick the entry and press **Use This**, and the folder is named Name (Maker Year), the form other tools expect.  [Your-Game-Library](Your-Game-Library) says why the Name (Maker Year) form is worth keeping.
+For a new game the dialog also names the folder.  The note beside it reads "The files keep their names. Only the folder is named here."  Edit the name, or press **Match** to find the game in the Virtual Pinball Spreadsheet.  The picker asks "Which one is this?".  Pick the entry and press **Use This**, and the folder is named Name (Maker Year), the form other tools expect.  [Your Game Library](Your-Game-Library) says why the Name (Maker Year) form is worth keeping.
 
 ### Where a new game goes
 
@@ -60,19 +60,24 @@ With more than one library folder, the Manager asks **Where should this game go?
 
 Use this when you have the table file but want to say which game it belongs to, or when the file is somewhere other than the device you are using.  Select a game and press **Add Table…** in its panel, under the tables.  The dialog is titled "Add a Table to “{name}”".
 
-![the Add a Table dialog with its three tabs](images/adding-add-table.png)
+![the Add a Table dialog with its tabs](images/adding-add-table.png)
 
-- **Upload** takes a table dropped on it, or **Choose Files** or **Choose a Folder** on the device you are using.  Its extras can be added with it: the dialog says so, "Its backglass, INI, script and point of view can be added with it".  What you send goes through the same plan as a drop.
-- The tab named for the device VPinFE runs on browses that device's folders: **This Device** when you are on it, **On** and its name from another device.  It opens where the last table came from, with **Last Used** and **Downloads** under **Places**.  Use it when the table is already on that device, or on a share it can see.  It has two ways to take the file:
-  - **Copy Into This Game** puts the file in the game's folder, so the game is complete on its own.  It moves, backs up and exports as one folder.
-  - **Use It Where It Is** plays the file from where it is, on a share, another drive, or one file two games use.  It won't play while that place is away, and it doesn't travel with the game.
-- **Without a File** is for a game whose program starts it from an ID rather than a file, such as a MAME ROM name or a store's game ID.  Give the ID, choose the launcher if more than one can use it, and press **Add**.  The ID is only checked when you play.  With no launcher that plays from an ID, the tab says so and offers **Add a Launcher…**, which opens [Launchers](Launchers).
+- The tab named for the device VPinFE runs on browses that device's folders: **This Device** when you are on it, **On** and its name from another device.
+  - Click a table file to pick it.  **New** shows it, and nothing is written until you press **Add This Table**.
+  - It opens where the last table came from, with **Last Used** and **Downloads** under **Places**.
+  - Use it when the table is already on that device, or on a share it can see.
+  - **Keep It** has two ways to take the file:
+    - **Copy Into This Game** puts the file in the game's folder, so the game is complete on its own.  It moves, backs up and exports with the game.
+    - **Use It Where It Is** plays the file from where it is, and it won't travel with the game.  That suits a share, another drive, or one file two games use, and it won't play while that place is away.
+- **Without a File** is for a game whose program starts it from an ID rather than a file, such as a MAME ROM name or a store's game ID.
+  - Give the ID, choose the launcher if more than one can use it, and press **Add**.  The ID is only checked when you play.
+  - With no launcher that plays from an ID, the tab says so and offers **Add a Launcher…**, which opens [Launchers](Launchers).
 
 The new table appears in the game's list, marked as new for a few seconds.
 
 ## From Discovery
 
-You found the game on [Discovery](Discovery), a game VPS lists that you may not have yet, and you have its table file.  Select the game, open its **Table** section and choose **Import a File…** at the foot.  The file goes through the same plan as a drop, and a file you drop on one of VPS's releases is tied to that release.  If the game is not in your library, the first file you import adds it, in the folder new games go in.  Nothing is written until you have seen the plan.
+You found the game on [Discovery](Discovery), a game VPS lists that you may not have yet, and you have its table file.  Select the game, open its **Table** section and choose **Import a File…** at the foot.  The file goes through the same plan as a drop, and a file you drop on one of VPS's releases is matched to that release.  If the game is not in your library, the first file you import adds it, in the folder new games go in.  Nothing is written until you have seen the plan.
 
 ## Put it in the folder yourself
 
@@ -89,7 +94,7 @@ Two settings under **Settings > Library > Automatic** decide what VPinFE does ne
 - With **Match New Games** on, it matches the game to the spreadsheet from its folder name.
 - With **Download Media for New Games** on, it downloads the pictures and videos the game is missing, from the sources you have switched on.
 
-A game that could not be matched is **Unmatched**, and [Games](Games) is where you match it manually.  [Filling-Media](Filling-Media) covers what is still missing.
+A game that could not be matched is **Unmatched**, and [Games](Games) is where you match it manually.  [Filling Media](Filling-Media) covers what is still missing.
 
 ## When something looks wrong
 
@@ -99,7 +104,7 @@ A game that could not be matched is **Unmatched**, and [Games](Games) is where y
 - A file is under "Not imported".  Its reason is beside it.
 - The dialog asks **Where should this game go?** every time.  Check **Always use this one, do not ask again**.
 - "There is nowhere to put a new game".  No library folder can take one.  **Add a Folder** under **Settings > Library > Folders**.
-- The game is there but has no media.  It is probably **Unmatched**, and the sources under **Settings > Library > Discovery** need the game's VPS ID.  See [Filling-Media](Filling-Media).
+- The game is there but has no media.  It is probably **Unmatched**, and the sources under **Settings > Library > Discovery** need the game's VPS ID.  See [Filling Media](Filling-Media).
 - A table you copied into the folder is not in the grid.  Press **Reload from Disk** on [Games](Games).
 
 ## Less common cases
@@ -107,6 +112,10 @@ A game that could not be matched is **Unmatched**, and [Games](Games) is where y
 - A table with the same filename as one the game already has gets "This game already has a file by that name", and the other files in the drop carry on.
 - A rar needs a tool on the VPinFE device.  When it is missing, the Manager says which one and which setting points at it, before you are asked to confirm anything.
 - A drop with no table in it cannot make a new game.  The Manager says "Drop this on a game to add it to that one, or drop a table to make a new game", and nothing is kept.
-- In the plan, a drop of one thing with nothing blocked has no check boxes, since there is nothing to choose.  Files that cannot be imported are listed under "Not imported ({count})", each as its kind and the reason, and they do not stop the rest.  If you press **Import** with nothing checked, the Manager says "Nothing was selected, so nothing was imported".
+- In the plan, a drop of one thing with nothing blocked has no check boxes, since there is nothing to choose.
+  - Files that cannot be imported are listed under "Not imported ({count})", each as its kind and the reason, and they do not stop the rest.
+  - If you press **Import** with nothing checked, the Manager says "Nothing was selected, so nothing was imported".
 - If an import cannot match the new game, the table is still in: the Manager says "Imported, but could not match it", and the game waits as **Unmatched**.
-- The Manager does not ask **Where should this game go?** when there is nothing to choose.  If the folder it would use cannot take a new game, the reason leads and the others are offered, without the check box.  If no folder can, the Manager says "There is nowhere to put a new game".  [Your-Game-Library](Your-Game-Library) covers the folders, and the fix is usually **Add a Folder** under **Settings > Library > Folders**.
+- The Manager does not ask **Where should this game go?** when there is nothing to choose.
+  - If the folder it would use cannot take a new game, the reason leads and the others are offered, without the check box.
+  - If no folder can, the Manager says "There is nowhere to put a new game".  [Your Game Library](Your-Game-Library) covers the folders, and the fix is usually **Add a Folder** under **Settings > Library > Folders**.

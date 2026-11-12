@@ -1,6 +1,6 @@
 # Scripts and Other Programs
 
-You want a script, a home-automation system or another program to use VPinFE, from launching a game to editing the library.  It signs in with a token, a long secret that you create under **Tokens** in **VPinFE > Security** in [Settings](Settings), which takes a minute.  [For-Integrators](For-Integrators) lists every call the program can make.
+You want a script, a home-automation system or another program to use VPinFE, from launching a game to editing the library.  It signs in with a token, a long secret that you create under **Tokens** in **VPinFE > Security** in [Settings](Settings), which takes a minute.  [For Integrators](For-Integrators) lists every call the program can make.
 
 ## Creating a token
 
@@ -10,7 +10,7 @@ You want a script, a home-automation system or another program to use VPinFE, fr
 4. Copy the token.  The window is titled with the token's name and says **Copy it now.  It is not shown again.**
 5. Set up the program to send the token with each request, in a header: `Authorization: Bearer <token>`.
 
-Creating a token is a change that needs a Confirm, so from another device it asks for a second code.  [Confirming-a-Change](Confirming-a-Change) explains it.
+Creating a token is a change that needs a Confirm, so from another device it asks for a second code.  [Confirming a Change](Confirming-a-Change) explains it.
 
 To check the token works, ask for the games from any device that can reach the VPinFE device:
 

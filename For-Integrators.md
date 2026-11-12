@@ -44,7 +44,9 @@ Discovery lists capabilities, each saying whether it works here and why not.  A 
 
 The scopes are `table`, `frontend`, `vpinfe` and `system`, and the actions are `start`, `stop` and `restart`.  Powering off is `system` with `stop`, and rebooting is `system` with `restart`.  Only the pairs this install performs are listed, so a headless install lists no window action.  Listing needs `system:read` and doing needs `system:admin`, its own scope because it is the one that can end someone's game.
 
-The reply says `performed` is true when VPinFE has started the work.  A request that takes VPinFE or the device down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running.  A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
+The reply says `performed` is true when VPinFE has started the work.  A request that takes VPinFE or the device down answers first and acts afterward, since a process that is stopping cannot report that it stopped.  For the `table` scope `performed` is false when no table is running. 
+
+A pair that does not exist gets a 400 ("Not something VPinFE does: {action} the {scope}. GET /actions lists them.") and a pair this install does not perform gets a 501 ("This device cannot do that").  A caller is never asked to confirm, so put the question to your own user first.
 
 The log line for a request reads like "Power off, asked for by api".  What asked is `frontend`, `signal`, `extension` or `api`, and the Manager's own requests read as `api`.
 
@@ -122,7 +124,7 @@ An event is a letter and a number such as E905.  The reference above has the rep
 
 ## Know the network
 
-A program on the VPinFE device itself needs nothing.  A program on another device sends a token with each request, and a request without one is told only what this instance is.  [Scripts-and-Other-Programs](Scripts-and-Other-Programs) covers creating one and what each kind of token can do, and [Security](Security) covers the rest.
+A program on the VPinFE device itself needs nothing.  A program on another device sends a token with each request, and a request without one is told only what this instance is.  [Scripts and Other Programs](Scripts-and-Other-Programs) covers creating one and what each kind of token can do, and [Security](Security) covers the rest.
 
 A program on another device also needs `games:read` to fetch media from `/media` and `/tables`, and `games:export_full` for a file outside the default export bundle.
 
@@ -141,11 +143,11 @@ The state folder carries the identity of the install it came from, so a copied f
 - `Ignoring invalid chromium.options value: No closing quotation` is a quote that never closes.
 - `Chromium binary not found:` is a **Browser Program** path that does not exist.
 
-A copy can be pointed at its own configuration folder with `--configdir` or the `VPINFE_CONFIG_DIR` environment variable, and the variable wins.  [Command-Line-Options](Command-Line-Options) lists both.  The importer's folder check looks for `Databases` (PinballX and PinballY) or `PUPDatabase.db` (PinUP Popper).
+A copy can be pointed at its own configuration folder with `--configdir` or the `VPINFE_CONFIG_DIR` environment variable, and the variable wins.  [Command Line Options](Command-Line-Options) lists both.  The importer's folder check looks for `Databases` (PinballX and PinballY) or `PUPDatabase.db` (PinUP Popper).
 
 ## Recording commands
 
-The encode and capture commands in [Filling-Media](Filling-Media) report what they cannot run:
+The encode and capture commands in [Filling Media](Filling-Media) report what they cannot run:
 
 | Message | Meaning |
 |---|---|

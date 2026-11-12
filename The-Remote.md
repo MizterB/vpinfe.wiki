@@ -14,9 +14,9 @@ There are three ways to the address, and they open the same page:
 - In the Manager, the **On your mobile device** entry in the side drawer shows the same address as a code, headed "VPinFE on your mobile device", with the address written under it for when a camera is not the way.
 - By typing the Manager's address followed by `/remote`.  The address is the one other devices use for the Manager, not `localhost`.  Its port is **Port** under **Settings > VPinFE > Network**, 8001 unless you changed it.
 
-The Remote is separate from the VPX Mobile pages in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device).
+The Remote is separate from the VPX Mobile pages in [Playing on a Mobile Device](Playing-on-a-Mobile-Device).
 
-The code lets a mobile device browse, launch, stop, press the table's keys and rate, and nothing more, so it cannot change the library or confirm anything.  Anyone who can see the code can scan it, which is how a visitor joins.  **New Remote Code**, on the same sheet, makes the old one stop working and signs out the mobile devices that used it.  [Signing-In](Signing-In) explains why a mobile device does not sign in with a code, and [Security](Security) covers the rest.
+The code lets a mobile device browse, launch, stop, press the table's keys and rate, and nothing more, so it cannot change the library or confirm anything.  Anyone who can see the code can scan it, which is how a visitor joins.  **New Remote Code**, on the same sheet, makes the old one stop working and signs out the mobile devices that used it.  [Signing In](Signing-In) explains why a mobile device does not sign in with a code, and [Security](Security) covers the rest.
 
 The header names the device you are driving on every screen, with the person icon for who is playing and a three-dot button for the menu.  At the foot of the page, three tabs switch between **Wheel**, **Games** and **Now**.  A green dot on **Now** shows a table is starting or up.
 
@@ -107,7 +107,7 @@ When a run has results waiting, **Now** says how many and offers **Review**.  Th
 | **Skip** | Leaves the recording waiting |
 | **Stop** | Ends the review and leaves the rest waiting |
 
-[Filling-Media](Filling-Media) covers recording from the Manager.
+[Filling Media](Filling-Media) covers recording from the Manager.
 
 ## The three-dot menu
 
@@ -118,13 +118,13 @@ The three dots in the header open a sheet named for the device you are driving. 
 - **Restart VPinFE** and **Quit VPinFE**, each asking once.
 - **Reboot** and **Power off**, under **The Device**, each asking once.
 
-**Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off** are drawn only where the device lists them as available.  A mobile device that joined with the Remote code may only close the table, so it does not see them, and a browser signed in to the Manager does.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers what each one does.
+**Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off** are drawn only where the device lists them as available.  A mobile device that joined with the Remote code may only close the table, so it does not see them, and a browser signed in to the Manager does.  [Shutdown and Reboot](Shutdown-and-Reboot) covers what each one does.
 
 ## Who is playing
 
 The person icon in the header opens a sheet that asks "Who is this?"  With nothing chosen, plays count for the owner and nothing needs to be done.  A mobile device remembers who it is for each device it drives, so it can be one person on your device and another on a friend's.
 
-- Tap your name to pick yourself from the kept players in [Players-and-High-Scores](Players-and-High-Scores).  The sheet then says "You're {name}", and the header shows your initials and picture.  **Not Me** clears it, and forgets nothing on the device.
+- Tap your name to pick yourself from the kept players in [Players and High Scores](Players-and-High-Scores).  The sheet then says "You're {name}", and the header shows your initials and picture.  **Not Me** clears it, and forgets nothing on the device.
 - **Join as a guest** opens **Join**, where a visitor plays with **Use My Card** or **Just Initials**.  A guest lasts until VPinFE closes, and **Sign Out** on the same sheet ends it sooner, after asking.  The frontend's Main Menu has a **Join as Player** code that opens this screen directly.
 
 This is who the mobile device answers for, and it changes what is offered:
@@ -166,7 +166,7 @@ Favorite is the owner's alone, and a guest cannot add to a collection.  Nothing 
 ## Less common cases
 
 - If the mobile device locks its screen, the page waits several minutes for it to wake and carries on where it was.  If it locks or your finger slides off a held key, the press ends.
-- With more than one device registered, a picker beside the device name in the header switches between them, and everything below the header is read again from the device you chose, including the library.  See [Several-Devices](Several-Devices).
+- With more than one device registered, a picker beside the device name in the header switches between them, and everything below the header is read again from the device you chose, including the library.  See [Several Devices](Several-Devices).
 - With the frontend closed, **Wheel** and **Now** say "The frontend is closed", since a press has no window to reach, and offer **Open the Frontend** where you are allowed to.  **Open Games** opens its windows again.  **Games** still lists the library, and a tap on a game opens its sheet straight away.
 - Where several players were up and a score was not the one credited, the card on **Now** says "Not sent: {service} takes one player per game".
 - A kept player who has not put themselves up sees **I'm Up** alone instead of the whole list of switches on **Now**.  A guest sees only their own switch.

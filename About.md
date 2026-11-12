@@ -40,17 +40,23 @@ Where this install keeps its things:
 - **Log file** is the file VPinFE is writing its log to, which [Logs](Logs) reads.  It says "Not written yet" when there is none.
 - **Library Folder** appears once for each library folder you have added, and says "Not set" when there are none.
 
-[File-Locations](File-Locations) says what is in each.
+[File Locations](File-Locations) says what is in each.
 
 _Displays And Layout_
 
-What the desktop reports about the screens, beside how VPinFE and Visual Pinball are set to use them.  It names the session, then each screen with its size and position, which part of VPinFE or Visual Pinball sits on it, and any screen the desktop reports that VPinFE did not find.  _Findings_ lists where the two disagree, such as a rotation that was not applied or a screen that is not there.  No finding is not proof that nothing is wrong, because a check with a missing fact says nothing.  [Screens](Screens) covers assigning each window.  The screens are asked of the desktop again after half a minute and when you press **Refresh**, so a screen turned or unplugged while VPinFE runs shows up.  It is part of what **Copy** puts on the clipboard and what a support package holds.
+What the desktop reports about the screens, beside how VPinFE and Visual Pinball are set to use them.  It names the session, then each screen with its size and position, which part of VPinFE or Visual Pinball sits on it, and any screen the desktop reports that VPinFE did not find.
+
+_Findings_ lists where the two disagree, such as a rotation that was not applied or a screen that is not there.  No finding is not proof that nothing is wrong, because a check with a missing fact says nothing.  [Screens](Screens) covers assigning each window.
+
+The screens are asked of the desktop again after half a minute and when you press **Refresh**, so a screen turned or unplugged while VPinFE runs shows up.  It is part of what **Copy** puts on the clipboard and what a support package holds.
 
 A long path is cut short at the start so its end stays in view, and hovering it shows the whole path.  Each has a **Copy Path** button beside it, which copies that path alone and says "Copied".
 
 ## The three buttons
 
-- **Copy** puts all of it on the clipboard in one block of plain text, which is everything a bug report asks for.  It pastes cleanly into a forum post, a chat or an issue.  It holds the host name and the paths of your folders, and a path can carry your account name, so read it before you post it where others can see.
+- **Copy** puts all of it on the clipboard in one block of plain text, which is everything a bug report asks for.
+  - It pastes cleanly into a forum post, a chat or an issue.
+  - It holds the host name and the paths of your folders, and a path can carry your account name, so read it before you post it where others can see.
 - **What's New** shows what changed in this version and what it did to your files, the same notes you saw after an upgrade.  The next section describes it.
 - **Refresh** reads the device again.  You need it only after something outside VPinFE changed, such as a new browser.
 

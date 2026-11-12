@@ -1,6 +1,10 @@
 # Games
 
-Games lists every pinball machine in your library, one row each.  It is where you rate a game, hide it from the frontend (the part you play on), see which pictures and videos it has and fix what is wrong with it.  It is the first page under **Library** in the left menu of the [Manager](The-Manager).  A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the community's database of tables, which fills in the maker, year, type and themes and lets VPinFE look for media.  One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your-Game-Library](Your-Game-Library) explains how a game folder is laid out.
+Games lists every pinball machine in your library, one row each.  It is where you rate a game, hide it from the frontend (the part you play on), see which pictures and videos it has and fix what is wrong with it.  It is the first page under **Library** in the left menu of the [Manager](The-Manager).
+
+One row is one game, even when its folder holds several tables.  When the question is about a single `.vpx` file, use [Tables](Tables) instead.  [Your Game Library](Your-Game-Library) explains how a game folder is laid out.
+
+A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the community's database of tables.  The match fills in the maker, year, type and themes and lets VPinFE look for media.
 
 ![the Games page with a game selected and its panel open](images/games-page.png)
 
@@ -8,7 +12,7 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 
 ## Views
 
-**View** picks the columns.  Each view has a one-line description under the picker.  The columns menu next to it, the sort and filter controls, and your own saved views work the same way on every grid, and [Grids-and-Panels](Grids-and-Panels) describes them once.
+**View** picks the columns.  Each view has a one-line description under the picker.  The columns menu next to it, the sort and filter controls, and your own saved views work the same way on every grid, and [Grids and Panels](Grids-and-Panels) describes them once.
 
 | View | What it answers | Columns after **Game** |
 |---|---|---|
@@ -22,8 +26,10 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 ### Details
 
 - **Table Count** is how many `.vpx` files the game's folder holds.
-- **VPS Match** reads **Matched** with a tick where the game has an entry on the spreadsheet, **Cleared** where you took the match off, and **Unmatched**, in amber, where it has none.  **How Matched** is off at first and reads **Auto-Matched** (from the folder name), **Matched on Import** or **Matched by You**, with **Unmatched** as its blank row.  **VPS Entry** reads **Shared**, in amber, where another game of yours is matched to the same entry.
-- **Game Rating** is your own 0 to 5 stars.  The stars are the control, so you rate in the cell.
+- **VPS Match** reads **Matched** with a tick where the game has an entry on the spreadsheet, **Cleared** where you took the match off, and **Unmatched**, in amber, where it has none.
+  - **How Matched** is off at first.  It reads **Auto-Matched** (from the folder name), **Matched on Import** or **Matched by You**, with **Unmatched** as its blank row.
+  - **VPS Entry** reads **Shared**, in amber, where another game of yours is matched to the same entry.
+- **Game Rating** is your own rating, 0 to 5 stars in half-star steps.  The stars are the control, so you rate in the cell.  A click sets the whole star.  A click on the last lit star makes it a half star, and the next click makes it whole again.  The panel also writes the rating beside the stars, such as 3 1/2, and the left and right arrow keys move it half a star.
 - **Tags** and **Collections** are chips.  Drag a row from the **Game** column onto a collection to add the game to it.  [Tags](Tags) and [Collections](Collections) cover them.
 - **Type** is solid state, electro-mechanical, mechanical or an original, and **Game Themes** is what the machine is about, from the spreadsheet.
 - **Manufacturer** and **Type** filter by checkbox, listing the values your library holds and **Not recorded** for the games with none.  **Year** sorts and filters as a number, with games that have no year last.
@@ -36,7 +42,9 @@ A cell that names a problem is a shortcut.  Click **Unmatched**, **Hidden** or *
 
 ### Media and Assets
 
-In **Media**, a cell tells you whether the game has that kind of media and whose it is.  A solid mark is a file named for one table that only it uses.  A hollow mark is a file the whole game shares.  A mark of its own means something else is filling the slot, and a dashed mark means nothing is there.  A key over the grid shows the marks your library uses.  [Media](Media) explains the four words behind them: **This table**, **This game**, **Stand-in** and **Missing**.  The filter on a media column offers those four.  Hover a cell to play a video, and click to enlarge a picture or video.
+In **Media**, a cell tells you whether the game has that kind of media and whose it is.  A key over the grid shows the marks your library uses, and [Media](Media#whose-file-it-is) explains the four words behind them: **This table**, **This game**, **Stand-in** and **Missing**.
+
+The filter on a media column offers those four.  Hover a cell to play a video, and click to enlarge a picture or video.
 
 In **Assets**, a cell is checked where the game holds the file and blank where it does not.  The filter offers **Present** and **Missing**.  [Assets](Assets) covers what each kind is.
 
@@ -47,27 +55,27 @@ A line above the grid appears when VPinFE could not read or write a game's folde
 The foot has the count, the selection's menu and **Reload from Disk**.
 
 - The count shows how many games you have, or how many a search or filter leaves showing, and how many rows you have selected.
-- With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing-Many-Tables](Changing-Many-Tables) covers that.
+- With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing Many Tables](Changing-Many-Tables) covers that.
 - The menu beside the count acts on whatever is selected.
 - **Reload from Disk** reads the library folders again.  Press it after you change files yourself.
 
 ## What you can do to a game
 
-Right-click a row, or open the menu in the foot or the panel.  Right-click inside a selection and the action applies to every selected row.  [Grids-and-Panels](Grids-and-Panels) covers the three menus.
+Right-click a row, or open the menu in the foot or the panel.  Right-click inside a selection and the action applies to every selected row.  [Grids and Panels](Grids-and-Panels) covers the three menus.
 
 | Action | What it does |
 |---|---|
 | **Launch** | Starts the game on its default table.  One game at a time. |
-| **Rate...** | Sets a rating for every game selected, with **Undo**. |
+| **Rate…** | Sets a rating for every game selected.  Pick the stars, then press **Apply**, which stays off until you pick.  **Undo** follows. |
 | **Mark Private** and **Mark Not Private** | Keeps a game out of VPinPlay and any other community service, or includes it again.  Each has **Undo**. |
-| **Match to VPS...** | Opens the match picker, below, for one game and then the next. |
+| **Match to VPS…** | Opens the match picker, below, for one game and then the next. |
 | **Auto-Match** | Matches each game again from its folder name and leaves a match you picked yourself alone.  It reports what it matched, what still needs a match and what it skipped because the folder cannot be written to. |
-| **Download Missing Media...** | Fills in the media the game lacks from the community library.  [Filling-Media](Filling-Media) covers it. |
-| **Record Media...** | Records pictures and videos from the game running.  [Filling-Media](Filling-Media) covers it. |
-| **Send to Device...** | Sends the game to a mobile device.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers it. |
+| **Download Missing Media…** | Fills in the media the game lacks from the community library.  [Filling Media](Filling-Media) covers it. |
+| **Record Media…** | Records pictures and videos from the game running.  [Filling Media](Filling-Media) covers it. |
+| **Send to Device…** | Sends the game to a mobile device.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers it. |
 | **Back Up Now** | Copies the game's metadata file, the record of everything on its panel.  [Backups](Backups) lists the copies. |
-| **Add to Collection** | Puts the game in the collection you pick. |
-| **Reset Play Record** | Clears the counters after asking.  The rating, favorite and tags stay, and the counters cannot be recovered.  It is there only for a game that holds a record. |
+| **Collections** | Lists the collections you used last.  A check beside one means every selected game is in it, and a count such as 2 of 3 means only some are.  Press a collection to add the games it lacks, or press its check, which reads **Remove** as you point at it, to take them out.  Both show a notice with **Undo**.  **Add to “{name}”** above it repeats your last collection in one press, **More Collections…** shows the rest and **New Collection…** makes one.  While the list shows a single collection, **Remove from “{name}”** takes the selected games out of it. |
+| **Reset Game Play Record** | Clears the counters after asking.  The rating, favorite and tags stay, and the counters cannot be recovered.  It is there only for a game that holds a record. |
 
 ### Matching to the spreadsheet
 
@@ -75,7 +83,8 @@ A match is what fills the maker, year, type, themes and a game's online media, s
 
 1. Filter to **Unmatched**, or open that view.
 2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.
-3. For each one left over, choose **Match to VPS...**.
+3. For each one left over, choose **Match to VPS…**.
+4. When the games are matched, open [Tables](Tables), choose the **No VPS Release Matched** view, select the tables and choose **Match to VPS…** to match each table to its release.  [Tables](Tables) says what matches on its own.
 
 The picker names the game and the Virtual Pinball Spreadsheet.  Type a name, a maker or a year under **Search**, check the picture against your table, and press **Match to This**.  A link on each result opens its entry.  **Clear Match** says the game is not on VPS and stops it being asked about.  **Find Another** goes back to the search for a game that is already matched.  The picker also says how the current match arose: you picked it, or you cleared it, and what the auto-match was.
 
@@ -98,13 +107,13 @@ When the spreadsheet says something different from what the game holds, an amber
 - A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.
 - **Themes** are read-only.
 - **Folder** has a button to copy the path.
-- **Backups** keeps copies of the game's metadata file: **Back Up Now** makes one and **Restore...** restores one.
+- **Backups** keeps copies of the game's metadata file: **Back Up Now** makes one and **Restore…** restores one.
 
 Under **Frontend**, the **DOF event** field names the effect, solenoids and lights, that fires on any feedback hardware you have connected when this game is selected in the frontend.  Leave it empty and the field reads **Random**, so each selection picks a different event.  It takes a letter and a number, such as E905, within the range your DOF config holds, which the hint under the field gives.  On a device that runs the frontend, **Test** turns the event on until you press **Stop**.
 
 ### Yours
 
-- **Game Rating**, 0 to 5 stars.
+- **Game Rating**, 0 to 5 stars in half-star steps.
 - **Favorite**, which the frontend can filter on.
 - **Private**, which keeps the game out of community services whatever each player's sharing choice says.
 - **Tags**, your own words such as "Two player".  Tags a community source attached are chips beside yours.
@@ -117,7 +126,7 @@ The block headed **Tables** (**Table** for a game with one) lists each `.vpx` th
 
 **Last played**, the number of times played and the play time, each reading **Never** or **None** until there is something to say.  Under a table the section is in two groups, **Game** and **Table**.
 
-**High Scores** appears where a table has a ROM and a score file.  It shows the scores, headed with when they were read, and a chip headed **New** marks a score set in the latest game.  [Players-and-High-Scores](Players-and-High-Scores) says how scores are read.
+**High Scores** appears where a table has a ROM and a score file.  It shows the scores, headed with when they were read, and a chip headed **New** marks a score set in the latest game.  [Players and High Scores](Players-and-High-Scores) says how scores are read.
 
 When it has no scores to show, it says why:
 
@@ -129,7 +138,7 @@ When it has no scores to show, it says why:
 
 ### Collections
 
-Each row is a link to the collection and a chip saying why the game is in it: "Manually added", "Rule matched", or "Manually removed" where a rule would have matched and you took the game out.  The row's button removes it, or excludes a game a rule matched, and a removed game offers **Restore**.  **Add to Collection** adds the game to another.
+Each row is a link to the collection and a chip saying why the game is in it: "Manually added", "Rule matched", or "Manually removed" where a rule would have matched and you took the game out.  The row's button removes it, or excludes a game a rule matched, and a removed game offers **Restore**.  **Add to Collection** lists every collection, with a check beside the ones the game is in.  Press a collection to add the game, or press its check to take it out.
 
 ### Media and Assets
 
@@ -137,13 +146,13 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 **Assets** has a section for each kind of file the library collects, in alphabetical order, with **Add** in its heading and a row for each file the game holds.  A game can hold several of any kind: more than one ROM, or more than one PUP pack.  A file's card has **Add**, **Replace** and **Remove**, says whether the file is **This Game**'s or **This Table**'s, and for a ROM names the tables that read it.  [Assets](Assets) says how each works.
 
-Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables...** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
+Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables…** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
 
 ### Guides
 
 A matched game lists the guides the spreadsheet knows, with yours beside them and any rule sheet kept in the game folder.  With more than one, drag the handle on a row to put them in your order, or press Space on it and use the arrow keys.  **Hide** keeps a spreadsheet guide out of the list, and a **Hidden** line with a count opens the ones you hid, each with **Unhide**.  **Remove** takes away one you added.
 
-**Add a Guide...** opens a dialog for a link:
+**Add a Guide…** opens a dialog for a link:
 
 | Field | What goes in it |
 |---|---|
@@ -156,7 +165,7 @@ A matched game lists the guides the spreadsheet knows, with yours beside them an
 - _A game is missing from the list._  Press **Reload from Disk**, then check the library folders under [Setup](Setup).
 - _The year or maker is blank._  The game is probably unmatched.  Open **Unmatched** and match it.
 - _Auto-Match skipped some._  Their folders cannot be written to, so VPinFE could not record a match there.
-- _Auto-Match left some unmatched._  Their folder names did not match anything.  Search by name with **Match to VPS...**.
+- _Auto-Match left some unmatched._  Their folder names did not match anything.  Search by name with **Match to VPS…**.
 - _Mark Private is not offered._  Every game selected is already private.
 - _A game is Hidden under Frontend._  Every table it holds is hidden or missing.  Offer one on [Tables](Tables), or add a table.
 - _A game has no tables at all._  It is in **No Tables**.  Games added from [Discovery](Discovery) start there.

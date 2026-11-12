@@ -7,7 +7,16 @@ Media is every picture, video and sound a game shows or plays in the frontend.  
 - Where a backglass, the picture behind the playfield, came from
 - Which games still need a playfield video
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling-Media](Filling-Media) covers adding more of it.
+It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling Media](Filling-Media) covers adding more of it.
+
+| You want to... | Go to |
+|---|---|
+| Know what each kind of media is | [The kinds](#the-kinds) |
+| Know whose file a picture or video is | [Whose file it is](#whose-file-it-is) |
+| Find the games that are missing something | [Finding things](#finding-things) |
+| Look at one file | [One file](#one-file) |
+| Replace, move, rotate or remove files | [Changing files](#changing-files) |
+| Work on the media of one game | [From a game](#from-a-game) |
 
 ![the Media page on the Have view with a media file open in the panel](images/media-page.png)
 
@@ -15,24 +24,46 @@ The grid has one row for each file, or for each gap where a file should be.  The
 
 ## The kinds
 
-Media is what a game looks and sounds like in the frontend, and it lives in the game's folder.  [Your-Game-Library](Your-Game-Library) explains how a file is named.  A game needs none of them.  The kinds are:
+Media is what a game looks and sounds like in the frontend, and it lives in the game's folder.  [Your Game Library](Your-Game-Library) explains how a file is named.  A game needs none of them.
 
-| Group | Kinds |
-|---|---|
-| Playfield | Playfield, Playfield FSS, Playfield Video |
-| Backglass | Backglass, Backglass Video |
-| DMD | DMD, DMD Video |
-| Real DMD | Real DMD, Real DMD Color, Real DMD Color Video, Real DMD Video |
-| Topper | Topper, Topper Video |
-| Sound | Audio, Launch Audio |
-| Printed | Flyer, Instruction Card, Rule Sheet |
-| Other | Cab, Loading Video, Logo, Wheel |
+Every kind takes one of three families of file, except the Rule Sheet:
 
-Real DMD is media for a physical display such as a ZeDMD or PIN2DMD, and FSS is a playfield captured in Visual Pinball's Full Single Screen mode.
+- **Picture:** PNG, JPG, JPEG, WebP, BMP, GIF or APNG
+- **Video:** MP4 or WebM
+- **Sound:** MP3 or OGG
+
+A file in another format, such as a TGA picture, an MKV video or a WAV sound, is not used as it is.  [Converting Media](Converting-Media) turns it into one VPinFE reads.
+
+| Kind | What it is | Accepted files | Where it shows |
+|---|---|---|---|
+| **Playfield** | The playfield, seen from above | Picture | The playfield screen.  **Playfield Media** under **Settings > Library > Media** picks whether this kind reads the **Standard** picture or the **Full Single Screen** one |
+| **Playfield FSS** | The playfield as Visual Pinball's Full Single Screen mode shows it | Picture | The playfield screen, and it stands in for **Playfield** when that has none |
+| **Playfield Video** | The playfield in motion | Video | The playfield screen |
+| **Backglass** | The picture that stands behind the playfield | Picture | The backglass screen |
+| **Backglass Video** | The backglass in motion | Video | The backglass screen |
+| **DMD** | The score display as a picture | Picture | The score view screen |
+| **DMD Video** | The score display in motion | Video | The score view screen |
+| **Real DMD** | A frame made for a physical display such as a ZeDMD or PIN2DMD | Picture | A real DMD panel |
+| **Real DMD Color** | The same frame, colorized | Picture | A real DMD panel |
+| **Real DMD Video** | The physical display in motion | Video | A real DMD panel |
+| **Real DMD Color Video** | The same video, colorized | Video | A real DMD panel |
+| **Topper** | The picture for the topper above the backglass | Picture | The topper screen, where the device has one |
+| **Topper Video** | The topper in motion | Video | The topper screen, which prefers it to the picture |
+| **Wheel** | The logo that stands for a game in the list of games | Picture | The frontend's list of games.  A game with no wheel shows its **Logo**, and a wheel set can swap the pictures |
+| **Logo** | The game's title art, usually what a wheel is made from | Picture | In the wheel's place when the game has no wheel |
+| **Cab** | A picture of the cabinet | Picture | A theme that asks for it |
+| **Flyer** | The promotional flyer for the machine, with one picture for each page | Picture | A theme that asks for it, and the game's **Media** section on [Games](Games) |
+| **Instruction Card** | The card on the machine's apron that tells you how to play it, with one picture for each page | Picture | A theme that asks for it, and the game's **Media** section on [Games](Games) |
+| **Rule Sheet** | A document that explains the rules | PDF, text (TXT or Markdown), a web page (HTML) or a picture of the sheet | The game's guides on [Games](Games), and its **Media** section |
+| **Loading Video** | A video for the wait while a table starts | Video | A theme that plays it while a table loads |
+| **Table Audio** | The game's own sound | Sound | A theme that plays it while the game is selected |
+| **Launch Audio** | A sound for the moment a table starts | Sound | A theme that plays it when a table launches |
+
+The playfield, backglass, score view and topper screens are VPinFE's own, and [Screens](Screens) says how to put each on a physical screen.  A theme chooses what else to use, so a kind marked "a theme that asks for it" shows only in a theme that does.  That goes for **Cab**, **Flyer**, **Instruction Card**, **Loading Video**, **Table Audio** and **Launch Audio**, so look at the theme you use.  What a real DMD panel does with the **Real DMD** files is not confirmed either.  The **Cab** picture is read as a picture of the cabinet, and nothing says more than that.
 
 Switch off the kinds you do not want under **Kinds** on **Settings > Library > Media**.  A kind that is off is no longer shown or counted, and its files stay where they are.
 
-A **Flyer** and an **Instruction Card** can have more than one page, each its own picture.  A later page is named like "Flyer, page 2", and has a row of its own.
+A **Flyer** and an **Instruction Card** can have more than one page, each its own picture.  A later page is named like "Flyer, page 2", and has a row of its own.  Whether a new flyer or card is named the way Visual Pinball names it or the way VPinFE does is a choice under **Kinds** on **Settings > Library > Media**, as [Settings Library](Settings-Library#kinds) describes.
 
 ## Whose file it is
 
@@ -56,14 +87,14 @@ A line under a file's name says the same in a sentence, such as that only this t
 
 ## Finding things
 
-**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and the columns button beside **View** shows, hides and saves arrangements as views of your own, which [Grids-and-Panels](Grids-and-Panels) describes.
+**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and the columns button beside **View** shows, hides and saves arrangements as views of your own, which [Grids and Panels](Grids-and-Panels) describes.
 
 Pick the view that answers your question.
 
 | You want | View | What it holds |
 |---|---|---|
 | The files you have | **Have** | The files that are here, whether in use, unused or orphaned |
-| The gaps | **Missing** | The media you do not have, one row per game, whatever its tables have, for the kinds you collect.  Select the games you want and choose **Download Missing Media...**, which never replaces a file you have.  What is left after is for **Record Media...** or **Add...**.  To check one game, open its **Media** section on [Games](Games) and look for dashed tiles. |
+| The gaps | **Missing** | The media you do not have, one row per game, whatever its tables have, for the kinds you collect.  Select the games you want and choose **Download Missing Media…**, which never replaces a file you have.  What is left after is for **Record Media…** or **Add…**.  To check one game, open its **Media** section on [Games](Games) and look for dashed tiles. |
 | Leftovers to clear out | **Orphans** | Media no longer used after a table was renamed, replaced or deleted.  Select them all and use **Remove**. |
 | Files that do nothing | **Unused** | Files nothing loads, because something more specific wins.  Removing the more specific file makes an unused one used again. |
 | Where it all came from | **Sources** | Where your media came from, with the rows whose source is **Unknown** first. |
@@ -106,7 +137,7 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 
 | Column | What it shows |
 |---|---|
-| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **Backglass File** is a picture made from the game's backglass file.  An online source is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
+| **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **DirectB2S File** and **B2S Pro File** are a picture made from the game's `.directb2s` or `.b2spro` file.  An online source is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
 | **VPS Match** | The Virtual Pinball Spreadsheet file the media is for.  Blank until someone says. |
 
 **Game**
@@ -121,7 +152,7 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 - The count shows how many media files there are and how many are missing, or how many a search or filter leaves showing.
 - Check rows and it shows how many you have selected.
 - The menu beside the count acts on whatever is checked.
-- The refresh button reads the library folders again.  You want it after copying files in yourself, and a new file that is not listed usually needs it.  Check too that its name follows the pattern in [Your-Game-Library](Your-Game-Library).
+- The refresh button reads the library folders again.  You want it after copying files in yourself, and a new file that is not listed usually needs it.  Check too that its name follows the pattern in [Your Game Library](Your-Game-Library).
 
 ## One file
 
@@ -143,7 +174,7 @@ A kind with pages shows its pages as a strip once it has two.  Each page is a ca
 | **Move earlier** | Swaps it with the page before.  Gray on page 1. |
 | **Move later** | Swaps it with the page after.  Gray on the last page. |
 
-**Add Page**, after the last card, puts another picture after the last page.  It opens the same dialog that adds any media, which [Filling-Media](Filling-Media) describes.  A kind with a single page has the same **Add Page** button without the strip.
+**Add Page**, after the last card, puts another picture after the last page.  It opens the same dialog that adds any media, which [Filling Media](Filling-Media) describes.  A kind with a single page has the same **Add Page** button without the strip.
 
 ## Changing files
 
@@ -151,27 +182,34 @@ The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons
 
 | Action | What it does |
 |---|---|
-| **Replace...** | Puts a file in the place of this one, and keeps the old one in [Backups](Backups) first.  On a row with no file it reads **Add...**, and on a mix **Add or Replace...**.  With several rows it walks them one at a time, each numbered, such as 2 of 7. |
-| **Download Missing Media...** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling-Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
-| **Record Media...** | Captures the kind from the running game, where that kind can be recorded.  [Filling-Media](Filling-Media) covers it. |
-| **Match to VPS...** | Ties the file to its Virtual Pinball Spreadsheet file, so a later update can tell which one it is.  Gray until the game itself is matched, and the hint says to match the game first. |
+| **Replace…** | Puts a file in the place of this one, and keeps the old one in [Backups](Backups) first.  On a row with no file it reads **Add…**, and on a mix **Add or Replace…**.  With several rows it walks them one at a time, each numbered, such as 2 of 7. |
+| **Download Missing Media…** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
+| **Record Media…** | Captures the kind from the running game, where that kind can be recorded.  [Filling Media](Filling-Media) covers it. |
+| **Match to VPS…** | Matches the file to its file on the Virtual Pinball Spreadsheet, so a later update can tell which one it is.  With several rows it goes through them one at a time, each numbered and titled with the game, with **Skip** and **Stop**.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until the game itself is matched, and the hint says to match the game first. |
 | [**Rotate**](#rotate) | Offered on pictures and videos.  See below. |
-| **Move to a Table** or **Choose Tables...** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
+| **Move to a Table** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
 | **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |
 | [**Remove**](#remove) | Deletes the file after asking.  See below. |
 
-**Download Missing Media...** is not offered when none of the rows you selected is missing a file, and **Match to VPS...** stays gray until you match the game on [Games](Games).
+**Download Missing Media…** is not offered when none of the rows you selected is missing a file, and **Match to VPS…** stays gray until you match the game on [Games](Games).  In a selection, files of a game that is not matched are left out of the walk.
 
 ### Replace keeps the old file
 
-A file that takes the place of another goes through the same step whichever way it arrives: **Replace...**, a file dropped on the dialog, a picture chosen from a source, or a download.  The file it takes away is copied to [Backups](Backups) first, listed there with the reason **Replace**, and can be restored from there.  A slot with nothing in it keeps nothing, since there is nothing to take away.
+A file that takes the place of another goes through the same step whichever way it arrives: **Replace…**, a file dropped on the dialog, a picture chosen from a source, or a download.  The file it takes away is copied to [Backups](Backups) first, listed there with the reason **Replace**, and can be restored from there.  A slot with nothing in it keeps nothing, since there is nothing to take away.
 
 ### Move a file between the game and its tables
 
 A picture, video or sound belongs to the game or to one table by its name.  These buttons change which, without you renaming anything.
 
-- **Move to Game** is on a file named for one table.  The file becomes the game's, so every table without a file of its own plays it.  If the game already had a file of that kind, the new one takes its place and the old one is kept in Backups, with the reason **Move**.  The notice says every table without its own uses it, and names the tables that now play a different file.
-- **Choose Tables...** is on a file the whole game shares.  It opens a dialog titled _Choose Tables for the Game_ and the kind, with the file at the top marked **This game** and a list headed **Used by**, a row for each table of the game.  A row is selected where the table plays the file now.  Select the tables that should have it and clear the others.  Under each table a line says what it will end up with, such as **Uses it now**, **Gets it as its own** or **Gets its own copy**.  A table that already has a file of its own says _Replaces its own_ with its size and date, and that the old one is kept in Backups.  A table that would be left with none says _Will have no_ and the kind, in a warning color.  **Save** stays gray until the choice changes, and while the choice would leave no table with the file, which is what **Remove** is for.
+- **Move to Game** is on a file named for one table.  The file becomes the game's, so every table without a file of its own plays it.
+  - If the game already had a file of that kind, the new one takes its place and the old one is kept in Backups, with the reason **Move**.
+  - The notice says every table without its own uses it, and names the tables that now play a different file.
+- **Choose Tables…** is on a file the whole game shares.  It opens a dialog titled _Choose Tables for the Game_ and the kind, with the file at the top marked **This game** and a list headed **Used by**, a row for each table of the game.
+  - A row is selected where the table plays the file now.  Select the tables that should have it and clear the others.
+  - Under each table a line says what it will end up with, such as **Uses it now**, **Gets it as its own** or **Gets its own copy**.
+  - A table that already has a file of its own says _Replaces its own_ with its size and date, and that the old one is kept in Backups.
+  - A table that would be left with none says _Will have no_ and the kind, in a warning color.
+  - **Save** stays gray until the choice changes, and while the choice would leave no table with the file, which is what **Remove** is for.
 - **Move to a Table** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
 
 A table the game folder is named for is in the list, with a box you cannot change, because it plays the game's file under its own name.  Where there is no table to choose, the button is gray and says why when you hover it.  While a table of the game is playing, a notice says so and nothing moves.
@@ -212,7 +250,9 @@ With several rows it asks about all of them and says tables that used them go to
 
 A game's **Media** section on [Games](Games) shows the game's media as tiles.  The heading counts what the game has out of what it could have, and how many of those are borrowed from a stand-in.
 
-- The tiles are laid out like the machine, two to a row and centered: the topper at the top, then the backglass, the score display, the DMDs, the playfield, then the playfield for a full-screen table.  A still and its video share a row.  Each tile keeps its own shape inside a box about 240 by 120, so a strip stays a strip.  The wheel, the cab, Table Audio and the other kinds that are not a screen come after a rule.
+- The tiles are laid out like the machine, two to a row and centered: the topper at the top, then the backglass, the score display, the DMDs, the playfield, then the playfield for a full-screen table.
+  - A still and its video share a row.  Each tile keeps its own shape inside a box about 240 by 120, so a strip stays a strip.
+  - The wheel, the cab, Table Audio and the other kinds that are not a screen come after a rule.
 - A tile shows the picture, or plays the video when you hover it.  Table Audio, Launch Audio and the rule sheet show a symbol instead, and the two audio tiles are small squares.
 - A dashed tile is empty.  A tile with a small cloud on it is empty and the spreadsheet holds a file for it.  The hover counts them.
 - A tile with a mark in its corner says whose it is.  The mark is left off the ordinary case, **This game**, so only the exceptions show.

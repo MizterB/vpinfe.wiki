@@ -2,7 +2,7 @@
 
 Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.  When a change alters what else on the page shows, only that part updates, and focus and what you have typed stay on the control you were using.
 
-Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings-Reference](Settings-Reference).
+Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings Reference](Settings-Reference).
 
 ![Settings with the groups listed on the left and a page open](images/settings-page.png)
 
@@ -25,14 +25,14 @@ The install itself.
 
 | Page | What is on it |
 |---|---|
-| **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [Settings-This-Device](Settings-This-Device) also covers **Logging** and **Backups**. |
-| **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Settings-Network](Settings-Network) |
+| **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [This Device](Settings-This-Device) also covers **Logging** and **Backups**. |
+| **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Network](Settings-Network) |
 | **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |
 | **Backups** | The folder **Back Up Now** keeps its copies in, and moving the copies already made.  A red mark on it means the folder cannot be written to.  See also [Backups](Backups). |
-| **Manager** | How the Manager looks here.  [Settings-Manager](Settings-Manager) |
-| **Commands** | Commands to run when VPinFE starts and when it exits.  [Settings-Commands](Settings-Commands) |
-| **Tools** | The programs VPinFE runs for a job.  [Settings-Tools](Settings-Tools) |
+| **Manager** | How the Manager looks here.  [Manager Settings](Settings-Manager) |
+| **Commands** | Commands to run when VPinFE starts and when it exits.  [Commands](Settings-Commands) |
+| **Tools** | The programs VPinFE runs for a job.  [Tools](Settings-Tools) |
 
 ## Hardware
 
@@ -40,8 +40,8 @@ The install itself.
 |---|---|
 | **Displays** | Which screen each part of the frontend uses, set by dragging it to where it sits.  [Screens](Screens) |
 | **Input** | What each key or button does.  [Controls](Controls) |
-| **Output** | DOF, for the solenoids, shakers and lights a table drives.  [DOF-and-Real-DMD](DOF-and-Real-DMD) |
-| **Recording** | The length, frame rate, size and format **Record** uses.  [Filling-Media](Filling-Media) shows where it is used. |
+| **Output** | DOF, for the solenoids, shakers and lights a table drives.  [DOF and Real DMD](DOF-and-Real-DMD) |
+| **Recording** | The length, frame rate, size and format **Record** uses.  [Filling Media](Filling-Media) shows where it is used. |
 
 ## Library
 
@@ -54,7 +54,7 @@ The install itself.
 | **Automatic** | What VPinFE does without asking. |
 | **Discovery** | Where VPinFE looks online, and how often. |
 
-All six are on [Settings-Library](Settings-Library).  **Folders** is the same list that [Your-Game-Library](Your-Game-Library) walks through.
+All six are on [Library Settings](Settings-Library).  **Folders** is the same list that [Your Game Library](Your-Game-Library) walks through.
 
 ## Frontend
 
@@ -63,10 +63,10 @@ All six are on [Settings-Library](Settings-Library).  **Folders** is the same li
 | **Presentation** | What the frontend shows on each screen. |
 | **Behaviors** | How the frontend moves and what it opens on. |
 | **Themes** | Which theme runs, and where it looks for more. |
-| **Commands** | Commands to run when any table starts or exits. |
+| **Table Commands** | Commands to run when any table starts or exits. |
 | **Browser** | The browser the frontend opens its windows in, and the flags it starts with. |
 
-**Presentation**, **Behaviors** and **Themes** are on [Settings-Frontend](Settings-Frontend).  The table commands are on [Settings-Commands](Settings-Commands) and **Browser** is on [Settings-Browser](Settings-Browser).  [The-Frontend](The-Frontend) shows what each setting changes on screen, and [Themes](Themes) covers installing a theme.
+**Presentation**, **Behaviors** and **Themes** are on [Frontend Settings](Settings-Frontend).  The table commands are on [Commands](Settings-Commands) and **Browser** is on [Browser](Settings-Browser).  [The Frontend](The-Frontend) shows what each setting changes on screen, and [Themes](Themes) covers installing a theme.
 
 ## Extensions
 

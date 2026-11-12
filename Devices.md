@@ -11,9 +11,9 @@ You can also update a device, close the table it is playing or restart it from h
 
 ![the Devices page with a device open on its Details section](images/devices-page.png)
 
-Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.  [Several-Devices](Several-Devices) explains how devices are meant to work together.
+Devices needs the **Device Management** feature, which is switched on under **Features** on **This Device** in [Settings](Settings).  It is on in a new install.  [Several Devices](Several-Devices) explains how devices are meant to work together.
 
-The first time you act on another device, it asks for a pairing code.  That device shows six digits on its screen and in its terminal, headed **Pairing Code**, with the name of the device that is asking, and you type them under **Pair**.  For a device with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Signing-In](Signing-In) and [Security](Security) cover both.
+The first time you act on another device, it asks for a pairing code.  That device shows six digits on its screen and in its terminal, headed **Pairing Code**, with the name of the device that is asking, and you type them under **Pair**.  For a device with no screen, choose **Use a Token** and paste a Full Control token made on it.  [Signing In](Signing-In) and [Security](Security) cover both.
 
 ## The grid
 
@@ -48,7 +48,9 @@ Select a row and its panel opens with up to four sections.
 
 The first section is read down in groups:
 
-- **Identity** holds the **Name** and the **Features**.  You can rename this install here.  Another device's name is plain text with the note "Only that device can change its name", because a device is named in its own settings.  **Features** are each device's own switches, colored where the device has one and gray where it does not.  "Turned on in this device's Settings" tells you where to change them.  A device that reported nothing says **Not reported**.
+- **Identity** holds the **Name** and the **Features**.  You can rename this install here.
+  - Another device's name is plain text with the note "Only that device can change its name", because a device is named in its own settings.
+  - **Features** are each device's own switches, colored where the device has one and gray where it does not.  "Turned on in this device's Settings" tells you where to change them.  A device that reported nothing says **Not reported**.
 - **Connection** holds the **State**, **Last seen**, **Address** and **First seen**.  Last seen says how long ago the device was known to be there, and hovering it gives the exact time.
 - **Playing** appears while a table is open on that device, with its name and **Close the Table**.  It only shows for a device that answers and offers to close one.
 - **Settings** holds **Open Its Settings**, which opens that device's own Manager in a new tab.  On the device you are using it reads **Open Settings** and opens in place.  A device running another build keeps its settings in its own Manager, because each version knows its own, so you open them there.
@@ -93,7 +95,7 @@ Only a device that offers to share its log has this section.  [Logs](Logs) reads
 
 The plus button reads **Add VPX Mobile**.  It asks for an **Address** and a **Port**, which VPX Mobile shows once its web server is on.  Turning that on is a setting inside VPX.  A port is a number from 1 to 65535.  If the device does not answer, the dialog says "Check that the device is awake, VPX is open and its web server is on", and **Add anyway** adds a device you know is just off for now.
 
-A mobile device has its own panel.  It lists what the device is **Carrying**, with a **Remove** on each, and what you can send to it under **Sending**.  You can change its **Address** and **Port** there.  [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) covers both.
+A mobile device has its own panel.  It lists what the device is **Carrying**, with a **Remove** on each, and what you can send to it under **Sending**.  You can change its **Address** and **Port** there.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers both.
 
 ## The menu
 
@@ -101,7 +103,7 @@ The menu for a device, or for several selected, runs a command on it:
 
 - **Open the Frontend**, **Close the Frontend** and **Restart the Frontend** open, close or reopen the frontend's windows, and VPinFE keeps running.  A device with the windows closed offers **Open the Frontend**, and one with them open offers **Close the Frontend** and **Restart the Frontend**.
 - **Restart VPinFE** and **Quit VPinFE**.  After a quit, VPinFE has to be started again on that device.
-- **Reboot** and **Power off** act on the whole device.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers them.
+- **Reboot** and **Power off** act on the whole device.  [Shutdown and Reboot](Shutdown-and-Reboot) covers them.
 
 **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off** ask first.  The question says which device it will happen on, and that it happens now.  The three Frontend commands do not ask.  With several devices selected it asks once for all of them, for example "VPinFE quits on 3 devices. It has to be started again on each."  If one fails it is reported by name, and the rest carry on.
 

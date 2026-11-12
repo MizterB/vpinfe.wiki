@@ -25,7 +25,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Backups Folder** | `backups.folder` | empty | Where Back up now keeps its backups. Changing it asks whether to move the backups already made. |
+| **Backups Folder** | `backups.folder` | empty | Where VPinFE keeps its backups, including the ones Back Up Now makes. Changing it asks whether to move the backups already made. |
 
 ### VPinFE > Manager
 
@@ -37,10 +37,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
 | **Frame** | `manager.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
 | **Thumbnail Cache Max (MB)** | `manager.thumb_cache_max_mb` | `500` | Disk space the Manager may use for the small pictures in its lists. |
-| **Date Format** | `manager.dates` | `language` | How a day is written, wherever the Manager shows one. Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
-| **Time Format** | `manager.times` | `24h` | How a time of day is written, where the Manager shows one. Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
+| **Date Format** | `manager.dates` | `language` | Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
+| **Time Format** | `manager.times` | `24h` | Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
 | **Relative Dates** | `manager.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
 | **Units** | `manager.units` | `region` | How the Manager writes a length. By default this device's country decides. Choices: `region` (By region), `cm` (Centimeters (cm)), `in` (Inches (in)). |
+| **Open Links In** | `manager.open_links` | `new` | Where a link to another site opens. Your browser picks tab or window. Choices: `new` (A New Tab Each Time), `reuse` (One Tab I Keep Using). |
 | **Rows to Hide** | `manager.hidden_overview` | empty | Overview rows that stay quiet. A row left on reports whatever it finds. |
 
 ### VPinFE > Commands
@@ -123,7 +124,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Playfield Orientation** | `capture.playfield_orientation` | `bottom_right` | Which way round the playfield is stored. Choices: `bottom_right` (Bottom at Right), `bottom_left` (Bottom at Left), `upright` (Upright). |
 | **Sound** | `capture.sound` | `false` | Record the table's sound as a file of its own. |
 | **Sound From** | `capture.sound_source` | empty | A sound source by name. |
-| **Record Command** | `capture.record_command` | empty | The command that records each screen. |
+| **Record Command** | `capture.record_command` | empty |  |
 | **Encode Command** | `capture.encode_command` | empty | Turns each recording into the stored file. |
 
 ## Library
@@ -133,7 +134,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | Setting | Key | Default | What it does |
 |---|---|---|---|
 | **Ask Where a New Game Goes** | `updates.ask_where_new_games_go` | `true` | On, adding a game asks which folder it goes to. Off, it goes to the folder marked for them. |
-| **New Games Folder** | `updates.new_games_location` | empty | The folder a new game is created in. Set from the library's folders. |
+| **New Games Folder** | `updates.new_games_location` | empty | One of the library's folders. |
 | **Manufacturer Logos Folder** | `media.manufacturer_logos_dir` | empty | Put one image per manufacturer here, named for the manufacturer. |
 
 ### Library > Media
@@ -143,6 +144,9 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Playfield Media** | `media.playfield_variant` | `table` | Which playfield picture your library uses: the standard one, or the one captured in Full Single Screen mode. Choices: `table` (Standard), `fss` (Full Single Screen). |
 | **Playfield Resolution** | `media.playfield_resolution` | `4k` | The size of playfield pictures VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
 | **Playfield Video Resolution** | `media.playfield_video_resolution` | `1k` | The size of playfield videos VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
+| **Pictures** | `media.preferred_picture` | `auto` | The format Convert starts with for pictures. Automatic follows its advice. Choices: `auto` (Automatic), `png` (PNG), `webp` (WebP), `jpg` (JPG). |
+| **Sounds** | `media.preferred_sound` | `auto` | The format Convert starts with for sounds. Automatic follows its advice. Choices: `auto` (Automatic), `mp3` (MP3), `ogg` (OGG). |
+| **Keep Originals** | `media.keep_originals` | `auto` | Whether Convert starts by copying each original to Backups. Automatic keeps them. Choices: `auto` (Automatic), `keep` (Keep in Backups), `discard` (Don't Keep). |
 | **Wheel Set** | `media.wheelset` | empty | Shows an alternate wheel style, from a folder under medias/wheels/ in each game. A game without it keeps its own wheel. A theme can override this. |
 
 ### Library > Automatic
@@ -153,13 +157,16 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Match New Games** | `updates.match_new_games` | `true` | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
 | **Update Game Details** | `updates.update_game_details` | `false` | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. Your own edits stay. |
 | **Download Media for New Games** | `updates.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file. Never replaces your media. |
-| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | Once a day, replaces media VPinFE downloaded when VPinMediaDB has a newer version. Never touches media you added or changed. |
+| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | Once a day, replaces media from VPinMediaDB when it has a newer version. Never touches your own media. |
 
 ### Library > Discovery
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Virtual Pinball Spreadsheet** | `updates.download_spreadsheet` | `daily` | Downloads the latest copy on this schedule. Matching, game details and new releases all read it. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Shelf Order** | `manager.discovery_shelf_order` | empty | Top to bottom order of Discovery's Home shelves. Set on the Discovery page. |
+| **Shelves to Hide** | `manager.hidden_discovery_shelves` | empty | Shelves Discovery's Home leaves out. Set on the Discovery page. |
+| **Virtual Pinball Spreadsheet** | `updates.download_spreadsheet` | `daily` | Downloads the latest copy on this schedule. Matching, game details and new VPS releases all read it. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Show Updates** | `updates.show_updates` | `true` | Shows the menu number, the Updates shelf and the notices on a game. |
 
 ## Frontend
 
@@ -173,6 +180,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Backglass Media Priority** | `presentation.backglass_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
 | **Score View Media Priority** | `presentation.scoreview_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
 | **Real DMD Media Priority** | `presentation.real_dmd_media_priority` | `color` | Choices: `color` (Color), `standard` (Standard). |
+| **Plays** | `presentation.play_numbers` | `game` | Whose play numbers the wheel, sorting and themes use. Choices: `game` (Whole game), `table` (Table that plays), `launcher` (Launcher program's count). |
 
 ### Frontend > Behaviors
 
@@ -198,11 +206,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | Setting | Key | Default | What it does |
 |---|---|---|---|
 | **Active Theme** | `themes.active` | `Revolution` |  |
-| **Theme Lists** | `themes.registries` | `https://raw.githubusercontent.com/vpinfe/themes/main/themes.json` | Theme Lists, most trusted first. Only themes from the VPinFE Theme List are installed on their own. |
-| **Single Themes** | `themes.repositories` | empty | Single Themes, one repository each. They come before the Theme Lists. None is installed on its own. |
+| **Theme Lists** | `themes.registries` | `https://raw.githubusercontent.com/vpinfe/themes/main/themes.json` | Most trusted first. Only themes from the VPinFE Theme List are installed on their own. |
+| **Single Themes** | `themes.repositories` | empty | One repository each. If a Theme List has a theme of the same name, this one is used. None is installed on its own. |
 | **Check Sources** | `themes.refresh` | `daily` | How often to check for new themes and updates. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
 
-### Frontend > Commands
+### Frontend > Table Commands
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
@@ -229,10 +237,13 @@ These are read from the configuration file, or set by a feature that draws them 
 | **Asset Kinds to Hide** | `library.hidden_asset_kinds` | empty | Kinds of supporting file this library does not collect - an all-EM library has no ROMs. A table that will not launch still says so. |
 | **Online Sources to Hide** | `library.hidden_sources` | empty | Online sources VPinFE does not search for files. |
 | **Checks to Hide** | `library.hidden_checks` | empty | Library checks that stay quiet. A check left on reports every table it finds a gap in. |
+| **Flyer Name** | `library.flyer_name` | `visual_pinball` | A new flyer is named this. Visual Pinball's is what other frontends look for. Choices: `visual_pinball` ((GameInfo)), `vpinfe` ((Flyer)). |
+| **Instruction Card Name** | `library.instruction_card_name` | `visual_pinball` | Name for a new instruction card. Visual Pinball's is what other frontends use. Choices: `visual_pinball` ((GameHelp)), `vpinfe` ((InstructionCard)). |
 | **Switched-Off Extensions** | `extensions.switched_off` | empty | Extensions that stay unloaded. One installed later starts switched on. |
-| **Device Name** | `device.name` | empty | What to call this device where one is listed. Defaults to its hostname. |
-| **Features** | `device.features` | `library,frontend,devices,overview` | What this device is for. Each one you add appears in the Manager. |
+| **Device Name** | `device.name` | empty | Defaults to its hostname. |
+| **Features** | `device.features` | `library,frontend,devices,overview` | Each one you turn on adds its pages to the Manager. |
 | **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |
+| **Channel** | `device.update_channel` | `stable` | Stable is for everyday use. Beta may be unstable but gets updates first. Choices: `stable` (Stable), `beta` (Beta). |
 | **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
 | **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file is sent to the device instead of its own settings. |
 | **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device. Copy a table's settings file, add the word before .ini, and the device gets that copy. |

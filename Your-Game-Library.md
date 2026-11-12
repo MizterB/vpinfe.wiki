@@ -1,6 +1,8 @@
 # Your Game Library
 
-Your library is the games you can play, and it is plain folders on your disk, one for each game.  A _game_ is one title, such as Medieval Madness.  Its folder holds the tables made for it, which are the Visual Pinball files you play, and what goes with them: its ROM (the machine's original software), sounds, pictures and the `.info` file VPinFE keeps about it.  VPinFE uses your folders where they are and does not copy or move your games.  You choose the folders on **Settings > Library > Folders**, or on the first run in [Setup](Setup).  [Key-Concepts](Key-Concepts) says what each word means.
+Your library is the games you can play, and it is plain folders on your disk, one for each game.  A _game_ is one title, such as Medieval Madness.  Its folder holds the tables made for it, which are the Visual Pinball files you play, and what goes with them: its ROM (the machine's original software), sounds, pictures and the `.info` file VPinFE keeps about it.
+
+VPinFE uses your folders where they are and does not copy or move your games.  You choose the folders on **Settings > Library > Folders**, or on the first run in [Setup](Setup).  [Key Concepts](Key-Concepts) says what each word means.
 
 ## The library folder
 
@@ -20,9 +22,9 @@ Name each game folder Name (Maker Year), as the [Visual Pinball file layout stan
 You can have more than one library folder.  **Settings > Library > Folders** lists them under **Library Folders**, one row each, with how many games it holds.
 
 - **Add a Folder** takes a folder of games, or a single game folder.  The dialog asks what the folder contains: **A folder for each game**, or **One game**.
-- **Import a Library** reads the library another program kept and makes a game for each table, as [Importing-a-Library](Importing-a-Library) describes.
+- **Import a Library** reads the library another program kept and makes a game for each table, as [Importing a Library](Importing-a-Library) describes.
 - **Put New Games Here** in a row's menu picks the folder where a game you add is created, shown by the chip **New games go here**.  With more than one folder that can take a game, **Ask Where a New Game Goes** is on at first, and adding a game asks instead.
-- **Change Folder...** points a row at another path or changes what it contains.
+- **Change Folder…** points a row at another path or changes what it contains.
 - When two folders hold the same game, the higher one in the list is used.  Drag a row, or use **Move Up** and **Move Down** in its menu, to change the order.
 
 Each row says what the disk says each time you open the page: **Ready**, **Read-only**, **Not connected**, **Not found** or **Not answering**.
@@ -45,7 +47,7 @@ Medieval Madness (Williams 1997)/
 ├── Medieval Madness Remake 1.2.ini          that table's Visual Pinball settings
 ├── Medieval Madness Remake 1.2.vbs          that table's script
 ├── Medieval Madness Remake 1.2.pov          that table's point of view
-├── Medieval Madness Remake VR 1.2.vpx       a second table, the VR build
+├── Medieval Madness Remake VR 1.2.vpx       a second table, the VR version
 ├── Medieval Madness Remake VR 1.2.directb2s
 ├── readme.txt                               the author's notes
 ├── altsound/                                AltSound packs
@@ -71,7 +73,7 @@ Medieval Madness (Williams 1997)/
 ```
 
 - _Files named for a table_ go with that table: the backglass, settings, script and point of view above each follow the `.vpx` they sit beside.  A backglass, settings file or script named for the game folder serves any table in it that has none of its own.
-- _Media_ is looked for in `medias/` first and then in the game folder itself.  A file named for a table is used for that table.  It beats one named for the game, which beats the plain `wheel.png`.  [Filling-Media](Filling-Media) covers filling it in.
+- _Media_ is looked for in `medias/` first and then in the game folder itself.  A file named for a table is used for that table.  It beats one named for the game, which beats the plain `wheel.png`.  [Filling Media](Filling-Media) covers filling it in.
 - _ROMs, sounds and packs_ live inside the game, and `altsound/`, `pupvideos/`, `music/` and a `serum/` or `vni/` folder are recognized by their names.
 - _Hidden tables._  A table you hide stays on disk and is left out of the frontend.  Hide the original when a patched variant is built from it and you only want the variant offered.
 
@@ -81,11 +83,11 @@ VPinFE writes a `.info` file in each game folder and keeps it current.  It holds
 
 ## Matching
 
-Each game is matched to its [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) entry from the folder name.  **Auto-Match**, in the menu on the **Games** page, matches the games you select again from their folder names, and a match you picked yourself stays.  A game it could not match is listed as **Unmatched**.  Open it and use **Match to VPS...**.
+Each game is matched to its [Virtual Pinball Spreadsheet](https://virtualpinballspreadsheet.github.io/) entry from the folder name.  **Auto-Match**, in the menu on the **Games** page, matches the games you select again from their folder names, and a match you picked yourself stays.  A game it could not match is listed as **Unmatched**.  Open it and use **Match to VPS…**.
 
 ![the Games page filtered to a game that is not matched, with its panel open on Match to VPS...](images/library-unmatched.png)
 
-[Adding-Tables](Adding-Tables) covers adding a new table, and [Games](Games) and [Tables](Tables) cover managing them in the Manager.
+[Adding Tables](Adding-Tables) covers adding a new table, and [Games](Games) and [Tables](Tables) cover managing them in the Manager.
 
 ## Less common cases
 

@@ -12,7 +12,7 @@ To serve HTTPS, VPinFE needs a certificate, a file that proves the device is the
 When you reach VPinFE over HTTPS:
 
 - Sign-in codes and the browser's sign-in cannot be read by someone listening on the network, and a page cannot be changed on its way to you.
-- A change that needs a Confirm skips the second code, because the connection is already encrypted.  [Confirming-a-Change](Confirming-a-Change) lists those changes.
+- A change that needs a Confirm skips the second code, because the connection is already encrypted.  [Confirming a Change](Confirming-a-Change) lists those changes.
 
 Afterward, type `https://` in the browser, with the name on the certificate and the same port, such as `https://game-room.example.ts.net:8001`.
 
@@ -38,7 +38,7 @@ A proxy is a program such as Caddy or nginx that holds the certificate and passe
 1. Set up the proxy with the recipe below.
 2. In **VPinFE > Security**, under **Trusted Proxies**, choose **Add Proxy** and type the proxy's own address, such as `192.168.1.20`.
 
-**Trusted Proxies** takes one address at a time, never a range.  Without the entry, VPinFE ignores what the proxy says.  A proxy on the VPinFE device itself only counts once VPinFE also serves HTTPS, so a proxy there needs the certificate route as well.  [Confirming-a-Change](Confirming-a-Change) explains the list.
+**Trusted Proxies** takes one address at a time, never a range.  Without the entry, VPinFE ignores what the proxy says.  A proxy on the VPinFE device itself only counts once VPinFE also serves HTTPS, so a proxy there needs the certificate route as well.  [Confirming a Change](Confirming-a-Change) explains the list.
 
 ### Caddy
 

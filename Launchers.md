@@ -14,7 +14,7 @@ Each table can name a launcher.  A table that names none uses the default launch
 - A launcher that is switched off cannot play anything.  Its tables go to the default instead, and the page tells you so before it happens.
 - A launcher with no program cannot be the default, because nothing would start.
 
-A launcher belongs to the install it was made on.  [Several-Devices](Several-Devices) covers keeping more than one in step.
+A launcher belongs to the install it was made on.  [Several Devices](Several-Devices) covers keeping more than one in step.
 
 ## The grid
 
@@ -32,7 +32,7 @@ A fresh install with nothing set up says "No launchers yet. Add one and point it
 
 ## Adding one
 
-The plus button adds a launcher.  Choose Visual Pinball X for Visual Pinball, or **Generic...** for any other program.  A generic launcher takes a program, its arguments and its environment, and none of the Visual Pinball settings below.  The dialog is titled for the app you chose and asks for:
+The plus button adds a launcher.  Choose Visual Pinball X for Visual Pinball, or **Generic** for any other program.  A generic launcher takes a program, its arguments and its environment, and none of the Visual Pinball settings below.  The dialog is titled for the app you chose and asks for:
 
 - A **Name**.  It is what the launcher is called wherever a table picks one, so give it something you will recognize in a list, such as the app followed by 4K.  Leave it blank and the next free name is used.  Names ignore capitals, so a second launcher cannot take a name that is already used.
 - The paths the app needs.  For Visual Pinball that is the **Program**, and the **Settings File** if you keep one apart.  Each has a browse button.  A blank field is not an error: it means the app's own default, and the dialog says what that is.
@@ -63,7 +63,10 @@ For Visual Pinball X the remaining sections are its settings, and they edit the 
 - **All Settings** lists every one.  A search filters by label, key and description, and a filter shows only the settings you have changed.  A setting that is not at its default has a dot beside it and a button to reset it.
 - A setting that some tables set for themselves says how many ("N tables set their own") and links to those tables on [Tables](Tables), so you can see what a change here will not reach.
 - **Settings File** shows the file and its backups.
-- Only the settings the build of Visual Pinball that last saved the file has are listed.  The file records that build, and a setting a newer build added is left out for a file an older build wrote, so you are not shown a setting that build cannot read.  A setting the program has dropped stays hidden.  A plugin the program has keeps its newer settings even for an older file, and when VPinFE cannot tell which build wrote the file, every setting is listed.
+- Only the settings the build of Visual Pinball that last saved the file has are listed.
+  - The file records that build, and a setting a newer build added is left out for a file an older build wrote, so you are not shown a setting that build cannot read.
+  - A setting the program has dropped stays hidden.
+  - A plugin the program has keeps its newer settings even for an older file, and when VPinFE cannot tell which build wrote the file, every setting is listed.
 
 A program that has not written its settings file yet shows "{program} has no settings file yet. Run it once and its settings appear here", with **Create Settings File**.  It runs the program once, which makes it write its settings file and exit.  When that version cannot be asked for one, the page says "{program} will generate settings after it has been run for the first time", and you run it yourself.  It will not run while a table is playing.
 
@@ -82,8 +85,12 @@ While a table is being played the settings are read-only, because Visual Pinball
 A launcher's menu, and the menu for a selection, offers:
 
 - **Duplicate** makes a copy to change.  It suggests "{name} copy" and you can rename it before it is made.  With several selected it goes through them one by one, with **Skip** and **Stop**.  The copy shares the original's settings file, so give the copy a file of its own when you want it to play differently.
-- **Back Up Now** and **Restore...** keep and restore the settings file the launcher's program writes.  They appear for a launcher whose program is on this device and which has such a file.  [Backups](Backups) covers where the copies are kept and how restoring works.
-- **Copy to Devices** sends the launcher to another install that runs the frontend, and shows when **Device Management** is on.  It arrives with the same name, and if its program is somewhere else there, you change it on that device.  Check "Also copy which tables use it" and the assignments go too.  It is a one-time copy, and a later change on either device stays there.  With no other device that runs the frontend, it says so.
+- **Back Up Now** and **Restore…** keep and restore the settings file the launcher's program writes.  They appear for a launcher whose program is on this device and which has such a file.  [Backups](Backups) covers where the copies are kept and how restoring works.
+- **Copy to Devices…** sends the launcher to another install that runs the frontend, and shows when **Device Management** is on.
+  - It arrives with the same name, and if its program is somewhere else there, you change it on that device.
+  - Check "Also copy which tables use it" and the assignments go too.
+  - It is a one-time copy, and a later change on either device stays there.
+  - With no other device that runs the frontend, it says so.
 - **Remove** takes it away, after asking.  The program and any file it points at stay where they are.  The question counts the tables that use it and says what becomes of them: they launch with the default instead, or, when no other launcher can play them, they are left with no launcher.  An install keeps at least one launcher.
 
 ## Common setups
@@ -92,7 +99,7 @@ A launcher's menu, and the menu for a selection, offers:
 - _Another build of Visual Pinball._  Add a launcher whose **Program** points at it.  Leave the default alone, and pick it only on the tables you want to test.
 - _Change what most tables play with._  Open the default launcher and change its settings, or press **Default** on another.
 - _Switch a launcher off for a while._  Turn **Enabled** off.  Its tables use the default until you turn it back on.
-- _The same launcher on another device._  Use **Copy to Devices**, then open **Launchers** on that device and set the **Program** to where Visual Pinball lives there.
+- _The same launcher on another device._  Use **Copy to Devices…**, then open **Launchers** on that device and set the **Program** to where Visual Pinball lives there.
 
 ## When a launcher misbehaves
 

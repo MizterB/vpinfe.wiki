@@ -20,7 +20,7 @@ A file is converted only for a place that takes that kind of file.  A video drop
 
 ## On the import sheet
 
-Drop the files as [Adding-Tables](Adding-Tables) describes.  The rows that can be converted carry a **Convert** choice on their right, with one option marked "Recommended".  The last option of every choice is **Don't Convert**.
+Drop the files as [Adding Tables](Adding-Tables) describes.  The rows that can be converted carry a **Convert** choice on their right, with one option marked "Recommended".  The last option of every choice is **Don't Convert**.
 
 ![the import sheet with a picture, a sound and a video, each with a Convert choice](images/converting-drop-sheet.png)
 
@@ -94,4 +94,4 @@ Choose **Get FFmpeg**, and VPinFE asks before it downloads anything.  Where it h
 
 A file you converted yourself is yours to keep, and VPinFE never replaces it.  VPinFE uses PNG, JPG, WebP, GIF, BMP and APNG for pictures, MP3 and OGG for sounds, and MP4 and WebM for videos, so a file in one of those can be dropped as it is.
 
-Back to [Adding-Tables](Adding-Tables) or [Media](Media).
+Back to [Adding Tables](Adding-Tables) or [Media](Media).

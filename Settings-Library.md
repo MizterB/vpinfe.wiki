@@ -17,7 +17,7 @@ The kinds on **Media**, the lists on **Assets** and **Checks**, and the sources 
 
 ## Folders
 
-**Folders** lists where this device finds your games.  [Your-Game-Library](Your-Game-Library) walks through what a game folder holds and how to add, order and remove a folder.  This section covers the rest.
+**Folders** lists where this device finds your games.  [Your Game Library](Your-Game-Library) walks through what a game folder holds and how to add, order and remove a folder.  This section covers the rest.
 
 The list is headed **Library Folders**.  Under each path a line says what it holds:
 
@@ -34,13 +34,13 @@ A row that is not **Ready** carries a chip, and hovering it gives the reason.
 
 Open the page again after you plug a drive in or remount a share.
 
-The **More** menu on a row holds **Put New Games Here**, **Change Folder...**, **Move Up**, **Move Down** and **Remove**.  The chip **New games go here** marks the folder.  Hover it for where a game you add is created.
+The **More** menu on a row holds **Put New Games Here**, **Change Folder…**, **Move Up**, **Move Down** and **Remove**.  The chip **New games go here** marks the folder.  Hover it for where a game you add is created.
 
 With more than one folder, a line under the list reads **When two folders hold the same game, the higher one is used**, so put the copy you want to win first.
 
 The buttons under the list are **Add a Folder** and, when the Library Importer extension is running, **Import a Library**.
 
-**Add a Folder** opens a dialog with a **Folder** field.  VPinFE reads the path as you type and says whether it is a folder of games or one game, and whether new games will go there.  **Change Folder...** opens the same dialog on the row, with a **Contains** choice so you can correct the guess.
+**Add a Folder** opens a dialog with a **Folder** field.  VPinFE reads the path as you type and says whether it is a folder of games or one game, and whether new games will go there.  **Change Folder…** opens the same dialog on the row, with a **Contains** choice so you can correct the guess.
 
 **Remove** asks nothing and offers undo.  The notification says how many games left the library and that nothing on disk was touched.
 
@@ -54,7 +54,9 @@ Under the folders, a **Logos** group holds **Manufacturer Logos Folder**.  Put o
 
 ### Playfield Media
 
-- **Playfield Media** says which playfield picture this library holds.  **Standard** means `table.png`.  **Full Single Screen** means `fss.png`, for captures made in Visual Pinball's Full Single Screen mode.  Pick **Full Single Screen** only if that is how you capture your tables.  The **Playfield** slot then reads `fss.png`, and the playfield video is not offered from the online source.  It takes effect when the windows reopen.
+- **Playfield Media** says which playfield picture this library holds.  **Standard** means `table.png`.  **Full Single Screen** means `fss.png`, for captures made in Visual Pinball's Full Single Screen mode.
+  - Pick **Full Single Screen** only if that is how you capture your tables.
+  - The **Playfield** slot then reads `fss.png`, and the playfield video is not offered from the online source.  It takes effect when the windows reopen.
 - **Playfield Resolution** is **4K** or **1K**, and sets which size of playfield picture is downloaded from the online source.  It covers the **Playfield FSS** picture too.  The default is **4K**.
 - **Playfield Video Resolution** is **4K** or **1K**, and sets which size of video is downloaded.  The default is **1K**, because a video is much larger than a picture.  Backglass and DMD videos are downloaded at this size too.
 
@@ -68,16 +70,29 @@ Turn a kind off when your setup has no screen for it.  A setup with no topper, f
 
 - It leaves the [Media](Media) grid and the media columns on [Games](Games) and [Tables](Tables).
 - It leaves the bars of the Library card on [Overview](Overview), so a library with no toppers does not read as incomplete.  When no game holds a kind, the card offers **Hide These Kinds**, which switches those kinds off here.
-- [Filling-Media](Filling-Media) and **Download Media for New Games** stop downloading it.
+- [Filling Media](Filling-Media) and **Download Media for New Games** stop downloading it.
 - The checks about it go quiet.  **Games With No Playfield** and **Games With No Backglass** are not reported once their kind is off, and **Games With No Media** counts only the kinds that are on.
 
-No file is deleted, and the frontend still has them: a theme that asks for one gets it.  Turn the kind back on and everything is counted again.
+No file is deleted, and the frontend still has them: a theme that asks for one gets it.  Turn the kind back on and everything is counted again.  A file dropped onto a game for a kind that is off is turned away with "Switched off in Settings".
+
+Beside each switch is the name VPinFE gives a new file of that kind, such as `(Wheel)` or `(Backglass)`.  Hover it for the whole line.  A video of a kind takes the name of that kind's picture, and **Playfield FSS**, **Cab**, **Logo** and **Rule Sheet** are marked as having no name in Visual Pinball's own layout, so another frontend may not show a file named that way.
+
+**Flyer** and **Instruction Card** have two names to choose from, **Flyer Name** and **Instruction Card Name**, set in a picker beside their switches:
+
+| Kind | Choice | Meaning |
+|---|---|---|
+| **Flyer** | **(GameInfo)** | Visual Pinball's name, so other frontends find the file.  This is the one to begin with, and the one we recommend |
+| **Flyer** | **(Flyer)** | VPinFE's name.  Clearer in a folder, but other frontends may miss it |
+| **Instruction Card** | **(GameHelp)** | Visual Pinball's name, so other frontends find the file.  This is the one to begin with, and the one we recommend |
+| **Instruction Card** | **(InstructionCard)** | VPinFE's name.  Clearer in a folder, but other frontends may miss it |
+
+The choice names only new files.  A file already in a place keeps its own name when you **Replace** it or add a page, and VPinFE reads either name, so nothing you have stops showing.  Media downloaded from the online source is named the same way, and one already there is refreshed under the name it has.
 
 ### Wheels
 
 **Wheel Set** chooses an alternate wheel style, kept in a folder under `medias/wheels/` in the game's folder.  The choices are **Each game's own wheel**, **Logos in place of wheels**, and one for each style folder VPinFE finds.  A game without the style you pick keeps its own wheel, and a theme can override the choice.  It takes effect when the windows reopen.
 
-The most disk the Manager's small pictures may use is **Thumbnail Cache Max (MB)**, under **Settings > VPinFE > Manager**, as [Settings-Manager](Settings-Manager) describes.
+The most disk the Manager's small pictures may use is **Thumbnail Cache Max (MB)**, under **Settings > VPinFE > Manager**, as [Manager Settings](Settings-Manager) describes.
 
 ## Assets
 
@@ -87,7 +102,7 @@ The switches fall into three groups, by where the files show.  The table itself 
 
 | Where it shows | Switches |
 |---|---|
-| A row on [Assets](Assets), found by the table's name | **Backglass**, **Table INI**, **Table Script**, **Score View Layout**, **Point of View** |
+| A row on [Assets](Assets), found by the table's name | **Backglass**, **B2S Pro Backglass**, **Table INI**, **Table Script**, **Score View Layout**, **Point of View**, **Nixie Layout** |
 | A row on [Assets](Assets) for the folder as a whole | **PUP Pack**, **Serum Color**, **VNI/PAL Color**, **AltSound**, **Music** |
 | A column on [Games](Games) and in a game's own panel | **ROM**, **Table Patch**, **Author's Notes**, **Metadata**, **Media** |
 
@@ -118,7 +133,7 @@ Each switch is a check that looks for a gap across the library, and a check left
 
 On Overview the rows run in order of what they cost you: a table that cannot start first, then what is missing, then tidy-up.  A check you turned off has no row and is not counted anywhere.  Turning off a media kind removes the checks that need it.
 
-**Stop Checking** on a row of [Overview](Overview) does the same as turning that check off here.  The row then waits under _Dismissed_, marked **Not Checked**, and **Check Again** there turns the switch back on.  Two rows about the info files have no switch here: **Could Not Save** and **Written by a Newer VPinFE**.  The rows about this device, such as **No Working Launcher**, are not on this page either.  They are under **Overview** on **Settings > VPinFE > Manager**, as [Settings-Manager](Settings-Manager) describes.
+**Stop Checking** on a row of [Overview](Overview) does the same as turning that check off here.  The row then waits under _Dismissed_, marked **Not Checked**, and **Check Again** there turns the switch back on.  Two rows about the info files have no switch here: **Could Not Save** and **Written by a Newer VPinFE**.  The rows about this device, such as **No Working Launcher**, are not on this page either.  They are under **Overview** on **Settings > VPinFE > Manager**, as [Manager Settings](Settings-Manager) describes.
 
 Every game folder holds an info file: the game's id, its spreadsheet match, your rating and how often you have played it.  **Upgrade** on the **Older Format** row asks **Upgrade every game to the current format?** and says **Each game's metadata file is copied first, so this can be undone**.  Confirm, and it runs as a job under [Jobs](Jobs) and ends with "Upgraded {count} games".  The copies it made are on the Backups page, if you want to restore one, as [Backups](Backups) describes.
 
@@ -142,8 +157,14 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ### Matching and media
 
-- **Match New Games** matches a game VPinFE has not seen before to the spreadsheet, from its folder name.  Leave it on: the spreadsheet match is what lets media, game details and release lists work for a game.  It runs at startup, on each library read and when a game is added, and a game still waiting is tried again.  It never overrides a match you made or a "no match" you declared.  Off, a game stays unmatched until you match it yourself.
-- **Download Media for New Games** downloads the media a new game is missing from the sources you have on under **Discovery**, once the game is matched, and makes it from its own backglass file straight away.  It fills empty slots only and never replaces a file, and it covers only the kinds you collect.  It runs as a media fill that you can follow under [Jobs](Jobs).  Turn it off if you curate your own media, or want nothing downloaded without you asking.  For games already here, use **Download Missing Media...** on [Media](Media).
+- **Match New Games** matches a game VPinFE has not seen before to the spreadsheet, from its folder name.
+  - Leave it on: the spreadsheet match is what lets media, game details and release lists work for a game.
+  - It runs at startup, on each library read and when a game is added, and a game still waiting is tried again.
+  - It never overrides a match you made or a "no match" you declared.  Off, a game stays unmatched until you match it yourself.
+- **Download Media for New Games** downloads the media a new game is missing from the sources you have on under **Discovery**, once the game is matched, and makes it from its own backglass file straight away.
+  - It fills empty slots only and never replaces a file, and it covers only the kinds you collect.
+  - It runs as a media fill that you can follow under [Jobs](Jobs).
+  - Turn it off if you curate your own media, or want nothing downloaded without you asking.  For games already here, use **Download Missing Media…** on [Media](Media).
 - **Update Downloaded Media** compares, once a day, the media VPinFE downloaded with what VPinMediaDB now holds, and replaces what has changed.  "Media you added or changed is never touched."  Turn it off if you want a picture you were happy with to stay as it is.
 
 ### Game details
@@ -158,7 +179,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ### Updates
 
-**Show Update Count** puts the number of your games with an update beside Discovery in the left menu.  It is on to begin with.
+**Show Updates** puts the number of your games with an update beside Discovery in the left menu, and shows the Updates shelf and the notices on a game.  It is on to begin with.
 
 ### Home Shelves
 
@@ -180,9 +201,9 @@ Under it, "Last Checked" says when VPinFE last asked, such as "23 hours ago", or
 
 ### Media sources
 
-Below the spreadsheet is a switch for each place media comes from, with a line between them.  VPinMediaDB is first.  A source an extension adds is listed after it with its own switch.  Turn one off and VPinFE stops using it, and media you already hold is untouched.
+Below the spreadsheet is a switch for each place media comes from, with a line between them.  VPinMediaDB is first.  A source an extension adds is listed after it with its own switch.  All of them are used until you turn one off.  Turn one off and VPinFE stops using it, and media you already hold is untouched.
 
-With every source off, no download goes online.  [Filling-Media](Filling-Media) then says no online sources are switched on, though a backglass picture can still be made from a game's own `.directb2s` file.
+With every source off, no download goes online.  [Filling Media](Filling-Media) then says no online sources are switched on, though a backglass picture can still be made from a game's own `.directb2s` file.
 
 ## When something looks wrong
 
@@ -194,7 +215,7 @@ With every source off, no download goes online.  [Filling-Media](Filling-Media) 
 - Details did not change after **Update Game Details** was turned on.  The game is unmatched, its fields already agree with the spreadsheet, or the spreadsheet has not changed since the last copy.
 - A folder shows **Not connected** or **Not answering**.  A share dropped.  Adding a game asks where it goes until it is back.
 - A change has not taken effect.  Look for **Restart needed** or **Frontend restart needed** beside it.
-- A page is missing from Settings.  The pages are there when this device curates a library, and **Folders** is also there on a device that only plays games.  Turn on the **Library** feature under **Features** on **This Device**, as [Settings-This-Device](Settings-This-Device) describes.
+- A page is missing from Settings.  The pages are there when this device curates a library, and **Folders** is also there on a device that only plays games.  Turn on the **Library** feature under **Features** on **This Device**, as [This Device](Settings-This-Device) describes.
 
 ## Less common cases
 

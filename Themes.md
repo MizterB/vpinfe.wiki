@@ -15,7 +15,7 @@ Each row shows the theme's picture, its name with the author and version beneath
 | **Not installed** | Offered by a list and not downloaded |
 | **Update available** | A newer version is out |
 
-**Trust** is empty for a theme from the VPinFE Theme List.  A theme from anywhere else shows **Unofficial**, and **Not Accepted** while it is installed and you have not accepted it.  The frontend plays the default theme in place of one that is not accepted.  Hover the chip for the reason.
+**Trust** is empty for a theme from the VPinFE Theme List.  A theme from anywhere else shows **Unofficial**, and **Not Trusted** while it is installed and you have not trusted it.  The frontend plays the default theme in place of one that is not trusted.  Hover the chip for the reason.
 
 **View** narrows the list.  **Everything** is every theme, with the active one first.  **Installed** is those on this device, including the active one and any waiting on an update.  **Updates** is the installed themes with a newer version out, and **Available** is the ones you could install.  **Search themes** filters as you type, and the count says "N themes", or "N of M themes" when something is hiding some.
 
@@ -23,9 +23,9 @@ The refresh button beside the count is **Check for updates**.  It asks every sou
 
 ## Installing a theme
 
-Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  A theme from outside the VPinFE Theme List asks the first time, in a window headed "Install an Unofficial Theme?", that says where it comes from and that themes can run programs on this device.  **Accept and Install** goes ahead.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
+Select a theme that is not installed and press **Install**.  A notice shows while it downloads, then says it is installed.  A theme from outside the VPinFE Theme List asks the first time, in a window headed "Install an Unofficial Theme?", that says where it comes from and that themes can run programs on this device.  **Trust and Install** goes ahead.  **Update** replaces an installed theme with the newer version in the same way.  Select several and the menu does them together, one after another, and if one fails you are told why and the rest go on.
 
-A theme that is installed and not accepted shows **Accept** beside its **Status**.  The window it opens is headed "Use an Unofficial Theme?", and **Accept** in it lets the theme run.  **Make Active** on such a theme asks the same.
+A theme that is installed and not trusted shows **Trust** beside its **Status**.  The window it opens is headed "Trust an Unofficial Theme?", and **Trust** in it lets the theme run.  **Make Active** on such a theme asks the same.
 
 **Make Active** chooses the theme the frontend plays.  Nothing restarts by itself.  The theme plays once VPinFE restarts, and **Restart needed** shows until then.  Only one theme is active at a time.
 
@@ -43,7 +43,7 @@ The panel for a theme shows:
 - **Version**, **Author** and **Last Updated**, which is when the author last changed the release you would get.
 - **Made For**: **Cabinet**, **Desktop** or **Cabinet or desktop**, as the author says.
 - **List** and **Repository**, which link to where the theme is published.  A theme no source offers shows **Repository** as none, and says it gets no updates.
-- **Backups**, when copies exist, with **Restore...** to restore an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
+- **Backups**, when copies exist, with **Restore…** to restore an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
 - **New in This Version**, for a theme that is not installed or has an update waiting, when its author wrote what changed.
 
 An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, text or a block of JSON, with a line under it saying what it does and what it expects.  They save as you change them.  A number outside its range, or JSON that does not parse, is not saved, and the page says why.
@@ -62,7 +62,7 @@ Each source can be renamed and removed.  Removing a list leaves its installed th
 
 When a source cannot be read, the Themes page says so above the grid, "N theme sources could not be read", with **Review in Settings**.  The themes it offered are not listed until it answers again.
 
-[For-Theme-Authors](For-Theme-Authors) covers building and publishing one.
+[For Theme Authors](For-Theme-Authors) covers building and publishing one.
 
 ## Trying and keeping themes
 
@@ -77,5 +77,5 @@ When a source cannot be read, the Themes page says so above the grid, "N theme s
 - _A new theme changed nothing._  **Make Active** applies after VPinFE restarts.
 - _Uninstall is missing._  The theme is active, and the active theme cannot be uninstalled.  Make another one active first.
 - _A theme has no updates._  No source offers it, which its panel says.
-- _The frontend plays the default theme._  The one you chose is not accepted.  Its **Trust** reads **Not Accepted**, so choose **Accept** in its panel.
+- _The frontend plays the default theme._  The one you chose is not trusted.  Its **Trust** reads **Not Trusted**, so choose **Trust** in its panel.
 - _An update broke something._  Restore the earlier version from the panel's **Backups**.

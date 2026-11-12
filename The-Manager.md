@@ -46,7 +46,7 @@ At the foot of the left menu, in order:
 - The VPinFE mark and the build you are running.
 - **On your mobile device** opens a QR code that leads to the [Remote](The-Remote).
 - What the install is doing, described next.
-- The power icon, a menu for this install: **Restart VPinFE**, **Restart the Frontend**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  On a browser another device signed in, **Sign Out** is the last entry, under its own rule.  [Shutdown-and-Reboot](Shutdown-and-Reboot) covers the last two.
+- The power icon, a menu for this install: **Restart VPinFE**, **Restart the Frontend**, **Quit VPinFE**, **Reboot** and **Power off**.  It offers only what this device can do.  On a browser another device signed in, **Sign Out** is the last entry, under its own rule.  [Shutdown and Reboot](Shutdown-and-Reboot) covers the last two.
 
 ### Back and Forward
 
@@ -62,7 +62,7 @@ While nothing runs, the foot of the left menu is empty.  Otherwise it shows each
 
 ## The grid and the panel
 
-A library page is a list with a panel beside it.  The list, called the grid, has one row per thing.  The panel on the right answers for whatever you selected, and it changes with the page.  These work the same on every grid, and [Grids-and-Panels](Grids-and-Panels) describes them once:
+A library page is a list with a panel beside it.  The list, called the grid, has one row per thing.  The panel on the right answers for whatever you selected, and it changes with the page.  These work the same on every grid, and [Grids and Panels](Grids-and-Panels) describes them once:
 
 - Sort, filter and search
 - The columns menu and views of your own
@@ -71,7 +71,7 @@ A library page is a list with a panel beside it.  The list, called the grid, has
 
 ### Saying what a file is
 
-You can drop files on the Manager.  Files dropped on a game add to that game.  Files dropped anywhere off a row make a new game, which needs a table among them.  What happens next is in [Adding-Tables](Adding-Tables).
+You can drop files on the Manager.  Files dropped on a game add to that game.  Files dropped anywhere off a row make a new game, which needs a table among them.  What happens next is in [Adding Tables](Adding-Tables).
 
 ### Leaving with work unsaved
 
@@ -104,7 +104,7 @@ A notice tells you how an import you started ended, whether it finished, left so
 
 ## Features
 
-Each install has four features, **Library**, **Frontend**, **Device Management** and **Overview**.  A new install has all four on.  You switch them at **Settings > VPinFE > This Device**, and an install that chose its own features keeps exactly those.  The left menu leaves out the places of a feature the install does not have, so a device that only holds the library does not show the frontend's pages.  [Several-Devices](Several-Devices) says how to use that.
+Each install has four features, **Library**, **Frontend**, **Device Management** and **Overview**.  A new install has all four on.  You switch them at **Settings > VPinFE > This Device**, and an install that chose its own features keeps exactly those.  The left menu leaves out the places of a feature the install does not have, so a device that only holds the library does not show the frontend's pages.  [Several Devices](Several-Devices) says how to use that.
 
 ## Settings that are waiting
 

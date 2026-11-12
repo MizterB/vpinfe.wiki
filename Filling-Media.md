@@ -6,16 +6,18 @@ Pick the route by how much you have to fill:
 
 | You want to... | Use | It needs |
 |---|---|---|
-| Fill the gaps in many games at once, or in one game with several | **Download Missing Media...** | Games matched to the Virtual Pinball Spreadsheet, or a backglass file |
-| Fix one slot, because the automatic pick is wrong or you have your own file | The source picker, opened by clicking the slot | Nothing |
-| Make videos and pictures that do not exist anywhere | **Record Media...** | A device that can record, and FFmpeg, the free program VPinFE uses to record and convert video |
-| Have new games filled as they arrive | Two settings on **Settings > Library > Automatic** | The game matched |
+| Fill the gaps in many games at once, or in one game with several | [**Download Missing Media…**](#fill-many-games-or-one) | Games matched to the Virtual Pinball Spreadsheet, or a backglass file |
+| Fix one slot, because the automatic pick is wrong or you have your own file | [The source picker](#choose-one-yourself), opened by clicking the slot | Nothing |
+| Make videos and pictures that do not exist anywhere | [**Record Media…**](#record-it) | A device that can record, and FFmpeg, the free program VPinFE uses to record and convert video |
+| Have new games filled as they arrive | [Two settings](#fill-new-games-on-their-own) on **Settings > Library > Automatic** | The game matched |
 
-The routes mix freely.  Most people run **Download Missing Media...** once over the whole library, turn on the automatic setting, and use the source picker for the few pictures they dislike.
+The routes mix freely.  Most people run **Download Missing Media…** once over the whole library, turn on the automatic setting, and use the source picker for the few pictures they dislike.
+
+Further down: [Wheel style and picture size](#wheel-style-and-picture-size) and [When something looks wrong](#when-something-looks-wrong).
 
 ## Fill many games, or one
 
-Select the games on [Games](Games) and choose **Download Missing Media...** from the menu.  A single game's panel has the same button under its Media section.  On [Media](Media), select rows and choose it there, and it asks about exactly the rows that have no file.  On [Overview](Overview), the **No Playfield** and **No Backglass** rows under **Needs You** each carry **Download Media**, which asks about that one kind.
+Select the games on [Games](Games) and choose **Download Missing Media…** from the menu.  A single game's panel has the same button under its Media section.  On [Media](Media), select rows and choose it there, and it asks about exactly the rows that have no file.  On [Overview](Overview), the **No Playfield** and **No Backglass** rows under **Needs You** each carry **Download Media**, which asks about that one kind.
 
 The dialog counts what it found before it does anything.  Its title names the source when one is on, and reads **Download Missing Media** when several are.  Each kind has a row with a check box and two counts:
 
@@ -32,7 +34,7 @@ Quiet lines under the rows say what will not happen.  A game that is not matched
 
 ### What it does, and how long it takes
 
-**Download Missing Media...** only fills empty slots, and only for games that are matched or have a backglass file.  It never replaces a file you have, and it never guesses a match.
+**Download Missing Media…** only fills empty slots, and only for games that are matched or have a backglass file.  It never replaces a file you have, and it never guesses a match.
 
 It runs as a job, a task VPinFE works through in the background.  The footer shows it while it works and [Jobs](Jobs) lists it with how many games were filled, unmatched and failed.  Only one fill runs at a time, and a second request waits until the first is done.
 
@@ -46,35 +48,38 @@ From the Media page the dialog is shorter, a question with **Download Media**.  
 
 The Manager says why in a notice instead of opening the dialog:
 
-- No online sources are switched on, and no game has a backglass file.  Turn a source on under **Settings > Library > Discovery**, which [Settings-Library](Settings-Library) covers, or make backglass pictures from backglass files.
+- No online sources are switched on, and no game has a backglass file.  Turn a source on under **Settings > Library > Discovery**, which [Library Settings](Settings-Library) covers, or make backglass pictures from backglass files.
 - No source has media of that kind for these games.  Sources are searched by the game's VPS match, so this almost always means the games are unmatched.
 - Nothing selected is missing, from the Media page, when the rows you chose all have files.
 - The check itself failed, and the reason is given.
 
 ## Fill new games on their own
 
-Two settings on **Settings > Library > Automatic** do it without being asked:
+Turn on **Download Media for New Games** on **Settings > Library > Automatic**.  Each new game then gets what it is missing once it is matched, and a backglass picture made from its backglass file.  It never replaces a file, and a game already in the library still needs **Download Missing Media…**.
 
-- **Download Media for New Games** downloads what a new game is missing once it is matched, and makes a backglass picture from its backglass file.  It never replaces any.  A game already in the library still needs **Download Missing Media...**.
-- **Update Downloaded Media** decides when VPinMediaDB, the online media library, may replace media VPinFE downloaded for you.  Media you added or changed is never touched.
-
-[Settings](Settings) covers the rest of that page.
+**Update Downloaded Media**, on the same page, decides when VPinMediaDB, the online media library, may replace media VPinFE downloaded for you.  [Library Settings](Settings-Library#automatic) covers both.
 
 ## Choose one yourself
 
 Use the source picker when the automatic pick is wrong, when a game has no match, or when you prefer another picture.  Every file of a game has one, and it opens the same way from wherever you are:
 
-- On the Media page, select a row and choose **Add...**, **Replace...** or **Add or Replace...**, depending on whether the rows you selected all have files, none do, or a mix.  With several rows it walks through each in turn.
+- On the Media page, select a row and choose **Add…**, **Replace…** or **Add or Replace…**, depending on whether the rows you selected all have files, none do, or a mix.  With several rows it walks through each in turn.
 - On a game's panel, click the slot.
 - On a collection or a player, the same dialog serves their picture.
 
-The title names the kind and what it is for, such as a wheel for this game or for this collection.
+The title names the kind and the game, such as "Choose a Wheel for “Attack from Mars”".  A collection's reads "Choose a Picture for" and its name.
 
-### Save it as
+### Current and New
 
-Above the tabs, a "Save it as" row says where the file will be saved.  Each choice has a badge, **This table** or **This game**, and the file name it will have.  A table's own file wins over the game's shared one, so choose **This table** for a picture that is only right for that table, and **This game** when every table of the game should use it.  A choice that would displace files says how many.  The row is left out for a page after the first of a multi-page kind, where there is only one place it can go.
+Tabs run across the top, the list or settings of the open tab sit on the left, and **Current** and **New** sit on the right, so you can see what you are replacing and what it will become before anything is written.  **Current** is the file in the slot now, or says so when the slot is empty.  **New** stays empty until you pick something.
 
-The file keeps the extension of what you choose.  If something is already in the slot, a question comes first, naming what the new file replaces, with **Replace** to go on.  Whatever it replaces is copied into [Backups](Backups) first, with the reason **Replace**, so you can restore it.  That holds for a file you upload, a file you pick from a source, and a download.
+A click on a file only picks it.  **New** shows it, captioned with the name it will be saved under, which is the name the slot gives plus the extension of the file you picked.  Nothing is written until you press the button at the foot, which is named for the kind, such as "Use This Wheel".  **Cancel** closes the dialog and leaves your media as it was.  **Enlarge** shows either picture at full size.
+
+When the slot already holds something, a line under the pair says "The current one goes to Backups".  Whatever is replaced is copied into [Backups](Backups) first, with the reason **Replace**, so you can restore it, and that holds for a file you upload, a file you pick from a source, and a download.  The two pictures side by side are the question, so there is no separate confirmation.
+
+### Applies To
+
+When the file could belong to the whole game or to one table, an **Applies To** row under the pair offers **Game** and **This Table**, both in view.  A table's own file wins over the game's shared one, so choose **This Table** for a picture that is only right for that table, and **Game** when every table of the game should use it.  The caption under **New** follows the choice.  The row is left out for a page after the first of a multi-page kind, where there is only one place it can go.
 
 ### The tabs
 
@@ -82,31 +87,30 @@ They are ordered by distance from you, closest first, and each loads only when y
 
 | Tab | What it offers |
 |---|---|
-| **Upload** | A file from the device you are using.  Drop it, or use **Choose a File**.  On the device VPinFE runs on, this tab and the device's own files are one tab, **This Device**. |
-| **Backglass File** | The picture made from the game's backglass file, as one candidate, noted where the grill has been cut away.  Only on kinds that can use it. |
-| **Its Games** | Media from one of the games the slot belongs to, for a slot shared by a group, such as a manufacturer's logo. |
-| **On** and the device's name | A folder browser on the VPinFE device, for files that are not on yours.  Opened from another device it is named for the VPinFE device, so it is clear whose files they are.  A file that already serves the slot is tagged as such. |
+| **Backglass Asset** | The picture made from the game's backglass file, noted where the grill has been cut away.  A game with a `.directb2s` and a `.b2spro` gets one candidate from each, or one where the two give the same picture.  Only on kinds that can use it. |
+| **Its Games** | Media from one of the games the slot belongs to, for a slot shared by a group, such as a manufacturer's logo.  When none of them has a picture, it says so. |
+| **This Device** | Files on the device you are using.  Drop one, or use **Choose a File** under **New**.  A path box that you can edit, an up button and a filter let you walk the folders.  When you are on another device, the tab is **On** and the name of the device VPinFE runs on, so it is clear whose files they are, and a file that already serves the slot is tagged as such. |
 | [**Online**](#the-online-tab) | What every online source has for this game. |
 | **Without a File** | For a table that has no file and starts from an ID. |
 | [**Record**](#record-it) | Record this kind from the table running, on a device that can. |
 
-**Upload** takes one file at a time, and says which extensions the kind accepts.
+A drop anywhere on the dialog gives **New** a file, and a file you upload and never use is given back.  The picker takes one file at a time, and says which extensions the kind accepts.
 
 The folder browser opens in the folder the last file of this kind came from.  **Places** lists it first as **Last Used**, then **Downloads**.  A folder that is gone, such as an unplugged drive, opens at the game's folder and says why.
 
 ### The Online tab
 
-The tab opens on the files found for the game.  Each row shows a picture, the source and the size.  Click one and the Manager downloads it and tells you when it is saved.
+The tab opens on the files found for the game.  Under a heading naming the kind, such as "Wheels For", it shows the game it matched with, and **Wrong game?** at the right.  Press that to open **Find a Match**, where you type a name, a maker or a year and choose **Match to This** on the right game.  If nothing matches, it says so.  A game with no match shows what VPinFE thinks it is, with **Match** beside it, and the files below wait for a match.
+
+Each row shows a picture, the source and the size, and a row from VPinMediaDB carries the file name it offers, so **New** has its extension.  Click one and **New** shows it, ready for the button at the foot.  A source that only gives you a page, with no file to take, shows a link to it and asks you to choose the file you saved.
 
 On a media slot the tab asks VPinMediaDB and every other source you switched on under **Settings > Library > Discovery**.  On any other slot, such as a table or a ROM, it asks only the sources an extension adds, and shows what each one offers, with a note or a link under it when the source has one.
-
-The top of the tab says which VPS game this is under **Game on VPS**.  When it is the wrong one, or the game has no match, press **Change Match**.  It opens **Find a Match**, where you type a name, a maker or a year and choose **Match to This** on the right game.  If nothing matches, it says so.  A game with no match shows what VPinFE thinks it is, with **Match** beside it, and the files below wait for a match.
-
-Under it the tab lists the files the game has for this slot, headed "You Have" with the kind, and then the others on offer.  Choosing a VPS release marks the next file you bring as that release, and a strip above the tabs says so, with **Change** and **Clear**.
 
 A game with no VPS ID has nothing to look up, and the tab says so, and suggests searching another game to take media from one that has one.  When no source is on, it says so, and when a source has nothing for the game, it names the source.
 
 ![the source picker on a wheel slot, with the Online tab showing files from VPinMediaDB](images/filling-source-picker.png)
+
+The **Record** tab has a header with **Record** and its estimate, and the recording settings sit in a panel of their own that scrolls inside, so the scrollbar never covers the content.
 
 ### When it saves
 
@@ -120,7 +124,7 @@ A game that starts from an ID needs a launcher that plays from one.  When none e
 
 ## Record it
 
-Some media only exists once you make it: a playfield video, or a picture of a table in play.  **Record Media...** records them from the table running on a device that can record.  It is in the menu on [Games](Games) and [Media](Media), on the panel of a game and of a table, as a **Record** tab in the source picker, and on the frontend's Main Menu and [The-Remote](The-Remote).  From the Media page it checks the kinds of the rows you selected, and only the missing ones when any are missing.
+Some media only exists once you make it: a playfield video, or a picture of a table in play.  **Record Media…** records them from the table running on a device that can record.  It is in the menu on [Games](Games) and [Media](Media), on the panel of a game and of a table, as a **Record** tab in the source picker, and on the frontend's Main Menu and [The Remote](The-Remote).  From the Media page it checks the kinds of the rows you selected, and only the missing ones when any are missing.
 
 Where the device cannot record at all, the button is gray and hovering says why.  "When recording will not start", below, has the reasons and what fixes each.
 
@@ -196,7 +200,7 @@ With **Choose After Recording**, and wherever a recording would displace a file,
 
 - **Current** shows what is there, and whose it is.  A slot that holds nothing says so.
 - **New recording** shows the recording and its size, with two buttons beneath it.
-- **Use This** puts the new recording in the slot, replacing what is there.  If that replaces files it asks first, as the source picker does, and the one it replaces is kept in [Backups](Backups).  The slot then reads **Used**.
+- **Use This** puts the new recording in the slot, replacing what is there.  If that replaces files it asks first, naming them, and the one it replaces is kept in [Backups](Backups).  The slot then reads **Used**.
 - **Discard** throws the new recording away.  The slot then reads **Discarded**.
 
 For many games, a bar shows where you are.  **Next** appears once every file on a page is decided, **Skip** before that, which leaves the page waiting, and **Done** on the last page.  **Stop** ends the review for now, and anything not yet decided stays waiting.  If you close with some undecided, the Manager says how many recordings are still waiting, with **Review** to go back.
@@ -237,21 +241,9 @@ While recording, the usual failures are:
 
 Under the commands on **Settings > Hardware > Recording**, **Test** records 3 seconds of the playfield screen with no table running, to check the commands work.  It shows a picture with its size and frame rate, or what failed: the Record Command recorded nothing, or the Encode Command wrote nothing.
 
-## Wheels in another style
+## Wheel style and picture size
 
-**Wheel Set** under **Settings > Library > Media** picks an alternate wheel style, kept in a wheels folder inside each game's media folder.  A game without that set keeps its own wheel.  The choices are "Each game's own wheel" and **Logos in place of wheels**, which swaps every wheel for the game's logo.  A theme can override it.
-
-## Fitting the screens
-
-Also on **Settings > Library > Media**:
-
-- **Playfield Media** is **Standard** for ordinary playfield pictures, or **Full Single Screen** for those captured in Visual Pinball's Full Single Screen mode.
-- **Playfield Resolution** and **Playfield Video Resolution** each choose 4K or 1K.
-- **Kinds** lists the kinds VPinFE looks for.  Turn one off and it stops being shown or counted.  Its files stay where they are.
-
-Where VPinFE looks online is **Settings > Library > Discovery**, with a switch for each source.  All of them are used until you turn one off.  **Manufacturer Logos Folder**, where one image per manufacturer lives, named for the manufacturer, is under **Settings > Library > Folders**.  **Thumbnail Cache Max (MB)**, the most disk the Manager's small pictures may use, is under **Settings > VPinFE > Manager**.  [Settings-Library](Settings-Library) and [Settings-Manager](Settings-Manager) cover them.
-
-A picture or video at the wrong angle can be turned from the Media page with **Rotate and Keep Copies** or **Rotate Without Copies**.
+The wheel style, which playfield picture and size VPinFE holds, and which kinds of media it collects are settings on **Settings > Library > Media**.  Where it looks online is **Settings > Library > Discovery**.  [Library Settings](Settings-Library) covers each.  A picture or video at the wrong angle can be turned from [Media](Media#rotate).
 
 ## When something looks wrong
 

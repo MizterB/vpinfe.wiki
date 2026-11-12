@@ -6,7 +6,7 @@ You take and restore those copies on [Backups](Backups), under **System** in the
 
 ## What makes up a setup
 
-| What | Where it lives | Does **Back Up Now...** keep it |
+| What | Where it lives | Does **Back Up Now…** keep it |
 |---|---|---|
 | Your games' details: names, matches, ratings, ids | In each game's own folder | Yes, under **All games** |
 | Settings, collections, tags, players and mobile devices | The config folder | Yes, under **VPinFE's records** |
@@ -15,26 +15,26 @@ You take and restore those copies on [Backups](Backups), under **System** in the
 | Themes, extensions and player pictures | The config folder | No |
 | This install's own identity and what it is doing right now | The state folder | No, and it should not travel |
 
-**Everything** is **All games**, **VPinFE's records** and every launcher's settings in one backup.  It never holds tables or media, so a backup stays small.  [About](About) shows where each folder is on your device, and [File-Locations](File-Locations) lists them.
+**Everything** is **All games**, **VPinFE's records** and every launcher's settings in one backup.  It never holds tables or media, so a backup stays small.  [About](About) shows where each folder is on your device, and [File Locations](File-Locations) lists them.
 
-Each game carries its id in its own folder.  Collections and each player's history are tied to that id, which is why your library folders and a backup fit together after a move.
+Each game carries its id in its own folder.  Collections and each player's history are kept under that id, which is why your library folders and a backup fit together after a move.
 
 ## Make a copy
 
-On [Backups](Backups), open the plus menu and choose **Back Up Now...**.  Pick **What** to keep:
+On [Backups](Backups), open the plus menu and choose **Back Up Now…**.  Pick **What** to keep:
 
 - **All games** keeps every game's details.
 - **VPinFE's records** keeps settings, collections, tags, players and devices.
 - **A launcher's settings file** keeps one launcher's settings.  It appears once a launcher exists.
 - **Everything** keeps all of them.  If you only do one, do this one.
 
-**Name** is filled in for you and can be changed.  **Note** is optional, and is the place for "before the move".  Press **Back Up**.  One press makes one backup, one zip and one row on the page.  A game's panel and the Games menu offer **Back Up Now...** for just that game.
+**Name** is filled in for you and can be changed.  **Note** is optional, and is the place for "before the move".  Press **Back Up**.  One press makes one backup, one zip and one row on the page.  A game's panel and the Games menu offer **Back Up Now…** for just that game.
 
 VPinFE never deletes a backup you make to free room, and you can edit its **Note** later.  Copies VPinFE makes on its own, before an upgrade or an edit, are kept differently: [Backups](Backups) says how.
 
 ## Restore it
 
-Select a backup and choose **Restore...**.  It asks first, then restores every part it can.  A part that has nowhere to go is listed, with the reason, under "Some could not go back".
+Select a backup and choose **Restore…**.  It asks first, then restores every part it can.  A part that has nowhere to go is listed, with the reason, under "Some could not go back".
 
 - A game's details go back to the game with the same id.  What they replace is kept as a copy.
 - Your records wait until VPinFE restarts.  The dialog says "VPinFE restarts to restore its records".
@@ -54,7 +54,7 @@ A folder that is missing or cannot be written to is refused, so a share that is 
 2. Copy your library folders to it.  Copy each game's whole folder, so its id comes with it.  A backup of the library to a drive or a share is the same copy.
 3. Copy the backup file into the new device's backups folder, the one named under **Backups Folder**.  It appears on the Backups page.  Or point **Backups Folder** at the share that holds it.
 4. Under **Settings > Library > Folders**, add the library folders as they are on this device, so the restore can find each game by its id.
-5. On [Backups](Backups), select the **Everything** backup and choose **Restore...**.  VPinFE restarts to restore its records.
+5. On [Backups](Backups), select the **Everything** backup and choose **Restore…**.  VPinFE restarts to restore its records.
 6. Check **Settings > Library > Folders** again.  Your library folders are part of the settings, so the restore replaced the paths you added with the ones the old device had.  Set them to where the folders are on this device.
 7. Reinstall your themes on [Themes](Themes).  If you made your own themes, extensions or player pictures, copy those folders over from the old config folder.
 

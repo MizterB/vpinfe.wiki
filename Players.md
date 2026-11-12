@@ -7,7 +7,7 @@ _Players_ are the people who play on this install.  **Players**, under **Fronten
 - Set whose turn the next game counts for
 - Bring a VPinPlay account over from another device
 
-Each player has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players-and-High-Scores](Players-and-High-Scores) explains how a play or a score reaches a player.
+Each player has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players and High Scores](Players-and-High-Scores) explains how a play or a score reaches a player.
 
 ![the Players page with a player open on its Details section](images/players-page.png)
 
@@ -74,7 +74,9 @@ An extension that offers accounts, such as VPinPlay, adds a section to the panel
 
 The section reads "No {service} account", with two buttons.
 
-- **Choose a User ID** picks the player's name on that service.  The field takes exactly what you type, and the dialog checks it after a short pause and shows **Available**, "Taken. If it's yours, use your card." or "Can't reach {service}".  **Choose** works only for an available one, and the ID is saved in lowercase.  Nothing is sent to the service yet.
+- **Choose a User ID** picks the player's name on that service.
+  - The field takes exactly what you type, and the dialog checks it after a short pause and shows **Available**, "Taken. If it's yours, use your card." or "Can't reach {service}".
+  - **Choose** works only for an available one, and the ID is saved in lowercase.  Nothing is sent to the service yet.
 - **Use a Card** takes an account from a card saved on another device.  This is how you carry an account to a second device, or recover your own after taking it off the first.
 
 ### Chosen, not shared
@@ -118,5 +120,5 @@ When a player you are removing holds a card, the question offers **Save Card** b
 - _Initials are refused._  They must be three characters, and not another regular player's.
 - _Share will not turn on._  The player needs initials first, and the ID must be free on the service.
 - _"Can't reach {service}" in the ID dialog._  The service or the internet is out of reach.  Nothing is lost, and you can choose again.
-- _A score is not under the player you expected._  [Players-and-High-Scores](Players-and-High-Scores) explains how a score finds its player.
+- _A score is not under the player you expected._  [Players and High Scores](Players-and-High-Scores) explains how a score finds its player.
 - _The card is lost._  Without it the account can never be used again, so save it from the panel before removing the player or disconnecting.

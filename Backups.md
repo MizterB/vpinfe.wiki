@@ -1,6 +1,6 @@
 # Backups
 
-You open **Backups** to see what copies VPinFE is keeping, to restore one after a mistake, or to remove them.  VPinFE makes one by itself before it changes something it cannot easily undo, and the **Reason** column says which change.  **Back Up Now...** makes one whenever you ask.  **Backups** is under **System** in the left menu of the [Manager](The-Manager).
+You open **Backups** to see what copies VPinFE is keeping, to restore one after a mistake, or to remove them.  VPinFE makes one by itself before it changes something it cannot easily undo, and the **Reason** column says which change.  **Back Up Now…** makes one whenever you ask.  **Backups** is under **System** in the left menu of the [Manager](The-Manager).
 
 You do not have to do anything for the automatic ones.  They are why the answer to "can I restore that?" is nearly always yes.  Most visits here are to look, and to restore when something went wrong.
 
@@ -41,7 +41,7 @@ The views narrow the list by what the copy is of:
 | **Assets** | Scripts, settings and notes kept before an edit, a move or a restore replaced them |
 | **Themes** | The version of a theme kept before an update |
 | **VPinFE** | VPinFE's own settings, collections, devices and players |
-| **Yours** | The backups you made with **Back Up Now...** |
+| **Yours** | The backups you made with **Back Up Now…** |
 
 ### Reason
 
@@ -53,7 +53,7 @@ The views narrow the list by what the copy is of:
 | **Edit** | Made before you edited the file in VPinFE |
 | **Import** | Made before an import replaced the file |
 | **Move** | Made before **Move to a Table** or **Move to Game** replaced a file |
-| **Delete** | Made before a table was deleted from disk with **Delete from Disk...** |
+| **Delete** | Made before a table was deleted from disk with **Delete from Disk** |
 | **Replace** | Made before a new file replaced this one |
 | **Reset** | Made before a reset replaced it |
 | **Restore** | Made before a restore replaced it, which is how a restore can be undone |
@@ -63,9 +63,13 @@ The views narrow the list by what the copy is of:
 | **Upgrade** | Made before VPinFE upgraded the file to the current format |
 | **Yours** | A backup you made |
 
-**Replace** is the one you meet most when you work on media.  A picture or video you drop on a game, import, choose from a source, download or record over one already there is kept first, so the one it replaced is a **Restore...** away.  A slot with nothing in it keeps nothing.  When the backups folder cannot be written to, the new file is refused and the old one stays where it is.
+**Replace** is the one you meet most when you work on media.  A picture or video you drop on a game, import, choose from a source, download or record over one already there is kept first, so the one it replaced is a **Restore…** away.  A slot with nothing in it keeps nothing.  When the backups folder cannot be written to, the new file is refused and the old one stays where it is.
 
-A table whose file is swapped for another with **Replace Table File...**, **Update...** or **Use Instead...** is kept the same way, with the reason **Replace**, and so is a table deleted with **Delete from Disk...**, with the reason **Delete**.  The copy holds the table's file with its plays, rating and tags, and any of its own files that were not carried to the new table are kept as copies of their own.  **Restore...** on the table's copy puts the file back in the game's folder and gives the table its plays, rating and tags again.  Like any restore it is refused while the table is playing.  [Tables](Tables) and [Adding-Tables](Adding-Tables#replace-or-keep-both) cover the swap.
+A table whose file is swapped for another with **Replace Table File…**, **Update** or **Use Instead** is kept the same way, with the reason **Replace**, and so is a table deleted with **Delete from Disk**, with the reason **Delete**.
+
+The copy holds the table's file with its plays, rating and tags, and any of its own files that were not carried to the new table are kept as copies of their own.
+
+**Restore…** on the table's copy puts the file back in the game's folder and gives the table its plays, rating and tags again.  Like any restore it is refused while the table is playing.  [Tables](Tables) and [Adding Tables](Adding-Tables#replace-or-keep-both) cover the swap.
 
 ### How long a copy is kept
 
@@ -86,9 +90,9 @@ A backup you made has a **Note** you can edit afterward, and a **Contents** list
 
 ## Making one
 
-Make one before anything you would not enjoy repeating: a big edit across many games, an import, a move to a new device.  [Backing-Up-and-Moving](Backing-Up-and-Moving) covers the move.
+Make one before anything you would not enjoy repeating: a big edit across many games, an import, a move to a new device.  [Backing Up and Moving](Backing-Up-and-Moving) covers the move.
 
-**Back Up Now...** opens a dialog.
+**Back Up Now…** opens a dialog.
 
 - **What** is one of **Everything**, **All games**, **VPinFE's records** or **A launcher's settings file**.  The last adds a list of launchers.
 - **Name** starts as your choice and follows it until you type your own.
@@ -98,27 +102,27 @@ Press **Back Up**.  If there is nothing to keep, it tells you so.
 
 ## Restoring
 
-Select a copy and press **Restore...** from its menu.  It restores the copy to where it came from.
+Select a copy and press **Restore…** from its menu.  It restores the copy to where it came from.
 
 - A restore keeps a copy of what it replaces, with the reason **Restore**.  When it replaced something, an **Undo** is offered that restores what was there before.
 - Restoring VPinFE's own records, or a backup that contains them, restarts VPinFE.  It asks first, and the Manager follows it to its address afterward.
-- To restore several, select them and press **Restore...**.  It asks "Restore N copies?" and restores them all.  Anything that could not go back is listed in a warning, with the reason.
+- To restore several, select them and press **Restore…**.  It asks "Restore N copies?" and restores them all.  Anything that could not go back is listed in a warning, with the reason.
 - While a table is playing, a restore is refused until the table has closed.
 - A copy whose original is missing cannot be restored, and the menu says _What it was a copy of is missing_.
 
-To undo a mistake on one game, choose the **Games** view, find the game and **Restore...** its newest copy.  An edit made inside VPinFE leaves one.
+To undo a mistake on one game, choose the **Games** view, find the game and **Restore…** its newest copy.  An edit made inside VPinFE leaves one.
 
 **Copy Path** copies where the copy is kept, for when you want to open it yourself.
 
 ### Going back to the release you came from
 
-When copies from before an upgrade exist, **Go back to 2.x...** appears beside **Back Up Now...**.  [Upgrading](Upgrading) covers what it asks and what it restores.
+When copies from before an upgrade exist, **Go back to 2.x** appears beside **Back Up Now…**.  [Upgrading](Upgrading) covers what it asks and what it restores.
 
 ## Clearing out
 
 **Delete** removes a copy for good.  It asks first and says "A deleted copy cannot be restored."
 
-**Clean up...** counts copies by group and deletes the groups you check.  Each group shows how many copies it holds and the disk they take.  A copy can be in more than one group, and it is deleted once.  To free disk space without losing anything you made yourself, check **Automatic older than**.
+**Clean up…** counts copies by group and deletes the groups you check.  Each group shows how many copies it holds and the disk they take.  A copy can be in more than one group, and it is deleted once.  To free disk space without losing anything you made yourself, check **Automatic older than**.
 
 - **2.x copies** are the copies an older VPinFE wrote.  The dialog notes that the older VPinFE can no longer restore your library.
 - **Original missing** are copies of things no longer here.
@@ -139,11 +143,11 @@ If the new folder cannot hold the copies yet, the question says so and offers on
 ## When something looks wrong
 
 - No copies.  Nothing has been upgraded, restored or reset yet, and you have made none.
-- **Restore...** is unavailable.  The original is missing, or a table is playing.
+- **Restore…** is unavailable.  The original is missing, or a table is playing.
 - A restore asks to restart.  It includes VPinFE's records, and it restores them as VPinFE closes.
 - Backups are missing after you changed the folder.  You chose **Leave them**, and the old folder is no longer listed.  Change the setting back to see them again.
 - A copy is missing that you expected.  The next copy of the same file replaced it.  See "How long a copy is kept".
-- The "Kept in" line is red and **Change** is beside it.  The backups folder cannot be written to.  Press **Change**, fix the folder or reconnect the share, and the mark goes.  Until then **Back Up Now...** cannot save, and a picture or video will not replace one that is already there.
+- The "Kept in" line is red and **Change** is beside it.  The backups folder cannot be written to.  Press **Change**, fix the folder or reconnect the share, and the mark goes.  Until then **Back Up Now…** cannot save, and a picture or video will not replace one that is already there.
 
 ## Less common cases
 

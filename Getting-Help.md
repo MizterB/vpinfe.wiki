@@ -7,12 +7,14 @@ Make one with **Create Support Package** on **About**, under **System** in the l
 ## Making a package
 
 1. Open **About** and press **Create Support Package**.
-2. **What Goes In** has three switches: **Current Log**, **Previous Log** and **Settings**.  Most people leave all three on.  The previous log is where a crash is usually found.  Press **Next**.
+2. **Include** has three switches: **Current Log**, **Previous Log** and **Settings**.  Most people leave all three on.  The previous log is where a crash is usually found.  Press **Next**.
 3. **Privacy** lists what was replaced, by kind: **Home Folder**, **Device Name**, **Network Address** and so on.  A name keeps the same stand-in in every file, so a problem can still be followed.  Press **Next** when it looks right, or change it first:
    - **Hide Table Names** replaces every table name.
    - **Also Hide** replaces any word or phrase you type, wherever it appears.
-   - **Inspect Everything** shows each file as it will be zipped, with every replaced value marked.  Hover a mark to see what it replaced.  You can search every file, remove any line of a log with **Remove Line** (it becomes a marker line, so the lines after it keep their numbers), or leave a whole log out with **Skip File**.  **Keep Line** leaves a line as it is, **Put Back {file}** includes a skipped file again, and **Restore {count} Removed Lines** puts every removed line back.
-4. **Share** has the zip, its **Checksum** and the places to send it.  Press **Download** to save the zip, then use one of them.
+   - **Inspect Everything** shows each file as it will be zipped, with every replaced value marked.  Hover a mark to see what it replaced.
+     - You can search every file, remove any line of a log with **Remove Line** (it becomes a marker line, so the lines after it keep their numbers), or leave a whole log out with **Skip File**.
+     - **Keep Line** leaves a line as it is, **Put Back {file}** includes a skipped file again, and **Restore {count} Removed Lines** puts every removed line back.
+4. **Share** has the zip, its **Checksum** with **Copy Checksum** beside it, and the places to send it.  Press **Download** to save the zip, then use one of them.
 
 The zip holds a README, a summary of VPinFE and your device, and the logs you left on.  Nothing waits on VPinFE afterward: the package is built for this window and goes when you close it.
 
@@ -34,5 +36,5 @@ Both places open in a new tab, and neither receives anything until you post it. 
 
 ## Less common cases
 
-- A package over 10 MB says **Too large to package, turn a log off**.  Switch off **Previous Log** or **Current Log** on **What Goes In** and press **Next** again.
+- A package over 10 MB says **Too large to package, turn a log off**.  Switch off **Previous Log** or **Current Log** on **Include** and press **Next** again.
 - A section your device cannot report appears in the summary as "Not reported" with the reason, and the package says how many on the **Privacy** step.

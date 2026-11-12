@@ -20,7 +20,7 @@ The first time you open the Manager, a window called **What's New** opens over i
 - **What it did to your files** says what VPinFE changed in your library, with a count for each, such as "N games' metadata upgraded to the current format" under **Game Metadata**.  A game whose metadata was changed has the copy it had before beside it.
 - **What needs you** lists any step an update asks you to take, when it has one.
 
-On a beta release, the last part also carries the **Tell Me About New Beta Releases** switch, switched on, which offers each new beta as soon as it is published.  Switch it off to stay on Stable.  [Settings-This-Device](Settings-This-Device#version) covers **Channel**, the same setting.
+On a beta release, the last part also carries the **Tell Me About New Beta Releases** switch, switched on, which offers each new beta as soon as it is published.  Switch it off to stay on Stable.  [This Device](Settings-This-Device#version) covers **Channel**, the same setting.
 
 A part with nothing to say is left out.  However you close the window, it counts as read and does not open again.  To see it again, press **What's New** on [About](About).  The frontend's own window never shows it, since nobody playing is reading notes.
 
@@ -39,30 +39,30 @@ A part with nothing to say is left out.  However you close the window, it counts
 
 One collection may need a second look.  A collection whose filter picked a single digit or symbol as its letter matches nothing now, because digits and symbols share the `#` group.  Open it and save its filter again against `#`.
 
-A collection that lists a game holding several tables uses the table named as the game's default.  [Your-Game-Library](Your-Game-Library) covers how a game is laid out.
+A collection that lists a game holding several tables uses the table named as the game's default.  [Your Game Library](Your-Game-Library) covers how a game is laid out.
 
 ## What you may notice
 
 - A folder holding several tables starts the table the game's metadata describes.  Hide a table you do not want offered: see [Tables](Tables).
-- A table launched from [The-Remote](The-Remote) records its play, the same as one launched from the wheel: its start count, **Last Played**, runtime and score.
+- A table launched from [The Remote](The-Remote) records its play, the same as one launched from the wheel: its start count, **Last Played**, runtime and score.
 - Media is found by the name of the game file first, then the name of the folder, then the plain name such as `wheel.png`, and a picture in a common format such as `.jpg` counts.  A file you placed yourself that was not shown before may now be.  [Media](Media) covers the names.
 - Add-on folders such as `PUPVideos` are recognized whatever their capitalization.  A game that had one may now report a PUP-Pack.
 - A game's export is one table, the default, with its companions and notes.  Readme files are imported and travel with the game.
 - A media refresh leaves a file of yours alone.
-- A script that starts VPinFE can name a game folder with `--game`, and `--table` still works.  [Command-Line-Options](Command-Line-Options) lists them.
+- A script that starts VPinFE can name a game folder with `--game`, and `--table` still works.  [Command Line Options](Command-Line-Options) lists them.
 - The log is quieter at its default level.  [Logs](Logs) shows what is there.
 
 ## The copies it keeps
 
-Every copy VPinFE keeps is on **System > Backups**, with the reason it was made.  The copies made by the upgrade have the reason **Upgrade**, and the page says **Made before VPinFE upgraded this file from 2.x**.  Their **Kept** line says **Until this file is upgraded from 2.x again**.  Pick copies and press **Restore...** to restore them.  [Backups](Backups) covers everything else on the page.
+Every copy VPinFE keeps is on **System > Backups**, with the reason it was made.  The copies made by the upgrade have the reason **Upgrade**, and the page says **Made before VPinFE upgraded this file from 2.x**.  Their **Kept** line says **Until this file is upgraded from 2.x again**.  Pick copies and press **Restore…** to restore them.  [Backups](Backups) covers everything else on the page.
 
 ![System > Backups with the old copies and the button that goes back](images/upgrading-backups.png)
 
 ## Going back
 
-While copies from the earlier line exist, **Go back to 2.x...** appears on the Backups page.  It asks **Go back to 2.x?** and counts what it will restore, such as how many games return to their copies and whether your collections go with them.  It says that VPinFE quits, then restores the copies, and that nothing is deleted.  "Your 3.0 settings stay as they are for a return" is in there too.
+While copies from the earlier line exist, **Go back to 2.x** appears on the Backups page.  It asks **Go back to 2.x?** and counts what it will restore, such as how many games return to their copies and whether your collections go with them.  It says that VPinFE quits, then restores the copies, and that nothing is deleted.  "Your 3.0 settings stay as they are for a return" is in there too.
 
-1. Open **System > Backups** and press **Go back to 2.x...**.
+1. Open **System > Backups** and press **Go back to 2.x**.
 2. Read the counts, then press **Go back**.  VPinFE quits.
 3. Start the earlier VPinFE as you did before.
 
@@ -72,12 +72,12 @@ If there is nothing to restore, the notice says **There is no 2.x copy to go bac
 
 ## Clearing the copies
 
-Once you are sure you are staying, **Clean up...** on the same page lists **2.x copies** as a group of their own.  Check it and delete them to free the disk.  After that, the earlier VPinFE can no longer restore your library.  The other groups there, such as **Automatic older than**, do not touch them.
+Once you are sure you are staying, **Clean up…** on the same page lists **2.x copies** as a group of their own.  Check it and delete them to free the disk.  After that, the earlier VPinFE can no longer restore your library.  The other groups there, such as **Automatic older than**, do not touch them.
 
 ## When something looks wrong
 
 - The first start is slow.  It is writing one file for every game, once.
 - A collection that matched games by their first letter shows none.  Save its filter again against `#` if the letter was a digit or symbol.
-- **Go back to 2.x...** is missing.  There are no copies from the earlier line to go back to.  They may have been cleaned up.
+- **Go back to 2.x** is missing.  There are no copies from the earlier line to go back to.  They may have been cleaned up.
 - A game is listed as **Older Format** under **Needs You** on [Overview](Overview).  Its metadata is still on an earlier format.  Press **Upgrade** and confirm "Upgrade every game to the current format?".  Each game's metadata file is copied first, with the reason **Upgrade**.
 - A setting looks different.  Your old settings file is where it was, and **Settings** shows the values VPinFE now uses.

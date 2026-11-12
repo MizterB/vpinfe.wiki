@@ -45,8 +45,8 @@ A game already in VPinFE is left alone unless you select it.  Then it is only gi
 This page appears when some games could not be settled on their own.  VPS is the Virtual Pinball Spreadsheet, the community's database of tables.  A game that matches an entry gets its proper name, media and update notices.
 
 - **Games to Match** lists the games VPinFE could not match on its own, each with the reason ("Two entries" or "IPDB says another entry") and the entry it would offer.
-- **Change...** picks another entry.
-- **Show All {count}** and **Hide the Settled** show and hide the settled rows.
+- **Change Match…** picks another entry.
+- **Show All {count}** and **Hide Matched** show and hide the matched rows.
 
 A game you leave is still imported, as **Not matched**, and you can match it afterward from [Games](Games).
 
@@ -137,7 +137,7 @@ It is a to-do list, in the order you would work down it.
 - **Files Not Imported** lists hardware setup files the import found beside your library and did not import, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
 - **Imported** shows tiles for what was imported, and **Show All {count} in Tables** lists every game it made.
 
-A group longer than a few rows names the first few and ends with "{count} more", which opens the rest in [Tables](Tables).  [Filling-Media](Filling-Media) covers anything still missing.
+A group longer than a few rows names the first few and ends with "{count} more", which opens the rest in [Tables](Tables).  [Filling Media](Filling-Media) covers anything still missing.
 
 ## Running it again
 

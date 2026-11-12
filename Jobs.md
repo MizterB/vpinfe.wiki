@@ -49,19 +49,19 @@ What **Detail** says depends on the outcome.  A running job shows the step it is
 
 | What ran | What it is | Detail when finished |
 |---|---|---|
-| **Import** | Importing a library.  [Importing-a-Library](Importing-a-Library) covers it. | How many games were made and how many failed, how many got media too, and how many were left when you stopped it |
-| Media fill | Downloading missing pictures and videos, or replacing them.  See [Filling-Media](Filling-Media). | How many games, and how many were filled or replaced, left unmatched or failed |
+| **Import** | Importing a library.  [Importing a Library](Importing-a-Library) covers it. | How many games were made and how many failed, how many got media too, and how many were left when you stopped it |
+| Media fill | Downloading missing pictures and videos, or replacing them.  See [Filling Media](Filling-Media). | How many games, and how many were filled or replaced, left unmatched or failed |
 | Library scan | Reading the library folders again | How many games, and how many are new or matched when the read found games it had not seen.  A scan of folders says how many were found and how many were not. |
 | Spreadsheet download | Downloading the Virtual Pinball Spreadsheet's list | None |
 | Compare with VPS | Comparing your games against the spreadsheet, as [Discovery](Discovery) describes | None |
 | Recording | Capturing media from a running game, as [Media](Media) describes | How many were recorded out of the total |
 | Turn media | Turning pictures or videos | How many games, and how many were turned or skipped |
-| Table settings | Changing settings on several tables at once, as [Changing-Many-Tables](Changing-Many-Tables) describes | How many tables changed and how many did not |
-| Send to device | Sending games to a mobile device, in [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) | How many games were sent, and to which device |
-| Move backups | Moving your backups to another folder, from [Backing-Up-and-Moving](Backing-Up-and-Moving) | How many backups moved, how many are left in the old folder and how many failed |
+| Table settings | Changing settings on several tables at once, as [Changing Many Tables](Changing-Many-Tables) describes | How many tables changed and how many did not |
+| Send to device | Sending games to a mobile device, in [Playing on a Mobile Device](Playing-on-a-Mobile-Device) | How many games were sent, and to which device |
+| Move backups | Moving your backups to another folder, from [Backing Up and Moving](Backing-Up-and-Moving) | How many backups moved, how many are left in the old folder and how many failed |
 | Tool download | Downloading a tool that VPinFE uses, such as FFmpeg | The version |
 | Marks | Putting ratings, tags and other marks on a selection of games | How many were written and how many were not |
-| DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers it. | Whether the file was updated or was already up to date |
+| DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF and Real DMD](DOF-and-Real-DMD) covers it. | Whether the file was updated or was already up to date |
 
 A library scan started by something specific can carry a name of its own, and **What ran** shows that name in place of "Library scan":
 
@@ -89,7 +89,7 @@ An import keeps a report.  Its row ends with a **View Report** link in **Detail*
 
 A job with no report has no link, a double-click does nothing, and a right-click opens no menu.
 
-The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing-a-Library](Importing-a-Library) explains how to resolve each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Manager while you work through it.  **Close** shuts the window.  The own-tab page has no left menu, and it reads the library again whenever you return to it, so it shows what the games you settled in the other tab have changed.
+The report opens in a window titled with the job's name.  For an import it groups the games by what happened to them, and [Importing a Library](Importing-a-Library) explains how to resolve each group.  In the footer, **Open in Its Own Tab** keeps the report beside the Manager while you work through it.  **Close** shuts the window.  The own-tab page has no left menu, and it reads the library again whenever you return to it, so it shows what the games you settled in the other tab have changed.
 
 A long **Imported** group shows its first rows and a link reading "Show All {count} in Tables", which opens Tables on all of them.  A link in a report to a group that holds no games opens Tables with the notice "That report has no games in this group".  When a report cannot be opened, a notice says "Could not open the report" and gives the reason.
 
@@ -100,7 +100,10 @@ The last 20 reports are kept.  Each is a row for every game in an import of a wh
 The left menu tells you about a job without the Jobs page open.
 
 - _The running line._  At the foot of the left menu, while a job runs, a line names what it is doing and the percent it has reached, as "{message} {percent}%".  It reads "Working" until the job reports a step.  "+{count} more" follows when others run too, and hovering it lists them.
-- _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.  An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.  A recording asks "Stop recording?" and says the game being recorded is discarded, and what the run recorded before it stays.  Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
+- _Stop._  A job that can be stopped has **Stop** beside the line: an import, or a recording.
+  - An import asks "Stop the import?" and says it stops after the game it is on, and what it has made so far stays.
+  - A recording asks "Stop recording?" and says the game being recorded is discarded, and what the run recorded before it stays.
+  - Each confirms with **Stop**.  A stop that fails says "Couldn't stop it" with the reason.
 - _A recording left waiting._  When no job is running and a recording run is paused, the line reads "Recording paused at {at} of {of}", or "Recording stopped at {at} of {of}", with **Resume** and **Discard**.  Hovering it says why.
 - _A failure._  When no job is running and one failed since the page opened, its line shows what the job said, or "Failed", and hovering it gives the error.  Opening **Jobs** clears it.
 - _The Jobs entry._  It carries a count of the jobs that ended **Failed** or **Done with Errors** since this browser last opened **Jobs**.  Hover it to see the first few.  Opening **Jobs** clears it.

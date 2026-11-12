@@ -2,13 +2,26 @@
 
 If something has stopped working, start with [Troubleshooting](Troubleshooting), and if you are asking what a switch or field does, [Settings](Settings) says what every page of settings is for.
 
+| Section | Questions about |
+|---|---|
+| [About VPinFE](#about-vpinfe) | What it is, cost, systems, a cabinet, the internet |
+| [Games and tables](#games-and-tables) | Your folders, adding and hiding tables, collections and tags |
+| [Media](#media) | Where it comes from, filling gaps, recording |
+| [Playing](#playing) | Starting a table, a mobile device, scores, themes |
+| [Controls and screens](#controls-and-screens) | Keys, flipper buttons, a backglass or topper |
+| [The Manager](#the-manager) | Opening it, Overview, what is running |
+| [Settings](#settings) | Saving, ports, files, language |
+| [Several devices](#several-devices) | More than one device, power off or restart |
+| [Cabinet hardware](#cabinet-hardware) | DOF, real DMDs, screens |
+| [Backups and moving](#backups-and-moving) | Backing up, a new device |
+
 ![the Manager on a desktop install, showing the left menu of pages the answers below refer to](images/faq-manager-home.png)
 
 ## About VPinFE
 
 ### What is VPinFE?
 
-It is much more than a frontend.  It is the center of your virtual pinball experience: it manages your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want.  The frontend is where you pick a game and play.  The Manager, which opens in your browser, is where you match games to the Virtual Pinball Spreadsheet, fill in media, build collections and set VPinFE up.  [Why-VPinFE](Why-VPinFE) says more.
+It is much more than a frontend.  It is the center of your virtual pinball experience: it manages your tables, their media, your collections, your players and your hardware, and it is still a great place to browse your games and start the one you want.  The frontend is where you pick a game and play.  The Manager, which opens in your browser, is where you match games to the Virtual Pinball Spreadsheet, fill in media, build collections and set VPinFE up.  [Why VPinFE](Why-VPinFE) says more.
 
 ### Is it free?
 
@@ -28,7 +41,7 @@ No.  A desktop with one screen, a keyboard and a folder of tables is enough to u
 
 ### What is the difference between Desktop and Cabinet in Setup?
 
-**Desktop** is for one screen with a keyboard and mouse.  **Cabinet** is for two or more screens and flipper buttons, and it is what Setup suggests when it finds two or more screens.  You can run [Setup](Setup) again whenever you like.
+**Desktop** is for a desk, on one screen or several.  **Cabinet** is for a pinball cabinet played with flipper buttons.  Setup picks Desktop for you when it finds one screen, and asks when it finds two or more.  You can run [Setup](Setup) again whenever you like, or press **Presets** on [Screens](Screens#presets).
 
 ### Does it need the internet?
 
@@ -36,15 +49,15 @@ Playing a table does not.  Matching games to the Virtual Pinball Spreadsheet, do
 
 ### Can I run it with no frontend windows?
 
-Yes.  Start it with `--headless` and it runs the Manager and its services only, which suits a device that manages the library or one you reach from elsewhere.  [Command-Line-Options](Command-Line-Options) lists the options.
+Yes.  Start it with `--headless` and it runs the Manager and its services only, which suits a device that manages the library or one you reach from elsewhere.  [Command Line Options](Command-Line-Options) lists the options.
 
 ### Does the Manager ask me to sign in?
 
-Not on the VPinFE device.  Another device signs in once, with a code that shows on the VPinFE device's screen, and there is no password to set.  To make VPinFE answer only the device it runs on, set **Reachable From** to This Device Only under **Settings > VPinFE > Network**.  [Signing-In](Signing-In) explains the code, and [Security](Security) has the whole picture.
+Not on the VPinFE device.  Another device signs in once, with a code that shows on the VPinFE device's screen, and there is no password to set.  To make VPinFE answer only the device it runs on, set **Reachable From** to This Device Only under **Settings > VPinFE > Network**.  [Signing In](Signing-In) explains the code, and [Security](Security) has the whole picture.
 
 ### Can I reach VPinFE when I am not at home?
 
-Yes, through a VPN such as Tailscale, which keeps VPinFE closed to the internet.  [From-Another-Network](From-Another-Network) walks through it.
+Yes, through a VPN such as Tailscale, which keeps VPinFE closed to the internet.  [From Another Network](From-Another-Network) walks through it.
 
 ### Can it play something other than Visual Pinball tables?
 
@@ -54,7 +67,7 @@ A launcher is the program that plays a table, and Visual Pinball X has one of it
 
 ### What is the difference between a game and a table?
 
-A game is one real machine, such as Medieval Madness, and it lives in one folder.  A table is a `.vpx` file that Visual Pinball plays, and one game can hold several, such as a desktop build and a VR build.
+A game is one real machine, such as Medieval Madness, and it lives in one folder.  A table is a `.vpx` file that Visual Pinball plays, and one game can hold several, such as a desktop version and a VR version.
 
 ### Can I use my existing tables folder?
 
@@ -66,11 +79,11 @@ A folder named like "Name (Maker Year)" is what other tools expect and what the 
 
 ### I use PinballX, PinballY or PinUP Popper.  Can I import my library?
 
-Yes.  The importer reads that program's folder and makes a game folder for each table, with its media, ROMs and play history.  It copies by default, so your original library is left as it is.  [Importing-a-Library](Importing-a-Library) walks through it.
+Yes.  The importer reads that program's folder and makes a game folder for each table, with its media, ROMs and play history.  It copies by default, so your original library is left as it is.  [Importing a Library](Importing-a-Library) walks through it.
 
 ### How do I add a table?
 
-Drop the `.vpx`, or the zip it came in, on the Manager.  Dropped on the empty space of a grid it makes a new game, and dropped on a game's row it joins that game.  VPinFE shows you a plan and writes nothing until you press **Import**.  [Adding-Tables](Adding-Tables) covers each way in.
+Drop the `.vpx`, or the zip it came in, on the Manager.  Dropped on the empty space of a grid it makes a new game, and dropped on a game's row it joins that game.  VPinFE shows you a plan and writes nothing until you press **Import**.  [Adding Tables](Adding-Tables) covers each way in.
 
 ### Can I put a table in the folder myself?
 
@@ -86,11 +99,11 @@ In the game's own folder, in its info file.  A file VPinFE cannot read shows und
 
 ### What is Unmatched?
 
-It means the game is not yet matched to an entry on the Virtual Pinball Spreadsheet.  A match is what fills the maker, year, type, themes and media.  **Auto-Match** tries again from the folder names, and **Match to VPS...** lets you pick the entry yourself.  A match you picked stays when matching runs again.  [Games](Games) is where you match manually.
+It means the game is not yet matched to an entry on the Virtual Pinball Spreadsheet.  A match is what fills the maker, year, type, themes and media.  **Auto-Match** tries again from the folder names, and **Match to VPS…** lets you pick the entry yourself.  A match you picked stays when matching runs again.  [Games](Games) is where you match manually.
 
 ### Can I change many tables at once?
 
-Yes.  Select the rows you want, change the launcher, a tag, a rating or whether they are hidden, and the change is written to all of them.  One press of **Undo** restores them all.  [Changing-Many-Tables](Changing-Many-Tables) has the steps.
+Yes.  Select the rows you want, change the launcher, a tag, a rating or whether they are hidden, and the change is written to all of them.  One press of **Undo** restores them all.  [Changing Many Tables](Changing-Many-Tables) has the steps.
 
 ### How do I hide a table without deleting it?
 
@@ -104,7 +117,7 @@ A collection is a list the frontend offers to browse, such as Williams or 1990s.
 
 ### Where does media come from?
 
-From VPinMediaDB for games matched to the Virtual Pinball Spreadsheet, from files you drop in, from a table's backglass file, and from recordings VPinFE makes of a table running.  The routes mix freely.  [Filling-Media](Filling-Media) covers each route.
+From VPinMediaDB for games matched to the Virtual Pinball Spreadsheet, from files you drop in, from a table's backglass file, and from recordings VPinFE makes of a table running.  The routes mix freely.  [Filling Media](Filling-Media) covers each route.
 
 ### Will a download replace my own pictures and videos?
 
@@ -112,7 +125,7 @@ No.  A download leaves a file of yours alone.
 
 ### How do I fill in the missing media?
 
-Select games on [Games](Games) and choose **Download Missing Media...**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling-Media](Filling-Media) has the rest.
+Select games on [Games](Games) and choose **Download Missing Media…**.  It downloads what each game lacks and only works for games that are matched, or that have a backglass file.  A first fill of a big library takes a while, so start it and leave it.  To keep new games filled without asking, turn on **Download Media for New Games** under **Settings > Library > Automatic**.  [Filling Media](Filling-Media) has the rest.
 
 ### Can I record my own videos?
 
@@ -120,7 +133,7 @@ Yes.  **Record** captures a table as it runs, using the length, frame rate, size
 
 ### Do I need a .directb2s backglass file?
 
-No.  A game with just its table works, and a game with a `.directb2s` file beside it gets a backglass picture made from that file where it has none.
+No.  A game with just its table works, and a game with a `.directb2s` or a `.b2spro` file beside it gets a backglass picture made from that file where it has none.  With both, the `.directb2s` is used unless you pick the other.
 
 ### Can I choose which kinds of media I collect?
 
@@ -132,7 +145,7 @@ They say whose file fills a slot.  **This table** is a file named for one table,
 
 ### Which browser does the frontend need?
 
-The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and Chrome plays them, which is why most installs run the slim build.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
+The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and both Chrome and the full build's Chromium play them.  The slim build is the smaller download, so most installs run it.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
 
 ## Playing
 
@@ -142,7 +155,7 @@ Pick the game in the frontend's list, the wheel, and select it.  A keyboard, a c
 
 ### Can I play from my mobile device?
 
-Two different things share that question.  The Remote is a page in your mobile device's browser that picks and starts a game on VPinFE and works the wheel.  Playing the table on the device itself is VPX Mobile.  [The-Remote](The-Remote) and [Playing-on-a-Mobile-Device](Playing-on-a-Mobile-Device) cover the two.
+Two different things share that question.  The Remote is a page in your mobile device's browser that picks and starts a game on VPinFE and works the wheel.  Playing the table on the device itself is VPX Mobile.  [The Remote](The-Remote) and [Playing on a Mobile Device](Playing-on-a-Mobile-Device) cover the two.
 
 ### How do I open the Remote?
 
@@ -150,7 +163,7 @@ Scan the **Remote** QR code on the frontend's Main Menu, or type the Manager's a
 
 ### Can several people have their own scores?
 
-Yes.  Each person is a player, and a score goes to the player whose initials it carries, whoever was up.  The next game's plays, time and rating count for whoever is up.  [Players-and-High-Scores](Players-and-High-Scores) explains how a score finds its player.
+Yes.  Each person is a player, and a score goes to the player whose initials it carries, whoever was up.  The next game's plays, time and rating count for whoever is up.  [Players and High Scores](Players-and-High-Scores) explains how a score finds its player.
 
 ### How are high scores read?
 
@@ -186,7 +199,7 @@ Open **Settings > Hardware > Displays**.  It shows the parts a screen can serve,
 
 ### How do I open the Manager?
 
-The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the VPinFE device, and any other device on your network can use its address instead and sign in once with a code that shows on the VPinFE device.  [Signing-In](Signing-In) covers it.
+The terminal prints its address when VPinFE starts.  It answers on port 8001, so `http://localhost:8001` works on the VPinFE device, and any other device on your network can use its address instead and sign in once with a code that shows on the VPinFE device.  [Signing In](Signing-In) covers it.
 
 ### Do I need to turn on every part of the Manager?
 
@@ -212,15 +225,15 @@ The setting is saved but has not taken effect yet.  **Restart needed** waits for
 
 ### Which ports does VPinFE use?
 
-The Manager, the Remote, the API, and the themes and table media the frontend's windows load answer on 8001 on every interface.  The windows talk to VPinFE over 8002, which answers the VPinFE device only.  [Settings-Network](Settings-Network) has each setting.
+The Manager, the Remote, the API, and the themes and table media the frontend's windows load answer on 8001 on every interface.  The windows talk to VPinFE over 8002, which answers the VPinFE device only.  [Network](Settings-Network) has each setting.
 
 ### Can I keep all of VPinFE's settings in one folder of my choice?
 
-Yes.  Start VPinFE with `--configdir` and a folder, or set the `VPINFE_CONFIG_DIR` environment variable.  If you set both, the environment variable wins.  It is also a safe way to try VPinFE without touching your real settings.  [Command-Line-Options](Command-Line-Options) has the details.
+Yes.  Start VPinFE with `--configdir` and a folder, or set the `VPINFE_CONFIG_DIR` environment variable.  If you set both, the environment variable wins.  It is also a safe way to try VPinFE without touching your real settings.  [Command Line Options](Command-Line-Options) has the details.
 
 ### Where does VPinFE keep its files?
 
-In four folders, each where your operating system keeps that kind of file.  **About** in the Manager shows the exact paths on your device, and your games are not in any of them.  [File-Locations](File-Locations) lists each folder.
+In four folders, each where your operating system keeps that kind of file.  **About** in the Manager shows the exact paths on your device, and your games are not in any of them.  [File Locations](File-Locations) lists each folder.
 
 ### How do I change the language?
 
@@ -230,7 +243,7 @@ Pick **Language** on **Settings > VPinFE > This Device**.  The choices are **Aut
 
 ### Can I run VPinFE on more than one device?
 
-Yes.  Each device runs its own copy of VPinFE and the copies find each other on the network.  A common arrangement is one device that plays and another that manages.  [Several-Devices](Several-Devices) explains how they fit together.
+Yes.  Each device runs its own copy of VPinFE and the copies find each other on the network.  A common arrangement is one device that plays and another that manages.  [Several Devices](Several-Devices) explains how they fit together.
 
 ### Can a device use a library held on another device?
 
@@ -242,13 +255,13 @@ Switch on **Device Management** and open [Devices](Devices).  It lists every ins
 
 ### Can I power off or restart the VPinFE device from another device?
 
-Yes.  The Manager's power menu can close VPinFE, restart it, or ask the operating system to power off or reboot.  [Shutdown-and-Reboot](Shutdown-and-Reboot) lists each way.
+Yes.  The Manager's power menu can close VPinFE, restart it, or ask the operating system to power off or reboot.  [Shutdown and Reboot](Shutdown-and-Reboot) lists each way.
 
 ## Cabinet hardware
 
 ### What is DOF, and do I need it?
 
-DOF is the Direct Output Framework, which drives solenoids, shakers and lights from a table.  It is off until you switch it on, and nothing needs doing unless you have that hardware.  Visual Pinball's plugin does the work during play, and VPinFE uses DOF to light the cabinet while you scroll the wheel.  [DOF-and-Real-DMD](DOF-and-Real-DMD) covers the setup.
+DOF is the Direct Output Framework, which drives solenoids, shakers and lights from a table.  It is off until you switch it on, and nothing needs doing unless you have that hardware.  Visual Pinball's plugin does the work during play, and VPinFE uses DOF to light the cabinet while you scroll the wheel.  [DOF and Real DMD](DOF-and-Real-DMD) covers the setup.
 
 ### Which real DMDs does it support?
 
@@ -264,11 +277,11 @@ Moving up from an earlier release is covered on [Upgrading](Upgrading).
 
 ### How do I back up my setup?
 
-On [Backups](Backups), choose **Back Up Now...** and pick **What** to keep: **All games**, **VPinFE's records**, a launcher's settings file, or **Everything**.  A backup never holds your tables or media, so it stays small, and you copy those folders as you would any large folder.  [Backing-Up-and-Moving](Backing-Up-and-Moving) has the whole routine.
+On [Backups](Backups), choose **Back Up Now…** and pick **What** to keep: **All games**, **VPinFE's records**, a launcher's settings file, or **Everything**.  A backup never holds your tables or media, so it stays small, and you copy those folders as you would any large folder.  [Backing Up and Moving](Backing-Up-and-Moving) has the whole routine.
 
 ### How do I move to a new device?
 
-Install VPinFE there, copy your library folders across, bring over an **Everything** backup, add the folders under **Settings > Library > Folders**, and choose **Restore...**.  The new device is a new install with an identity of its own.
+Install VPinFE there, copy your library folders across, bring over an **Everything** backup, add the folders under **Settings > Library > Folders**, and choose **Restore…**.  The new device is a new install with an identity of its own.
 
 ### Where do the backups go?
 

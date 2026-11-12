@@ -17,7 +17,7 @@ These are the settings that belong to the device itself.  They are three pages o
 
 A change is saved as you make it.  There is no Save button.  A text field is written when you leave it or press Enter, a choice when you pick it, and a switch when you flip it.
 
-A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Frontend restart needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you change the setting back.  [The-Manager](The-Manager) covers that line.
+A setting that cannot take effect at once says so.  After you change one, a **Restart needed** or **Frontend restart needed** chip appears beside it, and the Manager also keeps a line over the page with a button to do it.  The chip goes when the change takes effect, or when you change the setting back.  [The Manager](The-Manager) covers that line.
 
 ## This Device
 
@@ -46,7 +46,7 @@ This is what the device is for.  Each switch you turn on adds its pages to the M
 | Switch | What it is for | What it adds |
 |---|---|---|
 | **Library** | Curating the game library on this device. | The library places in the left menu: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections) and Tags.  In Settings, the **Library** group's **Media**, **Assets**, **Checks**, **Automatic** and **Discovery** pages. |
-| **Frontend** | Launching games on this device. | [Players](Players), [Launchers](Launchers) and [Themes](Themes) in the left menu.  In Settings, the **Hardware** group (**Displays**, **Input**, **Output** and **Recording**) and the **Frontend** group (**Presentation**, **Behaviors**, **Themes**, **Commands** and **Browser**). |
+| **Frontend** | Launching games on this device. | [Players](Players), [Launchers](Launchers) and [Themes](Themes) in the left menu.  In Settings, the **Hardware** group (**Displays**, **Input**, **Output** and **Recording**) and the **Frontend** group (**Presentation**, **Behaviors**, **Themes**, **Table Commands** and **Browser**). |
 | **Device Management** | Managing the other devices on your network. | [Devices](Devices) under System, and other installs recorded as they announce themselves. |
 | **Overview** | Seeing what needs you and what has been happening on this device. | The [Overview](Overview) page at the top of the left menu.  It is also the page the Manager opens on when it has no page of yours to go back to. |
 
@@ -58,7 +58,7 @@ A device that plays games usually has **Frontend** on.  A device used to manage 
 
 All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
 
-A device that plays games and holds no library of its own reads it from another install.  If **Frontend** is on and **Library** is off with nothing chosen on [Settings-Network](Settings-Network), the **Library** field there is marked and says "No library chosen, and this device holds none of its own".  To make a device that only holds the library, leave **Library** on and turn **Frontend** off.  [Several-Devices](Several-Devices) covers both.
+A device that plays games and holds no library of its own reads it from another install.  If **Frontend** is on and **Library** is off with nothing chosen on [Network](Settings-Network), the **Library** field there is marked and says "No library chosen, and this device holds none of its own".  To make a device that only holds the library, leave **Library** on and turn **Frontend** off.  [Several Devices](Several-Devices) covers both.
 
 ### Setup
 

@@ -17,7 +17,7 @@ A change is saved as you make it and takes effect at once.  Nothing on this page
 | **Dark** | A neutral dark Manager, with no purple, no glow and no backdrop. |
 | **Light** | A light Manager. |
 
-The tile in use has an edge around it.  Pick another and the Manager repaints in place.  A tile is a choice and not a preview, so picking the earlier one again restores it.  The scheme applies to [The-Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
+The tile in use has an edge around it.  Pick another and the Manager repaints in place.  A tile is a choice and not a preview, so picking the earlier one again restores it.  The scheme applies to [The Remote](The-Remote) too.  The frontend is not affected, since its look belongs to the theme.
 
 ## Thumbnails
 
@@ -110,7 +110,7 @@ Your browser decides whether a new tab appears as a tab or a window.  A middle c
 
 Turn one off and Overview stops looking for it, so the row is not shown and does not count.  That is the same as **Stop Checking** on the row itself.  The row then waits under _Dismissed_ on Overview, where **Check Again** turns it back on.
 
-Checks about the library, such as **Missing ROMs** and **Games With No Year**, are not here.  They are on the **Checks** page of [Settings-Library](Settings-Library).  [Settings-Reference](Settings-Reference) lists this setting as **Rows to Hide**.
+Checks about the library, such as **Missing ROMs** and **Games With No Year**, are not here.  They are on the **Checks** page of [Library Settings](Settings-Library).  [Settings Reference](Settings-Reference) lists this setting as **Rows to Hide**.
 
 ## Quick answers
 
@@ -124,7 +124,7 @@ Checks about the library, such as **Missing ROMs** and **Games With No Year**, a
 
 ## When something looks wrong
 
-- A list shows no pictures.  **Show** is **None**, or the kind it names is switched off under **Kinds** on the **Media** page of [Settings-Library](Settings-Library), or the games have no media of that kind.
+- A list shows no pictures.  **Show** is **None**, or the kind it names is switched off under **Kinds** on the **Media** page of [Library Settings](Settings-Library), or the games have no media of that kind.
 - A picture is cut off or too small.  Try **Shape** on **Automatic**.
 - A light wheel is hard to see.  Turn **Frame** on.
 - A date reads the wrong way round.  Check **Date Format**.  "03/04/2026" is the 4th of March or the 3rd of April depending on it.

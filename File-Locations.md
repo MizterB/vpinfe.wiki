@@ -17,7 +17,7 @@ Where VPinFE keeps its settings, which folder to copy to a new device and what y
 
 macOS and Windows give state no folder of its own, so there it is a subfolder of the config folder.  The config folder still holds only the setup at its top.
 
-To keep all four in one folder of your choice, start VPinFE with `--configdir DIR` or set `VPINFE_CONFIG_DIR` to `DIR`.  The config folder is then `DIR`, and the others are `DIR/state`, `DIR/logs` and `DIR/cache`.  If you set both, the environment variable wins.  [Command-Line-Options](Command-Line-Options) lists the other options.
+To keep all four in one folder of your choice, start VPinFE with `--configdir DIR` or set `VPINFE_CONFIG_DIR` to `DIR`.  The config folder is then `DIR`, and the others are `DIR/state`, `DIR/logs` and `DIR/cache`.  If you set both, the environment variable wins.  [Command Line Options](Command-Line-Options) lists the other options.
 
 On [About](About), under Locations:
 
@@ -44,7 +44,7 @@ The config folder is the setup.  It holds what you set, what you made and what y
 | `players.json`, `player_records/`, `player_pictures/` | Players, what each has done with each game, and their pictures |
 | `frontend_themes/` | Installed themes |
 | `extensions/`, `extension_settings/` | Installed extensions, and a settings file for each |
-| `secrets.json`, `accepted.json`, `sessions.json`, `tokens.json`, `connections.json` | Who can reach the Manager and what may run: this install's secrets, the themes and extensions you accepted, the browsers signed in, the tokens you made, and your trusted proxies and networks |
+| `secrets.json`, `accepted.json`, `sessions.json`, `tokens.json`, `connections.json` | Who can reach the Manager and what may run: this install's secrets, the themes and extensions you trusted, the browsers signed in, the tokens you made, and your trusted proxies and networks |
 | `backups/` | Backups, until **Backups Folder** names another place |
 | `ui-preferences.json` | How you arranged the Manager, such as column layouts |
 | `manufacturer_logos/` | Manufacturer logos, until **Manufacturer Logos Folder** names another place |
@@ -86,7 +86,7 @@ Delete it and VPinFE downloads or rebuilds it again.
 
 ## Where your games are
 
-Not in these folders.  Your games stay in the library folders you added under **Settings > Library > Folders**, with each game's pictures, videos and tables in its own folder.  VPinFE reads them where they are and does not copy or move them.  [Your-Game-Library](Your-Game-Library) describes a game folder.
+Not in these folders.  Your games stay in the library folders you added under **Settings > Library > Folders**, with each game's pictures, videos and tables in its own folder.  VPinFE reads them where they are and does not copy or move them.  [Your Game Library](Your-Game-Library) describes a game folder.
 
 ## Where backups go
 
@@ -103,22 +103,24 @@ _The cache needs no copying._  VPinFE downloads or rebuilds it again.
 Two kinds of entry in the config folder name a place on this device, so a copy to a different operating system, or to a device where things sit elsewhere, needs them pointed again:
 
 - A launcher's **Program** is a path to the program that plays your tables.  Open it on [Launchers](Launchers) and set the path as it is on the new device.
-- A library folder is a path under **Settings > Library > Folders**.  Use **Change Folder...** on each row.
+- A library folder is a path under **Settings > Library > Folders**.  Use **Change Folder…** on each row.
 
 `tools/ffmpeg/` holds the FFmpeg build for the device it was downloaded on, so do not carry it to another operating system.  Press **Download FFmpeg** on **Settings > VPinFE > Tools** there instead.
 
 ## Finding things
 
-- _Move to a new device._  Install VPinFE there and start it once.  Copy your library folders.  Then bring the setup across with a backup, or by copying the config folder when both devices run the same operating system.  A backup carries your settings, collections, tags, players, launcher settings, game information and device list, but not themes, extensions or player pictures, so copy the config folder if you want those.  [Backing-Up-and-Moving](Backing-Up-and-Moving) takes it step by step.
-- _Back up the setup._  Take a backup with **Back Up Now...** on [Backups](Backups) and choose **Everything**, or copy the config folder to a drive or a share.  On macOS and Windows the state folder is a subfolder of the config folder, so leave `state` out of a copy.
+- _Move to a new device._  Install VPinFE there and start it once.  Copy your library folders.  Then bring the setup across with a backup, or by copying the config folder when both devices run the same operating system.  [Backing Up and Moving](Backing-Up-and-Moving) takes it step by step.
+  - A backup carries your settings, collections, tags, players, launcher settings, game information and device list, but not themes, extensions or player pictures.
+  - Copy the config folder if you want those.
+- _Back up the setup._  Take a backup with **Back Up Now…** on [Backups](Backups) and choose **Everything**, or copy the config folder to a drive or a share.  On macOS and Windows the state folder is a subfolder of the config folder, so leave `state` out of a copy.
 - _Find the file a bug report asks for._  Open [Logs](Logs) and download the log.
 - _Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder, and delete the folder afterward.
-- _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up...** on [Backups](Backups).
+- _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up…** on [Backups](Backups).
 
 ## When something looks wrong
 
 - VPinFE is reading a different folder than the one you edited.  Compare it with **Configuration** on [About](About).  A run started with `--configdir` or `VPINFE_CONFIG_DIR` uses that folder and none of the system ones.
-- A copied setup shows your old library folders as **Not found** or **Not connected**.  They are paths on the old device.  Point each at its place with **Change Folder...**.
+- A copied setup shows your old library folders as **Not found** or **Not connected**.  They are paths on the old device.  Point each at its place with **Change Folder…**.
 - A copied setup shows launchers as **Program Missing**.  The path is the old device's.  See [Launchers](Launchers).
 - A copy has the identity of the install it came from.  The state folder was copied.  Close VPinFE on the copy and delete its state folder.  VPinFE then makes an identity of its own when it starts.
 - A folder named in the table does not exist yet.  VPinFE makes each when it first writes to it.

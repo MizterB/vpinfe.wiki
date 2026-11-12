@@ -1,6 +1,10 @@
 # Collections
 
-Collections are how you get a Williams list or a kids' list onto the wheel, the list of games you scroll through in the frontend, the part of VPinFE you play on.  A _collection_ is a named group of games that the frontend offers as a list to browse.  **Collections** is where you make one, from the games of one maker, the ones your family likes or the ones you have not tried yet.  It is under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
+Collections are how you get a Williams list or a kids' list onto the wheel, the list of games you scroll through in the frontend, the part of VPinFE you play on.
+
+A _collection_ is a named group of games that the frontend offers as a list to browse.  **Collections** is where you make one, from the games of one maker, the ones your family likes or the ones you have not tried yet.
+
+It is under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
 
 ![the Collections page with a smart collection open on its Games section](images/collections-page.png)
 
@@ -28,7 +32,7 @@ The grid has a row for each collection.  **Search collections** filters as you t
 | **Everything** | Every collection, as the frontend shows it | **Name**, **Kind**, **Games**, **Order** |
 | **Needs Attention** | Collections with games removed, hidden or missing | **Name**, **Kind**, **Games**, **Manually Added**, **Rule Matched**, **Manually Removed**, **Missing**, **Hidden** |
 
-The bar, the columns menu, the sort and filter controls and your own views work as [Grids-and-Panels](Grids-and-Panels) describes.  The columns menu can show any of the twelve columns below in either view.
+The bar, the columns menu, the sort and filter controls and your own views work as [Grids and Panels](Grids-and-Panels) describes.  The columns menu can show any of the twelve columns below in either view.
 
 | Column | What it shows |
 |---|---|
@@ -90,7 +94,7 @@ A smart collection's rules are rows, and a game must satisfy all of them.  A sen
 | **Letter** | **Starts with**, one or more letters |
 | **Game Theme**, **Type**, **Manufacturer**, **Tags** | **Is any of** and **Is none of**, from the values the library has |
 | **Year** | **Between**, **Before**, **After**, **Is any of** and **Is none of** |
-| **Rating** | **At least** and **Is exactly**, in stars out of 5 |
+| **Rating** | **At least** and **Is exactly**, in half-star steps from ½ to 5.  **Is exactly** 4½ finds only games rated 4½, and **At least** 3½ finds 3½ and higher |
 | **Favorite**, **Played** | **Yes** or **No**.  A **Played** of **No** means you have never played it |
 
 ### Start from
@@ -126,19 +130,20 @@ Under the order bar are the collection's games, each with its picture, name, mak
 - Once a collection holds more than eight games, a **Find in this collection** box filters the list as you type.
 - A hand-picked collection with two or more games can be arranged by dragging the handle on each row, or by pressing Space on it and using the arrow keys.  **Custom Order** has to be the order in use, and the handle is not shown while a find is filtering the list.
 - **Remove from this collection** is at the end of a row.  On a smart collection it records the game as removed, so its rule does not find it again, and the game moves to **Manually removed**.  **Restore** there returns it.
-- The line with the table is also a menu, **Which Table Plays**.  A game follows **The game's default** table unless you pick _Lock to_ one of its tables, which then stays when the game's default changes and shows **Locked**.  **Also Add** puts a second table of the same game in as another row, for a collection that holds two versions of a game.
+- The line with the table is also a menu, **Which Table Plays**.  A game follows **The game's default** table unless you pick _Lock to_ one of its tables, which then stays when the game's default changes and shows **Locked**.
+  - **Also Add** puts a second table of the same game in as another row, for a collection that holds two versions of a game.
 - **Add Games** is a box you type into.  It lists games from the whole library with their pictures and adds the one you choose.  Added to a smart collection, the game is recorded as an exception to its rules, and the panel says so.
 
 ## From a game
 
-**Add to Collection** on [Games](Games) adds the games you selected to a collection.  The picker lists collections with **Recent** ones first, **More Collections...** for the rest and **Find a collection** to filter a long list.  **New Collection...** makes one on the spot, starting with what you are adding.
+**Collections** in the menu on [Games](Games) and [Tables](Tables) puts what you selected in a collection, and takes it out again.  The menu lists the collections you used last under **Recent**.  A check marks one that holds everything you selected, a count such as 2 of 3 marks one that holds only some, and pressing a collection adds what it lacks.  Press a check, which reads **Remove** as you point at it, to take them out.  **More Collections…** opens a list of the rest with **Find a collection** to filter a long one, and **New Collection…** makes one on the spot, starting with what you are adding.
 
 A notice says how many games were added and how many were already in it.
 
 ## Making the ones people usually want
 
 - _One maker's games._  Press the plus button, name it, and add a rule on **Manufacturer**, or choose **A Manufacturer…** under **Start from**.
-- _A party list._  Make a hand-picked collection, select the games on [Games](Games) and **Add to Collection**, then pick **Custom Order** and drag them into the running order.
+- _A party list._  Make a hand-picked collection, select the games on [Games](Games), choose **Collections** and the collection, then pick **Custom Order** and drag them into the running order.
 - _A list that keeps itself_, such as the games you have played lately.  Choose **Recently Played** under **Start from** and **Save Rules**.
 - _Freeze a list_ such as Top Rated.  **Convert to Hand-Picked** keeps the games it shows at that moment and stops it following the rules.
 - _Change what the frontend opens on._  Open the collection, press **Use This Collection**, then restart VPinFE.
