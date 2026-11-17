@@ -247,6 +247,15 @@ The frontend's windows open in kiosk mode, full screen with no address bar or fr
 3. [Browser](Settings-Browser) lists each flag, including the one that makes the windows full screen, and how to leave a flag out with **Skip** or switch **Default Options** off.
 4. On Wayland, windows that go to the wrong screen have a section of their own below.
 
+### A table starts but does not get focus on Wayland
+
+**Experimental Table Focus** under **Launch** on the Behaviors page gives the table focus when it starts.  It works on X11 desktops, Sway, Hyprland, KDE Plasma and GNOME.
+
+1. On KDE Plasma, Sway and Hyprland there is nothing to set up.  Turn the switch on.
+2. On GNOME under Wayland, GNOME has to allow it once.  With the switch on, the Behaviors page shows **GNOME Is Not Letting VPinFE Bring the Table Forward**.  Press **Allow in GNOME**, then sign out of GNOME and back in.  The line goes away once it works.  GNOME's Extensions app lists what VPinFE added as **VPinFE Table Focus**, and it stays there if you turn the switch off.
+3. If the GNOME line comes back later, press **Turn On** when it offers it.  A line saying VPinFE doesn't work with your version of GNOME yet, or that GNOME says the add-on has a problem, means the table does not get focus until that is fixed.
+4. Whatever the desktop, the "Table focus" lines in the log say what VPinFE saw and asked for.
+
 ### Videos do not play in the frontend
 
 Most shared videos are H.264, and a browser without it cannot play them.  The **Browser** page says which case you have.
