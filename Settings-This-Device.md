@@ -52,7 +52,7 @@ This is what the device is for.  Each switch you turn on adds its pages to the M
 
 **Folders** under the **Library** group appears when either **Library** or **Frontend** is on, because both need to know where the tables are.
 
-An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **Settings > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
+An extension that works on one of these, such as Library Importer on **Library**, does not run while that feature is off.  Its page under **System > Extensions** says which feature it needs and has a button that opens this page.  [Extensions](Extensions) covers it.
 
 A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 

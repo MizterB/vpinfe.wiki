@@ -4,14 +4,15 @@ If your tables are in PinballX, PinballY or PinUP Popper, VPinFE can read that l
 
 You do this once when you move to VPinFE, or again to import a second library.  The import asks a few questions and shows you what it is going to do before it starts.  Most answers are already filled in from what it found, so a first import is mostly reading each page and pressing the forward button.
 
-![the first page, Import a Library, with Coming From and Folder](images/importing-start.png)
+![the first page, Import a Library, with Importing From and Folder](images/importing-start.png)
 
 ## Where to start it
 
+- From the + on [Games](Games) and on Tables, where it is listed as **Import a Library**.
 - From the Tables step of [Setup](Setup), under **In another frontend**.
 - From **Import a Library** on **Settings > Library > Folders**, beside **Add a Folder**.
 
-If the button is missing, see [Extensions](Extensions): the Library Importer extension has to be on, and so does the Library feature.
+Importing is done by the Library Importer extension, which comes with VPinFE.  If the button is missing, see [Extensions](Extensions): the extension has to be on, and so does the Library feature.
 
 ## Before you start
 
@@ -24,9 +25,10 @@ Each page opens with the answer the import worked out already chosen.  A page wi
 
 ### 1. Import a Library
 
-Under **Coming From**, choose PinballX / PinballY, PinUP Popper or **No frontend**, then give the **Folder**.
+Under **Importing From**, choose PinballX / PinballY, PinUP Popper or A Folder of Tables.  Each choice has a line under it saying what it brings in.
 
-- With **No frontend**, the **Folder** is not used here and the next page asks where your tables are.
+- For PinballX / PinballY and PinUP Popper, give the **Folder** the program is installed in.
+- For A Folder of Tables there is no **Folder** here, because the next page asks where your tables are.
 
 ### 2. Reading it as your source
 
@@ -61,7 +63,8 @@ This page appears when the spreadsheet would name a matched game differently fro
 
 This page appears when the source has pictures.  It lists the kinds of picture your games come with and how many of each.  Every one is imported.
 
-- **Your Wheel Images Are**: PinballX, PinballY and Popper do not tell wheels from logos, so this asks.  VPinFE marks the one it thinks it sees and shows a few of your images to help.  A wheel is the picture a theme scrolls through to pick a game.  A logo is the game's title as a picture.
+- **What Are Your PinballX Wheel Pictures?**: PinballX, PinballY and Popper do not tell wheels from logos, so this asks, naming your source.  The choices are **Wheels**, small badges that stand for each game in a list, and **Logos**, each game's title as a picture.  VPinFE marks the one it thinks it sees and shows a few of your images to help.
+- Some folders hold files VPinFE has no place for, such as extra folders PinUP Popper keeps.  Each gets a line under **{folder} Folder** with how many files it holds and which games they are for.  **Keep as extra files** keeps them with their games, and it is the choice unless you change it.  A choice that starts with Use as puts them in a kind VPinFE has, and **Don't import** leaves them behind.  The summary lists what was left under **Files Not Imported**.
 - If you choose **Logos**, VPinFE sets **Wheel Set** so themes keep showing them.
 - **Download Missing Media** fills gaps afterward from VPinMediaDB.  It only fills empty slots, and only for games matched to the spreadsheet.
 - **Manufacturer Logos** adds a logo for each maker your folder does not have one for.  It appears when the import finds some.
@@ -76,8 +79,10 @@ A switch for each thing found, with the number of games it comes with: **ROMs**,
 
 This page appears when there are table files to carry.
 
-- **Copy them** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.
-- **Move them** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page warns "After moving, {source} won't find these tables".
+**Copy or Move** is the choice here.
+
+- **Copy** leaves your folder as it is.  It is already chosen, and it is the safe one, because your old frontend keeps working until you are sure.
+- **Move** leaves no second copy.  Anything else that opens those tables will not find them any more.  For a frontend, the page says that source won't find them anymore.
 - **Library Folder** is where VPinFE keeps your games, with a folder for each table.  Copy and move both ask for it.  It starts with a suggested folder, says "VPinFE creates it" when the folder is new, and shows the space needed and what is free.  A moved table is not forced into your source's folder.
 
 A folder of loose tables you point at needs no copy.  Each table gets a folder where it lies.
@@ -94,7 +99,7 @@ A step that takes longer than a second, such as reading a large source or matchi
 
 The last page is the whole import in rows, so read it before you press the button.
 
-- **Reads As** and **Folder**: what the import took your source to be, and where.
+- **Importing From** and **Source Folder**: what the import took your source to be, and where.
 - A row for each kind of thing, with the folder it reads from or "not being imported", and **Missing ROMs** where tables need one that is not there.
 - **VPS Matching**: how the matching went.  If some games did not match, **Not Matched to VPS** says how many were not found, how many could be two entries, and how many have an entry IPDB disagrees with.
 - **Already Here**: how many existing games are given what they are missing, and how many are left alone.  **Skipped** counts the new ones you did not select.

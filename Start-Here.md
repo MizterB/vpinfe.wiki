@@ -24,7 +24,7 @@ Where the first step differs:
 |---|---|
 | Linux | Opening a terminal in the folder and running `./vpinfe`. |
 | Windows | Double-clicking `vpinfe.bat`.  Use the batch file every time. |
-| macOS | Opening the disk image in the zip, dragging VPinFE to Applications and opening it.  macOS refuses it the first time, so press **Open Anyway** under System Settings > Privacy & Security and sign in when macOS asks.  VPinFE then opens by itself. |
+| macOS | Opening the disk image in the zip, dragging VPinFE to Applications and opening it.  The app is signed and notarized, so it opens without further steps. |
 
 The macOS steps and what to do if Linux says permission denied are under [On a Mac](Installation#on-a-mac).  The terminal prints the address of the Manager as VPinFE starts, and on the VPinFE device it is `http://localhost:8001`.
 

@@ -98,7 +98,7 @@ A device built into a cabinet is the same install with **Cabinet** chosen in Set
 
 Any device on your network can open the Manager, so VPinFE asks who is there.  On the VPinFE device nothing asks.  On another device you sign in with a six-digit code that VPinFE shows on the VPinFE device, and the one who signs in is the Owner.  A few changes ask for a second code, a _Confirm_: the ones that run programs on the device, remove the way back, let someone else in or turn the device off.  [Security](Security) explains what VPinFE guards and why, and [Signing In](Signing-In) and [Confirming a Change](Confirming-a-Change) show the steps.
 
-An _extension_ adds a feature to VPinFE without being part of it.  VPinFE ships two, Library Importer and VPinPlay, and anyone can write another.  An extension runs inside VPinFE with the same reach as VPinFE, so one that did not come with it is marked **Unofficial** and stays off until the Owner trusts it.  [Extensions](Extensions) covers what trusting means.
+An _extension_ adds a feature to VPinFE without being part of it.  VPinFE comes with one, Library Importer.  Others, such as VPinPlay, are installed from the Extension List, and anyone can write another.  An extension runs inside VPinFE with the same reach as VPinFE, so one that did not come with it is marked **Unofficial** and stays off until the Owner trusts it.  [Extensions](Extensions) covers what trusting means.
 
 ## The ids
 

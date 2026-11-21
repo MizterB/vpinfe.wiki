@@ -200,6 +200,12 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Order** | `behavior.attract_order` | `random` | Random shows every game once before any repeats. Choices: `random` (Random), `in_order` (In Order). |
 | **When a Button Is Pressed** | `behavior.attract_on_return` | `restore` | Choices: `restore` (Return to the Selected Game), `stay` (Stay on the Game Showing). |
 | **Play Game Sound** | `behavior.attract_audio` | `false` |  |
+| **Loading Screen** | `behavior.loading_screen` | `table_video` | Choices: `table_video` (The Table's Loading Video), `table_image` (The Table's Loading Image), `table_playfield` (The Table's Playfield Image), `theme_video` (The Theme's Loading Video), `theme_image` (The Theme's Loading Image), `my_video` (A Video You Choose), `my_image` (An Image You Choose), `spinner` (Spinner), `off` (Off). |
+| **Loading Screen** | `behavior.loading_screen_fallback` | `table_image` | Choices: `table_video` (The Table's Loading Video), `table_image` (The Table's Loading Image), `table_playfield` (The Table's Playfield Image), `theme_video` (The Theme's Loading Video), `theme_image` (The Theme's Loading Image), `my_video` (A Video You Choose), `my_image` (An Image You Choose), `spinner` (Spinner). |
+| **When the Loading Video Ends** | `behavior.loading_screen_ends` | `stop` | Choices: `stop` (Stop on the Last Frame), `repeat` (Repeat). |
+| **Launch Audio** | `behavior.launch_audio` | `table` | Choices: `table` (The Table's Launch Audio), `theme` (The Theme's Launch Audio), `mine` (A Sound You Choose), `off` (Off). |
+| **Launch Audio** | `behavior.launch_audio_fallback` | `silence` | Choices: `table` (The Table's Launch Audio), `theme` (The Theme's Launch Audio), `mine` (A Sound You Choose), `silence` (Silence). |
+| **Experimental Table Focus** | `behavior.experimental_table_focus` | `false` |  |
 
 ### Frontend > Themes
 
@@ -240,6 +246,9 @@ These are read from the configuration file, or set by a feature that draws them 
 | **Flyer Name** | `library.flyer_name` | `visual_pinball` | A new flyer is named this. Visual Pinball's is what other frontends look for. Choices: `visual_pinball` ((GameInfo)), `vpinfe` ((Flyer)). |
 | **Instruction Card Name** | `library.instruction_card_name` | `visual_pinball` | Name for a new instruction card. Visual Pinball's is what other frontends use. Choices: `visual_pinball` ((GameHelp)), `vpinfe` ((InstructionCard)). |
 | **Switched-Off Extensions** | `extensions.switched_off` | empty | Extensions that stay unloaded. One installed later starts switched on. |
+| **Loading Video You Choose** | `behavior.loading_video_file` | empty |  |
+| **Loading Image You Choose** | `behavior.loading_image_file` | empty |  |
+| **Launch Audio You Choose** | `behavior.launch_audio_file` | empty |  |
 | **Device Name** | `device.name` | empty | Defaults to its hostname. |
 | **Features** | `device.features` | `library,frontend,devices,overview` | Each one you turn on adds its pages to the Manager. |
 | **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |

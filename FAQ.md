@@ -29,7 +29,7 @@ Yes.  VPinFE is open source under the MIT license, and the releases are free to 
 
 ### Does it replace Visual Pinball?
 
-No.  VPinFE starts Visual Pinball to play a table, so you need Visual Pinball 10.8.0 or a recent 10.8.1 prerelease installed, and VPinFE does not install it for you.  [Setup](Setup) asks which Visual Pinball to run.
+No.  VPinFE starts Visual Pinball to play a table, so you need Visual Pinball 10.8.0, a recent 10.8.1 prerelease or 10.9 installed, and VPinFE does not install it for you.  [Setup](Setup) asks which Visual Pinball to run.
 
 ### Which operating systems does it run on?
 

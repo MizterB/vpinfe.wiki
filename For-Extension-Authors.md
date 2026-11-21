@@ -45,25 +45,25 @@ A manifest without `author`, `version` or `source` fails to load.  [The manifest
 
 ## What your users read about permissions
 
-The same page and window show **Reported Capabilities**.  It turns each scope and capability you declared into a short phrase, and shows a name VPinFE has no phrase for exactly as you wrote it.  Ask for what you need and nothing more.
+The extension's Details and the window that asks for trust show **What It Can Do**.  It turns each scope and capability you declared into a short line under a heading for the area it touches, and shows a name VPinFE has no line for exactly as you wrote it.  The page says these are reported by the author, because VPinFE cannot check them.  Ask for what you need and nothing more.
 
-| Declared | Shown as |
-|---|---|
-| `games:read` | **Read Your Library** |
-| `games:write` | **Add and Change Games** |
-| `players:read` | **See Who Plays Here** |
-| `input:read` | **See Actions** |
-| `filesystem:read` | **Read Folders You Point It At** |
-| `config:read` | **See Where Your Games Are Kept** |
-| `config:write` | **Add Library Folders** |
-| `ui:mount` | **Add a Page to the Manager** |
-| `config:own` | **Keep Its Own Settings** |
-| `net:outbound` | **Reach the Internet** |
-| `proc:spawn` | **Run Other Programs** |
-| `hardware:usb` | **Talk to USB Devices** |
-| `fs:read` | **Read Files** |
-| `fs:write` | **Write Files** |
-| `os:updates` | **Install System Updates on This Device** |
+| Declared | Area | Shown as |
+|---|---|---|
+| `games:read` | Your Library | Reads it |
+| `games:write` | Your Library | Adds and changes games |
+| `players:read` | Players | Sees who plays here |
+| `input:read` | Your Controls | Sees the buttons you press |
+| `filesystem:read` | Your Files | Reads folders you point it at |
+| `config:read` | Your Library | Sees where your games are kept |
+| `config:write` | VPinFE | Adds library folders |
+| `ui:mount` | VPinFE | Adds to the Manager |
+| `config:own` | VPinFE | Keeps its own settings |
+| `net:outbound` | The Internet | Sends and receives data |
+| `proc:spawn` | Other Programs | Runs them |
+| `hardware:usb` | USB Devices | Talks to them |
+| `fs:read` | Your Files | Reads files |
+| `fs:write` | Your Files | Writes files |
+| `os:updates` | This Device | Applies system updates to this device |
 
 A scope with no row here, such as `uploads:write` for importing files or `vps:read` for the VPS lookups, shows exactly as you wrote it.
 
@@ -71,7 +71,7 @@ A scope with no row here, such as `uploads:write` for importing files or `vps:re
 
 A scope that belongs to an extension is granted only while that extension is running.  Launching a game is its own permission, `launch:invoke`, and `games:write` does not grant it.
 
-An update that declares more than the version a person trusted stops and asks them again, naming the author and only what is new, under **New Capabilities**.  One that declares the same keeps running.
+An update that declares more than the version a person trusted stops and asks them again, naming the author and only what is new, under what is new.  One that declares the same keeps running.
 
 ## When an extension fails to load
 

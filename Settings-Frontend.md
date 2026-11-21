@@ -8,7 +8,7 @@ The frontend is the part of VPinFE you play on.  The **Frontend** group in [Sett
 
 Open on a different collection, show a picture where a video plays, take the quit option away or add a source for themes, all from here.  [The Frontend](The-Frontend) shows what each setting changes on screen.
 
-![Settings > Frontend > Behaviors with its four groups of settings](images/settings-frontend-behaviors.png)
+![Settings > Frontend > Behaviors with its groups of settings](images/settings-frontend-behaviors.png)
 
 Every setting on these pages saves as you change it.  Several take effect only when the frontend windows reopen or VPinFE restarts, and once you have changed one it carries a **Frontend restart needed** or **Restart needed** tag, as [Settings](Settings) describes.
 
@@ -26,7 +26,7 @@ These settings choose what the frontend shows on each screen.  A theme may not o
 
 ## Behaviors
 
-The settings are in five groups.
+The settings are in six groups.
 
 ### Navigation
 
@@ -59,6 +59,20 @@ With nobody playing, the wheel moves on its own, and the first button press only
 - **Order** is **Random** or **In Order**.  **Random** shows every game once before any repeats, and it is the default.
 - **When a Button Is Pressed** is where the wheel goes when attract mode stops: **Return to the Selected Game**, the one selected before it began, or **Stay on the Game Showing**.  The default is **Return to the Selected Game**.
 - **Play Game Sound** plays each game's sound as attract mode moves through them.  It is off by default, and it does nothing while **Mute Frontend Audio** is on.
+
+### Launch
+
+These settings shape the moment between choosing a table and seeing it.
+
+- **Loading Screen** chooses what the frontend shows while a table starts.  The choices are **The Table's Loading Video**, **The Table's Loading Image**, **The Table's Playfield Image**, **The Theme's Loading Video**, **The Theme's Loading Image**, **A Video You Choose**, **An Image You Choose**, **Spinner** and **Off**.  The default is **The Table's Loading Video**.
+  - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.
+  - **When the Table Has No Loading Video** is what a table without one shows instead.  The default is **The Table's Loading Image**.  A table with neither shows its playfield picture, and then the spinner.  The page says which on the line under the setting.
+  - A theme can draw its own loading screen.  The page then says so, and these settings do not apply to it.
+  - On Windows the loading screen shows only with **Experimental Table Focus** on.
+- **When the Loading Video Ends** is **Stop on the Last Frame** or **Repeat**.  The default is **Stop on the Last Frame**.
+- **Launch Audio** chooses what you hear while a table starts: **The Table's Launch Audio**, **The Theme's Launch Audio**, **A Sound You Choose**, **Off** or **Silence**.  The default is **The Table's Launch Audio**.  It reads **Off while Mute Frontend Audio is on** when that switch is on.
+  - **When the Table Has No Launch Audio** is what a table without one plays.  The default is **Silence**.
+- **Experimental Table Focus** hands a table the keyboard when it starts, so it does not start paused behind another window.  It is off by default, and it takes effect at the next launch.  It works on Windows, macOS, X11, Sway, Hyprland, KDE Plasma and GNOME, and [Troubleshooting](Troubleshooting) covers the one-time step GNOME needs.
 
 ## Themes
 

@@ -4,7 +4,7 @@ VPinFE is the center of your virtual pinball experience: it lists your tables an
 
 ## What you need
 
-- Visual Pinball 10.8.0, or a recent 10.8.1 prerelease.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts the Visual Pinball you already have to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.
+- Visual Pinball 10.8.0, a recent 10.8.1 prerelease, or Visual Pinball 10.9.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts the Visual Pinball you already have to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.
   - Get Visual Pinball to start a table on its own first, because a table that will not start from Visual Pinball will not start from VPinFE either.
 - Google Chrome, if you take the slim build below.
 - On Windows, a Visual Pinball install that uses the standalone directory structure.
@@ -48,13 +48,9 @@ On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.ar
 
 ### On a Mac
 
-Apple has not notarized the app, so the first start takes a few steps.  Until you allow it, macOS holds the app for about a minute and then stops it, which can look like it never finishes.
+VPinFE for Mac is signed and notarized, so it opens like any other app.  Drag it to Applications, open it from there and it starts, with no Open Anyway steps.  Open it from Applications rather than from the disk image, because that is the copy it can update.  The release notes say so when a release carries Mac builds that are not signed.  Those still need **Open Anyway** under System Settings > Privacy & Security, and until you allow one macOS holds the first start for about a minute.
 
-1. Open VPinFE from Applications and let macOS refuse it.
-2. Open System Settings > Privacy & Security and press **Open Anyway** beside VPinFE.
-3. Sign in when macOS asks.
-
-After that VPinFE starts in about a second.  If another VPinFE is already running, close it first.  macOS opens the app again once you approve it, and a second copy quietly exits, so it can look as if nothing happened.  If it still does not start, [Getting Help](Getting-Help) covers what to send.
+If another VPinFE is already running, close it first.  A second copy quietly exits, so it can look as if nothing happened.  If it still does not start, [Getting Help](Getting-Help) covers what to send.
 
 On Linux, if the shell says permission denied, the unzip dropped the executable bit.  Run `chmod +x vpinfe` in the folder and start it again.
 
@@ -101,12 +97,12 @@ Open **Settings > Frontend > Browser** to see what the browser VPinFE uses can p
 
 ## Moving and updating
 
-To move to a new device, unpack the release there, then bring your settings across as [Backing Up and Moving](Backing-Up-and-Moving) describes.  To update to a new release, read [Upgrading](Upgrading) first.
+To move to a new device, unpack the release there, then bring your settings across as [Backing Up and Moving](Backing-Up-and-Moving) describes.  To update to a new release, read [Upgrading](Upgrading) first.  VPinFE can also update itself from [Devices](Devices) on Windows, Linux and macOS.  On a Mac it must be in Applications to do that.
 
 ## When something looks wrong
 
 - The Manager is not at the address you expected.  Read the line the terminal printed when VPinFE started.
 - Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.
 - On Windows the frontend's windows lose focus.  Start it from `vpinfe.bat`, not from the program directly.
-- macOS refuses to open it.  The app is not notarized, so press **Open Anyway** under System Settings > Privacy & Security, as [On a Mac](#on-a-mac) describes.
+- macOS refuses to open it.  A signed release opens without a prompt, so check the release notes for a note that its Mac builds are unsigned.  If they are, press **Open Anyway** under System Settings > Privacy & Security, as [On a Mac](#on-a-mac) describes.
 - The frontend opens with no picture or no video.  See "If videos will not play" above.

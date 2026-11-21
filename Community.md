@@ -1,6 +1,6 @@
 # Community
 
-Open **Community** to see what other players rate, play and keep installed, and to find a good game to play next from the ones you own.  VPinFE ships one community list, VPinPlay, a service where pinball players share their ratings, play times and high scores, and where you can share yours.  It appears under **Community** in the left menu, named for the [extension](Extensions), the add-on that provides it.  With no extension that offers a list, the group is not there.
+Open **Community** to see what other players rate, play and keep installed, and to find a good game to play next from the ones you own.  The first community list is VPinPlay, a service where pinball players share their ratings, play times and high scores, and where you can share yours.  It comes from the VPinPlay [extension](Extensions), which does not come with VPinFE.  Install it from the Extension List on **System > Extensions**, and it appears under **Community** in the left menu, named for the extension.  With no extension that offers a list, the group is not there.
 
 ![the VPinPlay list on the Top Rated view with a game open in the panel](images/community-page.png)
 
@@ -56,7 +56,7 @@ The line links to [Players](Players), where each of those is fixed.  The page me
 
 Sharing is set per player, on [Players](Players).  A player's VPinPlay section holds their user ID, the **Share** switch and the card that signs them in on another device.  Turning it on asks first, and says exactly what is sent: the ID and the player's initials, the games they play from now on with when and how long, and their ratings and high scores.  Nothing is sent for a player who has not switched it on.
 
-**Send Now** sends the games still waiting.  The extension's page under **Settings** has **Enabled**, to switch the extension off, and **Server**, where blank uses VPinPlay's own server.
+**Send Now** sends the games still waiting.  The extension's page under **System > Extensions** has **Enabled**, to switch the extension off, and **Server**, where blank uses VPinPlay's own server.
 
 ## What most people do here
 

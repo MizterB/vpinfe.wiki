@@ -51,6 +51,7 @@ The new launcher is switched on.  It becomes the default only if it is the first
 - **Program** is the executable it runs.  A checkmark beside it says it was found at that path.
 - **Arguments** are for a generic launcher.  They are quoted as a shell would quote them, and the program receives them where `{table}` or `{key}` appears, otherwise last.  [Settings](Settings) lists the names you can use there.
 - **Settings File** is for Visual Pinball X, and is the settings file this launcher starts tables with.  Leave it empty and Visual Pinball uses its own.  Give two launchers different files and they play with different displays, sound or input, and neither disturbs the other.
+  - VPinFE reads which version of Visual Pinball the launcher's program is, 10.8 or 10.9, and edits the settings in that version's own folder.  A 10.9 launcher and a 10.8 one each keep their own settings, so changing one does not reach the other.
 - **Environment** sets variables before launching, one `NAME=value` per line.
 - **Clear the Log on Launch**, for Visual Pinball X, deletes Visual Pinball's log before each table, so the log covers only the table you just played.
 - **Before a Table Starts** runs a command for each line, after the ones in [Settings](Settings).  **After a Table Exits** runs whenever the ones above ran, even if the program never started.  **A Failure Stops the Launch** decides whether a failing command stops the table from starting.  Off, the failure is only noted in [Logs](Logs).
@@ -60,6 +61,7 @@ The new launcher is switched on.  It becomes the default only if it is the first
 For Visual Pinball X the remaining sections are its settings, and they edit the file named in **Settings File**.  These are the settings every table starts with.
 
 - **Displays**, **Input**, **Sound**, **Graphics** and **Plugins** hold the ones most people change.
+- **Input** maps Visual Pinball's keys, one row for each action.  Click a row and press the key you want, or two together.  It is saved as you press.  When Visual Pinball's own controller library is beside the program, a controller button works the same way: press it and it is added to the row, named as Visual Pinball names it, with the controller's name when you rest on it.  Setting a button on a controller tells Visual Pinball to stop laying that controller out for itself, and it stays that way.  Without the library the page is keys only, and a controller button already in the file is shown and left as it is.
 - **All Settings** lists every one.  A search filters by label, key and description, and a filter shows only the settings you have changed.  A setting that is not at its default has a dot beside it and a button to reset it.
 - A setting that some tables set for themselves says how many ("N tables set their own") and links to those tables on [Tables](Tables), so you can see what a change here will not reach.
 - **Settings File** shows the file and its backups.

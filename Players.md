@@ -5,7 +5,7 @@ _Players_ are the people who play on this install.  **Players**, under **Fronten
 - Add the family
 - Put a visitor on for the evening
 - Set whose turn the next game counts for
-- Bring a VPinPlay account over from another device
+- Bring a VPinPlay account over from another device, once the VPinPlay extension is installed
 
 Each player has a name, initials and a picture, and what they play, rate and score is kept under them.  [Players and High Scores](Players-and-High-Scores) explains how a play or a score reaches a player.
 
@@ -68,7 +68,7 @@ When an extension offers an account that has a picture for this player, the pict
 
 ## An account on a service
 
-An extension that offers accounts, such as VPinPlay, adds a section to the panel named for the service.  Every service looks the same, so you learn one panel.
+An extension that offers accounts, such as VPinPlay once you install it, adds a section to the panel named for the service.  Every service looks the same, so you learn one panel.
 
 ### No account yet
 

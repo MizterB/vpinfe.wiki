@@ -105,8 +105,8 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 
 ## Extensions and themes
 
-- **Extensions** add a feature without changing VPinFE, with a page of their own under **Extensions** in Settings.  [Extensions](Extensions)
-- Two come with it: the Library Importer, and VPinPlay for community ratings and top lists.  [Extensions](Extensions)
+- **Extensions** add a feature without changing VPinFE, with a page of their own under **System > Extensions**.  [Extensions](Extensions)
+- One comes with it, the Library Importer.  VPinPlay for community ratings and top lists, and others, are installed from the Extension List.  [Extensions](Extensions)
 - Community lists in the Manager, and a collection that follows the service's ranking.  [Community](Community)
 - **Themes.**  Install one, make it the one playing, take its updates and set its options, all from **Themes**.  [Themes](Themes)
 - Your own sources for themes, in an order you choose, so you decide which one wins.  [Themes](Themes)

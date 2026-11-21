@@ -51,7 +51,7 @@ Inside a heading the rows come in the order of what leaving them costs, and the 
 | **Older Format** | Games whose metadata file was written by an older build and can be upgraded | A list of the folders, with **Upgrade** under it |
 | **Written by a Newer VPinFE** | Games whose metadata file a later VPinFE wrote.  This build reads what it understands and leaves the rest alone | [About](About) |
 | [**Recordings to Review**](#recordings-to-review) | Recordings waiting to be kept or discarded | The review, on this page |
-| **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to trust it | [Themes](Themes) for a theme, and the extension's page under **Settings > Extensions** for an extension.  [Extensions](Extensions) explains accepting |
+| **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to trust it | [Themes](Themes) for a theme, and the extension's page under **System > Extensions** for an extension.  [Extensions](Extensions) explains accepting |
 | **“{program}” wants to make a change** | No count.  Shows while a program with a token waits for you to approve one change | Approve or decline it here.  [Scripts and Other Programs](Scripts-and-Other-Programs) shows how |
 | **No Year** | Games with no year | [Games](Games), on the games whose **Year** is blank |
 | [**Could Not Check Everything**](#could-not-check-everything) | No count.  Shows when something the page reads could not be read | Reads it again |

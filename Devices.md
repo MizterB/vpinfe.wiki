@@ -65,6 +65,7 @@ The first section is read down in groups:
 - A warning beside the current version means a newer release is out, and the button _Update To_ names it.  Pressing it asks first.  The new version downloads, then VPinFE restarts with it.  The question names the device because the update restarts VPinFE there, and that may not be the one you are sitting at.
 - If a table is being played there, the question says it will be closed, and the button becomes **Stop the table and update**.  Without one the button reads **Update**.
 - After you confirm, a notice says the download has started and the restart follows.
+- On a Mac, VPinFE mounts the download, checks the new app's signature, swaps it in beside the old one and opens it.  If anything goes wrong it puts the old app back.
 - **Check Now** looks for a newer release at once instead of waiting for the next automatic check, and the page shows when it last looked.  "Could not check" means VPinFE could not reach the place releases are published.
 
 Some installs cannot update themselves from here, and the page says why instead of offering a button:
@@ -76,6 +77,8 @@ Some installs cannot update themselves from here, and the page says why instead 
 | "No release is published for this device's processor type." | No download matches its hardware |
 | "The latest release is incomplete, so there is nothing to update to yet." | Try again later |
 | "Updating from here is not supported on this operating system." | This operating system updates another way |
+| "Drag VPinFE to Applications and open it from there to update." | A Mac running VPinFE from the disk image or another folder |
+| "VPinFE cannot replace itself here. Move it to Applications to update." | A Mac where VPinFE is in a folder it cannot write to |
 
 **Software** repeats the **Browser** row from the grid.  A device that is not answering shows its state, when it was last seen and **Try Again**.  It does not say "up to date" for something nobody asked.
 

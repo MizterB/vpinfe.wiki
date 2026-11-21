@@ -30,6 +30,10 @@ The reference lists every route.  These are the ones a program that works on fil
 
 A file that a write replaces is copied to Backups first.  When the backups folder cannot be written to, a media `PUT` or an import answers 409 and changes nothing.  **Backups Folder** under **Settings > VPinFE > Backups** is the setting that names the folder.
 
+## Pointing a table at a launcher
+
+`PUT /api/v1/launchers/mappings/{table_id}` with `{"launcher_id": "..."}` makes a table use that launcher.  `table_id` is the id of the table itself, the `id` a row of `/tables` carries, and not the id of its game.  Any other id answers 404 and stores nothing, as does a launcher that is not there.  Before beta.4 it stored the mapping and answered 200.  An empty `launcher_id` puts the table back on the default launcher, and does so for any id, so a mapping left by a table that is gone can be cleared.
+
 ## Features may be absent
 
 Discovery lists capabilities, each saying whether it works here and why not.  A feature switched off on an install is left out entirely.

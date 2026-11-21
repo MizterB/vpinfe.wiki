@@ -46,7 +46,7 @@ VPinFE connects to the things the hobby already has instead of rebuilding them:
 - The Virtual Pinball Spreadsheet gives each game its name, details and update notices.  The folder name is matched to the spreadsheet, and a match you made yourself stays when matching runs again.
 - VPinMediaDB supplies pictures and videos, and anything you added or changed yourself is kept.  [Filling Media](Filling-Media) shows how.
 - Visual Pinball, DOF, ZeDMD and the other real DMDs: VPinFE starts the tables and drives the extras.  Visual Pinball is the program it starts most often, and a launcher can start any other program.  [Launchers](Launchers) covers it.
-- VPinPlay shares plays and scores, and it comes with VPinFE as an extension.  [Community](Community) covers it.
+- VPinPlay shares plays and scores, and you install it as an extension from the Extension List.  [Community](Community) covers it.
 
 It also speaks the hobby's own language.  A *game* and a *table* mean what the Virtual Pinball Spreadsheet means by them, and the screens carry the names you know: **Playfield**, **Backglass**, **Score View** and **Topper**.  [Key Concepts](Key-Concepts) teaches the vocabulary in one sitting.
 
@@ -60,7 +60,7 @@ A game is a folder named the way the [VPinball table organization standard](http
 
 VPinFE takes care of what it did not make:
 
-- Importing offers **Copy them** or **Move them** and says what each one means.
+- Importing offers **Copy** or **Move** and says what each one means.
 - Hiding a table leaves the file on disk.
 - A library folder on a share that has dropped says so, and is not read as empty.
 - A change that touches a lot of your library comes with a way back.  Changing many tables at once offers Undo, and VPinFE keeps a copy before it changes something that cannot easily be undone.  [Backups](Backups) lists the copies and restores one when you ask.
@@ -68,17 +68,16 @@ VPinFE takes care of what it did not make:
 
 ## Good to know
 
-- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, and Setup asks where it is.  That takes a minute, and most people only do it once.
+- You bring Visual Pinball.  VPinFE needs Visual Pinball 10.8.0, a recent 10.8.1 prerelease or 10.9, and Setup asks where it is.  That takes a minute, and most people only do it once.
 - The frontend's windows open in Google Chrome.  The full build carries a Chromium for devices with no Chrome, and the slim build is the smaller download.  [Installation](Installation) helps you choose.
 - Another device signs in to the Manager once, with a code that shows on the VPinFE device's screen.  Run it on a network you trust.  [Signing In](Signing-In) explains the code, and [Security](Security) has the details.
 - The screens are in English for now.  Every word comes from a translation catalog, so another language is a file added to the catalog.
 - The HTTP API is marked unstable and can change between releases.  If you build on it, pin to a release.
-- On macOS the first start asks you to allow VPinFE, because it is not notarized yet.
 
 ## Build on it
 
 - **Themes** are plain HTML, CSS and JavaScript.  [For Theme Authors](For-Theme-Authors) points to the guide.
-- **Extensions** add a feature without being part of VPinFE.  VPinPlay is one, and the ones that come with it follow the same rules as one you write.  [Extensions](Extensions) and [For Extension Authors](For-Extension-Authors) cover both sides.
+- **Extensions** add a feature without being part of VPinFE.  VPinPlay is one, and the one that comes with VPinFE follows the same rules as one you write.  [Extensions](Extensions) and [For Extension Authors](For-Extension-Authors) cover both sides.
 - The HTTP API lets your own program read the library and start a game.  [For Integrators](For-Integrators) points to it.
 
 ## Who makes it

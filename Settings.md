@@ -70,7 +70,7 @@ All six are on [Library Settings](Settings-Library).  **Folders** is the same li
 
 ## Extensions
 
-Each extension has a page of its own.  See [Extensions](Extensions).
+Extensions are not on the Settings pages.  They have a page of their own on **System > Extensions**, and each extension's settings are on its panel there.  See [Extensions](Extensions).
 
 ## Quick answers
 

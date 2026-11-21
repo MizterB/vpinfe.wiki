@@ -86,7 +86,11 @@ Start VPinFE from `vpinfe.bat` and not from the program directly.  Starting it a
 
 ### On macOS, VPinFE will not open
 
-Apple has not notarized the app, so macOS asks you to allow it before it will open.  [Installation](Installation) links a written guide and a video that walk through it.  Allow it, and open the app again.
+A signed release opens without a prompt.  If macOS refuses it, check the release notes for a line saying the Mac builds in that release are unsigned.  For an unsigned build, open System Settings > Privacy & Security, press **Open Anyway** beside VPinFE and sign in when macOS asks, then open the app again.  [Installation](Installation) links a written guide and a video that walk through it.
+
+### On macOS, a "Game Mode: On" banner shows when a table starts
+
+When a table plays full screen, macOS turns on Game Mode and shows this banner at the top right for a few seconds, usually once after you sign in.  VPinFE does not show it, and Game Mode helps the table run smoothly, so there is nothing to fix.  To stop the banner, open System Settings > Notifications, choose Game Mode, and turn Allow Notifications off.
 
 ### Setup reopens
 
