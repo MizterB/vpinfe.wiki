@@ -1,16 +1,44 @@
 # Browser
 
-The frontend is a web page, and VPinFE shows it in a web browser it opens for you, one window per screen.  **Browser** is where you choose that browser, check that it plays your tables' videos, and change the flags it starts with.  It is a page of [Settings](Settings), under **Frontend**.
+The frontend is a web page, and VPinFE shows it in a web browser it opens for you, one window per screen.  **Browser** is where you choose that browser, check that it plays your tables' videos, and change the flags it starts with.  On a Mac it is also where you choose the engine that draws the windows.  It is a page of [Settings](Settings), under **Frontend**.
 
 | If | Go to |
 |---|---|
+| On a Mac, you want Chrome instead of WebKit, or WebKit back | [Engine](#engine) |
 | The frontend's videos are black | [Do the videos play](#do-the-videos-play) |
 | On Linux, function keys do nothing, focus is odd or full screen will not let go | [Leave Out](#leave-out) |
 | You want to see exactly how the windows are started | [Effective Options](#effective-options) |
 
 ![Settings > Frontend > Browser with the Video and Audio rows and Effective Options in Breakdown view](images/settings-browser.png)
 
-Most installs never touch it.  The note at the top says that wrong flags stop the frontend starting.  A change takes effect when the windows reopen, and nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
+Most installs never touch it.  A change takes effect when the windows reopen, and nothing here applies to a window that is already open, so close the frontend and open it again, or restart VPinFE.
+
+## Engine
+
+**Engine** is on a Mac only.  Every other system draws the frontend with Chrome and has no choice to make, so there is no **Engine** row and the rest of this page is all there is.
+
+![Settings > Frontend > Browser on a Mac, with the Engine row set to WebKit](images/settings-browser-engine.png)
+
+On a Mac you have two choices.
+
+| **Engine** | What it is |
+|---|---|
+| **WebKit** | The web engine that comes with macOS.  It is the default and the one VPinFE recommends.  Chrome does not need to be installed. |
+| **Chrome** | The browser the other systems use.  Choose it if you want Chrome's options below, or something about your setup works better there. |
+
+While **Engine** reads **WebKit**, it is the only section on the page.  Choose **Chrome** and the **Chrome** section comes up under it with the rest of this page: the video and audio chips, **Browser Program** and the options.  Choose **WebKit** again and it goes away.  The page redraws as soon as you change the engine, and the windows take it up when they reopen.
+
+Where VPinFE names the browser in use, as it does on [Devices](Devices), WebKit reads "WebKit, macOS" and the version of macOS.  There is no program to point at and nothing to install, so the page offers no **Use Google Chrome** button for it.
+
+If you have set your own game pad buttons on [Controls](Controls), changing the engine asks first.  The question is **Change the engine?** and it says your game pad buttons may do something else under the engine you picked, because the two engines can number a pad's buttons differently.  The choices are:
+
+- **Switch anyway** changes the engine and leaves your buttons as they are.
+- **Switch and open Input** changes the engine and takes you to the Input page to check them.
+- Cancel leaves it as it was, and the dialog says which engine that is.
+
+The question is only asked when you have buttons of your own.  A player who is still on the defaults switches without being asked.
+
+Everything below is the **Chrome** section.  It shows on every system except a Mac that is using WebKit.
 
 ## Do the videos play
 
@@ -43,7 +71,7 @@ Google Chrome is the fix.  If Chrome is installed on this device and is not the 
 
 If Chrome is not installed, the line says how to get it.
 
-- On macOS, install Google Chrome in Applications, and VPinFE uses it from then on.
+- On macOS, install Google Chrome in Applications, and VPinFE uses it from then on.  This applies when **Engine** is **Chrome**; under **WebKit** the frontend does not use it.
 - On Linux, where VPinFE has a browser of its own, install Google Chrome and VPinFE uses it from then on.
 - Anywhere else, install Google Chrome, then set **Browser Program** to it.
 
@@ -128,7 +156,7 @@ A flag is left out by its name, the part before `=`.  Leave Out cannot remove th
 
 ### Additional Options
 
-Flags added after the defaults.  Where one sets the same option, yours is used.  For example, `--ozone-platform=x11` makes Chrome use X11 on a Linux desktop that runs Wayland, which lets VPinFE place the windows on GNOME and KDE Plasma.  The **Use XWayland** button on [Screens](Screens) adds it for you.
+Flags added after the defaults.  A wrong option can stop the browser starting.  Where one sets the same option, yours is used.  For example, `--ozone-platform=x11` makes Chrome use X11 on a Linux desktop that runs Wayland, which lets VPinFE place the windows on GNOME and KDE Plasma.  The **Use XWayland** button on [Screens](Screens) adds it for you.
 
 Type flags separated by spaces or on separate lines.  A value with a space in it goes in quotes: `--user-agent="Cabinet Frontend"`.  A `#` is part of the text, not a comment, and a line break counts as a space.
 

@@ -134,7 +134,7 @@ When it has no scores to show, it says why:
 - VPinFE does not support that ROM's scores yet.
 - It could not read them, and it gives the reason.
 
-**Pictures** are the ones captured while the game was played, with the date and size on each tile.  Delete one and **Undo** restores it.
+**Pictures** are the ones taken while the game was played.  [Pictures](Pictures) covers viewing, keeping, downloading and deleting them.
 
 ### Collections
 

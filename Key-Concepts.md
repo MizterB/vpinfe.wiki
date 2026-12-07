@@ -44,7 +44,7 @@ _Assets_ are the supporting files a table needs to play as its author intended:
 
 - Its backglass file, settings file, script and point of view
 - A score view layout and a Nixie layout
-- The folders that hold a PUP-Pack, colorized DMD files, sounds and music
+- The folders that hold a PUP-Pack, DMD content, colorized DMD files, sounds and music
 
 **Assets** in the left menu lists them.  [Assets](Assets) covers it, with a table of each type, the files it takes and what uses it.
 

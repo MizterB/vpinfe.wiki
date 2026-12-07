@@ -7,7 +7,7 @@ This is the shortest way from nothing to a game running.  It covers installing V
 You need three things:
 
 - Visual Pinball 10.8.0 or a recent 10.8.1 prerelease, already able to start a table on its own.  VPinFE starts the Visual Pinball you have and does not install it.
-- Google Chrome, if you take the slim build.  [Installation](Installation#choose-a-build) says which build to take.
+- Google Chrome, if you take the slim build.  A Mac does not need it.  [Installation](Installation#choose-a-build) says which build to take.
 - Some tables on the device, or on a share it can reach.  [Adding Tables](Adding-Tables) says how to put a table you have into the library.
 
 VPinFE runs on Linux, Windows and macOS (Apple silicon).
@@ -48,7 +48,7 @@ The frontend is the wheel of your games, with the backglass and the other screen
 1. Move along the wheel with the keys you set under **Controls**.
 2. Press **Select** on the game you want.
 
-The windows step aside while the table runs and return when it exits, with the play and any new high score on the wheel.  If the table does not start, the reason is in [Logs](Logs), and [Troubleshooting](Troubleshooting#a-table-starts-and-misbehaves-or-does-not-start) lists the usual causes.  [The Frontend](The-Frontend) covers the wheel and its menus.
+The frontend's windows stay up behind the table while it runs, and the wheel is ready the moment it exits, with the play and any new high score on it.  If the table does not start, the reason is in [Logs](Logs), and [Troubleshooting](Troubleshooting#a-table-starts-and-misbehaves-or-does-not-start) lists the usual causes.  [The Frontend](The-Frontend) covers the wheel and its menus.
 
 ## What next
 

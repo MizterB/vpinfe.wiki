@@ -15,6 +15,7 @@ The card at the top is about one game.  Its caption reads **Last Played** while 
 - **Top Score** shows the initials and score of the best entry the machine holds for the game, if it holds one.
 - Behind the card is the game's backglass, or its playfield if it has no backglass.
 - While a table is running there is a **Quit Table** button.
+- When pictures were taken in that play, a line says "{count} pictures from this play" and opens the game at its pictures.  [Pictures](Pictures) covers them.
 
 The card changes by itself when a game starts or ends.
 

@@ -7,6 +7,7 @@ These are the settings that belong to the device itself.  They are three pages o
 | Turn on a part of VPinFE this install does not show yet | [Features](#features) |
 | Rename the device so it is easy to pick out from another device | [Identity](#identity) |
 | See which version is running, or be offered beta releases | [Version](#version) |
+| Choose what opens when VPinFE starts | [Startup](#startup) |
 | Run the first-run questions again | [Setup](#setup) |
 | Change how much VPinFE writes down | [Logging](#logging) |
 | Change where backups go | [Backups](#backups) |
@@ -21,7 +22,7 @@ A setting that cannot take effect at once says so.  After you change one, a **Re
 
 ## This Device
 
-The page has four headings: **Identity**, **Version**, **Features** and **Setup**.
+The page has five headings: **Identity**, **Version**, **Features**, **Startup** and **Setup**.
 
 ### Identity
 
@@ -57,6 +58,18 @@ An extension that works on one of these, such as Library Importer on **Library**
 A device that plays games usually has **Frontend** on.  A device used to manage the library has **Library** on.  One device that does both has both on.  An install that has not chosen its own features has all four on.  One that has chosen keeps exactly what it chose, so it shows **Overview** only once you switch it on here.  [Setup](Setup) does not ask about features.
 
 All four can be off.  This Device, Network and the other core pages stay, so the switches stay reachable.  With every switch off the left menu shows **System** alone.
+
+### Startup
+
+**When VPinFE Starts** decides what you see when VPinFE starts on this device.  It is read the next time VPinFE starts.
+
+- **Open the Frontend** shows your theme on this device's screens.  It is the default.
+- **Open the Manager** opens the Manager in this device's web browser.
+- **Run in the Background** opens nothing.  The Manager still works from any device on your network.
+
+A device is only offered what it can do.  **Open the Frontend** is missing while the **Frontend** switch above is off, and **Open the Manager** is missing on a device that has no web browser to open it in.  A device that was set to **Open the Frontend** and has since turned that switch off opens the Manager instead, or nothing if it cannot.  A start with [Setup](Setup) still to do always opens the frontend, because that is where Setup is.  VPinOS shows no choice, because it always opens the frontend.  Starting with `--headless` opens nothing whatever is chosen here.
+
+What happens when the frontend is closed is on [Frontend Settings](Settings-Frontend#exit), as **When the Frontend Quits**.
 
 A device that plays games and holds no library of its own reads it from another install.  If **Frontend** is on and **Library** is off with nothing chosen on [Network](Settings-Network), the **Library** field there is marked and says "No library chosen, and this device holds none of its own".  To make a device that only holds the library, leave **Library** on and turn **Frontend** off.  [Several Devices](Several-Devices) covers both.
 

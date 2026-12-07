@@ -145,7 +145,7 @@ They say whose file fills a slot.  **This table** is a file named for one table,
 
 ### Which browser does the frontend need?
 
-The slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and both Chrome and the full build's Chromium play them.  The slim build is the smaller download, so most installs run it.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
+On a Mac the frontend is drawn by WebKit, which comes with macOS, so Chrome is not needed there.  Elsewhere, the slim build uses the Google Chrome already on your device, and the full build carries a Chromium of its own.  Most shared videos are H.264, and both Chrome and the full build's Chromium play them.  The slim build is the smaller download, so most installs run it.  **Settings > Frontend > Browser** shows what the browser can play, and its **Browser Program** field shows which browser it is.  [Installation](Installation) compares the two builds.
 
 ## Playing
 

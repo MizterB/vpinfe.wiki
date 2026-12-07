@@ -50,6 +50,7 @@ The first section is read down in groups:
 
 - **Identity** holds the **Name** and the **Features**.  You can rename this install here.
   - Another device's name is plain text with the note "Only that device can change its name", because a device is named in its own settings.
+  - A mobile device also shows its **VPX Version** and its **Profile Name**, the profile Visual Pinball X 10.9 reads on that device, read from the device each time you open it.  A device that is not answering says **Not reported**.  Where the profile is not the one the **Mobile INI Word** names, a note says "This device reads {device}, not {word}, so mobile files replace its settings".  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers what that changes.
   - **Features** are each device's own switches, colored where the device has one and gray where it does not.  "Turned on in this device's Settings" tells you where to change them.  A device that reported nothing says **Not reported**.
 - **Connection** holds the **State**, **Last seen**, **Address** and **First seen**.  Last seen says how long ago the device was known to be there, and hovering it gives the exact time.
 - **Playing** appears while a table is open on that device, with its name and **Close the Table**.  It only shows for a device that answers and offers to close one.

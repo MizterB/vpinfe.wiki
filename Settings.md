@@ -25,7 +25,7 @@ The install itself.
 
 | Page | What is on it |
 |---|---|
-| **This Device** | Its **Name**, the **Language**, **Features** and the way back into **Setup**.  [This Device](Settings-This-Device) also covers **Logging** and **Backups**. |
+| **This Device** | Its **Name**, the **Language**, **Features**, what opens **When VPinFE Starts** and the way back into **Setup**.  [This Device](Settings-This-Device) also covers **Logging** and **Backups**. |
 | **Network** | The addresses and ports VPinFE serves on, and which device this one reads its library from.  [Network](Settings-Network) |
 | **Security** | Who is signed in, the authenticator app, tokens for scripts, the proxies and networks that skip the second code for a bigger change, and HTTPS.  [Security](Security) |
 | **Logging** | How much VPinFE writes down, and whether it also prints to the terminal.  The records themselves are under [Logs](Logs). |

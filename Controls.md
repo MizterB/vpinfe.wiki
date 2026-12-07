@@ -59,11 +59,15 @@ At the top of the page, **Press anything to see what it does** names the row a p
 
 A controller's face buttons read by number, **Button 0** to **Button 3**, because makers letter them differently and the browser reports no names for them.  Select and Start read by number too, as **Button 8** and **Button 9** on a standard-layout controller.  The action called **Select** is Button 0.  What each action does is on [The Frontend](The-Frontend).
 
+On a Mac, where [Browser](Settings-Browser#engine) is on its default **WebKit**, VPinFE reads the game pads itself.  Every button after the standard seventeen can be mapped, such as **Share**, **Touchpad**, the paddles and the bumpers, and the Input page hears a pad with no frontend window open.  Elsewhere the browser reads the pad.
+
 Hold **Previous**, **Next**, **Page Previous** or **Page Next** and the wheel keeps going, faster the longer you hold.
 
 ## Take Picture
 
-**Take Picture** is in **During Play**, and nothing is bound to it.  Bind a key and, while a table plays, pressing it pauses the game, pressing it again takes a picture of the screens, and **Back** resumes.  The row explains itself in a line under its name.
+**Take Picture** is in **During Play**, and nothing is bound to it.  Bind a key and, while a table plays, pressing it pauses the game, pressing it again takes a picture of the screens, and **Back** resumes.  The row explains itself in a line under its name.  The pictures are kept on [Pictures](Pictures).
+
+While a table plays on a Mac drawn with WebKit, the page cannot read a game pad, so VPinFE reads the pads itself, and only while a pad button is bound to **Take Picture**.  Then **Take Picture** and **Back** answer from a USB pad and from the pads macOS handles itself, such as Xbox, PlayStation and Switch pads.  The screens are grabbed one at a time on a Mac, and a picture is kept even if the table closes while it is being taken.
 
 VPinFE only listens for keys during a game once this has a key, because on some systems that asks for a permission.  When this device cannot do it, the row says why, under the row, with what to do:
 
@@ -106,4 +110,5 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 - A key that is a hold on one row can slow a movement row that uses the same key.  The wheel scrolls while **Previous** or **Next** is held, and a key that is a hold elsewhere cannot do both, so the movement row moves one game at a time instead.  The page says so before it happens.
 - Removing a modifier or a controller axis asks first, because the page cannot bind it again by pressing it.  A key that can be pressed is removed at once, and pressing it again adds it back.
 - Reverting a row asks only when it would take a key from another row or leave one with nothing, and lists what moves back.
+- Under **Take Picture**, when it is on a key the table also pauses on, the row says "{key} also pauses the table" and then "The table hears this key too.  Use another key or a controller button."  The line appears as you bind the key.
 - Under **Take Picture**, two notes can stand over the rows.  One says keys cannot be heard while a table is running, so a press during play will not reach VPinFE.  The other says VPinFE cannot pause a running table, so it hears the key but cannot pause the game.

@@ -86,11 +86,15 @@ Start VPinFE from `vpinfe.bat` and not from the program directly.  Starting it a
 
 ### On macOS, VPinFE will not open
 
-A signed release opens without a prompt.  If macOS refuses it, check the release notes for a line saying the Mac builds in that release are unsigned.  For an unsigned build, open System Settings > Privacy & Security, press **Open Anyway** beside VPinFE and sign in when macOS asks, then open the app again.  [Installation](Installation) links a written guide and a video that walk through it.
+VPinFE for Mac is signed and notarized, so macOS opens it without a prompt.  If it does not start, open it from Applications and not from the disk image, and close any other VPinFE that is running, since a second copy quietly exits.  [Getting Help](Getting-Help) covers what to send if it still does not start.
 
 ### On macOS, a "Game Mode: On" banner shows when a table starts
 
 When a table plays full screen, macOS turns on Game Mode and shows this banner at the top right for a few seconds, usually once after you sign in.  VPinFE does not show it, and Game Mode helps the table run smoothly, so there is nothing to fix.  To stop the banner, open System Settings > Notifications, choose Game Mode, and turn Allow Notifications off.
+
+### On macOS, the screen switches Spaces when a table starts
+
+VPinFE draws its windows with WebKit on a Mac by default, so a table's full screen takes no Space of its own and sits above the menu bar, over the frontend's windows.  With **Engine** set to **Chrome** on [Browser](Settings-Browser#engine), the full screen is a Space of its own.
 
 ### Setup reopens
 
@@ -185,7 +189,7 @@ The library folders are on a drive or a share that is not connected.  The wheel,
 
 ### A table starts and misbehaves, or does not start
 
-1. Check which launcher the table names on [Tables](Tables), and which **Settings File** that launcher has.  A table can also override a setting for itself.
+1. Check which launcher the table names on [Tables](Tables), and which **Settings File** that launcher has.  A table can also override a setting for itself.  On Visual Pinball X 10.9, a launcher with a **Profile Name** reads the table's profile file in place of its shared one, so check **Profile** and **File** on the table's settings to see which file a change went to.
 2. Open **Logs**, pick **Visual Pinball**, and read the end of the file.  What the program said about a missing font or a script error is there and not in the VPinFE log.
 3. If a message says a command did not work, **A Failure Stops the Launch** is on and a start command failed.  The log line "A command before the table failed, so it will not start:" names it.  The commands are on [Commands](Settings-Commands).
 
@@ -253,10 +257,10 @@ The frontend's windows open in kiosk mode, full screen with no address bar or fr
 
 ### A table starts but does not get focus on Wayland
 
-**Experimental Table Focus** under **Launch** on the Behaviors page gives the table focus when it starts.  It works on X11 desktops, Sway, Hyprland, KDE Plasma and GNOME.
+VPinFE hands each table the keyboard when it starts, on every system, with nothing to turn on.  It works on X11 desktops, Sway, Hyprland, KDE Plasma and GNOME.
 
-1. On KDE Plasma, Sway and Hyprland there is nothing to set up.  Turn the switch on.
-2. On GNOME under Wayland, GNOME has to allow it once.  With the switch on, the Behaviors page shows **GNOME Is Not Letting VPinFE Bring the Table Forward**.  Press **Allow in GNOME**, then sign out of GNOME and back in.  The line goes away once it works.  GNOME's Extensions app lists what VPinFE added as **VPinFE Table Focus**, and it stays there if you turn the switch off.
+1. On KDE Plasma, Sway and Hyprland there is nothing to set up.
+2. On GNOME under Wayland, GNOME has to allow it once.  Until it does, the Overview shows **GNOME Is Not Letting VPinFE Bring the Table Forward**.  Press **Allow in GNOME**, then sign out of GNOME and back in.  The line goes away once it works.  GNOME's Extensions app lists what VPinFE added as **VPinFE Table Focus**.
 3. If the GNOME line comes back later, press **Turn On** when it offers it.  A line saying VPinFE doesn't work with your version of GNOME yet, or that GNOME says the add-on has a problem, means the table does not get focus until that is fixed.
 4. Whatever the desktop, the "Table focus" lines in the log say what VPinFE saw and asked for.
 
@@ -267,13 +271,13 @@ Most shared videos are H.264, and a browser without it cannot play them.  The **
 1. Open **Settings > Frontend > Browser** and open the frontend once.  "Not checked yet" means the frontend has not opened since the browser changed.
 2. If the page says "Most shared videos won't play in this browser", Google Chrome is the fix.  If the page offers it, press **Use Google Chrome**, and reopen the windows.  "Using Google Chrome" appears with **Undo** for eight seconds.
 3. If Chrome is not installed, install it, and check that VPinFE will pick it.
-   - On macOS, Chrome in Applications is used before VPinFE's own browser.
+   - On macOS, Chrome in Applications is used before VPinFE's own browser.  This applies only when **Engine** on **Settings > Frontend > Browser** is **Chrome**.  Under **WebKit**, the default on a Mac, the frontend does not use Chrome and this page has no video warnings.
    - On Windows, a slim build finds Chrome in its usual folders, and a full build uses its own Chromium until you set **Browser Program** to Chrome.
    - On Linux, a Chromium from your distribution is picked before Chrome, so installing Chrome changes nothing while that Chromium is there.
    - In that case, and anywhere else the wrong browser keeps opening, set **Browser Program** to the Chrome you want.
 4. The other fix is to record this device's media as VP9, which the browser plays.  The page links to Recording.
 5. "This browser can't play video" means the browser plays neither H.264 nor VP9.  Use a different browser.
-6. "VPinFE found no browser" means there is nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.
+6. "VPinFE found no browser" means there is nothing to start.  Install Google Chrome, or set **Browser Program** to the browser you want.  A start with no browser does not quit: VPinFE keeps running without its windows, the log says no browser was found and what to do, and on a first run it gives the address to finish [Setup](Setup) at from another device.
 7. "Could not read what the browser plays" means the Manager could not get the report.  Read the log.
 
 A slim build has no browser of its own and needs Google Chrome installed.  A full build carries a Chromium that plays H.264 and not HEVC.  **Devices** shows the same state in its **Browser** column for each device.  [Installation](Installation) explains the two builds.
@@ -313,7 +317,7 @@ Only the main window makes sound.  If that window is silent too, **Mute Frontend
 ### Windows go to the wrong screen
 
 1. Open **Settings > Hardware > Displays** and press **Identify Screens**.  The numbers are the device's order, and a screen can take another number when the cabling changes.
-2. A part that says **Not connected** names a screen the device does not report now.
+2. A part that says **Not connected** names a screen the device does not report now.  VPinFE follows a screen being plugged in, switched off or docked within a few seconds, so the numbers can change while it runs.  The playfield still opens, on the main screen, when its own screen is gone.
 3. A change to the backglass takes effect after VPinFE restarts.
 4. If Visual Pinball shows its windows elsewhere, open its launcher's **Displays**.  **Different from VPinFE** and **Match VPinFE** appear when they disagree.
 5. Look at **Browser** for "Replaces what positions each window".  An option you added can do that.  Remove the option it names.  [Screens](Screens) covers assigning each window.

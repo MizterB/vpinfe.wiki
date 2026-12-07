@@ -6,7 +6,7 @@ VPinFE is the center of your virtual pinball experience: it lists your tables an
 
 - Visual Pinball 10.8.0, a recent 10.8.1 prerelease, or Visual Pinball 10.9.  Builds called 10.8.1 are nightlies, so take a current one.  VPinFE starts the Visual Pinball you already have to play a table and [Setup](Setup) asks where it is, but it does not install Visual Pinball for you.
   - Get Visual Pinball to start a table on its own first, because a table that will not start from Visual Pinball will not start from VPinFE either.
-- Google Chrome, if you take the slim build below.
+- Google Chrome, if you take the slim build below.  A Mac does not need it for the frontend, which is drawn by the WebKit that comes with macOS.
 - On Windows, a Visual Pinball install that uses the standalone directory structure.
 - Your games on the device you install VPinFE on, or on a share it can reach.  Setup asks for the folder.
 
@@ -19,13 +19,13 @@ Each release comes in two builds for every platform.  The file name says which: 
 | Slim | The smaller download.  Uses the Google Chrome already on your device.  Recommended. |
 | Full | The larger download.  Carries a Chromium of its own, for a device with no Chrome on it. |
 
-The two differ only in the browser the frontend's windows open in.  Everything else is the same.
+The two differ only in the browser the frontend's windows open in.  Everything else is the same.  On a Mac the frontend's windows are drawn by WebKit, which macOS already has, so the choice matters only if you switch **Engine** to Chrome on [Browser](Settings-Browser#engine).
 
 Most shared table videos use the H.264 format, and both Chrome and the Chromium inside the full build play it.  HEVC video does not play in either.  A device with Chrome installed can take the slim build, the smaller download.  Take the full build for a device that has no Chrome and will not get one.
 
 What the full build does depends on the system:
 
-- On Linux and macOS it uses a Chrome or Chromium it finds installed, ahead of its own.
+- On Linux, and on a Mac set to Chrome, it uses a Chrome or Chromium it finds installed, ahead of its own.
 - On Windows it uses its own Chromium until you set **Browser Program** to Chrome.
 
 **Browser Program**, on **Settings > Frontend > Browser**, shows the browser VPinFE would use until you set one.  [Browser](Settings-Browser) covers the page.
@@ -48,13 +48,13 @@ On Arch Linux and its relatives, VPinFE is in the AUR as [vpinfe](https://aur.ar
 
 ### On a Mac
 
-VPinFE for Mac is signed and notarized, so it opens like any other app.  Drag it to Applications, open it from there and it starts, with no Open Anyway steps.  Open it from Applications rather than from the disk image, because that is the copy it can update.  The release notes say so when a release carries Mac builds that are not signed.  Those still need **Open Anyway** under System Settings > Privacy & Security, and until you allow one macOS holds the first start for about a minute.
+VPinFE for Mac is signed and notarized, so it opens like any other app.  Drag it to Applications, open it from there and it starts.  Open it from Applications rather than from the disk image, because that is the copy it can update.
 
 If another VPinFE is already running, close it first.  A second copy quietly exits, so it can look as if nothing happened.  If it still does not start, [Getting Help](Getting-Help) covers what to send.
 
 On Linux, if the shell says permission denied, the unzip dropped the executable bit.  Run `chmod +x vpinfe` in the folder and start it again.
 
-To run VPinFE without the frontend's windows, start it with `--headless`.  It runs the Manager and its services only, which suits a device that looks after the library or one you reach from another device.  The **Power** menu in the Manager offers **Open the Frontend** while the windows are closed, and **Close the Frontend** and **Restart the Frontend** while they are open, so the windows can still be opened when you want them.  [Shutdown and Reboot](Shutdown-and-Reboot) covers the menu and [Command Line Options](Command-Line-Options) the option.
+To run VPinFE without the frontend's windows, start it with `--headless`.  It runs the Manager and its services only, which suits a device that looks after the library or one you reach from another device.  The **Power** menu in the Manager offers **Open the Frontend** while the windows are closed, and **Close the Frontend** and **Restart the Frontend** while they are open, so the windows can still be opened when you want them.  To have a device start this way every time, choose **Open the Manager** or **Run in the Background** for **When VPinFE Starts** on [This Device](Settings-This-Device#startup).  [Shutdown and Reboot](Shutdown-and-Reboot) covers the menu and [Command Line Options](Command-Line-Options) the option.
 
 VPinFE has no start-at-boot switch of its own.  A device that should start when the power comes on starts it from the system's startup applications, pointing at `vpinfe` on Linux or `vpinfe.bat` on Windows.
 
@@ -91,7 +91,7 @@ That is also the way to try VPinFE without touching your real settings: start it
 
 ## If videos will not play
 
-Open **Settings > Frontend > Browser** to see what the browser VPinFE uses can play.  **Browser Program** on that page names the browser.  If it cannot play H.264, install Google Chrome and press **Use Google Chrome**, or set **Browser Program** to the browser you want.  [Troubleshooting](Troubleshooting) has the other fixes.
+Open **Settings > Frontend > Browser** to see what the browser VPinFE uses can play.  **Browser Program** on that page names the browser.  A Mac drawing the frontend with WebKit, the default, has no **Browser Program**: that section is there only when **Engine** is **Chrome**.  If it cannot play H.264, install Google Chrome and press **Use Google Chrome**, or set **Browser Program** to the browser you want.  [Troubleshooting](Troubleshooting) has the other fixes.
 
 ![Settings > Frontend > Browser showing Plays and Doesn't play](images/installation-browser-page.png)
 
@@ -104,5 +104,5 @@ To move to a new device, unpack the release there, then bring your settings acro
 - The Manager is not at the address you expected.  Read the line the terminal printed when VPinFE started.
 - Another device cannot open the Manager.  Check the firewall on the VPinFE device for port 8001, and that **Reachable From** under **Settings > VPinFE > Network** is not This Device Only.
 - On Windows the frontend's windows lose focus.  Start it from `vpinfe.bat`, not from the program directly.
-- macOS refuses to open it.  A signed release opens without a prompt, so check the release notes for a note that its Mac builds are unsigned.  If they are, press **Open Anyway** under System Settings > Privacy & Security, as [On a Mac](#on-a-mac) describes.
+- macOS refuses to open it.  The app is signed and notarized, so it opens without a prompt.  Open it from Applications and not from the disk image, and close any other VPinFE that is running, as [On a Mac](#on-a-mac) describes.
 - The frontend opens with no picture or no video.  See "If videos will not play" above.

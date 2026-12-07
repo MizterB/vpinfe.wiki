@@ -74,7 +74,7 @@ Medieval Madness (Williams 1997)/
 
 - _Files named for a table_ go with that table: the backglass, settings, script and point of view above each follow the `.vpx` they sit beside.  A backglass, settings file or script named for the game folder serves any table in it that has none of its own.
 - _Media_ is looked for in `medias/` first and then in the game folder itself.  A file named for a table is used for that table.  It beats one named for the game, which beats the plain `wheel.png`.  [Filling Media](Filling-Media) covers filling it in.
-- _ROMs, sounds and packs_ live inside the game, and `altsound/`, `pupvideos/`, `music/` and a `serum/` or `vni/` folder are recognized by their names.
+- _ROMs, sounds and packs_ live inside the game, and `altsound/`, `pupvideos/`, `music/` and a `serum/` or `vni/` folder are recognized by their names.  A DMD folder sits beside the table and ends `.UltraDMD` or `.FlexDMD`.
 - _Hidden tables._  A table you hide stays on disk and is left out of the frontend.  Hide the original when a patched variant is built from it and you only want the variant offered.
 
 ## The .info file

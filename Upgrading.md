@@ -49,6 +49,7 @@ A collection that lists a game holding several tables uses the table named as th
 - Add-on folders such as `PUPVideos` are recognized whatever their capitalization.  A game that had one may now report a PUP-Pack.
 - A game's export is one table, the default, with its companions and notes.  Readme files are imported and travel with the game.
 - A media refresh leaves a file of yours alone.
+- A release id from the earlier line moves onto its table when the game is upgraded, so media downloads for a table that had one.
 - A script that starts VPinFE can name a game folder with `--game`, and `--table` still works.  [Command Line Options](Command-Line-Options) lists them.
 - The log is quieter at its default level.  [Logs](Logs) shows what is there.
 

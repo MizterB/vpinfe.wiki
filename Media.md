@@ -59,6 +59,8 @@ A file in another format, such as a TGA picture, an MKV video or a WAV sound, is
 | **Table Audio** | The game's own sound | Sound | A theme that plays it while the game is selected |
 | **Launch Audio** | A sound for the moment a table starts | Sound | A theme that plays it when a table launches |
 
+A **DMD** or **DMD Video** file is named for the score view, as `(ScoreView) Table Name.png`, the name Visual Pinball's own frontend uses for that screen.  A file named `(DMD)` shows too, and a new score view file for the same table replaces it.
+
 The playfield, backglass, score view and topper screens are VPinFE's own, and [Screens](Screens) says how to put each on a physical screen.  A theme chooses what else to use, so a kind marked "a theme that asks for it" shows only in a theme that does.  That goes for **Cab**, **Flyer**, **Instruction Card**, **Loading Video**, **Table Audio** and **Launch Audio**, so look at the theme you use.  What a real DMD panel does with the **Real DMD** files is not confirmed either.  The **Cab** picture is read as a picture of the cabinet, and nothing says more than that.
 
 Switch off the kinds you do not want under **Kinds** on **Settings > Library > Media**.  A kind that is off is no longer shown or counted, and its files stay where they are.

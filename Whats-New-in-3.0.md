@@ -30,6 +30,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Details.  A game takes its details from the spreadsheet, you can type your own over any of them, and one click returns a field to the spreadsheet's.  [Games](Games)
 - Releases.  Say which release of a game a table is, and see which tables have a newer version on the spreadsheet.  [Tables](Tables)
 - What a script uses.  The Tables page shows which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
+- Visual Pinball 10.9 profiles.  Choose a profile, make a table's own profile file, or delete it, and a mobile device reads the one it is set to.  [Tables](Tables)
 - Layered launcher settings.  A launcher's settings can apply to all tables, one game or one table, and the Manager shows which layer each value comes from.  [Tables](Tables)
 - Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it.  [Tables](Tables)
 - Patches.  Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder and writes the result as a new table beside it.  [Release Notes](Release-Notes)
@@ -51,8 +52,9 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Laid out like the machine.  A game's media shows as tiles from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
 - Filling the gaps.  Gaps fill from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling Media](Filling-Media)
 - Wheels and logos.  Choose a wheel set, the images the frontend's list of games is made of, or show logos in their place, and keep a folder of manufacturer logos.  [Library Settings](Settings-Library)
-- Supporting files.  The backglass, settings, script, point of view and score view layout a table needs are listed, with what is missing or left over.  [Assets](Assets)
+- Supporting files.  The backglass, settings, script, point of view, score view layout and the DMD folder a table needs are listed, with what is missing or left over.  [Assets](Assets)
 - Editing in the Manager.  A table's INI, script, point of view or score view layout can be edited there, with a copy kept in Backups each time you save.  [Assets](Assets)
+- Pictures.  The pictures taken during play have a page of their own where you can open, download, keep or delete them, and clear out old ones automatically.  [Pictures](Pictures)
 - A file is kept before another replaces it.  A new file for a slot, from a drop, an import or a download, leaves the old one in Backups.  [Media](Media)
 
 ## Collections and tags

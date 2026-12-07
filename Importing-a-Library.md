@@ -135,10 +135,12 @@ It is a to-do list, in the order you would work down it.
   - **Not Imported** lists games that failed, with the reason, **See the Log**, and **Try These Again**, which starts a second import with just those games selected.
   - **Need a ROM** lists tables whose ROM is not there, with **Add the ROM**.
   - **Not Matched to VPS** has **Match**, and **Nothing for the Wheel** has **Add a Wheel**.
+  - **More Than One DMD Folder Fits** and **Music May Not Play** list tables whose script names folders the import could not settle, each with **Open**.
   - Each link opens that game at the right place.  When you fix one, its row keeps a mark (**Added** or **Matched**) and moves down, so the list shortens without losing your place.
 - **Good to Know**:
   - **Already in VPinFE, Left Alone** has **Open** and **Add What These Are Missing**.
   - **DMD Positioned on Its Own** lists games whose DMD is in a place of its own, with **Displays**.
+  - **DMD Folder Not Found** lists tables whose script names a DMD folder that is not there, with **Open**.
 - **Files Not Imported** lists hardware setup files the import found beside your library and did not import, such as `ScreenRes.txt`, `DmdDevice.ini`, `B2SServer` and `DirectOutput`.  The ones that have a place in VPinFE link to **Displays**.
 - **Imported** shows tiles for what was imported, and **Show All {count} in Tables** lists every game it made.
 

@@ -43,6 +43,7 @@ The settings are in six groups.
 
 ### Exit
 
+- **When the Frontend Quits** is **Quit VPinFE** or **Keep VPinFE Running**.  **Quit VPinFE** is the default, and it ends VPinFE, so the Manager goes with it and VPinFE has to be started again.  **Keep VPinFE Running** closes only the frontend's screens.  The Manager keeps working and can open the frontend again.  It takes effect at once.  On a device that starts without the frontend, with **Run in the Background** or **Open the Manager** under [This Device](Settings-This-Device#startup), VPinFE keeps running whatever this says, and the page says so.  VPinOS always quits.
 - **Ask Before Quitting or Powering Off** asks before it quits VPinFE or powers off this device.  Closing the frontend never asks.  It is off by default.
 - **Hide Quit from the Main Menu** removes **Quit** from the main menu.  It is off by default.
 
@@ -68,11 +69,9 @@ These settings shape the moment between choosing a table and seeing it.
   - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.
   - **When the Table Has No Loading Video** is what a table without one shows instead.  The default is **The Table's Loading Image**.  A table with neither shows its playfield picture, and then the spinner.  The page says which on the line under the setting.
   - A theme can draw its own loading screen.  The page then says so, and these settings do not apply to it.
-  - On Windows the loading screen shows only with **Experimental Table Focus** on.
 - **When the Loading Video Ends** is **Stop on the Last Frame** or **Repeat**.  The default is **Stop on the Last Frame**.
 - **Launch Audio** chooses what you hear while a table starts: **The Table's Launch Audio**, **The Theme's Launch Audio**, **A Sound You Choose**, **Off** or **Silence**.  The default is **The Table's Launch Audio**.  It reads **Off while Mute Frontend Audio is on** when that switch is on.
   - **When the Table Has No Launch Audio** is what a table without one plays.  The default is **Silence**.
-- **Experimental Table Focus** hands a table the keyboard when it starts, so it does not start paused behind another window.  It is off by default, and it takes effect at the next launch.  It works on Windows, macOS, X11, Sway, Hyprland, KDE Plasma and GNOME, and [Troubleshooting](Troubleshooting) covers the one-time step GNOME needs.
 
 ## Themes
 

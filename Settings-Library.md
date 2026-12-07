@@ -103,7 +103,7 @@ The switches fall into three groups, by where the files show.  The table itself 
 | Where it shows | Switches |
 |---|---|
 | A row on [Assets](Assets), found by the table's name | **Backglass**, **B2S Pro Backglass**, **Table INI**, **Table Script**, **Score View Layout**, **Point of View**, **Nixie Layout** |
-| A row on [Assets](Assets) for the folder as a whole | **PUP Pack**, **Serum Color**, **VNI/PAL Color**, **AltSound**, **Music** |
+| A row on [Assets](Assets) for the folder as a whole | **PUP Pack**, **Serum Color**, **VNI/PAL Color**, **AltSound**, **Music**, **DMD Folder** |
 | A column on [Games](Games) and in a game's own panel | **ROM**, **Table Patch**, **Author's Notes**, **Metadata**, **Media** |
 
 With a kind off, it leaves:
@@ -141,7 +141,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ## Automatic
 
-**Automatic** is what VPinFE does without being asked.  One is a schedule and four are switches, and none of them removes a game.  Most libraries leave them as they are.
+**Automatic** is what VPinFE does without being asked.  Three are choices and four are switches, and none of them removes a game.  Most libraries leave them as they are.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -150,6 +150,8 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 | **Update Game Details** | off | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. |
 | **Download Media for New Games** | on | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file.  Never replaces your media. |
 | **Update Downloaded Media** | on | Once a day, replaces media VPinFE downloaded when VPinMediaDB has a newer version.  Never touches media you added or changed. |
+| **Delete Pictures Older Than** | **Never** | Once a day, deletes the pictures you took that are older than this: **1 Month**, **3 Months**, **6 Months** or **1 Year**.  Never deletes a kept picture. |
+| **Pictures Kept per Game** | **All** | Once a day, deletes a game's oldest pictures beyond this many: **1**, **3**, **5** or **10**.  A kept picture does not count toward the limit. |
 
 ### Reading the library
 
@@ -166,6 +168,10 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
   - It runs as a media fill that you can follow under [Jobs](Jobs).
   - Turn it off if you curate your own media, or want nothing downloaded without you asking.  For games already here, use **Download Missing Media…** on [Media](Media).
 - **Update Downloaded Media** compares, once a day, the media VPinFE downloaded with what VPinMediaDB now holds, and replaces what has changed.  "Media you added or changed is never touched."  Turn it off if you want a picture you were happy with to stay as it is.
+
+### Pictures
+
+The two pictures settings are off to begin with.  They run when VPinFE starts and then once a day, and show in [Jobs](Jobs) as **Delete Old Pictures** only when they deleted something.  [Pictures](Pictures) says what a kept picture is.
 
 ### Game details
 

@@ -29,6 +29,8 @@ The icon at the foot of the left menu has the tooltip "Power".  Its menu is head
 - **Quit VPinFE** closes VPinFE, and it has to be started again manually.
 - **Reboot** and **Power off**, under a rule and in red, act on the whole device.  **Power off** needs switching on again manually.
 
+Closing the frontend from its own screen, with **Quit** in the Main Menu or the **Quit** keys, does what **When the Frontend Quits** says under **Settings > Frontend > Behaviors**.  It is **Quit VPinFE** by default, and with **Keep VPinFE Running** only the screens close and the Manager stays up.
+
 The Manager asks first before all of these except restarting the Frontend, with a question that names the entry and the device and a **Cancel**.  If you have the page open on another device, every other window shows a notice that the device is going, so nobody is left clicking at a dead page.  The icon is missing if the install can do none of these.
 
 [The Manager](The-Manager) describes the rest of the left menu.

@@ -60,6 +60,7 @@ What **Detail** says depends on the outcome.  A running job shows the step it is
 | Send to device | Sending games to a mobile device, in [Playing on a Mobile Device](Playing-on-a-Mobile-Device) | How many games were sent, and to which device |
 | Move backups | Moving your backups to another folder, from [Backing Up and Moving](Backing-Up-and-Moving) | How many backups moved, how many are left in the old folder and how many failed |
 | Tool download | Downloading a tool that VPinFE uses, such as FFmpeg | The version |
+| Delete Old Pictures | Clearing out pictures by the limits under **Settings > Library > Automatic**.  It shows only when it deleted something.  [Pictures](Pictures) covers them. | How many were deleted |
 | Marks | Putting ratings, tags and other marks on a selection of games | How many were written and how many were not |
 | DOF config | Downloading the DOF config from the DOF Config Tool when you press **Check Now**.  A scheduled check runs without a job.  [DOF and Real DMD](DOF-and-Real-DMD) covers it. | Whether the file was updated or was already up to date |
 

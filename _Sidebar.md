@@ -33,6 +33,7 @@
 - [Tables](Tables)
 - [Media](Media)
 - [Assets](Assets)
+- [Pictures](Pictures)
 - [Collections](Collections)
 - [Tags](Tags)
 - [Discovery](Discovery)

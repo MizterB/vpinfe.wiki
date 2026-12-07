@@ -133,8 +133,8 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Ask Where a New Game Goes** | `updates.ask_where_new_games_go` | `true` | On, adding a game asks which folder it goes to. Off, it goes to the folder marked for them. |
-| **New Games Folder** | `updates.new_games_location` | empty | One of the library's folders. |
+| **Ask Where a New Game Goes** | `automatic.ask_where_new_games_go` | `true` | On, adding a game asks which folder it goes to. Off, it goes to the folder marked for them. |
+| **New Games Folder** | `automatic.new_games_location` | empty | One of the library's folders. |
 | **Manufacturer Logos Folder** | `media.manufacturer_logos_dir` | empty | Put one image per manufacturer here, named for the manufacturer. |
 
 ### Library > Media
@@ -153,11 +153,13 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Reload from Disk** | `updates.refresh_minutes` | `0` | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own. Slow over a network share. Choices: `0` (Never), `60` (Hourly), `360` (Every 6 Hours), `1440` (Daily). |
-| **Match New Games** | `updates.match_new_games` | `true` | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
-| **Update Game Details** | `updates.update_game_details` | `false` | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. Your own edits stay. |
-| **Download Media for New Games** | `updates.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file. Never replaces your media. |
-| **Update Downloaded Media** | `updates.update_downloaded_media` | `true` | Once a day, replaces media from VPinMediaDB when it has a newer version. Never touches your own media. |
+| **Reload from Disk** | `automatic.refresh_minutes` | `0` | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own. Slow over a network share. Choices: `0` (Never), `60` (Hourly), `360` (Every 6 Hours), `1440` (Daily). |
+| **Match New Games** | `automatic.match_new_games` | `true` | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
+| **Update Game Details** | `automatic.update_game_details` | `false` | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. Your own edits stay. |
+| **Download Media for New Games** | `automatic.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file. Never replaces your media. |
+| **Update Downloaded Media** | `automatic.update_downloaded_media` | `true` | Once a day, replaces media from VPinMediaDB when it has a newer version. Never touches your own media. |
+| **Delete Pictures Older Than** | `automatic.delete_pictures_older_than` | `0` | Once a day, deletes pictures older than this. Kept pictures stay. Choices: `0` (Never), `30` (1 Month), `90` (3 Months), `180` (6 Months), `365` (1 Year). |
+| **Pictures Kept per Game** | `automatic.pictures_kept_per_game` | `0` | Once a day, deletes a game's oldest pictures beyond this many. Kept ones stay. Choices: `0` (All), `1`, `3`, `5`, `10`. |
 
 ### Library > Discovery
 
@@ -165,8 +167,8 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 |---|---|---|---|
 | **Shelf Order** | `manager.discovery_shelf_order` | empty | Top to bottom order of Discovery's Home shelves. Set on the Discovery page. |
 | **Shelves to Hide** | `manager.hidden_discovery_shelves` | empty | Shelves Discovery's Home leaves out. Set on the Discovery page. |
-| **Virtual Pinball Spreadsheet** | `updates.download_spreadsheet` | `daily` | Downloads the latest copy on this schedule. Matching, game details and new VPS releases all read it. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
-| **Show Updates** | `updates.show_updates` | `true` | Shows the menu number, the Updates shelf and the notices on a game. |
+| **Virtual Pinball Spreadsheet** | `automatic.download_spreadsheet` | `daily` | Downloads the latest copy on this schedule. Matching, game details and new VPS releases all read it. Choices: `never` (Never), `daily` (Daily), `weekly` (Weekly), `monthly` (Monthly). |
+| **Show Updates** | `automatic.show_updates` | `true` | Shows the menu number, the Updates shelf and the notices on a game. |
 
 ## Frontend
 
@@ -191,6 +193,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Open On** | `behavior.startup_collection` | empty |  |
 | **Select the Last Table Played** | `behavior.restore_last_table` | `true` |  |
 | **Splash Screen** | `behavior.splashscreen` | `false` | The VPinFE intro, played while the theme loads. |
+| **When the Frontend Quits** | `behavior.on_frontend_quit` | `quit` | Choices: `quit` (Quit VPinFE), `keep` (Keep VPinFE Running). |
 | **Ask Before Quitting or Powering Off** | `behavior.confirm` | `false` | Closing the frontend never asks. |
 | **Hide Quit from the Main Menu** | `behavior.hide_quit_button` | `false` |  |
 | **Mute Frontend Audio** | `behavior.mute_audio` | `false` | Tables still play their own sound. |
@@ -205,7 +208,6 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **When the Loading Video Ends** | `behavior.loading_screen_ends` | `stop` | Choices: `stop` (Stop on the Last Frame), `repeat` (Repeat). |
 | **Launch Audio** | `behavior.launch_audio` | `table` | Choices: `table` (The Table's Launch Audio), `theme` (The Theme's Launch Audio), `mine` (A Sound You Choose), `off` (Off). |
 | **Launch Audio** | `behavior.launch_audio_fallback` | `silence` | Choices: `table` (The Table's Launch Audio), `theme` (The Theme's Launch Audio), `mine` (A Sound You Choose), `silence` (Silence). |
-| **Experimental Table Focus** | `behavior.experimental_table_focus` | `false` |  |
 
 ### Frontend > Themes
 
@@ -228,10 +230,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
+| **Engine** | `browser.engine` | `webkit` | WebKit is the recommended engine for macOS. Choices: `webkit` (WebKit), `chromium` (Chrome). |
 | **Browser Program** | `chromium.path` | empty | The browser the frontend's windows open in. |
 | **Default Options** | `chromium.defaults` | `true` | Full screen, autoplay, no Chrome prompts. Off leaves only what positions a window. |
 | **Skip** | `chromium.options_exclude` | empty | Built-in options to drop, named without their value. |
-| **Additional Options** | `chromium.options` | empty | Added after the defaults. Where one sets the same option, yours is used. For example, --ozone-platform=x11. |
+| **Additional Options** | `chromium.options` | empty | Added after the defaults. Where one sets the same option, yours is used. A wrong option can stop the browser starting. For example, --ozone-platform=x11. |
 
 ## Settings no page offers
 
@@ -252,10 +255,11 @@ These are read from the configuration file, or set by a feature that draws them 
 | **Device Name** | `device.name` | empty | Defaults to its hostname. |
 | **Features** | `device.features` | `library,frontend,devices,overview` | Each one you turn on adds its pages to the Manager. |
 | **Language** | `device.language` | `auto` | What language VPinFE speaks. Your library's own words - table names and the rest - are never translated. Choices: `auto` (Auto), `en` (English). |
+| **When VPinFE Starts** | `device.start_with` | `frontend` | Choices: `frontend` (Open the Frontend), `manager` (Open the Manager), `background` (Run in the Background). |
 | **Channel** | `device.update_channel` | `stable` | Stable is for everyday use. Beta may be unstable but gets updates first. Choices: `stable` (Stable), `beta` (Beta). |
 | **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
-| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Where a game has a settings file made for mobile devices, named with the word below, that file is sent to the device instead of its own settings. |
-| **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device. Copy a table's settings file, add the word before .ini, and the device gets that copy. |
+| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Send a game's mobile settings file. A device whose Profile Name is a dot and the word below gets it as named, any other in place of its settings. |
+| **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device, added before .ini on a copy of a table's file. On VPX 10.9, a dot and this word is the Profile Name. |
 
 ## Kept by VPinFE
 

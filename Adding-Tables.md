@@ -20,6 +20,12 @@ A table dropped on a game's row joins the game as one more table, unless the gam
 
 A zip, 7z or rar is opened for you, and a folder is read in place.  What is inside is sorted by what it is, from the table and its backglass to a ROM, a PinUP pack and media.  Each goes where VPinFE keeps that kind of thing for a game, so you never choose a folder for a ROM or a backglass.  [Assets](Assets) covers each kind.
 
+An .ini that follows a table's name keeps its profile, so `Table.cab.ini` stays the table's file for the `cab` profile on Visual Pinball X 10.9.  Any other .ini becomes the table's own settings file.
+
+A table can run a fixed script kept beside it instead of the one inside its file.  VPinFE looks for it the way the player does, so the ROM and the folders it names are read from the script the table really runs, and the script comes in with the table.  A fixed script kept in the table's `user` or `scripts` folder keeps its folder.
+
+The same script names the DMD, music and PUP folders a table reads.  A folder added as a folder keeps its name, so a PUP pack lands in `pupvideos/<name>/` and music in `music/<name>/`, where PinUP Player and the script look.  Files that arrive without a folder take the name the script gives.  Where the script gives no name, or several, the files are refused with a line that says to add a folder.  A DMD folder is placed beside the table, found by its `.UltraDMD` or `.FlexDMD` ending. 
+
 ### The plan
 
 The dialog is titled by what you dropped, such as "Import from “{name}”" for one item, "Import {count} files" for several, or "Import into “{name}”" when a game is the target.  Under it is a row for each thing found:
@@ -29,6 +35,8 @@ The dialog is titled by what you dropped, such as "Import from “{name}”" for
 - Its size.
 
 Clear the check on a row to leave that file out.  A line over the buttons counts what is left, "{wanted} of {count} will be imported".  **Import** starts it, and stays gray while no row is checked.
+
+A bundle's `pinmame` folder holds more than ROMs: the scores in `nvram`, the settings in `cfg`, `alias.txt` and what is in `memmaps` and `gamedefs`.  Each is a row of kind **PinMAME File**, placed at the same path in the game's folder, beside `pinmame/roms`, where PinMAME reads it.  One that would replace a file the game already has starts unchecked and reads "replaces the current one, backup kept".  Checking it keeps the old file in [Backups](Backups) before the new one is written, and nothing is replaced if Backups cannot take the copy.
 
 ![the import dialog for a dropped zip, with the folder name field and a row for each file](images/adding-import-plan.png)
 
@@ -40,7 +48,7 @@ When a game already has a table kept in its folder and you bring it another, the
 
 With **Replace** chosen the dialog is titled "Replace {old} with {new}?".  A game with more than one table has **Replace** to pick which.  Two cards read **Replace** and **With**, and under them is **Carry over to {new}**, a check for each file the old table has under its own name:
 
-- **Table INI**, **Backglass**, **B2S Pro Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table.  **Use Instead** starts with only **Backglass**, **B2S Pro Backglass**, **Score View Layout** and **Nixie Layout** checked.
+- **Table INI**, **Backglass**, **B2S Pro Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table, with a table's profile files beside its **Table INI**.  **Use Instead** starts with only **Backglass**, **B2S Pro Backglass**, **Score View Layout** and **Nixie Layout** checked.
 - A kind the new file brings of its own starts unchecked and says "{new} brings its own".
 - Anything not carried goes to [Backups](Backups) with the old table, and the line under the checks says so.
 

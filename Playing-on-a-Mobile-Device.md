@@ -49,7 +49,9 @@ So a plain **Send** leaves the device's settings alone.  A view you tuned on the
 
 Choose **Send with Settings** to send the settings file Visual Pinball would read at home.  It replaces the device's copy.
 
-A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device as the game's settings, whichever button you chose, and the confirm tells you how many of the games do this.
+A game can carry a settings file made for mobile devices.  Copy its settings file in the game's folder and put the **Mobile INI Word** before `.ini`, such as `Attack from Mars.mobile.ini`.  Where that file exists and **Send Mobile Settings** is on, it goes to the device whichever button you chose, and the confirm tells you how many of the games do this.
+
+On Visual Pinball X 10.9 a device reads a profile, which is a settings file named for the table and a dot and the profile's name, such as `Attack from Mars.mobile.ini`, read ahead of the table's own settings.  When the device's **Profile Name** is a dot and the **Mobile INI Word**, the file goes across as that profile and the device's own settings stay as they are, and the confirm says "This game's mobile settings file goes across as the profile the device reads".  On a device that reads another profile, or none, the file replaces the device's settings, as it always did, and the confirm says "This device reads {device}, not {word}, so mobile files replace its settings".  A device's panel on [Devices](Devices) shows which profile it reads.
 
 ## What it holds
 
@@ -62,7 +64,7 @@ If the device is not answering, the list says "Not listed until it answers".
 Under **Carrying**, the device's panel has **Sending**, with the note "Shared by every mobile device".  What you set applies to all of them.
 
 - **Send Mobile Settings** is the switch above.  It is off at first.
-- **Mobile INI Word** is the word that marks a copy made for mobile devices, "mobile" at first.  The field shows the file it picks, such as "Example: Attack from Mars.mobile.ini".  Without a word, no mobile settings file is sent.
+- **Mobile INI Word** is the word that marks a copy made for mobile devices, "mobile" at first.  The field shows the file it picks, such as "Example: Attack from Mars.mobile.ini".  On Visual Pinball X 10.9 a dot and this word is the **Profile Name** the device reads.  Without a word, no mobile settings file is sent.
 - **Chunk Size** is the size, in bytes, of the pieces a file travels in, 1,048,576 at first.  Lower it if sends fail partway on a weak connection.
 
 ## When a send fails

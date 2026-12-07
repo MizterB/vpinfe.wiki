@@ -22,16 +22,17 @@ A **Point of View** is ignored for a table that has its own **Table INI**, even 
 
 Whether Visual Pinball reads a **Nixie Layout** named for the folder is not confirmed.  VPinFE treats it as it treats a Point of View, so a Nixie Layout shows as unused there.
 
-The other four belong to the folder as a whole and have no name to match, so a row for one of them is the folder, and its **Path** is the folder's name.
+The other five belong to the folder as a whole and have no name to match, so a row for one of them is the folder, and its **Path** is the folder's name.
 
 | Kind | What it is | Where it lives | Files | Used by |
 |---|---|---|---|---|
 | **PUP Pack** | PinUP Player screens and videos for the table | The `pupvideos` folder, with one folder inside for each pack | Folders | PinUP Player |
 | **Alt Color** | Colorized DMD files for a table that runs a ROM, in two forms that **Settings > Library > Assets** lists as **Serum Color** and **VNI/PAL Color** | The `serum` or the `vni` folder | `.crz` or `.cromc` for Serum Color, and `.vni`, `.pal` or `.pac` for VNI/PAL Color | The emulator that runs the ROM |
+| **DMD Folder** | The FlexDMD or UltraDMD content a table's script reads | Beside the table, named as the script names it, usually ending `.UltraDMD` or `.FlexDMD` | Folders | The DMD the table runs |
 | **AltSound** | Replacement sounds for a table that runs a ROM | The `altsound` folder, or `pinmame/altsound` | A folder of sound packs | The emulator that runs the ROM |
 | **Music** | The music files | The `music` folder | Folders and sound files | Whatever plays them for the table, since VPinFE only lists the folder |
 
-Folder kinds can be added, replaced and removed.  The text files that open in the editor are a **Table INI**, a **Table Script**, a **Point of View**, a **Score View Layout** and a **Nixie Layout**.
+Folder kinds can be added, replaced and removed.  A **PUP Pack** or **Music** added as a folder keeps it, as `pupvideos/<name>` or `music/<name>`.  Files that arrive without a folder take the name the table's script gives, and are refused where it gives none or several.  The text files that open in the editor are a **Table INI**, a **Table Script**, a **Point of View**, a **Score View Layout** and a **Nixie Layout**.
 
 A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.
 
@@ -49,7 +50,7 @@ Supporting files of other kinds, such as a table patch or the author's notes, be
 | **Metadata** | The file VPinFE keeps in each game folder, with the match, your rating, tags and play history | `.info` | It travels with the folder |
 | **Media** | The game's pictures, videos and sounds | See [Media](Media) | Listed on Media, not here |
 
-**Settings > Library > Assets** switches kinds off for a library that does not collect them, so an all-EM library does not carry rows of missing backglasses it never wanted.  It has a switch for each kind here, with **Alt Color** split into **Serum Color** and **VNI/PAL Color**.  Five more switches cover files that show as columns and in a game's own panel instead: **ROM**, **Table Patch**, **Author's Notes**, **Metadata** and **Media**.  A kind that is off is not shown or counted, and its files stay where they are.  [Library Settings](Settings-Library) covers the page.
+**Settings > Library > Assets** switches kinds off for a library that does not collect them, so an all-EM library does not carry rows of missing backglasses it never wanted.  It has a switch for each kind here, **DMD Folder** among them, with **Alt Color** split into **Serum Color** and **VNI/PAL Color**.  Five more switches cover files that show as columns and in a game's own panel instead: **ROM**, **Table Patch**, **Author's Notes**, **Metadata** and **Media**.  A kind that is off is not shown or counted, and its files stay where they are.  [Library Settings](Settings-Library) covers the page.
 
 ## Finding what is wrong
 

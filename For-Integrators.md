@@ -27,6 +27,10 @@ The reference lists every route.  These are the ones a program that works on fil
 | `POST /api/v1/games/{id}/moves/undo` | Puts a move back, once, until VPinFE restarts |
 | `GET /api/v1/uploads/{id}/picture` | A loose image in an upload session, at a smaller size when asked |
 | `GET /api/v1/media-sources/changes` | Which VPS entries an extension's online source has something new for |
+| `GET /api/v1/games/{id}/pictures`, `GET /api/v1/pictures` | The pictures taken during play, newest first, for one game or for every game.  `?q=` on the second keeps the games whose name holds it |
+| `POST /api/v1/pictures/archive`, `POST /api/v1/pictures/delete` | Several pictures as one zip, or deleted together.  A picture that cannot be deleted is named and the rest go anyway |
+| `GET /api/v1/devices/{id}/vpx` | A VPX Mobile device's `version` and `profile_name`, read from the device each time and never stored |
+| `POST /api/v1/launchers/{id}/config/profile-file`, `.../profile-file/delete` | Makes a table's profile file for a Visual Pinball 10.9 launcher, a copy of its shared settings file, or deletes it.  Needs `config:write` |
 
 A file that a write replaces is copied to Backups first.  When the backups folder cannot be written to, a media `PUT` or an import answers 409 and changes nothing.  **Backups Folder** under **Settings > VPinFE > Backups** is the setting that names the folder.
 

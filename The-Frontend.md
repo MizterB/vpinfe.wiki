@@ -21,8 +21,8 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 **Select** launches the table the wheel is sitting on.  In a collection that names a particular table it is that one, and otherwise the game's default table.  [Tables](Tables) explains which that is.  From then on:
 
-- The frontend's windows step aside while the table runs, and buttons do nothing in the frontend until it exits, so a flipper press does not move the wheel behind the game.
-- When it exits the windows return, and the wheel shows the play, how long it lasted and any new high score straight away.
+- The frontend's windows stay up behind the table while it runs, and buttons do nothing in the frontend until it exits, so a flipper press does not move the wheel behind the game.
+- When it exits the wheel is ready for your buttons at once, and shows the play, how long it lasted and any new high score straight away.
 - A game started from [The Remote](The-Remote) does the same.
 - A table that cannot start leaves the wheel where it is, and the reason is in [Logs](Logs).
 
@@ -50,11 +50,11 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 | **Player** or **Players** | Choose **Who's Up**.  It appears only when there is more than one player.  [Players and High Scores](Players-and-High-Scores) covers them |
 | **Record Media** | Records media for the game on the wheel.  It appears only where this device can record for the game, and its label says whether anything is missing |
 | Frontend Audio | Shows whether the frontend's sound is On or Off, and a press switches it |
-| **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** downloads what is missing.  Matches you picked, and media you added, stay |
+| **Build Metadata** | Matches games again and downloads media for them, with a progress log.  **Match Every Game Again** re-reads every folder name, and **Download Media** downloads what is missing.  Matches you picked, and media you added, stay as they are.  A game whose details file cannot be saved is skipped and the rest carry on.  The run ends with the games it skipped and why, which is usually a file another program has open or a folder that is read-only. |
 | **Shutdown** | Powers off this device.  [Shutdown and Reboot](Shutdown-and-Reboot) covers it |
 | **Quit** | Closes VPinFE |
 
-**Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.
+**Ask Before Quitting or Powering Off** asks first before **Quit** or **Shutdown**, and **Hide Quit from the Main Menu** takes **Quit** off the list.  Both are on **Behaviors**.  **When the Frontend Quits** is there too: **Keep VPinFE Running** closes only the screens and leaves the Manager up to open them again.
 
 Beside the menu there are three QR codes, set well apart so a scan cannot catch its neighbour.
 

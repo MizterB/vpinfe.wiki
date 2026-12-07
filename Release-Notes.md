@@ -4,7 +4,7 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 
 | You want to... | Go to |
 |---|---|
-| See what is new in the latest beta | [New in beta.4](#new-in-beta4) |
+| See what is new in the latest beta | [New in beta.6](#new-in-beta6) |
 | Read a short overview of 3.0 | [Summary](#summary) |
 | Prepare to move from an older version | [Before you upgrade](#before-you-upgrade) |
 | See everything 3.0 adds | [What's New](#whats-new) |
@@ -13,6 +13,76 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 | Build a theme or use the API | [For theme and API authors](#for-theme-and-api-authors-3) |
 
 ## 3.0 (not yet released)
+
+### New in beta.6
+
+#### Highlights
+- **Manager** - Visual Pinball 10.9 table profiles: Table Settings shows a table's Profile and File, and Create Profile File and Delete Profile File manage the table's own.
+- **Manager** - Keep, download or delete a game's pictures, and have old ones cleared out for you.
+- **Manager** - Tables that name DMD, music or PUP folders in their script get them: VPinFE reads the script, carries it on import, and adds the folders.  (#134)
+- **Core** - Choose what VPinFE does at start and when the frontend quits, including running in the background.  (#139)
+- **Core** - Mac: the frontend is drawn by the WebKit that comes with macOS, so a table starts and closes without the screen switching Spaces.  Settings > Frontend > Browser has an Engine row to go back to Chrome.  (#138)
+
+#### New
+- **Manager** - A game's panel has a Pictures section, and Library > Pictures lists every game's pictures.
+- **Manager** - Settings > Library > Automatic can delete pictures after a month to a year, and keep the last few per game.  Both are off.
+- **Manager** - The Overview says "N pictures from this play" and opens that game's Pictures.
+- **Manager** - Add a DMD folder to a table from its panel.
+- **Manager** - A table bundle's PinMAME data files are placed where PinMAME reads them, and replacing one keeps a copy in Backups.
+- **Manager** - An import's report lists the DMD and music folders it could not settle under Needs Review.
+- **Manager** - On a Mac, Settings > Frontend > Browser has an Engine row, WebKit or Chrome, and asks before switching if you have set your own game pad buttons.
+
+#### Improved
+- **Manager** - A PUP pack or music added as a folder keeps its folder, so it plays.
+- **Manager** - New score view pictures and videos are named (ScoreView), as Visual Pinball's own frontend names that screen.  Files named (DMD) still show.
+- **Manager** - Rebuilding metadata skips a table whose .info can't be saved, carries on, and lists it at the end.  (#142)
+- **Manager** - Sending to a mobile device on Visual Pinball 10.9 uses the profile the device is set to.  (#144)
+- **Manager** - A mobile device's page shows its Visual Pinball version and Profile Name, and the send confirmation says when it reads a different profile.  (#144)
+- **Core** - On Windows and Linux, starting VPinFE again opens the running copy instead of a second one.
+- **Core** - Mac: VPinFE reads game pads itself, so every button after the standard 17 can be mapped, the Input page hears a pad with no frontend window open, and Take Picture and Back answer from a pad during play.
+- **Manager** - The Input page warns when Take Picture is on a key the table also pauses on.
+
+#### Fixed
+- **Core** - Mac: Take Picture works with two screens, and a picture is kept even if the table closes during the grab.
+- **Manager** - New pictures appear in Library > Pictures and a game's Pictures section without a page refresh.
+- **Core** - A 2.x library's release ids move onto their tables, so media downloads for them.  (#141)
+- **Manager** - A launcher whose Settings File is a folder is refused with a message, and Create Settings File repairs it.
+- **Core** - VPinFE follows screens being docked and undocked, on every system, with no restart.
+- **Core** - The playfield always opens: if its screen is gone, it opens on the main one.
+- **Core** - Linux: Record Media works when VPinFE starts beside Hyprland, as on VPinOS.
+- **Core** - With no Chrome installed, first run Setup says so and keeps running.  (#140)
+- **Core** - The debug log no longer fills with "No value for" lines.  (#147)
+- **Core** - Windows: a file on another drive is refused cleanly instead of failing the request.
+- **Core** - A new install no longer answers every API request with an error.
+
+#### For theme and API authors
+- **Extensions** - A game's description carries `discovered_vps_id`, and list columns can use the key `vps_base`.
+- **Extensions** - `ctx.games.script_reads_of` answers a table's ROM, names and folders from its script alone.
+- **Core** - The table API's `flexdmd.declared` lists the DMD names a script gives.
+- **Core** - New API for a game's pictures, `GET /pictures`, `POST /pictures/archive` and `/pictures/delete`.
+- **Core** - New `GET /api/v1/devices/{id}/vpx` returns a mobile device's version and Profile Name, and the send plan reports how the device's profile compares to yours.
+- **Core** - New `POST /api/v1/launchers/{id}/config/profile-file` and `.../profile-file/delete`.
+
+### New in beta.5
+
+#### Highlights
+- **Core** - A table starts playing as soon as it opens, on Windows, Mac and Linux, with no paused start and no key press from you.  Experimental Table Focus is gone, because it is always on now.  (#103)
+- **Core** - Windows: the Loading Screen and Launch Audio you choose play while a table starts, as they already do on Mac and Linux.  (#103)
+- **Core** - Windows: VPinFE's screens stay up while a table runs, so they are still there, and ready for your buttons, the moment the table closes.  (#107)
+- **Core** - Mac: a table that still starts paused is un-paused by VPinFE, with no key press from you.  (#103)
+
+#### Improved
+- **Core** - Mac: Visual Pinball's windows are set to full screen when you set up Visual Pinball, and a choice you already made is left alone.  (#114)
+- **Core** - GNOME: when the add-on that hands the table the keyboard isn't working, the Overview says so and offers the fix.  (#103)
+- **Manager** - Displays shows launchers that use other screens than VPinFE as one notice, "Visual Pinball is using other screens", with one Match VPinFE button for all of them.
+- **Manager** - Reloading a launcher's page keeps you on the section you were in, and Set on the Launcher's Page opens the right section.  (#121)
+
+#### Fixed
+- **Manager** - Choosing a Loading Screen or Launch Audio saves again, instead of saying Could not save that.  (#110)
+- **Manager** - A Generic launcher, for an app with no settings file, can be added again.  (#127)
+- **Frontend** - A notice no longer stays on your screens after a table closes.  They say "VPinFE is quitting" or "This device is rebooting" only when that is happening.  (#113)
+- **Core** - The Pinball Primer tutorial opens again for a table that came from a 2.x library.  (#109)
+- **Core** - Linux x64: the DOF library loads again on systems with an older glibc, down to 2.38.  (#111)
 
 ### New in beta.4
 

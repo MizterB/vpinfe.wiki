@@ -32,13 +32,13 @@ Pick the look of the Manager from four miniatures: **System**, which follows you
 
 Say which screen is the playfield, the backglass, the DMD and the topper.  The step shows the screens VPinFE found, and below them the DMD and where the windows go.  A cabinet shows them as the cabinet's parts, and a desk shows them as your system arranges them, each with its part.  The same controls are on **Settings > Hardware > Displays**, and [Screens](Screens) explains each part.
 
-If Visual Pinball already has a screen set differently, one question follows once you confirm the Visual Pinball program: "Change Visual Pinball's screens?".  **Match VPinFE** moves them, and **Leave as Is** keeps them.  Screens Visual Pinball has not set are filled in without asking.
+If Visual Pinball already has a screen set differently, one question follows once you confirm the Visual Pinball program: "Change Visual Pinball's screens?".  **Match VPinFE** moves them, and **Leave as Is** keeps them.  Screens Visual Pinball has not set are filled in without asking.  On a Mac, setup also puts Visual Pinball's windows on full screen, and leaves a choice you already made.
 
 ![the Which screen is which? step on a three-screen setup](images/setup-screens.png)
 
 ### Controls
 
-Click a row, then press the key or gamepad button that should do it.  Two pressed together make a chord, and keeping one down makes a hold.  This step covers moving around VPinFE.  The keys for moving around VPinFE are on **Settings > Hardware > Input**, and [Controls](Controls) has the rest.  The keys for playing a table come in a later step, and live on **Launchers** under Visual Pinball X.
+Click a row, then press the key or gamepad button that should do it.  Two pressed together make a chord, and keeping one down makes a hold.  On a Mac drawn with WebKit, the page hears a pad as soon as a button is pressed, with no frontend window open.  This step covers moving around VPinFE.  The keys for moving around VPinFE are on **Settings > Hardware > Input**, and [Controls](Controls) has the rest.  The keys for playing a table come in a later step, and live on **Launchers** under Visual Pinball X.
 
 ### Visual Pinball
 

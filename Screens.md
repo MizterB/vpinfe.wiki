@@ -80,6 +80,7 @@ Three things keep the two in step:
 - Setup sets Visual Pinball's to match, including the **Topper**.
 - When you change VPinFE's screens, each launcher that still matched moves with them.  One you set apart on purpose stays where you put it.
 - Where a launcher differs, its page says **Different from VPinFE**, names the parts, and offers **Match VPinFE**, which moves the launcher's screens to where VPinFE has them.  A part that differs is marked in the picture.  While every part matches, one line says "Same as VPinFE's screens" and where they are set.
+- Under the screens on VPinFE's own Displays page, **Visual Pinball is using other screens** names the parts that differ and the launchers that differ in that way, each linking to its Displays page.  One **Match VPinFE** moves all of them.  Launchers that differ in another way get a notice of their own.
 
 [Launchers](Launchers) covers the rest of a launcher's page.
 
@@ -116,7 +117,7 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 | Use a screen for something else | Drag it onto the part.  The one that was there swaps to where it came from. |
 | Take a topper out of use | Click its box and pick **No screen**. |
 | Put the DMD in a corner of a screen | Set **Score View** to that screen and give it a **Window Override**. |
-| Match Visual Pinball to VPinFE | Open the launcher's **Displays** and press **Match VPinFE**. |
+| Match Visual Pinball to VPinFE | Press **Match VPinFE** under **Visual Pinball is using other screens** on VPinFE's Displays page, or on the launcher's own **Displays** page. |
 
 ## When a screen is wrong
 
@@ -132,11 +133,11 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 
 - A part shows **Not connected** when it was given a screen the device no longer reports, such as a screen that is switched off.
   - Nothing is lost: turn the screen back on, or put the part on another.
-  - The playfield has screen 1 unless you say otherwise, and opens on the first screen when its own is missing.
+  - The playfield has screen 1 unless you say otherwise, and always opens: on the main screen when its own number is past the last screen.  The other windows are skipped.
+- A screen is plugged in, switched off or docked while VPinFE is running.  VPinFE follows within a few seconds, once the new set of screens has held steady, on every system.  The list under **Displays**, the names and sizes, the support report and the device list all read the same new list.
   - The other windows stay closed while their screen is missing, and [Logs](Logs) says so.
 - If the device cannot open the card, **Show Test Card** says "Could not show the test card" and gives the reason.  The card closes itself when the Manager page is closed.
 - If the device cannot show the numbers, **Identify Screens** says "Could not show the numbers on the screens" and gives the reason.
 - Setup leaves a part of Visual Pinball's screens where it was, and says why, when Visual Pinball has no name for that screen yet or the playfield has no screen to hold a part.
-- On Windows, VPinFE minimizes its windows when a table starts so that Visual Pinball gets the foreground, and shows them again when the table ends.
 - Setup warns "Videos need FFmpeg, which was not found" when a DMD panel is on and FFmpeg is missing.
 - On Wayland, VPinFE only adds to a Sway or Hyprland config you already have, and says "None found" when there is none.  If you set a window to a screen the desktop does not report, the page says so and leaves your existing rules alone.
