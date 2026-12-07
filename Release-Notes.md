@@ -20,17 +20,18 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 - **Manager** - Visual Pinball 10.9 table profiles: Table Settings shows a table's Profile and File, and Create Profile File and Delete Profile File manage the table's own.
 - **Manager** - Keep, download or delete a game's pictures, and have old ones cleared out for you.
 - **Manager** - Tables that name DMD, music or PUP folders in their script get them: VPinFE reads the script, carries it on import, and adds the folders.  (#134)
+- **Frontend** - On a Mac, full screen is clean when a table starts and closes: the frontend now uses the WebKit that comes with macOS.  (#138)
 - **Core** - Choose what VPinFE does at start and when the frontend quits, including running in the background.  (#139)
-- **Core** - Mac: the frontend is drawn by the WebKit that comes with macOS, so a table starts and closes without the screen switching Spaces.  Settings > Frontend > Browser has an Engine row to go back to Chrome.  (#138)
 
 #### New
+- **Core** - VPinFE reads game pads itself, so every button after the standard 17 (Share, Capture and the rest) can be mapped, and the Manager hears pads with no frontend window open.  (#138)
+- **Core** - On a Mac, `[browser] engine = chromium` goes back to Chrome.
 - **Manager** - A game's panel has a Pictures section, and Library > Pictures lists every game's pictures.
 - **Manager** - Settings > Library > Automatic can delete pictures after a month to a year, and keep the last few per game.  Both are off.
 - **Manager** - The Overview says "N pictures from this play" and opens that game's Pictures.
 - **Manager** - Add a DMD folder to a table from its panel.
 - **Manager** - A table bundle's PinMAME data files are placed where PinMAME reads them, and replacing one keeps a copy in Backups.
 - **Manager** - An import's report lists the DMD and music folders it could not settle under Needs Review.
-- **Manager** - On a Mac, Settings > Frontend > Browser has an Engine row, WebKit or Chrome, and asks before switching if you have set your own game pad buttons.
 
 #### Improved
 - **Manager** - A PUP pack or music added as a folder keeps its folder, so it plays.
@@ -38,14 +39,15 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 - **Manager** - Rebuilding metadata skips a table whose .info can't be saved, carries on, and lists it at the end.  (#142)
 - **Manager** - Sending to a mobile device on Visual Pinball 10.9 uses the profile the device is set to.  (#144)
 - **Manager** - A mobile device's page shows its Visual Pinball version and Profile Name, and the send confirmation says when it reads a different profile.  (#144)
+- **Extensions** - Library Importer 1.1.0 imports the DMD, music and PUP folders a table's script names.  (#134)
 - **Core** - On Windows and Linux, starting VPinFE again opens the running copy instead of a second one.
-- **Core** - Mac: VPinFE reads game pads itself, so every button after the standard 17 can be mapped, the Input page hears a pad with no frontend window open, and Take Picture and Back answer from a pad during play.
-- **Manager** - The Input page warns when Take Picture is on a key the table also pauses on.
+- **Manager** - The Input page warns, live, when Take Picture is bound to a key the table also pauses on, and its Live Input line no longer moves the page.
 
 #### Fixed
 - **Core** - Mac: Take Picture works with two screens, and a picture is kept even if the table closes during the grab.
 - **Manager** - New pictures appear in Library > Pictures and a game's Pictures section without a page refresh.
 - **Core** - A 2.x library's release ids move onto their tables, so media downloads for them.  (#141)
+- **Extensions** - VPinPlay 1.0.1 sends a table's release id again, where 1.0.0 sent it empty and cleared the stored one.  It needs beta.6.  (#143)
 - **Manager** - A launcher whose Settings File is a folder is refused with a message, and Create Settings File repairs it.
 - **Core** - VPinFE follows screens being docked and undocked, on every system, with no restart.
 - **Core** - The playfield always opens: if its screen is gone, it opens on the main one.
