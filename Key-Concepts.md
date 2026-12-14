@@ -22,7 +22,7 @@ Where you see them:
 - **Tables** in the left menu lists one row for each table, so a game with two tables has two rows.  [Tables](Tables) covers it.
 - A game's panel has a block headed "Tables (2)" that lists each table, with a mark on the one the game offers.  A game with one table has the heading "Table".
 
-When a game has several tables, the frontend shows the game once and plays one of its tables, unless you set **Tables on the Wheel** to **Every Table**.  The one it plays is the **Default Table**.  VPinFE picks the newest table you added unless you keep one you prefer, and a table you hide stays on disk and is left out of the frontend.  [Tables](Tables) covers choosing, keeping and hiding, and [Several Tables of One Game](Several-Tables-of-One-Game) covers showing every table in the frontend and keeping tables as separate games.
+When a game has several tables, the frontend shows the game once and plays one of its tables, unless you set **Tables in the Frontend** to **Every Table**.  The one it plays is the **Default Table**.  VPinFE picks the newest table you added unless you keep one you prefer, and a table you hide stays on disk and is left out of the frontend.  [Tables](Tables) covers choosing, keeping and hiding, and [Several Tables of One Game](Several-Tables-of-One-Game) covers showing every table in the frontend and keeping tables as separate games.
 
 ### The game folder
 

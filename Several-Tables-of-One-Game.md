@@ -21,11 +21,11 @@ Each table can have images and videos of its own if you want them to differ.  [F
 If you want to pick the exact table in the frontend, show every table:
 
 1. Open **Settings > Frontend > Behaviors**.
-2. Under **Navigation**, set **Tables on the Wheel** to **Every Table**.
+2. Under **Navigation**, set **Tables in the Frontend** to **Every Table**.
 
 The frontend now lists each table on its own, with its own images and videos.  Set it back to **One per Game** to show each game once again.
 
-![Settings > Frontend > Behaviors, Navigation, with Tables on the Wheel set to One per Game](images/separate-games-tables-setting.png)
+![Settings > Frontend > Behaviors, Navigation, with Tables in the Frontend set to One per Game](images/separate-games-tables-setting.png)
 
 - A table you hid stays out of the frontend.
 - **Games per Page** now counts tables.

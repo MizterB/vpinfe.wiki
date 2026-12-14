@@ -34,7 +34,7 @@ The settings are in six groups.
   - **Letter, Year or Rating**: a page jump goes to the next letter, year or rating, whichever the list is sorted by.
   - **Number of Games**: a page jump moves **Games per Page** games whatever the sort.
 - **Games per Page** is how many games a **Number of Games** jump moves.  The default is 10.  Under **Every Table** it counts tables.
-- **Tables on the Wheel** is whether the frontend shows a game with several tables once, or lists each table.  The default is **One per Game**, each game once with its default table.  **Every Table** lists each table on its own, with its own media.  A theme that does not ask for VPinFE 3.0 or newer shows each game once either way, and the setting applies the next time the frontend's windows open.  [Several Tables of One Game](Several-Tables-of-One-Game) covers it.
+- **Tables in the Frontend** is whether the frontend shows a game with several tables once, or lists each table.  The default is **One per Game**, each game once with its default table.  **Every Table** lists each table on its own, with its own media.  A theme that does not ask for VPinFE 3.0 or newer shows each game once either way, and the setting applies the next time the frontend's windows open.  [Several Tables of One Game](Several-Tables-of-One-Game) covers it.
 
 ### Startup
 
