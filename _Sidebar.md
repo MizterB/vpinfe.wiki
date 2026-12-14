@@ -17,6 +17,7 @@
 ### Doing things
 
 - [Adding Tables](Adding-Tables)
+- [Several Tables of One Game](Several-Tables-of-One-Game)
 - [Filling Media](Filling-Media)
 - [Converting Media](Converting-Media)
 - [Changing Many Tables](Changing-Many-Tables)

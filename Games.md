@@ -21,6 +21,7 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 | [**Assets**](#media-and-assets) | Which supporting files each game holds | A column for each kind of supporting file |
 | **No Tables** | Games waiting for a table, such as ones added from [Discovery](Discovery) | **Table Count**, **VPS Match**, **Type**, **Manufacturer**, **Year**, filtered to a count of 0 |
 | **Unmatched** | Games with no match on VPS, so nothing is looked up for them | **VPS Match**, **Manufacturer**, **Year**, filtered to the unmatched |
+| **Duplicates** | Games matched to a VPS entry that another game of yours is matched to as well | **Table Count**, **VPS Entry**, **Manufacturer**, **Year** |
 | [**Frontend**](#frontend) | Whether the frontend offers each game, and the collections it is in | **Collections**, **Frontend**, **Community** |
 
 ### Details
@@ -28,7 +29,7 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 - **Table Count** is how many `.vpx` files the game's folder holds.
 - **VPS Match** reads **Matched** with a tick where the game has an entry on the spreadsheet, **Cleared** where you took the match off, and **Unmatched**, in amber, where it has none.
   - **How Matched** is off at first.  It reads **Auto-Matched** (from the folder name), **Matched on Import** or **Matched by You**, with **Unmatched** as its blank row.
-  - **VPS Entry** reads **Shared**, in amber, where another game of yours is matched to the same entry.
+  - **VPS Entry** reads **Shared**, in amber, where another game of yours is matched to the same entry, unless you marked the game **Not a Duplicate**.
 - **Game Rating** is your own rating, 0 to 5 stars in half-star steps.  The stars are the control, so you rate in the cell.  A click sets the whole star.  A click on the last lit star makes it a half star, and the next click makes it whole again.  The panel also writes the rating beside the stars, such as 3 1/2, and the left and right arrow keys move it half a star.
 - **Tags** and **Collections** are chips.  Drag a row from the **Game** column onto a collection to add the game to it.  [Tags](Tags) and [Collections](Collections) cover them.
 - **Type** is solid state, electro-mechanical, mechanical or an original, and **Game Themes** is what the machine is about, from the spreadsheet.
@@ -69,6 +70,8 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 | **Rate…** | Sets a rating for every game selected.  Pick the stars, then press **Apply**, which stays off until you pick.  **Undo** follows. |
 | **Mark Private** and **Mark Not Private** | Keeps a game out of VPinPlay and any other community service, or includes it again.  Each has **Undo**. |
 | **Match to VPS…** | Opens the match picker, below, for one game and then the next. |
+| **Not a Duplicate** and **Not Duplicates** | On a game that shares a VPS entry on purpose, such as a separate game for each table.  Clears **Shared**, and the game leaves the **Duplicates** view.  Has **Undo**.  [Several Tables of One Game](Several-Tables-of-One-Game) covers it. |
+| **Flag as a Duplicate** and **Flag as Duplicates** | Takes the mark off, so the game reads **Shared** again.  Has **Undo**. |
 | **Auto-Match** | Matches each game again from its folder name and leaves a match you picked yourself alone.  It reports what it matched, what still needs a match and what it skipped because the folder cannot be written to. |
 | **Download Missing Media…** | Fills in the media the game lacks from the community library.  [Filling Media](Filling-Media) covers it. |
 | **Record Media…** | Records pictures and videos from the game running.  [Filling Media](Filling-Media) covers it. |

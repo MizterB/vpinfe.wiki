@@ -56,7 +56,7 @@ A game you leave is still imported, as **Not matched**, and you can match it aft
 
 This page appears when the spreadsheet would name a matched game differently from your source.
 
-- **Folder Names**: **From VPS** names each game folder for its entry, and the other choice keeps the names your source has.
+- **Folder Names**: **VPS Names** names each game folder for its entry, so tables that share an entry join one game and each keeps its own media.  **Names as They Are** (named for your source, such as **PinballX Names**, when you import from one) keeps the names your source has, and games that share an entry come in as separate games marked **Not Duplicates**.  [Several Tables of One Game](Several-Tables-of-One-Game) covers the two.
 - **Details**: **From VPS** takes title, maker, year and type from the spreadsheet.  Keeping your source's details saves them as your own edits, so they show over the spreadsheet's.  **Choose which** keeps yours for the fields you pick under **Keep Yours For**, each with how many differ.
 
 ### 6. Media

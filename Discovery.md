@@ -66,7 +66,7 @@ A game is listed when it has no VPS match and VPS has one entry with the same ti
 
 The drop-down switches between two findings, each with a count.
 
-- **Duplicates** lists a VPS entry that two or more of your games are matched to.
+- **Duplicates** lists a VPS entry that two or more of your games are matched to, until every one of them is marked **Not a Duplicate**.  It says how many are marked **Not Duplicates**.
 - **No Tables** lists games with no table file.
 
 Neither needs the library to have been compared.  On [Games](Games), the **Duplicates** view adds a **VPS Entry** column that reads **Shared** where another game of yours is matched to the same entry.

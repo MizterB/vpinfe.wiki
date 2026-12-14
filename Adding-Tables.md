@@ -12,11 +12,11 @@ Drop the file, or the folder it came in, on the Manager.  Try this first, since 
 
 What you drop it on decides where it goes:
 
-- Anywhere off a row, such as the empty space of a grid, it makes a new game.
+- Anywhere off a row, such as the empty space of a grid, it makes a new game, unless its file name is a game's folder name.  Then it joins that game.
 - On a game's row, it adds to that game.
 - On a media cell, it fills that one slot of that game, and nothing else is asked.
 
-A table dropped on a game's row joins the game as one more table, unless the game already has a table kept in its folder.  Then the plan asks whether it replaces one of them, as [below](#replace-or-keep-both) describes.
+A table dropped on a game's row, or one whose file name is the folder of a game, joins that game as one more table, unless the game already has a table kept in its folder.  Then the plan asks whether it replaces one of them, as [below](#replace-or-keep-both) describes.
 
 A zip, 7z or rar is opened for you, and a folder is read in place.  What is inside is sorted by what it is, from the table and its backglass to a ROM, a PinUP pack and media.  Each goes where VPinFE keeps that kind of thing for a game, so you never choose a folder for a ROM or a backglass.  [Assets](Assets) covers each kind.
 
