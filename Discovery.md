@@ -242,7 +242,7 @@ The button at the top right of the pane that gives it the whole window also show
 
 A media kind also shows the pictures VPinMediaDB and any other source you switched on offers.  Press the download button under one to use it as the game's picture for that kind.  What it replaces is kept in Backups, with the reason **Replace**.  [Filling Media](Filling-Media) covers the rest of the media sources.
 
-Where the releases a source hosts show no picture, **Show Pictures** above the list reads the ones the source has.  A picture that would replace one VPinFE placed shows beside the game's own, with two buttons under it.  **Keep Mine** keeps your picture until a newer one is published, and **Ignore Updates** never offers a newer one for this game.  Both are marks, and each offers **Undo**.
+Where the releases a source hosts show no picture, **Show Images** above the list reads the ones the source has.  An image that would replace one VPinFE placed shows beside the game's own, with two buttons under it.  **Keep Mine** keeps your image until a newer one is published, and **Ignore Updates** never offers a newer one for this game.  Both are marks, and each offers **Undo**.
 
 ### Update a table or use another release
 

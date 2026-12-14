@@ -102,7 +102,7 @@ A rename, merge or delete changes every game it touches, or none of them.  If an
 - On [Games](Games), **Tags** in the **Yours** group of the **Game** section takes the game's own tags.
   - The picker offers the tags that exist, in their colors, as you type, and a word nothing has used yet is added on Enter.
   - Tags that an extension put on the game appear beside yours with a mark, and hovering one says where it came from.
-- On [Tables](Tables), **Yours** has **Tags** of its own, apart from the game's.
+- On [Tables](Tables), **Yours** has **Tags** of its own, on every table whether its game has one table or several.  The game's tags show beside them as **Game tags**, and adding or removing a table never moves a tag from one to the other.
 - With several rows checked, **Tags** in the panel gives or takes a tag for all of them at once.  [Changing Many Tables](Changing-Many-Tables) has it.
 - A smart collection's **Tags** rule offers **Is any of** and **Is none of**, from the tags the library has.
 

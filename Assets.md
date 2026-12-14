@@ -139,7 +139,7 @@ A file in the game's **Media** takes its picture from either file, as [Media](Me
 
 ### A backglass
 
-A **Backglass** shows its picture in the panel's stage, with the lamps the file defines.  **Lamps** has **Off**, **On** and **Every Lamp**, and changes this preview only, not the table.  A file that holds both versions is marked **Two Versions**, meaning Authentic and Fantasy share the file, and the preview has a **Version** choice for them.  A file with no lamps is marked **Still Picture**, meaning On and Off look the same.
+A **Backglass** shows its picture in the panel's stage, with the lamps the file defines.  **Lamps** has **Off**, **On** and **Every Lamp**, and changes this preview only, not the table.  A file that holds both versions is marked **Two Versions**, meaning Authentic and Fantasy share the file, and the preview has a **Version** choice for them.  A file with no lamps is marked **Still Image**, meaning On and Off look the same.
 
 Under **Details** the panel lists what the file says about itself: **Author**, **Artwork** where it differs, **ROM**, **Players**, **Picture** with its size, and **Score View Art**.  When the ROM in the file is not the one the table reads, **ROM** shows **Different**, and hovering says which ROM the table reads.  The file was made for another ROM than the one the table reads, and that is the thing to fix.  A backglass file that cannot be read says so.
 

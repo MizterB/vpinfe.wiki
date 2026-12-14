@@ -36,13 +36,18 @@ A file in another format, such as a TGA picture, an MKV video or a WAV sound, is
 
 | Kind | What it is | Accepted files | Where it shows |
 |---|---|---|---|
-| **Playfield** | The playfield, seen from above | Picture | The playfield screen.  **Playfield Media** under **Settings > Library > Media** picks whether this kind reads the **Standard** picture or the **Full Single Screen** one |
-| **Playfield FSS** | The playfield as Visual Pinball's Full Single Screen mode shows it | Picture | The playfield screen, and it stands in for **Playfield** when that has none |
+| **Playfield** | The playfield, seen from above | Picture | The playfield screen, when the device plays the **Standard** playfield |
 | **Playfield Video** | The playfield in motion | Video | The playfield screen |
+| **Playfield FSS** | The playfield as Visual Pinball's Full Single Screen mode shows it | Picture | The playfield screen, when the device plays **Full Single Screen**.  It stands in for **Playfield** when that has none |
+| **Playfield FSS Video** | The Full Single Screen playfield in motion | Video | The playfield screen, when the device plays **Full Single Screen** |
+| **Playfield Desktop** | The playfield as a desktop table shows it, the whole table on a flat screen | Picture | The playfield screen, when the device plays **Desktop** |
+| **Playfield Desktop Video** | The desktop playfield in motion | Video | The playfield screen, when the device plays **Desktop** |
 | **Backglass** | The picture that stands behind the playfield | Picture | The backglass screen |
 | **Backglass Video** | The backglass in motion | Video | The backglass screen |
-| **DMD** | The score display as a picture | Picture | The score view screen |
-| **DMD Video** | The score display in motion | Video | The score view screen |
+| **Score View** | The score view as a picture: the score area, with its art | Picture | The score view screen |
+| **Score View Video** | The score view in motion | Video | The score view screen |
+| **Full DMD** | The score area with its art as a file of its own | Picture | The score view screen, when **Score View Shows** is **Full DMD** |
+| **Full DMD Video** | The Full DMD in motion | Video | The score view screen, when **Score View Shows** is **Full DMD** |
 | **Real DMD** | A frame made for a physical display such as a ZeDMD or PIN2DMD | Picture | A real DMD panel |
 | **Real DMD Color** | The same frame, colorized | Picture | A real DMD panel |
 | **Real DMD Video** | The physical display in motion | Video | A real DMD panel |
@@ -59,7 +64,11 @@ A file in another format, such as a TGA picture, an MKV video or a WAV sound, is
 | **Table Audio** | The game's own sound | Sound | A theme that plays it while the game is selected |
 | **Launch Audio** | A sound for the moment a table starts | Sound | A theme that plays it when a table launches |
 
-A **DMD** or **DMD Video** file is named for the score view, as `(ScoreView) Table Name.png`, the name Visual Pinball's own frontend uses for that screen.  A file named `(DMD)` shows too, and a new score view file for the same table replaces it.
+A **Score View** or **Score View Video** file is named for the score view, as `(ScoreView) Table Name.png`.  A file named `(DMD)`, which earlier betas wrote, shows too, and a new score view file for the same table replaces it.  A row on [Overview](Overview), **Older Score View Names**, counts the games that still have one and renames them to `(ScoreView)` when you press **Rename**.  It asks first, copies each file before it renames it, and offers **Undo**.
+
+**Score View Shows** under **Settings > Frontend > Presentation** decides what a device's score view window plays: **Score View**, the default, **Full DMD**, which falls back to the Score View file, **Real DMD**, which plays only Real DMD files in the order **Real DMD Media Priority** gives, or **Nothing**, which leaves the window alone.  It changes what plays on that device and no file.
+
+**Playfield Media** under **Settings > Library > Media** says which playfield a device plays: **Standard**, **Full Single Screen** or **Desktop**.  It changes which of these kinds plays and never renames a file, so each kind has a slot of its own and a download fills each.
 
 The playfield, backglass, score view and topper screens are VPinFE's own, and [Screens](Screens) says how to put each on a physical screen.  A theme chooses what else to use, so a kind marked "a theme that asks for it" shows only in a theme that does.  That goes for **Cab**, **Flyer**, **Instruction Card**, **Loading Video**, **Table Audio** and **Launch Audio**, so look at the theme you use.  What a real DMD panel does with the **Real DMD** files is not confirmed either.  The **Cab** picture is read as a picture of the cabinet, and nothing says more than that.
 
@@ -140,7 +149,9 @@ A row can say **Missing** while the frontend still shows a picture.  The file be
 | Column | What it shows |
 |---|---|
 | **Source** | Who put the file there, as far as anything recorded it.  **You** is a file you added.  **Recorded** is one VPinFE captured from the game running.  **DirectB2S File** and **B2S Pro File** are a picture made from the game's `.directb2s` or `.b2spro` file.  An online source is named as it is, such as VPinMediaDB.  **Unknown** means nothing recorded it, which is normal for files that were already in your folders.  The filter lists them all, and **No file** for the rows where nothing is there. |
+| **Added** | When the file was added here, else its date on disk.  Blank where there is no file. |
 | **VPS Match** | The Virtual Pinball Spreadsheet file the media is for.  Blank until someone says. |
+| **VPS Version** | The version of the Virtual Pinball Spreadsheet release the file is matched to.  Blank when there is no match or no version. |
 
 **Game**
 
@@ -188,6 +199,7 @@ The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons
 | **Download Missing Media…** | Offered on rows with no file.  Asks first, then downloads from the online sources and makes pictures from the games' backglass files.  It never replaces a file you have.  [Filling Media](Filling-Media) covers the choice, including how the online lookup shows a game's files or a search for another game. |
 | **Record Media…** | Captures the kind from the running game, where that kind can be recorded.  [Filling Media](Filling-Media) covers it. |
 | **Match to VPS…** | Matches the file to its file on the Virtual Pinball Spreadsheet, so a later update can tell which one it is.  With several rows it goes through them one at a time, each numbered and titled with the game, with **Skip** and **Stop**.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until the game itself is matched, and the hint says to match the game first. |
+| **Change Kind…** | Files the media under another kind that holds the same sort of file, such as a Score View picture as a Full DMD one.  Choose **Move**, which renames the file for the new kind, or **Copy**, which makes a second file and leaves the first.  Where the game already has a file of the new kind, it asks once whether to **Replace It**, **Swap Them** or skip, and a replaced file goes to [Backups](Backups) first.  **Undo** puts everything back.  You can also drag a file to another kind's slot on the game's page. |
 | [**Rotate**](#rotate) | Offered on pictures and videos.  See below. |
 | **Move to a Table** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
 | **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |

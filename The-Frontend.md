@@ -8,7 +8,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 ## Picking a game
 
-- **Previous** and **Next** move one game along the wheel.  Keep one down and the wheel keeps going.
+- **Previous** and **Next** move one game along the wheel.  Keep one down and the wheel keeps going, and while it travels it shows the letter, year or rating it is passing, whichever the wheel is sorted by, and its place in the list, such as "12 of 340".  A theme can restyle that marker or turn it off.
 - **Page Previous** and **Page Next** jump.  **Behaviors** under **Frontend** in Settings decides how far, with **Page By** and **Games per Page**.
 - **Select** starts the game on the wheel.
 - **Back** closes a menu, and **Quit** closes VPinFE.

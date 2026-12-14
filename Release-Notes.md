@@ -4,15 +4,156 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 
 | You want to... | Go to |
 |---|---|
-| See what is new in the latest beta | [New in beta.6](#new-in-beta6) |
-| Read a short overview of 3.0 | [Summary](#summary) |
+| Read a short overview of 3.0 | [3.0](#30) |
 | Prepare to move from an older version | [Before you upgrade](#before-you-upgrade) |
 | See everything 3.0 adds | [What's New](#whats-new) |
 | See what behaves differently | [Changes you may notice](#changes-you-may-notice) |
 | See what was fixed | [Fixes](#fixes) |
-| Build a theme or use the API | [For theme and API authors](#for-theme-and-api-authors-3) |
+| Build a theme or use the API | [For theme and API authors](#for-theme-and-api-authors) |
+| Read the betas that came first | [Earlier betas](#earlier-betas) |
 
-## 3.0 (not yet released)
+## 3.0
+
+VPinFE 3.0 is our biggest release yet.  It has a new Manager, games that can hold several tables, backups, devices that find each other, and much more.  If you are coming from 2.x, read Before you upgrade first.
+
+### Highlights
+- **Manager** - A new Manager: one place on this device or any other to run your library, set up your screens and controls, and keep it all backed up.  Setup walks a new install through its first run.
+- **Manager** - Import a library from PinballX, PinballY, PinUP Popper or a plain folder of tables, or drop files, zips and folders on the Manager and read what will happen before anything is written.
+- **Core** - A game can hold several tables, each launching on its own, and every game has an id that survives renaming a folder or updating a `.vpx`, so collections keep their games.
+- **Manager** - Discovery sets your library against everything on the Virtual Pinball Spreadsheet: which of your games have a newer version, what is new, what a game still lacks.
+- **Manager** - Twenty-two media kinds, filled from VPinMediaDB, from your files, or by recording the table running.
+- **Core** - Backups: VPinFE keeps a copy before it changes something it cannot easily undo, and System > Backups restores it.
+- **Core** - Visual Pinball 10.8 and 10.9, with 10.9's table profiles, and a table that starts playing the moment it opens on Windows, Mac and Linux.
+- **Manager, Core** - Devices find each other on your network: update them, restart them, send them tables, or play a library kept on another.  Other devices sign in once with a code.
+- **Frontend** - On a Mac the frontend uses the WebKit that comes with macOS, and the app is signed and notarized.
+- **Core** - An HTTP API with a written contract, extensions, and every word on screen in a translation catalog.
+
+### Before you upgrade
+- **Update the earlier install to its latest release first, even if you plan to stay on 3.0.** If you go back, only the latest release of the earlier version knows how to put 3.0's backups back.  Older releases do not look for them.
+- The first start rewrites every game's `.info` and moves your collections onto game ids.  Your settings are read once from `vpinfe.ini` into a new `vpinfe.json` beside it, and the ini is left where it is.  The original of each `.info` is kept beside it as `<name>.info.vpinfe-<timestamp>`, and collections are backed up the same way.  Expect a burst of writes on the first start and nothing after.
+- To undo it, open System > Backups and press Go back, or run `--restore-info`. That puts back each game's metadata and your collections.  Clean up on the same page deletes the copies once you are sure you are staying.
+- **Other devices sign in once, with a code.** A browser on another device asks for a code and VPinFE shows it on this device, where whoever is there chooses Show or Ignore.  Settings > Security lists the browsers signed in and ends any of them.  This device never asks.  A change that can run programs or cannot be undone, such as installing an update or restoring a backup, asks another device for a second Confirm code, and skips it over a VPN, behind a proxy or on HTTPS. An authenticator app set up on the same page can give both codes.  Themes and extensions that are not included with VPinFE stay off until you accept them.  Traffic on your network is not encrypted, so away from home connect through a VPN. Set Reachable From in Settings to This Device Only to keep other devices out altogether, at the cost of the Manager and the Remote working from other devices.
+- Back up your library first and keep a copy of the earlier version's latest release to hand.
+
+### What's New
+
+#### The Manager
+- **Manager** - A new interface, and the page that opens first.  One place for the library, media, devices and settings, in grids you can sort, filter and search, with an image beside each name.  Column layouts are kept as views of your own.  Select a row and its panel answers for it; select several and change them together, with one Undo for the lot.
+- **Manager** - Overview is the first page: the game last played, what needs you ordered by what leaving it costs, the size of the library and the latest jobs.  Each check has a switch in Settings > Library > Checks.  Setup asks the first-run questions as a desktop or as a cabinet, and What's New opens once after an update and again from About.
+- **Manager** - A page address opens the same game with the same part of its panel showing, so a game can be bookmarked or sent to someone.  Back and Forward walk the Manager's places.  The Manager can be set to System, Synthwave, Dark or Light.
+- **Manager** - A game's tab says each problem once, with the tables named under it, and a bulk action that fails on several items says so once with the count and the reasons.
+- **Manager** - A column that answers one question about each row reads the same way on every page: a green tick is in place, a question mark is not known yet, amber is something VPinFE needs you to fix, red stops play, and grey is a choice you made or a gap that costs nothing.  Filters list each state with how many rows hold it.
+- **Manager** - The Remote, the page opened on a mobile device to drive VPinFE, has three tabs: Wheel to browse and launch, Games to browse the library, and Now to control the running table, including pressing the table's own buttons.
+- **Manager** - Settings save as you change them, with a tag on the ones that wait for a restart.  Metrics shows the processor, memory, graphics card and disks of this device, and Logs shows what VPinFE has been doing as a stream or as a digest that collapses repeats.
+
+#### Getting a library in
+- **Manager, Core** - Import a library from PinballX, PinballY, PinUP Popper or a plain folder of tables.  The import shows each page of what it found, asks only what it cannot settle, ends with a summary of exactly what it will do, runs as a job and keeps a report of what needs review.  Games are matched to the Virtual Pinball Spreadsheet, and several library folders can be kept at once.
+- **Manager** - Drop a file, a zip or a folder on the Manager to make a game, or on a game to add to it.  VPinFE works out where each file goes, asks when more than one place could fit, and writes nothing until you confirm.  Long work runs as a job, so you can leave the page and read how it went in Jobs.
+- **Manager** - Images, sounds and videos a device cannot play can be converted as they are dropped or all at once from Media, with the originals backed up first.
+- **Frontend** - A library on a drive or share that is not connected yet is waited for, and the wheel fills when it is.
+
+#### Games, tables and launchers
+- **Core** - Every game gets an id, minted once and kept in its `.info`. It survives renaming a folder and updating a `.vpx`, which a VPS id does not.  Collections hold their games by it, so an ordinary table update no longer drops a game out of its collections.
+- **Core, Manager** - A game folder can hold several tables.  A desktop table and a VR table, or a table and a patched variant, are peers: each launches on its own, each has its own details, rating, tags and plays, one is the game's default, and any of them can be hidden.  Games lists one row per game and Tables one row per `.vpx`.
+- **Manager** - A table's file can be swapped without losing the table: Replace Table File, Update and Use Instead keep its plays, rating and collections, with the old file kept in Backups and an Undo.  Delete from Disk takes a table's file off the disk the same way.
+- **Manager** - Launchers run beside each other, each with its own program and settings, and can be chosen for a game or a table.  A game can name a launcher for files that are not a `.vpx`. Launcher settings can be given to all tables, to one game or to one table, and the Manager shows which layer a value comes from.
+- **Manager** - A Generic launcher has a Files It Plays list, so a type such as `.fpt` can be played as a table by the launcher that lists it.
+- **Core** - `.dif` patches apply directly, with no external tool, and VPinFE records which base and which patch produced the result, so a patched table ends Matched to its release.
+- **Manager** - Collections are smart (filled by rules on letter, theme, type, manufacturer, year, rating, tags, favorite and played) or hand-picked.  Tags are your own words, with rename, merge and color.  Ratings take half stars.
+- **Manager, Core** - Players: a list of the people who play, each with a name, initials and a picture.  Say who is up and the next game counts for them, and a high score finds its player by the initials entered at the machine.
+
+#### Media and files
+- **Manager, Core** - Media has 22 kinds, including instruction cards, toppers, loading videos, launch audio, rule sheets and logos, and a game's coverage is laid out like the machine.  Images and videos turn a quarter or a half turn with the original kept.  Gaps fill from VPinMediaDB, from a game's backglass file, from a file of your own, or by recording the table running.
+- **Manager** - Record Media can have Visual Pinball 10.9 draw each screen itself, so a recording matches how the table plays on the device.  Each table is recorded for 30 seconds at the screen's own size, and What to Record picks Image or Video for each screen.  A playfield is filed under the view the table plays in, and a table whose score view is switched off gets a black picture for it.
+- **Manager** - Change Kind files a media file under another kind from its menu or by dragging it to another slot, with Undo, and asks once when the kind already has a file.
+- **Manager** - Score View Shows chooses what a device's score view window plays: Score View, Full DMD, Real DMD or Nothing.  Record Media saves a score view as Score View unless Save As under Recording says Full DMD or Real DMD.
+- **Manager** - Assets lists each supporting file a table needs (backglass, settings, script, point of view, score view layout) and what is missing or left over.  A table's INI, script, point of view or score view layout can be edited there, with a copy kept in Backups each time you save.  A game can hold more than one ROM file.
+- **Manager** - Tables that name DMD, music or PUP folders in their script get them: VPinFE reads the script, carries it on import, and adds the folders.
+- **Manager** - A PinMAME Folder on Library Folders: tables that do not carry their own `pinmame/roms` read one shared folder, so ROMs, scores and settings live in one place every device playing the library can reach.  Nothing is moved or copied, and when the folder cannot be reached a table says it cannot tell instead of Missing ROM.
+- **Manager, Core** - Backups: VPinFE keeps a copy before it changes something it cannot easily undo, and System > Backups lists, restores or clears them.  A backup of your whole setup can be taken at any time and carried to another device.
+- **Manager** - A game's panel has a Pictures section and Library > Pictures lists every game's pictures, with automatic clean-up off by default.
+
+#### Your library and VPS
+- **Manager** - Match a game to the Virtual Pinball Spreadsheet from a picker, see how the match was made, and go back to the earlier one.  Take a game's details from the spreadsheet, type your own over any of them, and revert a field with a click.  VPinFE matches a table to its VPS release by itself when the spreadsheet names it exactly, and an unbind you make is kept.
+- **Manager** - Discovery sets your library against every game and release on the spreadsheet and keeps the comparison current on its own.  It opens on Home, a set of shelves that each answer a question, such as which of your games have a newer version, what is new on VPS, what a game of yours still lacks and which games you don't have.  Ignore and Wanted marks keep an item off Home or on a shelf of its own.
+- **Manager** - Every asset picker has an Online tab that lists what the game has and the other files listed for it, with VPinMediaDB's own files first.  A file added from it is saved as that file, so Discovery can tell when a newer one is out.
+
+#### Visual Pinball
+- **Core** - Visual Pinball 10.8 and 10.9 are supported.  The settings offered follow the program you run and the renderer plugins it has, and a setting the build does not have is hidden.
+- **Manager** - 10.9's table profiles: Table Settings shows a table's Profile and File, and Create Profile File and Delete Profile File manage the table's own.  A table's settings open in a card with Visual Pinball's own areas down the side, and show which values are defaults.
+- **Manager** - After an upgrade a notice offers to move settings the program no longer reads to where it reads them now, with an Undo.  A program that has not written its settings file yet offers Create Settings File.
+- **Core** - A table starts playing as soon as it opens, on Windows, Mac and Linux, with no paused start and no key press.  The loading screen and launch audio you choose play while it starts.
+- **Manager** - Displays shows your screens laid out as they sit on the desk, and presets set them up for a cabinet or a desktop in one step.  The rotation check shows a card with TOP at one edge and asks whether the playfield is turned correctly, then sets Rotation and Mounting for you.
+- **Manager** - Setup asks before it changes a screen Visual Pinball already has set.
+
+#### Devices
+- **Manager, Core** - Installs find each other on your network and show their version, what they can do and what their log says.  A device can be updated, restarted, powered off, or told to close the table it is playing.  A cabinet can play a library kept on another device.  Mobile devices running VPX Mobile can be added and sent tables.
+- **Manager** - Settings > VPinFE > This Device shows the version running and the latest, with a Channel of Stable for everyday use or Beta to be offered beta builds as well.
+- **Manager** - Create Support Package, on About and in the Logs menu, makes a zip to attach when you ask for help, with every line open to review before it is shared.  It is made on this device and sent nowhere.
+
+#### The frontend
+- **Frontend** - Screens are placed by dragging each one onto the part of your cabinet it belongs to, including a topper.
+- **Frontend** - Any key or controller button can be bound to an action, with chords and holds, and a key can take a picture of the screens during play.  VPinFE reads game pads itself, so every button can be mapped, and a Manager open on another device can listen for the device's own controller while you bind one.
+- **Frontend** - The wheel pages by the groups in whatever it is sorted by.  The Main Menu rates the game on the wheel, chooses who is up and records media, and the Menu shows where the Manager is as an address and a QR code to scan from a mobile device.
+- **Frontend** - While the wheel travels on a long hold it shows the letter, year or rating it is passing and its place in the list, and a theme can restyle it or turn it off.  Everything core draws turns with a rotated playfield: menus, the quit question, the hold ring and the loading screen.
+- **Frontend** - Tables in the Frontend lists each game once or every table of every game, so a second version of a machine with its own media is on the wheel.  One per Game is the default.
+- **Frontend** - Playfield Media offers Standard, Full Single Screen and Desktop, with Playfield Desktop and Playfield FSS Video as kinds of their own.
+- **Frontend** - Videos, sound and animations stop while a table runs and pick up again when it closes.
+- **Frontend** - VPinFE can ask before it quits or powers off the device.  It is off by default.
+- **Core** - Choose what VPinFE does at start and when the frontend quits, including running in the background.
+- **Frontend** - On a Mac the frontend uses the WebKit that comes with macOS, so full screen is clean when a table starts and closes, and the Mac app is signed and notarized and updates itself from the Devices page. `[browser] engine = chromium` goes back to Chrome.
+
+#### For everyone
+- **Core** - VPinFE is localization ready.  Every word it puts on screen comes from a translation catalog, so adding a language is a JSON file rather than a patch.  English is the only language that ships.
+- **Core** - Extensions add a feature without changing VPinFE, with a page of their own under Extensions in Settings.  The Library Importer and VPinPlay are extensions, and VPinPlay is added from the Extension List.
+- **Core** - An HTTP API at `/api/v1` with a written contract, and a live event stream at `/api/v1/events`. Documented in `docs/`.
+
+### Changes you may notice
+These are deliberate. `docs/compatibility-3.0.md` has the full list with the reasoning.
+
+- **Frontend** - A folder with several `.vpx` files may launch a different one than before.  VPinFE now picks the file the game's metadata describes.
+- **Core** - Launches from the Remote page and the API count as plays now.
+- **Core** - Settings live in `vpinfe.json`, read once from `vpinfe.ini` on the first start.  A setting's older spelling keeps working, and the comments you wrote in the ini are not carried over.
+- **Core** - Media resolves through a precedence chain: `(Wheel) <game file>.png` over `(Wheel) <folder>.png` over `wheel.png`, and a `.jpg` counts where the old code only looked for one exact `.png`. Media you placed manually that was silently ignored now appears.
+- **Core** - Your own media is protected by hash rather than by claiming it: a file already on disk is compared against the MD5 VPinMediaDB publishes, and anything that does not match is left alone.
+- **Core** - Themes, table media and logos are served from the same port as the Manager, and the separate theme server on port 8000 is gone.  Another device now needs the `games:read` scope to read media and tables.
+- **Core** - The command line takes `--game` to name a folder. `--table` still works.
+- **Core** - A collection whose filter picked a single digit or symbol as its letter matches nothing now, because digits and symbols share the `#` group.  Open it and save its filter again against `#`.
+- **Core** - A library that kept `fss.png` as its playfield now lists the standard playfield as missing, because every device downloads the standard playfield into its own slot.  What plays is unchanged.
+- **Core** - The log is much quieter at INFO.
+- **Frontend** - Page-up moves the wheel backward now, and page-down forward.  If you prefer the old feel, swap the two bindings.
+- **Manager** - On a beta release, the last page of Setup and of What's New offers Tell Me About New Beta Releases.
+
+### Fixes
+- **Frontend** - Tables no longer start paused on Windows, and VPinFE's screens stay up while a table runs so they are ready for your buttons when it closes.
+- **Frontend** - Holding a direction no longer freezes the wheel.
+- **Frontend** - Chrome no longer leaves a profile directory behind for every window on every launch.
+- **Core** - A `.info` is written through a temporary file and renamed into place, so an interrupted write cannot leave a truncated one behind.  One unreadable `.info` no longer stops the whole library from loading.
+- **Core** - A collection from an earlier version that filters on type keeps its type.
+- **Core** - A fresh or headless install no longer ends on a dead end.
+
+### For theme and API authors
+`docs/` has the details; these are the changes a theme author has to act on.
+- **Themes** - The selection surface keeps the names earlier versions published: `get_tables`, `launch_table`, `TableIndexUpdate`, `vpin.tableData` and the rest.  A row on the wheel is a table.
+- **Themes** - Nothing changes unless you opt in.  The payload is served in the shape your `manifest.json` declares as `contract`, and `min_vpinfe` says the oldest VPinFE a theme runs on.  A theme that needs a newer VPinFE is refused before anything downloads.
+- **Themes** - Core owns the wheel's list and cursor, and the menus run on the same one. `vpin.enableCorePaging(false)` still hands paging back to you.  The paging actions are `page_previous` and `page_next`, and a contract 1 theme still receives `joypageup` and `joypagedown`.
+- **Themes** - Core's files are served at `/core/`, and `/web/` still serves the same files. `vpin.themeAssetsPort` reports the HTTP port, not 8000. `vpin.endpoints.player` is now `vpin.endpoints.device`, and the window url carries `devicePort` rather than `playerPort`.
+- **Themes** - Themes can declare a loading video, picture and sound, and can ask for full DMD images and videos.  The wheel's `core_scrub_marker` is split into `core_scrub_letter` and `core_scrub_place`, `data-vpinfe-scrub-anchor` is now `data-vpin-scrub="anchor"`, and `#overlay-root` sits beside the upright element.
+- **Themes** - New: `DesktopImagePath`, `DesktopVideoPath` and `FSSVideoPath`, and the contract 2 payload carries `expanded` when Tables in the Frontend is Every Table.  A contract 1 theme keeps one row per game.
+- **Core** - New: `dependencies.pinmame` gains `where` and `folder`, and `GET /locations/pinmame-folder` reports the shared PinMAME folder.
+- **Core** - Breaking: `/api/v1/players` is `/api/v1/devices`, with scopes `devices:read` and `devices:write`. The endpoints that predate `/api/v1` are removed, not aliased.  The WS bridge method `update_frontend_dof_for_table` is now `notify_table_selected`.
+- **Core** - Breaking: the `.info` is reshaped: `VPXFile` becomes `game_files` with one entry per `.vpx`, `Medias` becomes `assets`, and the `VPinFE` section becomes `vpinfe` with snake_case keys.  Ratings are 0 to 10 in Contract 2 and the HTTP API; Contract 1 stays on whole stars.
+- **Extensions** - Extensions can add actions to a page's + and to a game's or table's menu, list the dependencies they need, update from their own repository, and keep media of a kind VPinFE has no slot for.
+
+### Notes
+VPinFE supports Visual Pinball 10.8 and 10.9.  10.9 is still in beta.  On a Mac, the app is signed and notarized and opens without extra steps.  On Windows, the system may ask to let VPinFE through the firewall the first time, so other devices can find it.
+
+An earlier 2.x install on Windows or Linux is offered 3.0 from the app's update page once 3.0 is released.  Read Before you upgrade first.
+
+
+## Earlier betas
+
+The betas that came before 3.0, newest first.  Their changes are part of the 3.0 notes above.
 
 ### New in beta.6
 
@@ -255,363 +396,3 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 - **Core** - `GET` and `POST /api/v1/play/controls` list and press the running table's controls.
 - **Core** - The Remote's `?screen=` takes `wheel`, `games` or `now`.
 - **Core** - A game's files and folders can be renamed, moved or removed, and a folder made, over the API.  Each call is asked about first, so what it would change is known before anything is written.
-
-### Summary
-VPinFE 3.0 rebuilds and expands the Manager: one place on this device or any other to run
-your library, set up your screens and controls, and keep it all backed up.  Setup walks a new
-install through its first run, or imports tables and settings from another front end.  An
-install from an earlier version upgrades on its first start and keeps a copy of everything it
-rewrites, so read the next section first.
-
-### Before you upgrade
-- **Update the earlier install to its latest release first, even if you plan to stay on 3.0.**
-  If you go back, only the latest release of the earlier version knows how to put 3.0's
-  backups back.  Older releases do not look for them.
-- The first start rewrites every game's `.info` and moves your collections onto game ids.
-  Your settings are read once from `vpinfe.ini` into a new `vpinfe.json` beside it, and the
-  ini is left where it is.  The original of each `.info` is kept beside it as
-  `<name>.info.vpinfe-<timestamp>`, and collections are backed up the same way.  Expect a
-  burst of writes on the first start and nothing after.
-- To undo it, open System > Backups and press Go back, or run `--restore-info`.
-  That puts back each game's metadata and your collections.  Clean up on the same page
-  deletes the copies once you are sure you are staying.
-- To take a 3.0 development build back off entirely, `--reset-3x-state` removes the
-  settings and collections files 3.0 wrote, the `.info` files it made and every backup it
-  kept, so the next start migrates from scratch.  Settings you changed under 3.0 are lost,
-  and so is any rating or play count on a game 3.0 added.  It keeps a copy of your device
-  list first, because a mobile device you added manually is the one thing nothing
-  re-announces.  It refuses while VPinFE is running; `--dry-run` lists what would go, and
-  `--config-only` leaves the library alone.
-- **Other devices sign in once, with a code.** A browser on another device asks for a
-  code and VPinFE shows it on this device, where whoever is there chooses Show or Ignore.
-  Settings > Security lists the browsers signed in and ends any of them.  This device never
-  asks.  A change that can run programs or cannot be undone, such as installing an update or
-  restoring a backup, asks another device for a second Confirm code, and skips it over a
-  VPN, behind a proxy or on HTTPS.  An authenticator app set up on the same page can give
-  both codes.  Themes and extensions that are not included with VPinFE stay off until you accept
-  them.  Traffic on your network is not encrypted, so away from home connect through a VPN.
-  Set Reachable From in Settings to This Device Only to keep other devices out altogether, at
-  the cost of the Manager and the Remote working from other devices.
-
-### What's New
-- **Manager** - Other devices sign in to VPinFE once, with a code shown on this device
-  or with an authenticator app.  This device never asks.  Settings > Security lists who is
-  signed in and signs any of them out, makes tokens for scripts and other programs, and
-  names the networks and proxies whose traffic is encrypted.  VPinFE can serve HTTPS from a
-  certificate you choose.
-- **Manager** - A new interface, and the page that opens first.  One place for the library,
-  media, devices and settings, in grids you can sort, filter and search, with a picture
-  beside each name.  Column layouts are kept as views of your own.  Select a row and its panel
-  answers for it; select several and change them together, with one Undo for the lot.
-- **Manager** - Overview is the first page: the game last played, what needs you ordered by
-  what leaving it costs, the size of the library and the latest jobs.  Each check behind a
-  row has a switch in Settings > Library > Checks, and Stop Checking on a row turns it off.
-  Setup asks the first-run questions as a desktop or as a cabinet.  What's New opens once
-  after an update and again from About.
-- **Manager** - Drop a file, a zip or a folder on the Manager to make a game, or on a game
-  to add to it, and read what will happen before anything is written.  Long work runs as a
-  job, so you can leave the page and read how it went in Jobs.
-- **Manager** - A page address opens on the same game with the same part of its panel
-  showing, so a game can be bookmarked or sent to someone.  The Manager can be set to System,
-  Synthwave, Dark or Light.
-- **Core** - Every game gets an id, minted once and kept in its `.info`.  It survives
-  renaming a folder and updating a `.vpx`, which a VPS id does not.  Collections hold their
-  games by it, so an ordinary table update no longer drops a game out of its collections.
-- **Core, Manager** - A game folder can hold several tables.  A desktop table and a VR
-  table, or a table and a patched variant, are peers: each launches on its own, one is the
-  game's default, and any of them can be hidden so it stops being offered.  Games lists one
-  row per game and Tables one row per `.vpx`.
-- **Core, Manager** - Import a library from PinballX, PinballY, PinUP Popper or a plain
-  folder of tables.  The import shows each page of what it found, asks only what it cannot
-  settle, and ends with a summary of exactly what it will do.  It runs as a job and keeps a
-  report of what needs review afterward.  Games are matched to the Virtual Pinball
-  Spreadsheet, and several library folders can be kept at once.
-- **Manager** - Match a game to the Virtual Pinball Spreadsheet from a picker, see how the
-  match was made and go back to the earlier one.  Take a game's details from the spreadsheet,
-  type your own over any of them, and revert a field with a click.  See which tables have a
-  newer version on the spreadsheet.  VPinFE matches a table to its VPS release by itself when the
-  spreadsheet names it exactly, and an unbind you make is kept.
-- **Manager** - Add a file to a game by finding it on the Virtual Pinball Spreadsheet.  Every
-  asset picker has an Online tab that lists what the game has and the other files listed for
-  it, with VPinMediaDB's own files first.  Pick the file, drop yours, and it is saved as that
-  file, so Discovery can tell when a newer one is out.  Opening a file's page on the
-  spreadsheet picks it too.  A game that is not matched yet can be matched from the same tab.
-  ROMs, PUP Packs, AltSound, Alt Colors, tables, backglasses and the media kinds all work the
-  same way, and Save It As shows whether a file goes to the game or to one table.
-- **Manager** - A file picker opens in the folder the last file of its kind came from.  Places
-  lists it first as Last Used.  On the device VPinFE runs on, upload and that
-  device's own files are one This Device tab; from another device the tab is On and the
-  device's name, so it is clear whose files they are.  A drive that is
-  unplugged opens at the game's folder and says why.
-- **Manager** - Discovery sets your library against every game and release on the Virtual
-  Pinball Spreadsheet, and keeps the comparison current on its own.  It opens on Home, a set
-  of shelves that each answer a question, such as which of your games have a newer version,
-  what is new on VPS, what a game of yours still lacks and which games you don't have.  Each
-  shelf can be switched off and put in order under Settings > Library > Discovery.
-- **Manager** - All Games and Releases show the same comparison as grids, each kind of file
-  reading Matched, Unmatched or Missing, with search by author, maker or theme.  A game in the
-  search suggestions shows its maker and year, so two games of one name can be told apart, and a
-  mod sits straight after the release it is based on in Available.  Ignore a game,
-  a release or a missing kind to leave it off Home, mark a game or a release Wanted to put it
-  on a shelf, and find both in Marks, each with an Undo.
-- **Manager** - A column that answers one question about each row, such as whether a game is
-  matched or a ROM is installed, reads the same way on every page.  A green tick is in place,
-  a question mark is not known yet, amber is something VPinFE needs you to fix, red stops
-  play, and grey is a choice you made or a gap that costs nothing.  Rows sort from most in
-  place to least, and a filter lists each state with how many rows hold it.  VPS Match now
-  tells Matched from Cleared, a match you took off, from Unmatched, and VPS Entry reads
-  Shared where two games are matched to one entry.
-- **Manager** - Assets lists every ROM file a game holds, with Add, Replace and Remove, so a
-  game keeps more than one ROM file, and a ROM that matches a table says so.
-- **Manager** - A video slot marked Won't play names the codec and the device, such as
-  Won't play on Den (H.264), and counts only the devices that play this library.  A device
-  that is only paired, or that plays another library, is left out, and the hover says when
-  each device last reported.
-- **Manager** - Collections are smart (filled by rules on letter, theme, type, manufacturer,
-  year, rating, tags, favorite and played) or hand-picked, ordered and capped as you choose.
-  Tags are your own words on games and tables, with rename, merge, color and a clear-out for
-  the unused.
-- **Manager, Core** - Media has 22 kinds, including instruction cards, toppers and topper
-  videos, loading videos, launch audio, rule sheets and logos, and a game's coverage is laid
-  out like the machine.  Flyers and instruction cards can have several pages.  Pictures and
-  videos turn a quarter or a half turn with the original kept.  Gaps fill from VPinMediaDB,
-  from a game's backglass file, from a file of your own, or by recording the table running.
-  Remove takes the default-named file (a wheel.png, say) when a game has none of its own,
-  and says which tables lose it.  A file that a new one replaces, by a drop, an import, a
-  download or a recording, is kept in Backups first.
-- **Manager** - Assets lists each supporting file a table needs (backglass, settings, script,
-  point of view, score view layout, Nixie layout) and what is missing or left over.  A table's
-  INI, script, point of view or score view layout can be edited there, with a copy kept in Backups each
-  time you save.  A table's script can be extracted to a `.vbs` to patch.  A backglass,
-  table INI or score view layout can be moved between a game and its tables, with Undo.
-- **Manager** - A table's file can be swapped without losing the table.  Replace Table File...,
-  and Update... and Use Instead... from Discovery, put another file in its place and keep its
-  plays, rating and collections, with the old file kept in Backups and Undo to bring it back.
-  Delete from Disk... takes a table's file off the disk the same way, and Backups lists the
-  table copies and restores them.
-- **Core** - `.dif` patches apply directly, with no external tool.  The base file stays on
-  disk because the patched table cannot be rebuilt without it, and VPinFE records which base
-  and which patch produced the result, so a patched table ends Matched to its release.  The
-  base is chosen from what was recorded for the folder first, and size only decides where
-  nothing was recorded.
-- **Manager, Core** - Players: a list of the people who play, each with a name, initials and
-  a picture.  Say who is up and the next game counts for them.  A high score finds its player
-  by the initials entered at the machine, a visitor can join as a guest, and each player has
-  plays, time and best scores game by game.
-- **Manager** - Back and Forward walk the Manager's places.  A click in the left menu, a
-  Settings page, a Logs view or a Discovery tab is a step; moving between rows or a panel's
-  sections is not, so Back goes to the page before and not through every game you arrowed
-  past.  Discovery's tab is in the address, so a reload keeps it.
-- **Manager** - A game's tab says each problem once.  A ROM missing from several sets, a
-  folder that is away, a table that cannot be played or a base file gone from several patches
-  is one notice with the tables named under it, not one per table.  A bulk action that fails
-  on several items says so once, with the count and the reasons, rather than a message for
-  each.
-- **Manager** - Launchers run beside each other, each with its own program and settings, and
-  can be chosen for a table.  Launcher settings can be given to all tables, to one game or
-  to one table, and the Manager shows which layer a value comes from.
-- **Manager** - Visual Pinball settings follow the program you run.  The settings offered, and
-  what Enable defaults to, follow the program's build and the renderer plugins in its plugins
-  folder (B2S, B2SLegacy, Nixie, ScoreView, PUP), and a setting the build does not have is
-  hidden.  After an upgrade a notice offers to move the settings the program no longer reads
-  to where it reads them now, such as a renamed plugin setting or a DMD box that now lives in
-  the backglass file, with an Undo and a Settings Left Behind row in Overview.  On build 6267
-  and later, Full DMD draws Nixie over B2S for a table whose art carries its own DMD, and
-  VPinFE keeps each table's draw order in step with the launcher's.  A program that has not
-  written its settings file yet offers Create Settings File, which runs it once to make one,
-  and says so plainly when that version cannot.
-- **Manager, Core** - Devices: installs find each other on your network and show their
-  version, what they can do and what their log says.  A device can be updated, restarted,
-  powered off, or told to close the table it is playing from another device.  Several
-  mobile devices running VPX Mobile can be added manually and sent tables.  A cabinet can play
-  a library kept on another device.  Windows may ask to let VPinFE through the firewall the
-  first time, and a network that filters multicast still takes an address manually.
-  Settings > VPinFE > This Device shows the version running and the latest, and a Channel:
-  Stable for everyday use, or Beta to be offered beta builds as well.
-- **Manager, Core** - Backups: VPinFE keeps a copy before it changes something it cannot
-  easily undo, and System > Backups lists, restores or clears them.  A backup of your whole
-  setup can be taken at any time and carried to another device.
-- **Manager** - Settings save as you change them, with a tag on the ones that wait for a
-  restart or a reopen.  Open Links In, under Manager settings, sends every link to another
-  site to one tab you keep using, or to a new tab each time.  Metrics shows the processor,
-  memory, graphics card and disks of this device, and Logs shows what VPinFE has been doing
-  as a stream or as a digest that collapses repeats.
-- **Frontend** - Screens are placed by dragging each one onto the part of your cabinet it
-  belongs to, including a topper.  Any key or controller button can be bound to an action,
-  with chords and holds, and a key can take a picture of the screens during play.  A Manager
-  open on another device can listen for the keys and buttons of the cabinet's own controller
-  when you bind one.  Buttons are named by number, since a browser reports a number and
-  makers letter them differently.
-- **Frontend** - The wheel pages by the groups in whatever it is sorted by: the next letter
-  under title order, the next year under year order, and a fixed number where every game has
-  a value of its own.  The Main Menu rates the game on the wheel, chooses who is up and
-  records media, and the collection menu narrows the wheel and can save the narrowing as a
-  smart collection.  A library on a drive or share that is not connected yet is waited for,
-  and the wheel fills when it is.
-- **Frontend** - The Menu (M, or Button 9 on a controller) shows where the Manager is, as an
-  address and a QR code to scan from a mobile device, beside Remote and Join.  The codes carry
-  the device's IP address where one is usable, which a mobile device can open without help, and the address list shows
-  `<name>.local` in place of the plain name where this device answers to it.  The codes sit
-  further apart so a scan cannot catch its neighbour.  A screen never waits for the name: it
-  opens on the IP address and swaps the name in when this device answers to it.
-- **Frontend** - On Sway, Show Numbers puts each number window on its own screen and opens
-  again any window the browser drops while it starts.
-- **Manager** - Displays asks "Is the Playfield Rotated Correctly?" in place of
-  four arrow buttons.  Show Test Card opens a card on the playfield screen with TOP at one edge,
-  and Turn Left, Turn Around and Turn Right turn it until TOP is toward the backglass.  Looks
-  Right ends the check and reopens the open windows so the playfield turns at once, a key or a
-  click on the card closes it and the panel asks whether the card faced the right way up, and a
-  chip beside the question says how the screen is turned.  It sets
-  Rotation and Mounting for you.  Visual Pinball's launcher page now shows the same card without
-  changing anything from it, and a launcher turned differently lists Playfield under Different
-  from VPinFE.
-- **Frontend** - VPinFE can ask before it quits or powers off the device.  It is off by
-  default, which is how it has always behaved; turn on Confirm Before Exit.  The
-  question appears on whatever you used to ask, and every other screen is told what is about
-  to happen.
-- **Core** - VPinFE is localization ready.  Every word it puts on screen comes from a
-  translation catalog: the Manager, the cabinet's menus and overlays, the settings, the
-  column headers and the messages the API sends back.  English is the only language that
-  ships and nothing looks any different, but adding another is a JSON file rather than a
-  patch.  Your library's own words, such as game names and manufacturers, are never
-  translated.  Titles that are not plain English sort and group as you would expect.
-- **Core, Themes** - A theme declares the oldest VPinFE it runs on as `min_vpinfe` in its
-  `manifest.json`.  Installing one that needs a newer build than yours is refused before
-  anything downloads, and the message names the version it wants.  Themes install, update
-  and take their options from Themes, from sources you can add and order.
-- **Core** - What a theme or an overlay throws now reaches `vpinfe.log`, tagged with the
-  window it came from.  A browser log is not shown anywhere anyone reads on a cabinet, so a theme
-  that broke looked like a frontend that had stopped answering the buttons.
-- **Manager, Core** - Create Support Package, on About and in the Logs menu, makes a zip to
-  attach when you ask for help, in three steps.  What Goes In picks the current log, the previous
-  log and your settings.  Privacy shows what was replaced by kind, such as your user name and the
-  device's name, and Hide Table Names and Also Hide add your own words.  Inspect Everything lists
-  every line to read, with Remove Line, Keep Line and Skip File.  Share downloads the zip,
-  copies a summary for Discord, opens Discord or a new GitHub issue, and copies the summary as
-  Markdown.  The zip is made on this device and sent nowhere, and `vpinfe --support-package`
-  makes the same one from the command line.  About also gains a Displays and Layout section.
-- **Core** - An HTTP API at `/api/v1` with a written contract: games and tables, launch,
-  media, assets, collections, uploads, VPS search and export, one error format and a
-  permission scope on every endpoint.  A live event stream at `/api/v1/events` replaces
-  asking once a second, and the frontend listens to it for launch state.  Documented in
-  `docs/`.
-- **Core** - Extensions add a feature without changing VPinFE, with a page of their own under
-  Extensions in Settings.  The Library Importer and VPinPlay, which adds community ratings
-  and top lists, are extensions.
-
-### Changes you may notice
-These are deliberate.  `docs/compatibility-3.0.md` has the full list with the reasoning.
-
-- **Manager** - On a beta release, the last page of Setup and of What's New offers Tell Me
-  About New Beta Releases, switched on.  An install already on a beta that chose Stable is
-  switched to Beta the first time the page is drawn, because a stored Stable cannot be told
-  from the default.  Turn it off there, or under Settings > VPinFE > This Device.
-
-- **Frontend** - A folder with several `.vpx` files may launch a different one than before.
-  VPinFE now picks the file the game's metadata describes; it used to take whatever the
-  filesystem listed first, so the metadata you saw could describe a different table than
-  the one that started.
-- **Core** - Launches from the Remote page and the API count as plays now.  Start count, last
-  played, runtime and NVRAM score were only ever recorded for wheel launches.
-- **Core** - Settings live in `vpinfe.json`, read once from `vpinfe.ini` on the first start.
-  A setting's older spelling keeps working, and the comments you wrote in the ini are not
-  carried over.
-- **Core** - An install is described by the features it has switched on: Library, Frontend,
-  Devices and Overview, all on by default.
-- **Core** - Media resolves through a precedence chain: `(Wheel) <game file>.png` over
-  `(Wheel) <folder>.png` over `wheel.png`, and a `.jpg` counts where the old code only ever
-  looked for one exact `.png`.  Media you placed manually that was silently ignored now appears.
-  Imported media keeps its real extension.
-- **Core** - Your own media is protected by hash rather than by claiming it.  A file already
-  on disk is compared against the MD5 VPinMediaDB publishes; a match is ours, and anything
-  else is left alone.  `--claim-user-media` does nothing now.
-- **Core** - Games whose folders are not all lowercase start reporting the PUP packs,
-  colorizations, VNI and altsound they always had.  The scan compared folder names exactly,
-  so `PUPVideos`, the casing PinUP Popper itself writes, went undetected.
-- **Core** - A game's export is one table: the chosen `.vpx`, its companions, `pinmame/`,
-  `music/`, colorization and sound folders and the author's readme files.  Readme and `.nfo`
-  files are recognized on import and travel with the game.
-- **Core** - Themes, table media and logos are served from the same port as the Manager,
-  8001 by default, and the separate theme server on port 8000 is gone.  Another device now
-  needs the `games:read` scope to read media and tables.  A start whose port is taken, shared
-  by two settings or refused by the device stops with a line naming the setting.  Settings >
-  Network lists Port, Reachable From and Window Port, with the address another device opens.
-- **Core** - The command line takes `--game` to name a folder.  `--table` still works for a
-  script that uses it.
-- **Core** - A collection whose filter picked a single digit or symbol as its letter matches
-  nothing now, because digits and symbols share the `#` group.  Open it and save its filter
-  again against `#`.
-- **Core** - The log is much quieter at INFO.  Routine chatter moved to DEBUG.
-- **Frontend** - Page-up moves the wheel backward now, and page-down forward.  The keys are
-  unchanged; what they mean is.  If you prefer the old feel, swap the two bindings.
-
-### Fixes
-- **Core** - A fresh or headless install no longer ends on a dead end.  The folder picker opens
-  at the top of the disk where the account has no Home folder, and a missing browser is one
-  warning in the log, not a traceback for every window.
-- **Manager** - The source picker reads a Windows device's file paths, with backslashes, drive
-  letters and network shares, so the current file is recognized and a table already in the
-  game's folder is not offered again.
-- **Frontend** - Tables no longer start paused on Windows.  VPX pauses whenever its window
-  loses focus, and Windows will not let one program hand the foreground to another it
-  started, so a table came up paused until you alt-tabbed.  The frontend windows now get out
-  of the way and come back when you are done.
-- **Frontend** - Holding a direction no longer freezes the wheel.
-- **Frontend** - Chromium no longer leaves a profile directory behind for every window on
-  every launch.  On a cabinet where `/tmp` is a tmpfs, that was RAM.
-- **Core** - A `.info` is written through a temporary file and renamed into place, so an
-  interrupted write cannot leave a truncated one behind.
-- **Core** - One unreadable `.info` no longer stops the whole library from loading.  That
-  game is left out and named in the log, and its file is not touched.
-- **Core** - A collection from an earlier version that filters on type keeps its type.  It came
-  across from `collections.ini` selecting every game.
-- **Core** - Remote launch failures are logged instead of failing silently, and a remote
-  launch no longer raises on Linux.
-- **Manager** - A browser that opened the Remote's QR code no longer lands on the Remote
-  every time.  Opening the Manager there asks for a code like any other device, and signing in
-  makes that browser an Owner.
-
-### For theme and API authors
-- **Themes** - The selection surface keeps the names earlier versions published: `get_tables`,
-  `launch_table`, `TableIndexUpdate`, `vpin.tableData` and the rest.  A row on the wheel is a
-  table, because a collection may hold two tables of one game and both are rows.
-- **Themes** - Nothing changes unless you opt in.  The payload is served in the shape your
-  `manifest.json` declares as `contract`, and no declaration means the shape earlier versions served.
-  `min_vpinfe` says the oldest VPinFE a theme runs on.
-- **Themes** - Core owns the wheel's list and cursor, and the menus run on the same one, so a
-  theme can open the collection picker and let core apply the choice and announce it.
-  `vpin.enableCorePaging(false)` still hands paging back to you.  Core takes the wheel's
-  previous and next only from a theme that says it runs on 3.0; a theme that wants core
-  navigation without declaring 3.0 sets `navigation.enabled` in its `theme.json`.
-- **Themes** - Core's files are served at `/core/` now, against `/themes/` for what a theme
-  provides.  `/web/` still serves the same files, so an existing theme has nothing to change.
-- **Themes** - The paging actions are `page_previous` and `page_next`, not `page_up` and
-  `page_down`.  A contract 1 theme still receives `joypageup` and `joypagedown`.
-- **Themes** - Core serves a theme's files, table media and logos from the HTTP port, so
-  `vpin.themeAssetsPort` reports that port, 8001 by default, and not 8000.  A theme that reads
-  `vpin.endpoints.files` has nothing to change; one that builds a URL on port 8000 itself
-  does.
-- **Themes** - `vpin.endpoints.player` is `vpin.endpoints.device`, and the window url
-  carries `devicePort` rather than `playerPort`.  It is the address of the device a game
-  launches on, as against `endpoints.library`, which is where the catalog lives.  A theme that
-  read the old key gets no error, so it is worth checking.
-- **Core** - Breaking: `/api/v1/players` is `/api/v1/devices`, its scopes are `devices:read`
-  and `devices:write`, and a capability's residency says `device` where it said `player`.  A
-  device is something a game can be launched on; a player is a person.
-- **Core** - Breaking: the endpoints that predate `/api/v1` are removed, not aliased.
-  `/api/remote-launch`, `/api/asset-upload/*` and `/api/download-table-vpxz` are gone and
-  their replacements live under `/api/v1`.
-- **Core** - Breaking: the WS bridge method `update_frontend_dof_for_table` is now
-  `notify_table_selected`.  It drove DOF and the real DMD both, so the old name was wrong.
-- **Core** - The `.info` is reshaped: `VPXFile` becomes `game_files` with one entry per
-  `.vpx`, `Medias` becomes `assets`, the `VPinFE` section becomes `vpinfe` with snake_case
-  keys, and `Info` gives up `Rom` and `Authors` to the game file that owns them.
-
-### Notes
-Back up your library before you upgrade and keep a copy of the earlier version's latest release to hand.
-
-**On a Mac**, beta.4 and later are signed and notarized, so the app opens like any other.
-Earlier betas were not, and macOS holds their first start for about a minute and then stops
-it.  For one of those, open System Settings > Privacy & Security, press Open Anyway beside
-VPinFE, then sign in.  If another VPinFE is already running, close it first: a second copy
-quietly exits.

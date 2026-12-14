@@ -32,11 +32,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | Setting | Key | Default | What it does |
 |---|---|---|---|
 | **Appearance** | `manager.appearance` | `synthwave` | How the Manager and remote look. Choices: `synthwave` (Synthwave), `dark` (Dark), `light` (Light), `system` (System). |
-| **Show** | `manager.thumbnail` | `wheel` | The picture beside a game, table or collection's name in the Manager's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
+| **Show** | `manager.thumbnail` | `wheel` | The image beside a game, table or collection's name in the Manager's lists. Choices: `none` (None), `wheel` (Wheel), `backglass` (Backglass), `playfield` (Playfield), `logo` (Logo). |
 | **Shape** | `manager.thumbnail_shape` | `auto` | Automatic draws wheels square and the rest wide. Choices: `auto` (Automatic), `square` (Square), `wide` (Wide). |
-| **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger pictures and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
-| **Frame** | `manager.thumbnail_frame` | `true` | A dark tile behind each picture keeps light pictures readable in the light theme. |
-| **Thumbnail Cache Max (MB)** | `manager.thumb_cache_max_mb` | `500` | Disk space the Manager may use for the small pictures in its lists. |
+| **Height** | `manager.thumbnail_height` | `small` | Taller grid rows show bigger images and fit fewer on a screen. Choices: `small` (Small), `medium` (Medium), `large` (Large). |
+| **Frame** | `manager.thumbnail_frame` | `true` | A dark tile behind each image keeps light images readable in the light theme. |
+| **Thumbnail Cache Max (MB)** | `manager.thumb_cache_max_mb` | `500` | Disk space the Manager may use for the small images in its lists. |
 | **Date Format** | `manager.dates` | `language` | Choices: `language` (22 Sep 2026 (Language)), `iso` (2026-09-22 (ISO)), `mm/dd/yyyy` (09/22/2026 (MM/DD/YYYY)), `dd/mm/yyyy` (22/09/2026 (DD/MM/YYYY)), `dd.mm.yyyy` (22.09.2026 (DD.MM.YYYY)), `yyyy/mm/dd` (2026/09/22 (YYYY/MM/DD)). |
 | **Time Format** | `manager.times` | `24h` | Choices: `24h` (14:05 (24-hour)), `12h` (2:05 PM (12-hour)). |
 | **Relative Dates** | `manager.relative_dates` | `true` | Anything from the last month says how long ago it was, whatever the format. |
@@ -58,7 +58,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 |---|---|---|---|
 | **RAR Tool Path** | `tools.rar_path` | empty | Needed to import RAR archives: unar, unrar, 7-Zip or bsdtar. |
 | **FFmpeg Path** | `tools.ffmpeg_path` | empty | Needed to record media. |
-| **grim Path** | `tools.grim_path` | empty | Needed to record pictures of the screens. |
+| **grim Path** | `tools.grim_path` | empty | Needed for Take Picture and for recording images of the screens. |
 | **wf-recorder Path** | `tools.wf_recorder_path` | empty | Needed to record video of the screens. |
 | **GStreamer Path** | `tools.gstreamer_path` | empty | Needed to record on KDE Plasma and GNOME. |
 | **wtype Path** | `tools.wtype_path` | empty | Needed on Wayland to press a table's keys. |
@@ -114,16 +114,21 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Length** | `capture.length` | `20` | Seconds of each screen to record. |
-| **Wait** | `capture.wait` | `15` | Seconds after the table has started before recording begins. |
-| **Picture At** | `capture.picture_at` | `5` | Seconds into the recording that each picture is taken. |
-| **Frame Rate** | `capture.fps` | `30` | Choices: `30`, `60`. |
-| **Size** | `capture.size` | `1920` | Choices: `1920` (1920 on the Long Side), `screen` (Screen's Own). |
-| **Video Format** | `capture.video_codec` | `auto` | Automatic records a format this device's frontend can play. Choices: `auto` (Automatic), `h264` (H.264), `vp9` (VP9). |
-| **Quality** | `capture.quality` | `standard` | High is sharper, in larger files. Choices: `standard` (Standard), `high` (High). |
-| **Playfield Orientation** | `capture.playfield_orientation` | `bottom_right` | Which way round the playfield is stored. Choices: `bottom_right` (Bottom at Right), `bottom_left` (Bottom at Left), `upright` (Upright). |
+| **Record With** | `capture.recorder` | `screen` | Visual Pinball draws the table itself: faster, all at once, as it plays here. Choices: `screen` (Screen Recording), `vpx` (Visual Pinball). |
+| **Playfield** | `capture.playfield` | `both` | Choices: `both` (Image and Video), `image` (Image Only), `video` (Video Only), `none` (Nothing). |
+| **Backglass** | `capture.backglass` | `both` | Choices: `both` (Image and Video), `image` (Image Only), `video` (Video Only), `none` (Nothing). |
+| **Score View** | `capture.scoreview` | `both` | Choices: `both` (Image and Video), `image` (Image Only), `video` (Video Only), `none` (Nothing). |
+| **Topper** | `capture.topper` | `both` | Choices: `both` (Image and Video), `image` (Image Only), `video` (Video Only), `none` (Nothing). |
+| **Full Single Screen** | `capture.playfield_fss` | `none` | Choices: `both` (Image and Video), `image` (Image Only), `video` (Video Only), `none` (Nothing). |
 | **Sound** | `capture.sound` | `false` | Record the table's sound as a file of its own. |
 | **Sound From** | `capture.sound_source` | empty | A sound source by name. |
+| **Save As** | `capture.scoreview_saves_as` | `scoreview` | What a Score View recording is saved as. Choices: `scoreview` (Score View), `full_dmd` (Full DMD), `real_dmd` (Real DMD). |
+| **Length** | `capture.length` | `30` | Seconds of each screen to record. |
+| **Wait** | `capture.wait` | `30` | Seconds after the table has started before recording begins. |
+| **Frame Rate** | `capture.fps` | `30` | Choices: `30`, `60`. |
+| **Size** | `capture.size` | `screen` | Choices: `1920` (1920 on the Long Side), `screen` (Screen's Own). |
+| **Video Format** | `capture.video_codec` | `auto` | Automatic records a format this device's frontend can play. Choices: `auto` (Automatic), `h264` (H.264), `vp9` (VP9). |
+| **Playfield Orientation** | `capture.playfield_orientation` | `bottom_right` | Which way round the playfield is stored. Choices: `bottom_right` (Bottom at Right), `bottom_left` (Bottom at Left), `upright` (Upright). |
 | **Record Command** | `capture.record_command` | empty |  |
 | **Encode Command** | `capture.encode_command` | empty | Turns each recording into the stored file. |
 
@@ -133,6 +138,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
+| **PinMAME Folder** | `library.pinmame_folder` | empty | Where PinMAME looks for tables that have no pinmame folder of their own. |
 | **Ask Where a New Game Goes** | `automatic.ask_where_new_games_go` | `true` | On, adding a game asks which folder it goes to. Off, it goes to the folder marked for them. |
 | **New Games Folder** | `automatic.new_games_location` | empty | One of the library's folders. |
 | **Manufacturer Logos Folder** | `media.manufacturer_logos_dir` | empty | Put one image per manufacturer here, named for the manufacturer. |
@@ -141,12 +147,13 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 
 | Setting | Key | Default | What it does |
 |---|---|---|---|
-| **Playfield Media** | `media.playfield_variant` | `table` | Which playfield picture your library uses: the standard one, or the one captured in Full Single Screen mode. Choices: `table` (Standard), `fss` (Full Single Screen). |
-| **Playfield Resolution** | `media.playfield_resolution` | `4k` | The size of playfield pictures VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
+| **Playfield Media** | `media.playfield_variant` | `table` | Which playfield this device plays: Standard, Full Single Screen or Desktop. Choices: `table` (Standard), `fss` (Full Single Screen), `desktop` (Desktop). |
+| **Playfield Resolution** | `media.playfield_resolution` | `4k` | The size of playfield images VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
 | **Playfield Video Resolution** | `media.playfield_video_resolution` | `1k` | The size of playfield videos VPinFE downloads. Choices: `4k` (4K), `1k` (1K). |
-| **Pictures** | `media.preferred_picture` | `auto` | The format Convert starts with for pictures. Automatic follows its advice. Choices: `auto` (Automatic), `png` (PNG), `webp` (WebP), `jpg` (JPG). |
+| **Images** | `media.preferred_picture` | `auto` | The format Convert starts with for images. Automatic follows its advice. Choices: `auto` (Automatic), `png` (PNG), `webp` (WebP), `jpg` (JPG). |
 | **Sounds** | `media.preferred_sound` | `auto` | The format Convert starts with for sounds. Automatic follows its advice. Choices: `auto` (Automatic), `mp3` (MP3), `ogg` (OGG). |
-| **Keep Originals** | `media.keep_originals` | `auto` | Whether Convert starts by copying each original to Backups. Automatic keeps them. Choices: `auto` (Automatic), `keep` (Keep in Backups), `discard` (Don't Keep). |
+| **Quality** | `media.preferred_quality` | `standard` | High is sharper, in larger files. Choices: `standard` (Standard), `high` (High). |
+| **Keep Originals** | `media.keep_originals` | `auto` | Whether Convert copies each original to Backups first. Automatic keeps them. Choices: `auto` (Automatic), `keep` (Keep in Backups), `discard` (Don't Keep). |
 | **Wheel Set** | `media.wheelset` | empty | Shows an alternate wheel style, from a folder under medias/wheels/ in each game. A game without it keeps its own wheel. A theme can override this. |
 
 ### Library > Automatic
@@ -156,10 +163,11 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Reload from Disk** | `automatic.refresh_minutes` | `0` | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own. Slow over a network share. Choices: `0` (Never), `60` (Hourly), `360` (Every 6 Hours), `1440` (Daily). |
 | **Match New Games** | `automatic.match_new_games` | `true` | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
 | **Update Game Details** | `automatic.update_game_details` | `false` | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. Your own edits stay. |
-| **Download Media for New Games** | `automatic.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file. Never replaces your media. |
+| **Download Media for New Games** | `automatic.get_media_for_new_games` | `true` | When you add a game, downloads the media it is missing once it is matched, and takes its backglass image from its backglass file. Never replaces your media. |
 | **Update Downloaded Media** | `automatic.update_downloaded_media` | `true` | Once a day, replaces media from VPinMediaDB when it has a newer version. Never touches your own media. |
 | **Delete Pictures Older Than** | `automatic.delete_pictures_older_than` | `0` | Once a day, deletes pictures older than this. Kept pictures stay. Choices: `0` (Never), `30` (1 Month), `90` (3 Months), `180` (6 Months), `365` (1 Year). |
 | **Pictures Kept per Game** | `automatic.pictures_kept_per_game` | `0` | Once a day, deletes a game's oldest pictures beyond this many. Kept ones stay. Choices: `0` (All), `1`, `3`, `5`, `10`. |
+| **Keep Jobs For** | `automatic.keep_jobs_for` | `30` | How far back Jobs reaches. Older jobs are removed. Choices: `7` (1 Week), `30` (1 Month), `90` (3 Months), `365` (1 Year). |
 
 ### Library > Discovery
 
@@ -181,6 +189,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Playfield Media Priority** | `presentation.playfield_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
 | **Backglass Media Priority** | `presentation.backglass_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
 | **Score View Media Priority** | `presentation.scoreview_media_priority` | `video` | Choices: `video` (Video), `image` (Image). |
+| **Score View Shows** | `presentation.scoreview_shows` | `scoreview` | What the score view plays. Full DMD falls back to Score View. Real DMD plays only Real DMD files, by Real DMD Media Priority. Nothing leaves it alone. Choices: `scoreview` (Score View), `full_dmd` (Full DMD), `real_dmd` (Real DMD), `nothing` (Nothing). |
 | **Real DMD Media Priority** | `presentation.real_dmd_media_priority` | `color` | Choices: `color` (Color), `standard` (Standard). |
 | **Plays** | `presentation.play_numbers` | `game` | Whose play numbers the wheel, sorting and themes use. Choices: `game` (Whole game), `table` (Table that plays), `launcher` (Launcher program's count). |
 
@@ -190,6 +199,7 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 |---|---|---|---|
 | **Page By** | `behavior.paging_group` | `sort` | A collection can set its own. Choices: `sort` (Letter, Year or Rating), `count` (Number of Games). |
 | **Games per Page** | `behavior.paging_size` | `10` |  |
+| **Tables in the Frontend** | `behavior.tables_in_frontend` | `one_per_game` | Choices: `one_per_game` (One per Game), `every_table` (Every Table). |
 | **Open On** | `behavior.startup_collection` | empty |  |
 | **Select the Last Table Played** | `behavior.restore_last_table` | `true` |  |
 | **Splash Screen** | `behavior.splashscreen` | `false` | The VPinFE intro, played while the theme loads. |
@@ -258,8 +268,8 @@ These are read from the configuration file, or set by a feature that draws them 
 | **When VPinFE Starts** | `device.start_with` | `frontend` | Choices: `frontend` (Open the Frontend), `manager` (Open the Manager), `background` (Run in the Background). |
 | **Channel** | `device.update_channel` | `stable` | Stable is for everyday use. Beta may be unstable but gets updates first. Choices: `stable` (Stable), `beta` (Beta). |
 | **Chunk Size** | `vpxmobile.chunk_size` | `1048576` | Files go across in pieces this size; lower it if sends fail on a weak connection. |
-| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | Send a game's mobile settings file. A device whose Profile Name is a dot and the word below gets it as named, any other in place of its settings. |
-| **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for the device, added before .ini on a copy of a table's file. On VPX 10.9, a dot and this word is the Profile Name. |
+| **Send Mobile Settings** | `vpxmobile.send_masked_config` | `false` | With Send with Settings, a device on a VPX before 10.9 gets a game's mobile settings file in place of its own. VPX 10.9 and later get the files as they are. |
+| **Mobile INI Word** | `vpxmobile.config_mask` | `mobile` | The word that marks a settings file made for a device, added before .ini on a copy of a table's file. |
 
 ## Kept by VPinFE
 

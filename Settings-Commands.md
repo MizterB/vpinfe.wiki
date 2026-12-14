@@ -148,7 +148,7 @@ Two things decide whether they run at all.
 
 ### Names you can use
 
-A name is written in braces and replaced with a value just before the command runs.  The list opens under "Names you can use (13)".  A name not on it is refused.
+A name is written in braces and replaced with a value just before the command runs.  The list opens under "Names you can use (14)".  A name not on it is refused.
 
 | Name | What it stands for |
 |---|---|
@@ -165,6 +165,7 @@ A name is written in braces and replaced with a value just before the command ru
 | `{player}` | The initials of the player up, blank when none or several |
 | `{exit_code}` | What the program exited with, only after it has finished |
 | `{duration}` | How long it ran, in whole seconds, only after it has finished |
+| `{tag:Name}` | Yes or no: whether the table has that tag.  Write the tag's own name after the colon, such as `{tag:Quiet}`, and quote a name with spaces |
 
 A few things about them.
 

@@ -19,7 +19,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Signing in.  Another device signs in with a six-digit code that appears on the VPinFE device and says who is asking, how long the code works and how long the sign-in lasts.  [Signing In](Signing-In)
 - **Overview.**  The page the Manager opens on shows the game last played or playing now, the games before it, what needs you in the order of what leaving it costs, the library's size and the latest jobs.  [Overview](Overview)
   - A problem with a folder, a file or a table is a row under **Needs You**, with its fix beside it where there is one.
-- **Jobs.**  A long piece of work keeps going when you leave the page, and you read how it went later.  [Jobs](Jobs)
+- **Jobs.**  A long piece of work keeps going when you leave the page, and you read how it went later: what it ran on, how long it took and what needs you.  [Jobs](Jobs)
 
 ## Games and tables
 
@@ -32,10 +32,9 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - What a script uses.  The Tables page shows which scripts use nFozzy, Fleep, SSF, LUT, Scorbit, FastFlips or FlexDMD.  [Tables](Tables)
 - Visual Pinball 10.9 profiles.  Choose a profile, make a table's own profile file, or delete it, and a mobile device reads the one it is set to.  [Tables](Tables)
 - Layered launcher settings.  A launcher's settings can apply to all tables, one game or one table, and the Manager shows which layer each value comes from.  [Tables](Tables)
-- Scripts.  Extract a table's script to a `.vbs` beside it so you can patch it.  [Tables](Tables)
 - Patches.  Drop a `.dif` patch on a game and VPinFE applies it to the table in that folder and writes the result as a new table beside it.  [Release Notes](Release-Notes)
-- ROM check.  The Manager shows whether the ROM a table names is installed before you launch it.  [Tables](Tables)
-- Ratings and plays.  Rate a game or a table, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)
+- ROM check.  The Manager shows whether the ROM a table names is installed before you launch it, and tables with no ROM folder of their own can read one shared PinMAME Folder.  [Tables](Tables), [Library Settings](Settings-Library)
+- Ratings and plays.  Rate a game or a table, give each its own tags, mark favorites, keep a game out of community services, and reset a play record.  [Games](Games)
 - **Discovery.**  A page lists every game the Virtual Pinball Spreadsheet knows against your library, shows what you have and what is missing for each kind of file, and adds a game from its entry.  [Discovery](Discovery)
   - Its **Releases** tab lists each table, backglass and other file the spreadsheet knows by who made it, and a search finds an author, a maker, a theme or a game.
   - It is in the left menu after **Tags**.
@@ -46,8 +45,8 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 ## Media and assets
 
 - 22 kinds of media.  Instruction cards, toppers and topper videos, loading videos, launch audio, rule sheets and logos are among them.  [Media](Media)
-- Whose file it is.  Each file is this table's, all the game's tables', a stand-in, or missing.  [Media](Media)
-- Move a file between a game and its tables.  **Move to a Table** gives a file the whole game shares to the tables you choose, **Move to Game** makes a table's file the game's, and **Undo** puts it back.  [Media](Media)
+- Whose file it is.  Each file is this table's, all the game's tables', or missing, and a column says when it was added and who put it there.  [Media](Media)
+- Move a file between a game and its tables.  **Move to a Table** gives a file the whole game shares to the tables you choose, **Move to Game** makes a table's file the game's, **Change Kind** files it under another kind, and **Undo** puts it back.  [Media](Media)
 - Views of the gaps.  The files that are here, the ones that are missing, the ones no longer used and the ones nothing loads each have a view of their own.  [Media](Media)
 - Laid out like the machine.  A game's media shows as tiles from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
 - Filling the gaps.  Gaps fill from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling Media](Filling-Media)
@@ -112,7 +111,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 - Community lists in the Manager, and a collection that follows the service's ranking.  [Community](Community)
 - **Themes.**  Install one, make it the one playing, take its updates and set its options, all from **Themes**.  [Themes](Themes)
 - Your own sources for themes, in an order you choose, so you decide which one wins.  [Themes](Themes)
-- **Launchers** run beside each other, each with its own program and settings, and you choose one for a table.  A launcher's Visual Pinball settings list only what the build that saved the file has.  [Launchers](Launchers)
+- **Launchers** run beside each other, each with its own program and settings, and you choose one for a table.  A generic launcher can list the file types it plays, such as `.fpt`.  A launcher's Visual Pinball settings list only what the build that saved the file has.  [Launchers](Launchers)
 
 ## For developers
 

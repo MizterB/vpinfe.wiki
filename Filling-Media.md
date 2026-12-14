@@ -136,7 +136,7 @@ The title says what it is about: one game by name, several games, or the missing
 
 | Section | What it shows |
 |---|---|
-| **Media** | A check box for each kind: **Playfield**, **Playfield Video**, **Backglass**, **Backglass Video**, **DMD**, **DMD Video**, **Topper**, **Topper Video** and **Table Audio**.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
+| **Media** | A check box for each kind, a screen at a time: **Playfield** and **Playfield Video**, then **Playfield FSS** and **Playfield FSS Video**, **Backglass** and **Backglass Video**, **Score View** and **Score View Video**, **Topper** and **Topper Video**, and **Table Audio**.  They start ticked as **What to Record** says.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
 | **Existing Files** | What to do about files already there, below. |
 | A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces. |
 | **Estimate** | How long it will take, in minutes |
@@ -163,20 +163,30 @@ At the foot, **Save as Device Defaults** keeps the settings you changed here as 
 
 ### The recording settings
 
-The dialog carries the same settings as **Settings > Hardware > Recording**.  Changing one here changes it for this recording only, and a quiet line under a changed setting gives the device's own value.  The defaults suit most setups.
+The dialog carries the same settings as **Settings > Hardware > Recording**.  Changing one here changes it for this recording only, and a quiet line under a changed setting gives the device's own value.  The defaults suit most setups, and the page shows only the settings the recorder you chose uses.
+
+**Record With** chooses who films the screens.
+
+| Choice | What it does |
+|---|---|
+| **Screen Recording** | VPinFE records each screen of the table running, in turn.  It works with any launcher on a device that can record. |
+| **Visual Pinball** | Visual Pinball 10.9 draws each screen itself, all at once, as the table plays on this device.  It is faster, and it records no sound. |
+
+Where Visual Pinball cannot record a table, such as one a launcher other than Visual Pinball plays, **Screen Recording** takes it, and the dialog and the result say so.  Where a table shows nothing on a screen, the result says so for that screen, and a table whose score view is switched off gets a black image for it.  Visual Pinball 10.8 cannot show the Real DMD by itself, so recording it there records the whole screen, and the row says so.
+
+**What to Record** has a row for each screen, **Playfield**, **Playfield FSS**, **Backglass**, **Score View** and **Topper**, set to **Image and Video**, **Image Only**, **Video Only** or **Nothing**.  Each starts on **Image and Video**, except **Playfield FSS**, which starts on **Nothing**.  With no screen set as the topper, a topper is recorded only with **Record With** on **Visual Pinball**, and the page says so.  A playfield is filed under the view the table plays in: **Playfield**, **Playfield FSS** or **Playfield Desktop**.
 
 | Setting | What it does |
 |---|---|
-| **Wait** | Seconds after the table has started before recording begins |
-| **Length** | Seconds of each screen to record |
-| **Picture At** | Seconds into the recording that each picture is captured |
+| **Sound** | Record the table's sound as a file of its own, with Screen Recording |
+| **Sound From** | A sound source by name, otherwise this device's own sound |
+| **Save As** | What a Score View recording is saved as: **Score View**, **Full DMD** or **Real DMD**.  [Media](Media#the-kinds) describes each |
+| **Wait** | Seconds after the table has started before recording begins.  The default is 30 |
+| **Length** | Seconds of each screen to record.  The default is 30 |
 | **Frame Rate** | 30 or 60 |
-| **Size** | **1920 on the Long Side**, or **Screen's Own** |
-| **Quality** | **Standard**, or **High**, which is sharper in larger files |
+| **Size** | **Screen's Own**, the default, or **1920 on the Long Side** |
 | **Video Format** | **Automatic**, **H.264** or **VP9**.  Automatic records a format this device's frontend can play. |
 | **Playfield Orientation** | Which way round the playfield is stored: **Upright**, **Bottom at Left** or **Bottom at Right** |
-| **Sound** | Record the table's sound as a file of its own |
-| **Sound From** | A sound source by name, otherwise this device's own sound |
 | **Record Command** | The command that records each screen |
 | **Encode Command** | Turns each recording into the stored file |
 

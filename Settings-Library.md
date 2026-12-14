@@ -54,11 +54,13 @@ Under the folders, a **Logos** group holds **Manufacturer Logos Folder**.  Put o
 
 ### Playfield Media
 
-- **Playfield Media** says which playfield picture this library holds.  **Standard** means `table.png`.  **Full Single Screen** means `fss.png`, for captures made in Visual Pinball's Full Single Screen mode.
-  - Pick **Full Single Screen** only if that is how you capture your tables.
-  - The **Playfield** slot then reads `fss.png`, and the playfield video is not offered from the online source.  It takes effect when the windows reopen.
-- **Playfield Resolution** is **4K** or **1K**, and sets which size of playfield picture is downloaded from the online source.  It covers the **Playfield FSS** picture too.  The default is **4K**.
-- **Playfield Video Resolution** is **4K** or **1K**, and sets which size of video is downloaded.  The default is **1K**, because a video is much larger than a picture.  Backglass and DMD videos are downloaded at this size too.
+- **Playfield Media** says which playfield this device plays: **Standard**, **Full Single Screen** or **Desktop**.  Each has its own kinds, **Playfield**, **Playfield FSS** and **Playfield Desktop** with a video of each, and each its own slot, so choosing one renames nothing and a download fills every one.
+  - **Standard** plays the standard playfield, and the Full Single Screen one when a table has no standard one.
+  - **Full Single Screen** plays its video, then its image, and then the standard playfield.
+  - **Desktop** plays the Desktop playfield, and then the standard one.
+  - Pick **Full Single Screen** or **Desktop** only if that is how this device shows the table.  It takes effect when the windows reopen.
+- **Playfield Resolution** is **4K** or **1K**, and sets which size of playfield image is downloaded from the online source.  It covers the **Playfield FSS** image too.  The default is **4K**.
+- **Playfield Video Resolution** is **4K** or **1K**, and sets which size of video is downloaded.  The default is **1K**, because a video is much larger than an image.  Backglass and Score View videos are downloaded at this size too.
 
 Neither resolution changes a file that is already there.  They set what a download asks for.
 
@@ -135,13 +137,15 @@ On Overview the rows run in order of what they cost you: a table that cannot sta
 
 **Stop Checking** on a row of [Overview](Overview) does the same as turning that check off here.  The row then waits under _Dismissed_, marked **Not Checked**, and **Check Again** there turns the switch back on.  Two rows about the info files have no switch here: **Could Not Save** and **Written by a Newer VPinFE**.  The rows about this device, such as **No Working Launcher**, are not on this page either.  They are under **Overview** on **Settings > VPinFE > Manager**, as [Manager Settings](Settings-Manager) describes.
 
+**PinMAME Folder** sits under the list of folders.  A table that has no `pinmame/roms` folder of its own reads its ROMs, scores and PinMAME settings from this one shared folder, so they live in one place that every device playing the library can reach.  A table with a `pinmame` folder of its own keeps using it.  Nothing is moved or copied.  Under the field a line says how many ROMs the folder holds.  Where VPX already reads a folder, a line offers **Use the folder VPX already reads**.  A device that reaches the folder at another path is offered **Use that path**.  When the folder cannot be reached, a table says it cannot tell whether it has its ROM, in place of **Missing ROM**.
+
 Every game folder holds an info file: the game's id, its spreadsheet match, your rating and how often you have played it.  **Upgrade** on the **Older Format** row asks **Upgrade every game to the current format?** and says **Each game's metadata file is copied first, so this can be undone**.  Confirm, and it runs as a job under [Jobs](Jobs) and ends with "Upgraded {count} games".  The copies it made are on the Backups page, if you want to restore one, as [Backups](Backups) describes.
 
 VPinFE does not repair a folder that cannot be read, since it would have to guess what the file meant to say.  Open or replace the file in the folder named, and the game returns when the library is read again.
 
 ## Automatic
 
-**Automatic** is what VPinFE does without being asked.  Three are choices and four are switches, and none of them removes a game.  Most libraries leave them as they are.
+**Automatic** is what VPinFE does without being asked.  Four are choices and four are switches, and none of them removes a game.  Most libraries leave them as they are.
 
 | Setting | Default | What it does |
 |---|---|---|
@@ -152,6 +156,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 | **Update Downloaded Media** | on | Once a day, replaces media VPinFE downloaded when VPinMediaDB has a newer version.  Never touches media you added or changed. |
 | **Delete Pictures Older Than** | **Never** | Once a day, deletes the pictures you took that are older than this: **1 Month**, **3 Months**, **6 Months** or **1 Year**.  Never deletes a kept picture. |
 | **Pictures Kept per Game** | **All** | Once a day, deletes a game's oldest pictures beyond this many: **1**, **3**, **5** or **10**.  A kept picture does not count toward the limit. |
+| **Keep Jobs For** | **1 Month** | How far back [Jobs](Jobs) reaches: **1 Week**, **1 Month**, **3 Months** or **1 Year**.  Older jobs are removed. |
 
 ### Reading the library
 

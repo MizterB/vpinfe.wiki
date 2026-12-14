@@ -50,6 +50,7 @@ Inside a heading the rows come in the order of what leaving them costs, and the 
 | **Media Fill Had Errors** | No count.  Shows when the last media fill ended Failed or Done with errors | [Jobs](Jobs), filtered to that run |
 | **VPinFE {version} Is Available** | No count.  Shows when a newer VPinFE is published, and reads **A Newer VPinFE Is Available** when the version is not known | [About](About) |
 | **Older Format** | Games whose metadata file was written by an older build and can be upgraded | A list of the folders, with **Upgrade** under it |
+| **Older Score View Names** | Games whose Score View file is still named `(DMD)`, as earlier betas wrote it | A list of the folders, with **Rename** under it.  It copies each file first, so **Undo** puts it back |
 | **Written by a Newer VPinFE** | Games whose metadata file a later VPinFE wrote.  This build reads what it understands and leaves the rest alone | [About](About) |
 | [**Recordings to Review**](#recordings-to-review) | Recordings waiting to be kept or discarded | The review, on this page |
 | **{name} isn't running** | No count.  Shows for a theme or an extension that did not come with VPinFE and waits for you to trust it | [Themes](Themes) for a theme, and the extension's page under **System > Extensions** for an extension.  [Extensions](Extensions) explains accepting |

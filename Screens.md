@@ -63,7 +63,7 @@ Each turn adds to the one before, and **Turn Right** is a quarter turn clockwise
 
 The card opens with whatever turn is already set.  With none, it follows your system's display settings: if they already turn the monitor so the desktop is upright on it, the card is upright and there is nothing to do, and if the desktop is sideways on that monitor, turn the card until **TOP** is toward the backglass.  VPinFE turns only its own playfield window.
 
-The turn sets **Rotation** and **Mounting** for you.
+The turn sets **Rotation** and **Mounting** for you.  Everything VPinFE itself draws over the playfield turns with it: the menus, the quit question, the hold ring and the loading screen.
 
 ![the numbers on the screens of a cabinet](images/screens-show-numbers.png)
 
