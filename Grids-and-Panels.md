@@ -33,7 +33,7 @@ The count above the grid says how many rows there are and how many are selected.
 
 ## Views
 
-**View**, above the grid, picks a set of columns.  Each page offers views of its own, and the page says what they are.  A view holds columns and nothing else, so a filter you set never marks it as changed.
+**View**, above the grid, picks a set of columns.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  A view holds columns and nothing else, so a filter you set never marks it as changed.
 
 The button beside **View** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds what you do to a view:
 

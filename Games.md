@@ -24,6 +24,8 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 | **Duplicates** | Games matched to a VPS entry that another game of yours is matched to as well | **Table Count**, **VPS Entry**, **Manufacturer**, **Year** |
 | [**Frontend**](#frontend) | Whether the frontend offers each game, and the collections it is in | **Collections**, **Frontend**, **Community** |
 
+After a drop makes several games, a **Just Added** view appears under **View** and holds them, described as "Added by the last Add".  It stays until the next add.  [Adding Tables](Adding-Tables) covers dropping several games.
+
 ### Details
 
 - **Table Count** is how many `.vpx` files the game's folder holds.

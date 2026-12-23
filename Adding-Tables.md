@@ -34,23 +34,23 @@ The dialog is titled by what you dropped, such as "Import from “{name}”" for
 - "→" and where it will go in the game's folder, with "replaces" when something is already there.  A media file that is replaced is kept in [Backups](Backups) first, with the reason **Replace**.
 - Its size.
 
-Clear the check on a row to leave that file out.  A line over the buttons counts what is left, "{wanted} of {count} will be imported".  **Import** starts it, and stays gray while no row is checked.
+Clear the check on a row to leave that file out.  A line over the buttons counts what is left, "{wanted} of {count} will be imported".  The button says what will be made, such as **Add Table**, **Add 2 Games** or **Add 2 Games and 1 Table**, and **Import** when it is something else.  It starts the work, and stays gray while no row is checked.
 
 A bundle's `pinmame` folder holds more than ROMs: the scores in `nvram`, the settings in `cfg`, `alias.txt` and what is in `memmaps` and `gamedefs`.  Each is a row of kind **PinMAME File**, placed at the same path in the game's folder, beside `pinmame/roms`, where PinMAME reads it.  One that would replace a file the game already has starts unchecked and reads "replaces the current one, backup kept".  Checking it keeps the old file in [Backups](Backups) before the new one is written, and nothing is replaced if Backups cannot take the copy.
 
 ![the import dialog for a dropped zip, with the folder name field and a row for each file](images/adding-import-plan.png)
 
-If you cancel, the files you dropped are discarded and nothing changes.  When it finishes it says "Imported {count} item(s)", and the grid reads the library again so the new game is there.
+If you cancel, the files you dropped are discarded and nothing changes.  When it finishes it says "Added {name}" for one game, "Added {count} games" for several, or "Added {count} file(s)" for files that went into a game.  The new game is in the grid at once, with its table and wheel, so you do not press **Reload**.
 
 ### Replace or Keep Both
 
-When a game already has a table kept in its folder and you bring it another, the dialog opens with "{name} already has a table" and a choice of **Replace {old}** or **Keep Both**.  It starts on **Replace** when the new file has the same name as the table there, and on **Keep Both** otherwise.  The same choice opens from **Replace Table File…** on the table's row in [Tables](Tables), from **Update** on a table in [Discovery](Discovery), and from **Use Instead** on another release of the table.
+When a game already has a table kept in its folder and you bring it another, the dialog opens with "{name} already has a table" and a choice of **Replace {old}** or **Keep Both**.  It starts on **Keep Both**, with **Replace** beside it.  The same choice opens from **Replace Table File…** on the table's row in [Tables](Tables), from **Update** on a table in [Discovery](Discovery), and from **Use Instead** on another release of the table.
 
-With **Replace** chosen the dialog is titled "Replace {old} with {new}?".  A game with more than one table has **Replace** to pick which.  Two cards read **Replace** and **With**, and under them is **Carry over to {new}**, a check for each file the old table has under its own name:
+With **Replace** chosen the dialog is titled "Replace {old} with {new}?".  A game with more than one table has **Replace** to pick which.  Two cards read **Replace** and **With**, and under them is **Files to Keep**, a check for each file the old table has under its own name:
 
 - **Table INI**, **Backglass**, **B2S Pro Backglass**, **Point of View**, **Score View Layout** and **Nixie Layout** start checked, so they come along renamed for the new table, with a table's profile files beside its **Table INI**.  **Use Instead** starts with only **Backglass**, **B2S Pro Backglass**, **Score View Layout** and **Nixie Layout** checked.
 - A kind the new file brings of its own starts unchecked and says "{new} brings its own".
-- Anything not carried goes to [Backups](Backups) with the old table, and the line under the checks says so.
+- Anything not kept goes to [Backups](Backups) with the old table, and the line under the checks says so.
 
 When tables were made from the old one, a line says "Made from it: {names}", so you know before its base goes.
 
@@ -58,7 +58,15 @@ Clear the check on the table's own row and the old table stays as it is.  **Repl
 
 ### A new game's folder
 
-For a new game the dialog also names the folder.  The note beside it reads "The files keep their names. Only the folder is named here."  Edit the name, or press **Match** to find the game in the Virtual Pinball Spreadsheet.  The picker asks "Which one is this?".  Pick the entry and press **Use This**, and the folder is named Name (Maker Year), the form other tools expect.  [Your Game Library](Your-Game-Library) says why the Name (Maker Year) form is worth keeping.
+For a new game the dialog also names the folder.  A game whose name VPS knows shows its VPS name and maker, and one it does not know shows its own name with **Unmatched**.  Edit the folder name, or press **Match to VPS…** to find the game in the Virtual Pinball Spreadsheet.  Pick the entry and press **Use This**, and the folder is named Name (Maker Year), the form other tools expect.  A folder name that is already taken, on disk or by another game in the same drop, is refused before anything is written, and the window stays open with your names and choices.  [Your Game Library](Your-Game-Library) says why the Name (Maker Year) form is worth keeping.
+
+### A drop of several games
+
+A folder or zip that holds several games is added as several games.  Each game gets a card of its own, with its **Folder** and its match.  A game your library already has says so under **In Your Games**, and its table is asked about as [below](#replace-or-keep-both) describes, on its own card.  Two versions of a game VPS does not list, such as Zonk v1 and Zonk v2, are one game with two tables.  Two games in one drop each keep their own backglass, wheel and settings file.
+
+A file that nothing ties to one game, such as a backglass named for no table, is asked about under **Which Game?**.  Choose a game for it and say what it is there.  Nothing is added until every file has an answer or is left out.  A picture named for a different game than the new one is asked about too, and is not put on the new game on a guess.
+
+**Back** from the second step keeps the files you ticked.  When a drop has made several games, [Games](Games) opens on **Just Added**, a view that holds them until the next time you add.
 
 ### Where a new game goes
 
