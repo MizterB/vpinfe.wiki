@@ -2,6 +2,8 @@
 
 Settings is the page in the [Manager](The-Manager) where you change how VPinFE behaves on this device, from its name and language to which screen each part of the frontend, the part you play on, uses.  Find the group below and follow its link.  A change saves the moment you make it, so there is no Save button and no Apply.  When a change alters what else on the page shows, only that part updates, and focus and what you have typed stay on the control you were using.
 
+**Search settings**, above the list, finds a setting by what it is called, by what its choices are called or by the page it is on.  Typing shows the matching settings themselves, with their controls, under the page each belongs to, and a change saves on the spot.  Every word you type has to match.  "Sound" finds **Sound**, **Mute Frontend Audio** and **Launch Audio**.  **Outside Settings**, under the results, lists what else you may have meant: launchers with a matching setting of their own, which open with the search filled in, and pages outside Settings such as Backups, Logs and Themes.  When nothing matches it says **No setting matches**.  Pressing a page, the clear button or Escape ends the search.
+
 Only the groups for what this install does are listed.  A device that only plays games has no **Library** pages to curate, and a device that only manages a library has no **Hardware** pages.  **Features** on **VPinFE > This Device** decides which.  Every setting with its default is in [Settings Reference](Settings-Reference).
 
 ![Settings with the groups listed on the left and a page open](images/settings-page.png)
