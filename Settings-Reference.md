@@ -165,7 +165,6 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Match New Games** | `automatic.match_new_games` | `true` | Uses the game's folder name to find it. |
 | **Update Game Details** | `automatic.update_game_details` | `false` | Your own edits stay. |
 | **Download Media for New Games** | `automatic.get_media_for_new_games` | `true` | Never replaces your own media. |
-| **Update Downloaded Media** | `automatic.update_downloaded_media` | `true` | Never touches your own media. |
 | **Delete Pictures Older Than** | `automatic.delete_pictures_older_than` | `0` | Kept pictures stay. Choices: `0` (Never), `30` (1 Month), `90` (3 Months), `180` (6 Months), `365` (1 Year). |
 | **Pictures Kept per Game** | `automatic.pictures_kept_per_game` | `0` | Choices: `0` (All), `1`, `3`, `5`, `10`. |
 | **Keep Jobs For** | `automatic.keep_jobs_for` | `30` | Choices: `7` (1 Week), `30` (1 Month), `90` (3 Months), `365` (1 Year). |

@@ -2,9 +2,11 @@
 
 An extension is an add-on for VPinFE: a feature someone wrote that plugs in, so it can be there for the players who want it and out of the way for everyone else.  Rating games alongside other players, for example, needs an online service, and not everyone wants that.  Importing your tables from the program you used before is something most people do once, if at all.
 
-Only one comes with VPinFE, and everything else is something you add.
+<!-- confirm: the three media extensions come with VPinFE per the media sources plan, but their repositories and Extension List entries are not published yet.  Check this wording against what lands. -->
+Four come with VPinFE, and everything else is something you add.
 
 - Library Importer comes with VPinFE and is on from the start.  It imports your library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, and shows you what it will do before it does anything.  [Importing a Library](Importing-a-Library) walks through it.
+- VPinMediaDB, VPXMedia and Media Folders come with VPinFE as well.  They are the places media comes from, and **Settings > Library > Media** lists them in order.  [Filling Media](Filling-Media#where-media-comes-from) describes each.
 - VPinPlay is an extension you install when you want it.  It shows the games other players rate and play, under **Community** in the Manager, VPinFE's library and settings pages.  When you turn **Share** on for a player, VPinPlay sends that player's plays, ratings and high scores to its online service, and until then it sends nothing.  [Community](Community) and [Players](Players) cover it.
 - The VPinFE team keeps a list of extensions it stands behind, the Extension List.  **System > Extensions** shows what is on it, and installs, updates and removes them for you.
 
@@ -90,7 +92,7 @@ To keep VPinPlay quiet without uninstalling it, switch **Enabled** off.  What is
 
 If the new version asks for more than the old one did, VPinFE asks again before it uses it, and lists only what is new.
 
-Extensions that came with VPinFE, which is Library Importer, update the same way, on their own and without waiting for a VPinFE release.  The one running is always the newer of the two, so a VPinFE update never takes you back a version.
+Extensions that came with VPinFE, which are Library Importer, VPinMediaDB, VPXMedia and Media Folders, update the same way, on their own and without waiting for a VPinFE release.  The one running is always the newer of the two, so a VPinFE update never takes you back a version.
 
 An update that does not work out has two ways back, both in the menu:
 
@@ -118,7 +120,7 @@ The confirmation is **Update {name}?**, and it says the version comes from the a
 
 ## Removing one
 
-**Uninstall** in the menu of an extension you installed from the list asks first and deletes its files and settings.  You can install it again from the list.  Library Importer comes with VPinFE and has no Uninstall, so switch it off with **Enabled** if you do not use it.
+**Uninstall** in the menu of an extension you installed from the list asks first and deletes its files and settings.  You can install it again from the list.  The extensions that come with VPinFE have no Uninstall, so switch one off with **Enabled** if you do not use it.
 
 To remove one you added from a folder, close VPinFE, delete its folder from `extensions` and start VPinFE.
 
