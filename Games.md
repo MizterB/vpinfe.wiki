@@ -109,7 +109,7 @@ Under **VPS Match** the panel says where the game stands: **Not matched**, **Cle
 
 When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the one VPS has.  **Use What VPS Has** takes all of them at once.
 
-**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.
+**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.  **Year** takes four digits and refuses more with "A year is four digits".
 
 - A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.
 - **Themes** are read-only.
