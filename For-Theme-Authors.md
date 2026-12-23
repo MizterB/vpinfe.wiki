@@ -21,6 +21,7 @@ For a theme that says `min_vpinfe` `3.0`, VPinFE also does the jobs every theme 
 - Playing each game's sound.
 - Loading the media ahead of the wheel.
 - Dimming the screens while a game starts.
+- Drawing the wheel of collections that a tap of Back opens on the game wheel, and dimming the other screens while it is up.  A collection with no picture of its own is drawn by its name, so a wheel that drew a game's picture for a collection draws the name instead.
 - Filling the backglass and score screens, with no code at all.
 
 ## The folder
@@ -96,6 +97,7 @@ The full reference is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/mast
 | Answer the player's buttons | [Input Actions](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#input-actions) |
 | See what VPinFE does for you, and how to take any of it back | [What core does for you](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#what-core-does-for-you) |
 | Lay a screen out for how it is mounted and turned | [Playfield Geometry](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#playfield-geometry-mounting-rotation-and-cab-mode) |
+| Restyle VPinFE's own menus with one stylesheet | [Menu Look](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#menu-look) |
 | Let the player change something about your theme | [Configuration Schema](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#configuration-schema-optionsjson) |
 | Keep the wheel smooth | [Media And Transition Performance Tips](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#media-and-transition-performance-tips) and [Carousel Motion Guidance](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#carousel-motion-guidance) |
 | Look up a `vpin` method | [vpinfe-core.js](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#vpinfe-corejs) |

@@ -46,7 +46,7 @@ The panel for a theme shows:
 - **Backups**, when copies exist, with **Restore…** to restore an earlier version of the theme.  VPinFE keeps one before each update, so a bad update can be reversed.  See [Backups](Backups).
 - **New in This Version**, for a theme that is not installed or has an update waiting, when its author wrote what changed.
 
-An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, text or a block of JSON, with a line under it saying what it does and what it expects.  They save as you change them.  A number outside its range, or JSON that does not parse, is not saved, and the page says why.
+A theme that restyles VPinFE's menus adds **Menu Look** to its settings: **The Theme's Look**, which is the default, or **VPinFE's Look**, which leaves the theme's menu styling off.  An installed theme that has options of its own adds a **Settings** section.  The options are the author's, so what is there depends on the theme.  Each is a switch, a number, a choice, text or a block of JSON, with a line under it saying what it does and what it expects.  They save as you change them.  A number outside its range, or JSON that does not parse, is not saved, and the page says why.
 
 ## Where themes come from
 

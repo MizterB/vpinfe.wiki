@@ -42,7 +42,7 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 
 ## The Main Menu
 
-**Menu** opens it over the wheel.  **Back** closes it.
+**Menu** opens it over the wheel.  **Back** closes it.  VPinFE draws the main menu, the collection menu, the tutorial and the sign-in card itself, in one look in every theme: framed and large on a cabinet, a plain card on a mobile device.  A theme can restyle them, and **Menu Look** on [Themes](Themes) switches that off.  **Quit** and **Shutdown** ask inside the menu, and the question you get from holding **Back** looks the same.
 
 | Item | What it does |
 |---|---|
@@ -87,7 +87,7 @@ If the same choices are already a collection, the menu says "Already saved as" a
 
 ## The tutorial
 
-**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE loads the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
+**Tutorial** shows the Pinball Primer tutorial for the game on the wheel, when VPinFE knows of one.  VPinFE loads the page from Pinball Primer, so it needs the internet.  Up and Left scroll up, Down and Right scroll down, and **Tutorial** or **Back** closes it.  The tutorial opens as a full page that the buttons and the wheel scroll.  When the page cannot be reached, the menu shows a plain page saying so instead.  A game with no tutorial does nothing when you press it.  [Games](Games) lists a game's other guides.
 
 ## When the library is not there yet
 

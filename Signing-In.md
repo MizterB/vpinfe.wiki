@@ -23,7 +23,7 @@ The page you opened is titled **Sign In to Game Room**, with the VPinFE device's
 - In a Manager open on the VPinFE device.
 - In the terminal VPinFE started from, every time a code is shown.  The code is printed there and not in the log.
 
-The screen and the Manager ask **Show** or **Ignore** first.  With neither up, nothing can ask, so the terminal has the code at once.  The window is headed **Sign-In Code**.  It says who is asking (for example “Safari on iPad at ipad.lan”, or “The browser at 192.168.1.20” when VPinFE cannot tell which browser it is), to type the code there, how long the code works, and how long the sign-in lasts once it is typed.
+The screen and the Manager ask **Show** or **Ignore** first.  With neither up, nothing can ask, so the terminal has the code at once.  The window is headed **Sign-In Code**.  It says who is asking (for example “Safari on iPad at ipad.lan”, or “The browser at 192.168.1.20” when VPinFE cannot tell which browser it is), to type the code there, how long the code works, and how long the sign-in lasts once it is typed.  When a request asks to do something, the window says what it would do, and a request too long to read there is left to the Manager.
 
 If a table is running on the VPinFE device, exit it first.  The code does not show while one plays.
 
