@@ -1,6 +1,6 @@
 # For Integrators
 
-VPinFE serves an HTTP API at `/api/v1`, on the same port as the Manager.  The Manager and the Remote both use it, so what they do, your program can do.  The reference is [docs/http-api.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/http-api.md).
+VPinFE serves an HTTP API at `/api/v1`, on the same port as the Manager.  The Manager and the Remote both use it, so what they do, your program can do.  The reference is [docs/http-api.md](https://github.com/vpinfe/vpinfe/blob/master/docs/http-api.md).
 
 The API is marked unstable and may change without notice, so pin to a release.
 
@@ -167,4 +167,4 @@ The encode and capture commands in [Filling Media](Filling-Media) report what th
 
 ## Related
 
-[docs/common.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/common.md) describes the shared layer under it, and [docs/remote.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/remote.md) the Remote, itself a client.
+[docs/common.md](https://github.com/vpinfe/vpinfe/blob/master/docs/common.md) describes the shared layer under it, and [docs/remote.md](https://github.com/vpinfe/vpinfe/blob/master/docs/remote.md) the Remote, itself a client.

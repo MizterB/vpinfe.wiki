@@ -8,6 +8,7 @@ Flipper and start buttons wired to a button board work the same way, because a b
 |---|---|---|
 | Keyboard-mode encoder, such as an I-PAC | A keyboard | Whichever keys you wired them to: Left Shift and Right Shift for the flippers in a standard Visual Pinball layout |
 | Joystick-mode board, such as a Pinscape or a Zero Delay | A controller | Controller buttons |
+| Open Pinball Device board, such as a Pinscape Pico | VPinFE reads it itself | Named by what each button is for, such as **Left Flipper** or **Start** |
 
 
 
@@ -43,25 +44,34 @@ At the top of the page, **Press anything to see what it does** names the row a p
 
 ## What comes with VPinFE
 
-| Action | Keyboard | Controller |
-|---|---|---|
-| **Previous** | Left Arrow, Left Shift | D-pad Left, Left Trigger |
-| **Next** | Right Arrow, Right Shift | D-pad Right, Right Trigger |
-| **Page Previous** | Page Up, Up Arrow | D-pad Up, Left Shoulder |
-| **Page Next** | Page Down, Down Arrow | D-pad Down, Right Shoulder |
-| **Select** | Enter | Button 0 |
-| **Back** | Esc, B | Button 1 |
-| **Quit** | Esc held for 1.5 seconds, Q | Button 1 held for 1.5 seconds |
-| **Menu** | M | Button 9 |
-| **Collection Menu** | C | Button 8 |
-| **Tutorial** | T | none |
-| [**Take Picture**](#take-picture) | none | none |
+| Action | Keyboard | Controller | Open Pinball Device board |
+|---|---|---|---|
+| **Previous** | Left Arrow, Left Shift | D-pad Left, Left Trigger | Left Flipper |
+| **Next** | Right Arrow, Right Shift | D-pad Right, Right Trigger | Right Flipper |
+| **Page Previous** | Page Up, Up Arrow | D-pad Up, Left Shoulder | Left MagnaSave |
+| **Page Next** | Page Down, Down Arrow | D-pad Down, Right Shoulder | Right MagnaSave |
+| **Select** | Enter | Button 0 | Start, Launch Ball |
+| **Back** | Esc, B | Button 1 | Exit |
+| **Quit** | Esc held for 1.5 seconds, Q | Button 1 held for 1.5 seconds | Exit held for 1.5 seconds |
+| **Menu** | M | Button 9 | Fire |
+| **Collection Menu** | C | Button 8 | Extra Ball |
+| **Tutorial** | T | none | none |
+| [**Take Picture**](#take-picture) | none | none | none |
 
 A controller's face buttons read by number, **Button 0** to **Button 3**, because makers letter them differently and the browser reports no names for them.  Select and Start read by number too, as **Button 8** and **Button 9** on a standard-layout controller.  The action called **Select** is Button 0.  What each action does is on [The Frontend](The-Frontend).
 
 On a Mac, where [Browser](Settings-Browser#engine) is on its default **WebKit**, VPinFE reads the game pads itself.  Every button after the standard seventeen can be mapped, such as **Share**, **Touchpad**, the paddles and the bumpers, and the Input page hears a pad with no frontend window open.  Elsewhere the browser reads the pad.
 
 Hold **Previous**, **Next**, **Page Previous** or **Page Next** and the wheel keeps going, faster the longer you hold.
+
+## An Open Pinball Device board
+
+A board that speaks Open Pinball Device, such as a Pinscape Pico, needs nothing turned on.  VPinFE reads it itself, so the board's keyboard and gamepad parts can stay off.  It works on Linux, a Mac and Windows, and the buttons above are bound when you first plug it in.  An install that already had a settings file gets them added once, and a button you already use for something else is left alone.
+
+- Press a board button on the **Input** page, as you would a key, and its row shows the button by name, such as **Left Flipper** or **Pinball Button 3**.  It hears the board with the frontend closed too.
+- The board is let go while a table plays, as DOF is, so Visual Pinball can use it.  A board button does nothing in VPinFE until the table exits.  Map what each button does during play in Visual Pinball's own **Input** page on [Launchers](Launchers).
+- On Linux, the user running VPinFE has to be able to read the board.  VPinOS sets this up.  On another Linux, VPinFE writes the rule to add to [Logs](Logs) once, with the board's numbers filled in.
+- On a Mac, macOS may ask to allow Input Monitoring for the app that started VPinFE.  Allow it in System Settings, Privacy & Security, Input Monitoring.
 
 ## Take Picture
 

@@ -8,18 +8,18 @@ The reference lives with the code, in `docs/extensions/` in the repository, so i
 
 | You want to | Read |
 |---|---|
-| Know what an extension can add, and try the smallest one | [The README](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/README.md) |
-| Build one from an empty folder, a lesson at a time | [Learn](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/tutorial.md) |
-| Copy a small complete extension that does one thing | [The Cookbook](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/cookbook.md) |
-| Look up a call, a declaration or a field | [The Reference](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference.md) |
-| Understand what VPinFE shows for you, what trusting means for your users, and how scopes and Private games work | [How it works](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/how-it-works.md) |
-| Make it feel like part of VPinFE before you give it to anyone | [Good extensions](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/good-extensions.md) |
-| See every key of `extension.json` | [The manifest](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/manifest.md) |
-| Import files, a folder or an archive into the library | [`ctx.uploads`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#ctxuploads) and [Importing a folder](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/cookbook.md#24-importing-a-folder) |
-| Offer files from your own service in the Online tab of Add and Replace, and in Discovery | [An Online source](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/offers.md#an-online-source) and [`ctx.sources`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#ctxsources) |
-| Look up a VPS entry and the releases it lists | [`vps_entry` and `vps_releases`](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/games.md#offered-by-name) |
-| Put words on screen, and translate them | [Words](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/words.md) |
-| Know where it keeps settings, how it switches off and on, and what a user sees when it breaks | [Running one](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/running.md) |
+| Know what an extension can add, and try the smallest one | [The README](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/README.md) |
+| Build one from an empty folder, a lesson at a time | [Learn](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/tutorial.md) |
+| Copy a small complete extension that does one thing | [The Cookbook](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/cookbook.md) |
+| Look up a call, a declaration or a field | [The Reference](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference.md) |
+| Understand what VPinFE shows for you, what trusting means for your users, and how scopes and Private games work | [How it works](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/how-it-works.md) |
+| Make it feel like part of VPinFE before you give it to anyone | [Good extensions](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/good-extensions.md) |
+| See every key of `extension.json` | [The manifest](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/manifest.md) |
+| Import files, a folder or an archive into the library | [`ctx.uploads`](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/games.md#ctxuploads) and [Importing a folder](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/cookbook.md#24-importing-a-folder) |
+| Offer files from your own service in the Online tab of Add and Replace, and in Discovery | [An Online source](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/offers.md#an-online-source) and [`ctx.sources`](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/games.md#ctxsources) |
+| Look up a VPS entry and the releases it lists | [`vps_entry` and `vps_releases`](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/games.md#offered-by-name) |
+| Put words on screen, and translate them | [Words](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/words.md) |
+| Know where it keeps settings, how it switches off and on, and what a user sees when it breaks | [Running one](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/running.md) |
 
 To check a folder without running it, start VPinFE with `--check-extension` and the folder's path.  It loads the extension the way VPinFE does, lists what it declared and exits with 1 if something would not pass.  [Command Line Options](Command-Line-Options) lists the other options.
 
@@ -41,7 +41,7 @@ Before an extension runs, the person installing it sees who made it and where th
 | `home` | no | **Home**, a link to a page of yours about the extension, where people can ask for help |
 | `picture` | no | A picture before the name, once the person trusts it.  A path inside your folder to an image of up to 8 MB |
 
-A manifest without `author`, `version` or `source` fails to load.  [The manifest](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/manifest.md) has the rest of each rule.
+A manifest without `author`, `version` or `source` fails to load.  [The manifest](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/manifest.md) has the rest of each rule.
 
 ## What your users read about permissions
 
@@ -67,7 +67,7 @@ The extension's Details and the window that asks for trust show **What It Can Do
 
 A scope with no row here, such as `uploads:write` for importing files or `vps:read` for the VPS lookups, shows exactly as you wrote it.
 
-`input:read` is the one that lets an extension hear `input.action`, the named actions people press, such as Take Picture, Back and the arrows.  It never carries a key or button code, so an extension hears no more than the cabinet does.  An extension without it that subscribes gets a contract error.  `table.picture_taken` needs no scope of its own: it announces that a picture is saved in a game's Pictures, with the file name, the time it was taken and whether the game is Private.  [Offers](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/offers.md) has the fields of both.
+`input:read` is the one that lets an extension hear `input.action`, the named actions people press, such as Take Picture, Back and the arrows.  It never carries a key or button code, so an extension hears no more than the cabinet does.  An extension without it that subscribes gets a contract error.  `table.picture_taken` needs no scope of its own: it announces that a picture is saved in a game's Pictures, with the file name, the time it was taken and whether the game is Private.  [Offers](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/offers.md) has the fields of both.
 
 A scope that belongs to an extension is granted only while that extension is running.  Launching a game is its own permission, `launch:invoke`, and `games:write` does not grant it.
 
@@ -81,7 +81,7 @@ Reading the manifest, importing your package and calling `register` can each fai
 
 An extension that was running and then raised an unhandled error out of a route or an event handler shows **Stopped** instead.  It reads "Failed while handling {event}" or "Unhandled error serving {path}".  The user tries it again by switching **Enabled** off and on, or by restarting VPinFE.
 
-[Running one](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/extensions/reference/running.md) lists every case, what VPinFE does with it and what your user sees.
+[Running one](https://github.com/vpinfe/vpinfe/blob/master/docs/extensions/reference/running.md) lists every case, what VPinFE does with it and what your user sees.
 
 ## Less common cases
 

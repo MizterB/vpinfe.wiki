@@ -85,21 +85,21 @@ The topper belongs to the device and not to the theme.  A player with a topper s
 
 ## Where to look for each job
 
-The full reference is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md), and it has a worked example, [Template](https://github.com/vpinfe/theme-template), a small theme that is read from top to bottom with each part commented.  Come back to the reference for the job in front of you.
+The full reference is [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md), and it has a worked example, [Template](https://github.com/vpinfe/theme-template), a small theme that is read from top to bottom with each part commented.  Come back to the reference for the job in front of you.
 
 | You want to | Read |
 |---|---|
-| Start a page and connect it to VPinFE | [HTML Files](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#html-files) and [theme.js](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#themejs) |
-| Read the tables, their games and their play history | [Entry Data Object](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#entry-data-object) and [Contract 2 payload](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#contract-2-payload) |
-| Show a picture, a video or play a sound for a game, and find where the files are served from | [Media Files](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#media-files), [Video Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#video-support) and [Audio Support](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#audio-support) |
-| React when the selection moves or a game starts and ends | [Event Types](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#event-types) |
-| Answer the player's buttons | [Input Actions](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#input-actions) |
-| See what VPinFE does for you, and how to take any of it back | [What core does for you](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#what-core-does-for-you) |
-| Lay a screen out for how it is mounted and turned | [Playfield Geometry](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#playfield-geometry-mounting-rotation-and-cab-mode) |
-| Let the player change something about your theme | [Configuration Schema](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#configuration-schema-optionsjson) |
-| Keep the wheel smooth | [Media And Transition Performance Tips](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#media-and-transition-performance-tips) and [Carousel Motion Guidance](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#carousel-motion-guidance) |
-| Look up a `vpin` method | [vpinfe-core.js](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#vpinfe-corejs) |
-| Understand what changed for a theme written before 3.0 | [Theme contract](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md#theme-contract) |
+| Start a page and connect it to VPinFE | [HTML Files](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#html-files) and [theme.js](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#themejs) |
+| Read the tables, their games and their play history | [Entry Data Object](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#entry-data-object) and [Contract 2 payload](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#contract-2-payload) |
+| Show a picture, a video or play a sound for a game, and find where the files are served from | [Media Files](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#media-files), [Video Support](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#video-support) and [Audio Support](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#audio-support) |
+| React when the selection moves or a game starts and ends | [Event Types](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#event-types) |
+| Answer the player's buttons | [Input Actions](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#input-actions) |
+| See what VPinFE does for you, and how to take any of it back | [What core does for you](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#what-core-does-for-you) |
+| Lay a screen out for how it is mounted and turned | [Playfield Geometry](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#playfield-geometry-mounting-rotation-and-cab-mode) |
+| Let the player change something about your theme | [Configuration Schema](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#configuration-schema-optionsjson) |
+| Keep the wheel smooth | [Media And Transition Performance Tips](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#media-and-transition-performance-tips) and [Carousel Motion Guidance](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#carousel-motion-guidance) |
+| Look up a `vpin` method | [vpinfe-core.js](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#vpinfe-corejs) |
+| Understand what changed for a theme written before 3.0 | [Theme contract](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md#theme-contract) |
 
 ## Trying it
 
@@ -133,12 +133,12 @@ Test the whole path before you announce it, from a second install or after you r
 
 ## Where to look next
 
-- [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme.md) is the full reference: every `vpin` method, every event field and every capability.
-- [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme-publishing.md) covers the list and the install flow in detail.
+- [docs/theme.md](https://github.com/vpinfe/vpinfe/blob/master/docs/theme.md) is the full reference: every `vpin` method, every event field and every capability.
+- [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/master/docs/theme-publishing.md) covers the list and the install flow in detail.
 - [Themes](Themes) is what your players see.
 - [Controls](Controls) is what their buttons do.
 
 ## Less common cases
 
 - A theme for an older VPinFE.  Without `min_vpinfe`, or below `3.0`, a theme gets the older list of game rows and the window names `table`, `bg` and `dmd`.
-- A theme that needs 3.0, beside one that works on an older VPinFE.  Keep the older one on your default branch and list the newer one as an entry of its own with a `ref`.  [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/vpinfe-3.0/docs/theme-publishing.md) covers the list entry, pinning a single theme to a branch or tag, and what VPinFE does on an install and an update.
+- A theme that needs 3.0, beside one that works on an older VPinFE.  Keep the older one on your default branch and list the newer one as an entry of its own with a `ref`.  [docs/theme-publishing.md](https://github.com/vpinfe/vpinfe/blob/master/docs/theme-publishing.md) covers the list entry, pinning a single theme to a branch or tag, and what VPinFE does on an install and an update.
