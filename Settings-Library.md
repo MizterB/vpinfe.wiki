@@ -31,8 +31,12 @@ A row that is not **Ready** carries a chip, and hovering it gives the reason.
 |---|---|
 | **Read-only** | Scores and table settings may not be kept |
 | **Not connected**, **Not found**, **Not answering** | What the disk reported |
+| **No permission** | The folder is there but VPinFE is not allowed to read it |
 
 Open the page again after you plug a drive in or remount a share.
+
+<!-- confirm: unreadable library folders is not merged yet (PR 257).  Check this wording against what lands. -->
+A folder that is there but that VPinFE is not allowed to read, such as a network share or an external drive on a Mac that has not been allowed under Files and Folders, shows **No permission**.  The Manager still opens with the rest of the library, and a line over the page names each folder that cannot be read, once for each cause.  It says, for example, "macOS hasn't allowed VPinFE to read" and the folder's path, with **Open Privacy & Security** on a Mac, or "Library folder" and its path "can't be found", "isn't connected" or "isn't answering" with **Try Again**.  **Try Again** asks the folders once more without reading the whole library again, and the line goes away by itself when the folder answers.  A folder on another device says to allow it on that device.
 
 The **More** menu on a row holds **Put New Games Here**, **Change Folder…**, **Move Up**, **Move Down** and **Remove**.  The chip **New games go here** marks the folder.  Hover it for where a game you add is created.
 
@@ -229,6 +233,7 @@ Under it, "Last Checked" says when VPinFE last asked, such as "23 hours ago", or
 - "Last Checked" keeps saying never.  The schedule is **Never**, or the first download has not happened.  Press **Check Now**.  If it says **Could not check**, the spreadsheet host cannot be reached from this device.
 - Details did not change after **Update Game Details** was turned on.  The game is unmatched, its fields already agree with the spreadsheet, or the spreadsheet has not changed since the last copy.
 - A folder shows **Not connected** or **Not answering**.  A share dropped.  Adding a game asks where it goes until it is back.
+- A folder shows **No permission**.  On a Mac, allow VPinFE under Files and Folders in Privacy & Security, then press **Try Again**.
 - A change has not taken effect.  Look for **Restart needed** or **Frontend restart needed** beside it.
 - A page is missing from Settings.  The pages are there when this device curates a library, and **Folders** is also there on a device that only plays games.  Turn on the **Library** feature under **Features** on **This Device**, as [This Device](Settings-This-Device) describes.
 
