@@ -10,7 +10,7 @@ The page reads the list again every two seconds, so a running job updates while 
 
 - **All outcomes** is a list.  Choose **Running**, **Done**, **Needs You**, **Done with Errors**, **Failed** or **Stopped** and the grid shows only jobs that ended that way.  Choose **All outcomes** to see them all again.
 - **All jobs** is a list of the kinds of job the grid holds now, such as **Convert Media** or **Scan the Library**.  Choose one to see only that kind, and **All jobs** to see them all again.
-- **Find** narrows the grid to the rows that contain what you type in any column.  The clear button at its end empties it.
+- **Search jobs** narrows the grid to the rows that contain what you type in any column.  The clear button at its end empties it.
 
 The two combine with each other and with the filters in the column headers.
 
@@ -127,7 +127,7 @@ The left menu tells you about a job without the Jobs page open.
 - _Did it finish?_  Read the top row.  **Running** with a **Detail** that changes is working.
 - _Why did it fail?_  Choose **Failed** under **All outcomes** and read **Detail**, or open the job's panel.
 - _What did an import do?_  Click its row.
-- _Every job of one kind._  Choose it under **All jobs**, or type its name into **Find**.
+- _Every job of one kind._  Choose it under **All jobs**, or type its name into **Search jobs**.
 - _Only the jobs that need review._  Check **Needs You**, **Failed** and **Done with Errors** in the **Outcome** filter.
 
 ## When something looks wrong
@@ -135,5 +135,5 @@ The left menu tells you about a job without the Jobs page open.
 - A job is **Running** and its **Detail** has not changed for a long time.  A send to a mobile device or a download from the network waits on the other side.  Check that the device is awake or the network is up, and see [Logs](Logs).
 - A job is no longer listed.  The list holds the last 500 jobs, and none older than **Keep Jobs For**.
 - **Done with Errors** and nothing under it.  Read **Detail** for the count, then [Logs](Logs) for each record.
-- An empty grid with a filter you did not set.  Check **All outcomes**, **All jobs**, **Find** and the header filters. 
+- An empty grid with a filter you did not set.  Check **All outcomes**, **All jobs**, **Search jobs** and the header filters. 
 - A refusal reading "That is already running".  The same kind of work is in progress.  Find it in the list and wait for it, or stop it from the left menu.

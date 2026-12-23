@@ -23,7 +23,7 @@ The page reads the last 512 KB of the file.  A log that has grown to its full 2 
 - The first selector picks the file: **VPinFE**, **VPinFE previous**, **VPinFE previous 2** and so on, or **Visual Pinball**.  Hover it to see the path of the file it names.
 - The second picks the view, **Stream** or **Digest**.
 - The third is **All levels**, which narrows the page to one level.
-- **Find** keeps only the records that contain what you type.
+- **Search this log** keeps only the records that contain what you type.
 - The button after those follows the file, or reads it again.
 - The menu, with the tooltip **More**, holds the actions on the file.
 
@@ -43,7 +43,7 @@ If the file you chose is missing, the page returns to **VPinFE**.
 
 A row takes the worst level any of its records reached, and its color follows.  The rows are sorted worst level first and then most frequent, so what is wrong with this device is at the top.  Above them a line says how many there are, such as "38 distinct in 500 records".
 
-Digest shows the first line only.  When a row looks interesting, switch to **Stream** and use **Find** on that line to see the whole record.
+Digest shows the first line only.  When a row looks interesting, switch to **Stream** and use **Search this log** on that line to see the whole record.
 
 ### Levels
 
@@ -51,7 +51,7 @@ Digest shows the first line only.  When a row looks interesting, switch to **Str
 
 ### Find
 
-**Find** keeps the records whose message or source contains what you type, whatever the case, and looks through the whole message, traceback included.  It applies when you press Enter, not as you type, so clearing the box needs Enter too.  A search covers the whole end of the log, not only what is on screen.
+**Search this log** keeps the records whose message or source contains what you type, whatever the case, and looks through the whole message, traceback included.  It applies when you press Enter, not as you type, so clearing the box needs Enter too.  A search covers the whole end of the log, not only what is on screen.
 
 ### Following the file
 
@@ -73,7 +73,7 @@ Only a file still being written can be followed, which means the current VPinFE 
 ## When there is nothing to show
 
 - "Nothing logged yet" means the file is empty or does not exist.  **Visual Pinball** shows it before Visual Pinball has run.
-- "Nothing matches" means **Find** or **All levels** leaves no record.
+- "Nothing matches" means **Search this log** or **All levels** leaves no record.
 - "Could not read the log" means the file could not be read, and the reason is under it.
 
 ## How much is written
@@ -89,14 +89,14 @@ The level you pick here decides what is written.  The level on the page only dec
 
 - _Why a table did not start._  Pick **Visual Pinball**, choose **Stream** and read the end of the file.  Keep the page following if you are about to start the table again.
 - _The first thing that went wrong._  Choose **Digest**, pick **Warning** or **Error** under **All levels**, and read from the top.
-- _Everything about one failure._  Find its row in **Digest**, switch to **Stream** and type part of its first line into **Find**.
+- _Everything about one failure._  Find its row in **Digest**, switch to **Stream** and type part of its first line into **Search this log**.
 - _The run before the last restart._  Pick **VPinFE previous**.
 - _More detail._  Set **Log Verbosity** back to Debug if you changed it from Debug, restart VPinFE, repeat what went wrong and read the new file.
 
 ## When something looks wrong
 
 - The page is empty.  Nothing is logged yet, or **Log Verbosity** is higher than what happened.
-- It says "Nothing matches".  Clear **Find**, press Enter and set **All levels** back.
+- It says "Nothing matches".  Clear **Search this log**, press Enter and set **All levels** back.
 - New records stop arriving.  The follow button is stopped, or you are looking at an earlier file.
 - The log is mostly one repeated line.  Choose **Digest** and see how often it happened.
 - An error you saw is missing.  The page shows the last 512 KB, and a busy log can push it out.  Download the file, or pick **VPinFE previous** if VPinFE restarted since.

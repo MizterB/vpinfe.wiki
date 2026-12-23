@@ -32,8 +32,8 @@ The macOS steps and what to do if Linux says permission denied are under [On a M
 
 The first time VPinFE starts, the Manager opens on **Setup**.  It takes a few minutes, and every answer can be changed later.
 
-1. **How you play**: **Desktop** for one screen with a keyboard, or **Cabinet** for several screens and flipper buttons.
-2. **Appearance**: how the Manager looks.
+1. **Play**: **Desktop** for one screen with a keyboard, or **Cabinet** for several screens and flipper buttons.
+2. **Look**: how the Manager looks.
 3. **Screens**: on a cabinet, which screen is the playfield, backglass, DMD and topper.
 4. **Controls**: the keys and buttons that move around VPinFE.
 5. **Visual Pinball**: which Visual Pinball to run.  Pick the one it found, or browse for it.

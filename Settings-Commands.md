@@ -40,7 +40,7 @@ Put the pipes and redirects inside the script, as above.
 
 ### Who they run as
 
-Both pages carry the same warning: "These run as whoever VPinFE is running as, so anyone who can reach this page can run anything that account can."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Manager and change these fields can run a program on the VPinFE device, so treat access to this page that way.  [Network](Settings-Network) covers who can reach the Manager.
+Both pages carry the same warning: "Anyone who can open this page can run programs on this device."  A command is not sandboxed and not limited to a folder.  Anyone who can open the Manager and change these fields can run a program on the VPinFE device, so treat access to this page that way.  [Network](Settings-Network) covers who can reach the Manager.
 
 ### Waiting, and the limit
 

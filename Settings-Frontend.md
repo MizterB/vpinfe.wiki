@@ -108,7 +108,7 @@ A row's chip says what is wrong with it.  Hover it for the reason.
 | **Not a theme** | The address answers but is no theme or list, or its manifest is missing fields. |
 | **Some unreadable** | A list was read but some of its entries could not be. |
 | **Needs a newer VPinFE** | Every release needs a newer VPinFE than this one. |
-| **Not used** | The same source is also added above it, and that one is used. |
+| **Not Used** | The same source is also added above it, and that one is used. |
 
 ### Add Source
 

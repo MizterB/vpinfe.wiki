@@ -26,7 +26,7 @@ The catch is that an extension runs inside VPinFE with the same access VPinFE ha
 
 The **View** list narrows the grid to **Everything**, **Installed**, **Updates** or **Available**.  A search box filters by name.
 
-**Check for Updates**, the refresh button beside the count, asks the Extension List for what is new, and the line beside it says when it last did: "Checked 4 minutes ago" or "Not checked yet".  If it cannot reach the list, it says so and the page keeps what it already knew.
+**Check for Updates**, the refresh button beside the count, asks the Extension List for what is new, and the line beside it says when it last did: "Checked 4 minutes ago".  If it cannot reach the list, it says so and the page keeps what it already knew.
 
 **Status** says where an extension stands on this device.
 

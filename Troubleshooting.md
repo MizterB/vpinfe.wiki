@@ -482,7 +482,7 @@ On the Metrics page, "Could not read this device" means VPinFE could not ask the
 **Logs** under **System** holds one file for each run, and the current one is called **VPinFE**.  A run that writes 2 MB sets its file aside and starts another, and VPinFE keeps the current file and the three before it.
 
 1. Pick **VPinFE**, and choose **Digest** with **Warning** or **Error** under **All levels**.  The worst and most frequent problems are at the top.
-2. Switch to **Stream** and type part of a row's first line into **Find** to see the whole record with its traceback.
+2. Switch to **Stream** and type part of a row's first line into **Search this log** to see the whole record with its traceback.
 3. If the problem happened before the last restart, pick **VPinFE previous**.
 4. If the page is empty or an error is missing, check **Log Verbosity** under **Settings > VPinFE > Logging**.  A higher level writes fewer records, and the page shows only the last 512 KB, so **Download** the file.
 5. For a table that did not start, pick **Visual Pinball** and read the end of the file.

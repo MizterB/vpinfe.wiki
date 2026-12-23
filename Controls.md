@@ -91,7 +91,7 @@ VPinFE only listens for keys during a game once this has a key, because on some 
 
 ## From a mobile device
 
-[The Remote](The-Remote) has a **Wheel** tab with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
+[The Remote](The-Remote) has a **Frontend** tab with the same actions as buttons, for a mobile device in your hand.  A button on it does what the matching key does, whatever you have bound.
 
 ## Fixes by task
 

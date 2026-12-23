@@ -28,7 +28,7 @@ One row per launcher.  The first view, **Everything**, shows its **Name**, the n
 | **Program Missing** | The program is not at that path |
 | **Switched Off** | Its tables use the default |
 
-A fresh install with nothing set up says "No launchers yet. Add one and point it at the program that plays your tables."
+A fresh install with nothing set up says "Add a launcher for the program that plays your tables"
 
 ## Adding one
 

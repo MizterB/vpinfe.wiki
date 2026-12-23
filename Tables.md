@@ -47,7 +47,7 @@ The columns menu groups them as **Game**, **Table**, **In this library**, **Asse
 
 The **Assets** view has a column for each kind of file a table can hold of its own: **B2S**, **B2S Pro**, **Nixie Layout**, **Point of View**, **Score View Layout**, **Table INI** and **Table Script**.  Only the kinds your library collects are listed.  A solid mark is a file named for this table, a hollow mark is one the whole game shares, and no mark means none.  The filter offers **This table**, **This game**, **Stand-in** and **Missing**.  [Media](Media) explains those four words, and [Assets](Assets) what each kind is.
 
-The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the Script** or **Not used**, and **Not Read Yet** until the scan reaches that table.
+The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the Script** or **Not Used**, and **Not Read Yet** until the scan reaches that table.
 
 Rearrange the columns and filters and keep the result as a view of your own with **Save As…**, which [Grids and Panels](Grids-and-Panels) covers.
 

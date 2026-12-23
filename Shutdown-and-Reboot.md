@@ -7,14 +7,14 @@ You want to turn the VPinFE device off after a night's play, restart it when som
 ## The short version
 
 - On the VPinFE device, open **Menu**.  **Shutdown** powers the device off and **Quit** closes VPinFE and leaves the device on.  [The Frontend](The-Frontend) describes the menu and [Controls](Controls) lists the keys.
-- From another room, open the Manager on another device at the VPinFE device's address, then use the power icon at the foot of the left menu.  It offers **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off**.  The Main Menu has no reboot, so this is the way to get one.
-- From the Remote, **Quit VPinFE** in the three-dot menu closes VPinFE, and **Power off** under **The Device** turns the device off.  Both are there for a browser signed in to the Manager, not for a mobile device that joined with the Remote code.  [The Remote](The-Remote) covers it.
+- From another room, open the Manager on another device at the VPinFE device's address, then use the power icon at the foot of the left menu.  It offers **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power Off**.  The Main Menu has no reboot, so this is the way to get one.
+- From the Remote, **Quit VPinFE** in the three-dot menu closes VPinFE, and **Power Off** under **The Device** turns the device off.  Both are there for a browser signed in to the Manager, not for a mobile device that joined with the Remote code.  [The Remote](The-Remote) covers it.
 
 Close the table first if one is running.  The next section says why.
 
 ## If a table is running
 
-**Quit VPinFE**, **Reboot** and **Power off** do not close a running table for you.  VPinFE goes down, or the device does, and Visual Pinball is left running with no one to manage it.  The play may not be counted, and Visual Pinball may not get to write its state.
+**Quit VPinFE**, **Reboot** and **Power Off** do not close a running table for you.  VPinFE goes down, or the device does, and Visual Pinball is left running with no one to manage it.  The play may not be counted, and Visual Pinball may not get to write its state.
 
 The way to close a table cleanly is **Close the Table** on the **Playing** row of [Devices](Devices), or **Quit Table** in the Remote.  VPinFE asks Visual Pinball to stop, gives it up to 5 seconds to save, and ends it if it is still there.  The play is counted as it would be after any normal quit of the table.
 
@@ -27,7 +27,7 @@ The icon at the foot of the left menu has the tooltip "Power".  Its menu is head
 - **Restart VPinFE** closes and starts VPinFE again, and the Manager follows it back up, even to a new port.
 - **Restart the Frontend** closes and opens the frontend's screens again without restarting anything else.  **Open the Frontend** and **Close the Frontend** do either half of it, and whichever does not apply is left out, so a headless install shows **Open the Frontend** until you open the windows.
 - **Quit VPinFE** closes VPinFE, and it has to be started again manually.
-- **Reboot** and **Power off**, under a rule and in red, act on the whole device.  **Power off** needs switching on again manually.
+- **Reboot** and **Power Off**, under a rule and in red, act on the whole device.  **Power Off** needs switching on again manually.
 
 Closing the frontend from its own screen, with **Quit** in the Main Menu or the **Quit** keys, does what **When the Frontend Quits** says under **Settings > Frontend > Behaviors**.  It is **Quit VPinFE** by default, and with **Keep VPinFE Running** only the screens close and the Manager stays up.
 
@@ -41,7 +41,7 @@ The Manager asks first before all of these except restarting the Frontend, with 
 
 ## Being asked first
 
-The Manager always asks before **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off**.  The frontend's own menu only asks if you tell it to.
+The Manager always asks before **Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power Off**.  The frontend's own menu only asks if you tell it to.
 
 **Ask Before Quitting or Powering Off**, under **Settings > Frontend > Behaviors**, makes the frontend ask before **Shutdown** or **Quit** in the Main Menu, and before the **Quit** keys and the Remote's button.  It is off by default, so **Shutdown** powers the device off at once.  If other people can press its buttons, turn it on.  When it asks, **Select** says yes and **Back** says no, on the VPinFE device's buttons and on the Remote.
 
@@ -55,8 +55,8 @@ To turn off the room lights or another device along with VPinFE, put a command i
 
 ## When it will not
 
-- **Power off** closed VPinFE and the device stayed on.  The system refused the request, and VPinFE does not hear the answer or show it.  On Linux the account VPinFE runs as needs permission to power off and reboot.  [For Integrators](For-Integrators#power-and-lifecycle) has a rule to try.  Until it is sorted, power off from the system itself.
-- **Reboot** works and **Power off** does not, or the other way round.  The system treats them as separate permissions.
+- **Power Off** closed VPinFE and the device stayed on.  The system refused the request, and VPinFE does not hear the answer or show it.  On Linux the account VPinFE runs as needs permission to power off and reboot.  [For Integrators](For-Integrators#power-and-lifecycle) has a rule to try.  Until it is sorted, power off from the system itself.
+- **Reboot** works and **Power Off** does not, or the other way round.  The system treats them as separate permissions.
 - **Shutdown** powered off with no question.  **Ask Before Quitting or Powering Off** is off.
 - The Main Menu has no **Quit**.  **Hide Quit from the Main Menu** is on, and **Shutdown** is still there.
 - The Remote's three-dot menu has no **Quit VPinFE**.  A mobile device that joined with the Remote code can only close the table, with **Quit Table** on **Now**.  Open the Remote from a browser signed in to the Manager and the entry is there.

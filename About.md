@@ -14,16 +14,16 @@ A fact VPinFE cannot read says **Unknown** instead of being left blank, so you n
 
 - **Version** is the release.  A build run from source shows dev-local in place of a release number.
 - **Build** is **Full**, **Slim**, **Source** or **Non-release**.  **Source** is VPinFE run from its code, and **Non-release** is a build that was not published.  A **Slim** build has no browser of its own, and a **Full** build has one.
-- **Release target** is the platform this build was made for, such as linux-x64, linux-arm64 or win-x64, with -slim added for a slim build.  A source, non-release or macOS build says **Unknown**, because no release package was made for it.
+- **Release Target** is the platform this build was made for, such as linux-x64, linux-arm64 or win-x64, with -slim added for a slim build.  A source, non-release or macOS build says **Unknown**, because no release package was made for it.
 - **Features** are the parts of the Manager this install has switched on, named as **Settings** names them, such as Library, Frontend, Device Management and Overview.  You change them under **This Device** in [Settings](Settings).  When none is on it says **None**, because the part every install has is not counted.
-- **Frontend theme** is the theme in use.
+- **Frontend Theme** is the theme in use.
 
 **Device**
 
 - **Host** is the name of this device.
-- **Operating system** names the system and its version.
+- **Operating System** names the system and its version.
 - **Architecture** is the processor family, such as arm64 or x86_64.
-- **Windowing system** is the system that puts windows on the screen: Windows, Quartz on a Mac, and on Linux Wayland or X11.  It decides whether a screen grab works.  A Linux session that names neither says **Unknown**.
+- **Windowing System** is the system that puts windows on the screen: Windows, Quartz on a Mac, and on Linux Wayland or X11.  It decides whether a screen grab works.  A Linux session that names neither says **Unknown**.
 - Python is the version VPinFE runs on.
 - **Graphics** is one line naming the card, and several cards are joined with commas.  When it cannot name one it gives the reason, and when there is none it says "Not reported".  [Metrics](Metrics) watches the card work.
 
@@ -36,8 +36,8 @@ The browser the frontend opens its windows in, with its **Name**, **Version** an
 Where this install keeps its things:
 
 - **Configuration** is VPinFE's own folder, the one your settings are saved in.
-- **Settings file** names the file in that folder that holds them.
-- **Log file** is the file VPinFE is writing its log to, which [Logs](Logs) reads.  It says "Not written yet" when there is none.
+- **Settings File** names the file in that folder that holds them.
+- **Log File** is the file VPinFE is writing its log to, which [Logs](Logs) reads.  It says "Not written yet" when there is none.
 - **Library Folder** appears once for each library folder you have added, and says "Not set" when there are none.
 
 [File Locations](File-Locations) says what is in each.
@@ -81,7 +81,7 @@ The window also opens by itself on the first start after an update, with everyth
 ## Finding things
 
 - _Report a bug._  Press **Copy**, paste the block into the report and attach the log from [Logs](Logs).
-- _Which folder VPinFE is reading._  Look at **Configuration**, **Settings file** and **Library Folder** under **Locations**.
+- _Which folder VPinFE is reading._  Look at **Configuration**, **Settings File** and **Library Folder** under **Locations**.
 - _Tell someone where a folder is._  Press **Copy Path** beside it.
 - _Whether the browser is the one you expect._  Read **Name**, **Version** and **Path** under **Browser**.
 - _What an update did to your library._  Press **What's New** and read **What it did to your files**.
@@ -91,7 +91,7 @@ The window also opens by itself on the first start after an update, with everyth
 - **Version** under **Browser** is **Unknown**.  The browser did not answer.  Check the **Path** under **Settings > Frontend > Browser**.
 - **Name** and **Path** under **Browser** both say "Not configured".  No browser is set, and a slim build has none of its own.  [Settings](Settings) describes the **Browser** page.
 - **Graphics** says it cannot report.  Read the reason it gives, and see [Metrics](Metrics) for what can read a card.
-- **Windowing system** says **Unknown** on Linux.  The session names neither Wayland nor X11.
+- **Windowing System** says **Unknown** on Linux.  The session names neither Wayland nor X11.
 - **Library Folder** says "Not set".  No library folder has been added.  Add one under **Settings > Library > Folders**.
 - A fact is out of date after you changed something.  Press **Refresh**.
 - **Copy** does nothing.  Use the window that opens, or select the text on the page.

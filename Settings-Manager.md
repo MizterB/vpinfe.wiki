@@ -45,9 +45,9 @@ A taller row shows a bigger picture and fits fewer games on a screen.  Open [Tab
 
 A switch, on at first.  On, each picture is on a dark tile of its own.  Off, the picture sits straight on the row.  You want it on with the **Light** look, where a pale wheel or a white backglass would vanish otherwise.
 
-### Thumbnail Cache Max (MB)
+### Thumbnail Cache Limit
 
-The most disk the cache of resized pictures may use, in megabytes.  The default is 500.  Past that number, VPinFE deletes the thumbnails shown least recently, oldest first, until it fits.  A deleted thumbnail is made again the next time something asks for it, so a trim costs a moment and loses nothing.  The pictures in your game folders are never touched.  A change applies the next time a thumbnail is made.  A 0, or a number that is not whole, means no limit.
+The most disk the cache of resized pictures may use.  The box shows MB, so the number is in megabytes.  The default is 500.  Past that number, VPinFE deletes the thumbnails shown least recently, oldest first, until it fits.  A deleted thumbnail is made again the next time something asks for it, so a trim costs a moment and loses nothing.  The pictures in your game folders are never touched.  A change applies the next time a thumbnail is made.  A 0, or a number that is not whole, means no limit.
 
 ## Dates and Times
 
@@ -89,7 +89,7 @@ Any "how long ago" line gives the date and time in full when you hover it.
 
 ## Measurements
 
-**Units** is **By region**, **Centimeters (cm)** or **Inches (in)**.  **By region** reads the country this device is set to: the United States, Liberia and Myanmar get inches and everywhere else gets centimeters.  The other two stay put whatever the country.
+**Units** is **Automatic**, **Centimeters (cm)** or **Inches (in)**.  **Automatic** reads the country this device is set to, and the menu shows what it picked, as **Automatic (Metric)** or **Automatic (Imperial)**.  The United States, Liberia and Myanmar get inches and everywhere else gets centimeters.  The other two stay put whatever the country.
 
 The Manager writes a length in two places.
 
@@ -129,7 +129,7 @@ Checks about the library, such as **Missing ROMs** and **Games With No Year**, a
 - A light wheel is hard to see.  Turn **Frame** on.
 - A date reads the wrong way round.  Check **Date Format**.  "03/04/2026" is the 4th of March or the 3rd of April depending on it.
 - A date says "2 days ago" and not a date.  **Relative Dates** is on and the moment is less than a month old.  Hover it for the exact time.
-- A length is in the wrong unit.  **Units** is on **By region** and your device's country measures the other way.  Pick one.
+- A length is in the wrong unit.  **Units** is on **Automatic** and your device's country measures the other way.  Pick one.
 - A row on Overview is missing and you did not set it aside.  Its switch under **Overview** here, or on the **Checks** page for a library check, is off.
 
 ## Less common cases

@@ -8,7 +8,7 @@
 
 A picture is taken during play with **Take Picture**, which has no button until you bind one under **Settings > Hardware > Input**.  While a table plays, pressing it pauses the game, pressing it again takes a picture of the screens and **Back** resumes.  [Controls](Controls#take-picture) covers the binding, and [The Remote](The-Remote) has the same button for a mobile device in your hand.
 
-When there is nothing here yet, the page says "No pictures yet. Press Take Picture during a game to keep one.", with **Set a Button for Take Picture** until a button is bound.  A new picture appears in the list and in its game's panel without a refresh.
+When there is nothing here yet, the page says "No pictures yet; press Take Picture during a game", with **Set a Button for Take Picture** until a button is bound.  A new picture appears in the list and in its game's panel without a refresh.
 
 ## The list
 
@@ -21,7 +21,7 @@ One row for each picture, newest first, each with a picture beside the game's na
 | **Size** | The file's size |
 | **Kept** | A lock on a picture automatic cleanup never deletes |
 
-A line over the list counts what is shown, "{count} pictures, {size}", and says what automatic cleanup is set to, as "Automatic cleanup: Off" or "Automatic cleanup: Older than 3 Months, newest 5 pictures per game".  **Find a game** narrows the list as you type, and a click on a header sorts it.  [Grids and Panels](Grids-and-Panels) covers the columns, the selection and the menus, which work as they do everywhere else.
+A line over the list counts what is shown, "{count} pictures, {size}", and says what automatic cleanup is set to, as "Automatic cleanup: Off" or "Automatic cleanup: Older than 3 Months, newest 5 pictures per game".  **Search games** narrows the list as you type, and a click on a header sorts it.  [Grids and Panels](Grids-and-Panels) covers the columns, the selection and the menus, which work as they do everywhere else.
 
 Select one or more pictures and the menu offers:
 

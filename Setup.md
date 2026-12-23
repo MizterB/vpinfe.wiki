@@ -2,7 +2,7 @@
 
 The first time you start VPinFE, it asks a few questions so it can find your games, find Visual Pinball and fit the way you play.  That is **Setup**.  It runs in the Manager, VPinFE's library and settings pages, and opens by itself on a new install.  Until you finish, the Manager's plain address opens it too.  It takes a few minutes.  Every answer is saved as you give it, and you can change any of them later.
 
-Press **Finish later** to leave.  The Manager then keeps a line above every page, **Setup isn't finished**, with **Continue**, and Setup reopens on the first question you have not answered.  The last page says **Finish** where the others say Next.
+Press **Finish Later** to leave.  The Manager then keeps a line above every page, **Setup isn't finished**, with **Continue**, and Setup reopens on the first question you have not answered.  The last page says **Finish** where the others say Next.
 
 If VPinFE opens Setup in its own window, the first page also says "From another device, open" and an address.  Open it in a browser on any device on your network to finish Setup there instead.
 
@@ -12,19 +12,19 @@ If VPinFE opens Setup in its own window, the first page also says "From another 
 
 | Step | What it decides |
 |---|---|
-| [**How you play**](#how-you-play) | Desktop or cabinet |
-| [**Appearance**](#appearance) | How the Manager looks |
+| [**Play**](#play) | Desktop or cabinet |
+| [**Look**](#look) | How the Manager looks |
 | [**Screens**](#screens) | Which screen is the playfield, backglass, DMD and topper (cabinet only) |
 | [**Controls**](#controls) | The keys and buttons that move around VPinFE |
-| [**Visual Pinball**](#visual-pinball) | Which program plays your tables |
+| [**Pinball**](#pinball) | Which program plays your tables |
 | [**Tables**](#tables) | Where your games are |
 
 The row of steps along the top shows where you are, with a mark on each one done.  A step that does not apply to you is left out.
 
-### How you play
+### Play
 
 "How do you play?" has two answers, the two [presets](Screens#presets): **Desktop**, at a desk on one screen or several, and **Cabinet**, a pinball cabinet played with flipper buttons.  With one screen **Desktop** is chosen for you.  With two or more nothing is chosen, and you pick.  Your answer sets **Cabinet Mode** and Visual Pinball's **View Mode** together, so the frontend and Visual Pinball agree on how the screens are used.  It is the one answer that changes what the rest of Setup asks: the playfield screen page follows only **Cabinet**.
-### Appearance
+### Look
 
 Pick the look of the Manager from four miniatures: **System**, which follows your device, **Synthwave**, the classic look, **Dark** and **Light**.  The page behind the dialog changes as you choose, and nothing is saved until you press Next, so closing Setup restores the old appearance.  You can change it later under **Appearance** on **Settings > VPinFE > Manager**.
 
@@ -40,7 +40,7 @@ If Visual Pinball already has a screen set differently, one question follows onc
 
 Click a row, then press the key or gamepad button that should do it.  Two pressed together make a chord, and keeping one down makes a hold.  On a Mac drawn with WebKit, the page hears a pad as soon as a button is pressed, with no frontend window open.  This step covers moving around VPinFE.  The keys for moving around VPinFE are on **Settings > Hardware > Input**, and [Controls](Controls) has the rest.  The keys for playing a table come in a later step, and live on **Launchers** under Visual Pinball X.
 
-### Visual Pinball
+### Pinball
 
 This step has up to three pages:
 

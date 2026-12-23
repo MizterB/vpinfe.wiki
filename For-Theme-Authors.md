@@ -73,7 +73,7 @@ The manifest says what the theme is and what it needs.
 | `min_vpinfe` | The oldest VPinFE the theme runs on.  Say `3.0` and you get the current data format. |
 | `windows` | The windows the theme wants, controller first. |
 
-A theme needs `name`, `version`, `author`, `description`, `preview_image`, `type` and `windows`.  A manifest missing one, or with a `type` that is not one of the three, is refused.  The source then says **Not a theme** with the field named, so you see it on the Themes page when you **Add Theme**.
+A theme needs `name`, `version`, `author`, `description`, `preview_image`, `type` and `windows`.  A manifest missing one, or with a `type` that is not one of the three, is refused.  The source then says **Not a theme** with the field named, so you see it on the Themes page when you **Add Theme…**.
 
 `version` is how far along your theme is.  `min_vpinfe` is the oldest VPinFE that can run it, and the two move independently.  With `3.0` a theme gets its tables as an object with an `entries` list, one entry for each table with its game attached.  A theme that asks for a newer VPinFE than the one running is refused when someone tries to install it.
 
@@ -120,16 +120,16 @@ Check the theme with a library you do not know as well.  Try:
 Publishing is a repository of your own and a pointer to it.  You do not send anyone a zip.
 
 1. Put the theme's files at the root of a repository on GitHub or on a Forgejo server.  A theme inside a subfolder is not found.
-2. Make it findable.  Either ask for an entry in the official VPinFE Theme List, which is a pull request against the `vpinfe/themes` repository, or give people your repository's address to paste into **Add Theme** on the Themes page.  A theme does not have to be listed to be installed.
-3. To release, push to the branch your entry reads with a higher `version` and a `change_log` that says what changed.  A player sees **Update available** on the next check, or at once when they press **Check for updates**.
+2. Make it findable.  Either ask for an entry in the official VPinFE Theme List, which is a pull request against the `vpinfe/themes` repository, or give people your repository's address to paste into **Add Theme…** on the Themes page.  A theme does not have to be listed to be installed.
+3. To release, push to the branch your entry reads with a higher `version` and a `change_log` that says what changed.  A player sees **Update available** on the next check, or at once when they press **Check for Updates**.
 
 Test the whole path before you announce it, from a second install or after you remove your own copy.  That is every step a stranger takes:
 
-1. Add the repository with **Add Theme**.
+1. Add the repository with **Add Theme…**.
 2. **Install** it, then **Make Active**.
 3. Restart VPinFE.
 4. Raise the version and push.
-5. Press **Check for updates**, then **Update**.
+5. Press **Check for Updates**, then **Update**.
 
 ## Where to look next
 

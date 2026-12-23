@@ -24,8 +24,8 @@ On [About](About), under Locations:
 | Line | Shows |
 |---|---|
 | **Configuration** | The config folder |
-| **Settings file** | A file in it |
-| **Log file** | The file VPinFE is writing now |
+| **Settings File** | A file in it |
+| **Log File** | The file VPinFE is writing now |
 | **Library Folder** | One line for each of your library folders |
 
 About does not show the state or cache folders.
@@ -115,7 +115,7 @@ Two kinds of entry in the config folder name a place on this device, so a copy t
 - _Back up the setup._  Take a backup with **Back Up Now…** on [Backups](Backups) and choose **Everything**, or copy the config folder to a drive or a share.  On macOS and Windows the state folder is a subfolder of the config folder, so leave `state` out of a copy.
 - _Find the file a bug report asks for._  Open [Logs](Logs) and download the log.
 - _Try VPinFE without touching your real setup._  Start it with `--configdir` and a new folder, and delete the folder afterward.
-- _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean up…** on [Backups](Backups).
+- _Free disk._  Delete the cache.  It is the only folder meant for that.  For the backups, use **Clean Up…** on [Backups](Backups).
 
 ## When something looks wrong
 

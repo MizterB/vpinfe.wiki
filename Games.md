@@ -103,7 +103,7 @@ A game's tab says each problem once.  A ROM missing from several sets, a folder 
 
 Under **VPS Match** the panel says where the game stands: **Not matched**, **Cleared** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows the entry with a link and a chip for who matched it.  **Change Match** opens the picker.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
 
-When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the spreadsheet's.  **Use What the Spreadsheet Says** takes all of them at once.
+When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the one VPS has.  **Use What VPS Has** takes all of them at once.
 
 **Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.
 
@@ -127,7 +127,7 @@ The block headed **Tables** (**Table** for a game with one) lists each `.vpx` th
 
 ### Play
 
-**Last played**, the number of times played and the play time, each reading **Never** or **None** until there is something to say.  Under a table the section is in two groups, **Game** and **Table**.
+**Last played** reads **Never** until the game has been played.  The number of times played reads 0 until then, and the play time says **None**.  Under a table the section is in two groups, **Game** and **Table**.
 
 **High Scores** appears where a table has a ROM and a score file.  It shows the scores, headed with when they were read, and a chip headed **New** marks a score set in the latest game.  [Players and High Scores](Players-and-High-Scores) says how scores are read.
 

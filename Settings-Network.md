@@ -35,7 +35,7 @@ A port is a number from 1 to 65535.  A field is checked and saved when you leave
 
 | Setting | Default | What it is for |
 |---|---|---|
-| **Library** | empty | Which device this one reads its library from.  Empty means it holds its own.  Devices on your network are offered; type an address for one that is not. |
+| **Library** | empty | Which device this one reads its library from.  **This Device** means it holds its own.  Devices on your network are offered; type an address for one that is not. |
 | **Verify Shared Library** | off | On startup, checks that the library this device reads is the one on disk here, by comparing file hashes.  It reports what does not match and changes nothing. |
 
 ## Ports that are refused
@@ -86,7 +86,7 @@ Change **Port**, restart, and open the new port.  The Manager that was open foll
 
 ## Playing a library held on another device
 
-**Library** is a choice you can type into.  Empty means this device holds its own library, which is every setup with one device.  Otherwise it is the address of another VPinFE install, such as `http://<address>:8001`, and this device reads its games from that install.
+**Library** is a choice you can type into.  **This Device** means this device holds its own library, which is every setup with one device.  Otherwise it is the address of another VPinFE install, such as `http://<address>:8001`, and this device reads its games from that install.
 
 The list offers the installs on your network that have the **Library** feature, written "{name} - {address}".  [Devices](Devices) lists the same installs.  An install on another network, or one that does not announce itself, is typed in as an address.  Clear the field to go back to a library of its own.
 

@@ -23,8 +23,7 @@ The dialog counts what it found before it does anything.  Its title names the so
 
 - "12 missing" is how many of the games have no file of that kind.
 - "9 available" is how many of those some source has something for.
-- "none missing" means every game already has one.
-- "none available" means some are missing but no source carries that kind for them.
+If no source has any of what is missing, a notice says "No source has any of the missing media" and the dialog does not open.  If a source has none of one kind, that kind shows 0 available.
 
 A kind with something available starts checked, unless you cleared it last time, since VPinFE remembers your answer for each kind in this browser.  A kind with nothing available cannot be checked.  The button at the foot shows the total of what is checked, and cannot be pressed while nothing is.
 

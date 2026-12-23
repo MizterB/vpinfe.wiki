@@ -18,7 +18,7 @@ The **Two Spellings** view shows the same pairs side by side in the list.  Tags 
 
 ## The page
 
-Until you choose a row the panel says "Select a tag".  With no tags at all, the list says "No tags yet. Tag a game under Yours in its Game section, or use New tag."
+Until you choose a row the panel says "Select a tag".  With no tags at all, the list says "No tags yet"
 
 ### The bar
 
@@ -27,7 +27,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 - **Search tags** narrows any view as you type, across the columns that are showing.
 - The line under the bar gives the view's description and the count.  The count shows how many tags are showing, or how many are selected.
 - The menu beside the count, "Actions for the selected tags", appears once rows are checked and acts on all of them.  Its last entry is **Clear Selection**.
-- **New tag…** is at the end of the bar.
+- **New Tag…** is at the end of the bar.
 
 ### The views
 
@@ -54,7 +54,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 
 ## Adding a tag
 
-**New tag…** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
+**New Tag…** opens **Add a New Tag** with a **Tag**, a **Description** and a **Color**.  **Add** writes it, and Enter presses **Add**.  An empty name is not accepted, and neither is a name that is already a tag.  The check keeps case, so Sci-Fi is accepted beside sci-fi, and the **Two Spellings** view will show the pair.
 
 A tag written down this way has 0 **Games** and is in **Unused** until a game gets it.  Writing the words down first is a good way to settle on a vocabulary before you start tagging, because the picker on a game offers the words that exist.
 

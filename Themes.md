@@ -19,7 +19,7 @@ Each row shows the theme's picture, its name with the author and version beneath
 
 **View** narrows the list.  **Everything** is every theme, with the active one first.  **Installed** is those on this device, including the active one and any waiting on an update.  **Updates** is the installed themes with a newer version out, and **Available** is the ones you could install.  **Search themes** filters as you type, and the count says "N themes", or "N of M themes" when something is hiding some.
 
-The refresh button beside the count is **Check for updates**.  It asks every source again at once.  If you do not press it, VPinFE checks on its own as often as **Check Sources** under **Settings > Frontend > Themes** says: **Daily**, **Weekly**, **Monthly** or **Never**.
+The refresh button beside the count is **Check for Updates**.  It asks every source again at once.  If you do not press it, VPinFE checks on its own as often as **Check Sources** under **Settings > Frontend > Themes** says: **Daily**, **Weekly**, **Monthly** or **Never**.
 
 ## Installing a theme
 
@@ -52,7 +52,7 @@ An installed theme that has options of its own adds a **Settings** section.  The
 
 A theme comes from a _source_: a list of themes, or a single theme, given by its address.  VPinFE comes with the **VPinFE Theme List**.  A theme runs inside VPinFE, so add sources you trust.
 
-**Add Theme** in the toolbar, and **Add Source** on the settings page, ask for the **Address** of another.  As you paste it, VPinFE checks it and tells you what it found, either "A list of N themes" or "One theme" with its name and version.  It also names anything wrong with it: **Not answering**, **Not found**, **Not a theme**, **Some unreadable** or **Needs a newer VPinFE**.  **Add** works only for an address that can be added.  **Name** is optional and starts as what the source is called.
+**Add Theme…** in the toolbar, and **Add Source** on the settings page, ask for the **Address** of another.  As you paste it, VPinFE checks it and tells you what it found, either "A list of N themes" or "One theme" with its name and version.  It also names anything wrong with it: **Not answering**, **Not found**, **Not a theme**, **Some unreadable** or **Needs a newer VPinFE**.  **Add** works only for an address that can be added.  **Name** is optional and starts as what the source is called.
 
 The dialog also says what adding does.  The themes from the official VPinFE Theme List are installed when VPinFE starts.  For every other source, nothing is installed until you choose it on the Themes page.
 
@@ -67,8 +67,8 @@ When a source cannot be read, the Themes page says so above the grid, "N theme s
 ## Trying and keeping themes
 
 - _A new look._  Find it in the list, select it, press **Install**, then **Make Active**, and restart VPinFE.
-- _Keep themes current._  Press **Check for updates**, open the **Updates** view, select them all and press **Update**.
-- _A theme a friend published._  Copy its repository address, press **Add Theme**, paste it, and **Add**.  It appears in the list, not yet installed.
+- _Keep themes current._  Press **Check for Updates**, open the **Updates** view, select them all and press **Update**.
+- _A theme a friend published._  Copy its repository address, press **Add Theme…**, paste it, and **Add**.  It appears in the list, not yet installed.
 - _Back to the one you had._  **Make Active** on it.  It is still installed unless you uninstalled it.
 
 ## When a theme does not behave

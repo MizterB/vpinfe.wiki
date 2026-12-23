@@ -94,7 +94,7 @@ The choice names only new files.  A file already in a place keeps its own name w
 
 **Wheel Set** chooses an alternate wheel style, kept in a folder under `medias/wheels/` in the game's folder.  The choices are **Each game's own wheel**, **Logos in place of wheels**, and one for each style folder VPinFE finds.  A game without the style you pick keeps its own wheel, and a theme can override the choice.  It takes effect when the windows reopen.
 
-The most disk the Manager's small pictures may use is **Thumbnail Cache Max (MB)**, under **Settings > VPinFE > Manager**, as [Manager Settings](Settings-Manager) describes.
+The most disk the Manager's small pictures may use is **Thumbnail Cache Limit**, under **Settings > VPinFE > Manager**, as [Manager Settings](Settings-Manager) describes.
 
 ## Assets
 

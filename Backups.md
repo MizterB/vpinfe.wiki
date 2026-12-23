@@ -1,39 +1,39 @@
 # Backups
 
-You open **Backups** to see what copies VPinFE is keeping, to restore one after a mistake, or to remove them.  VPinFE makes one by itself before it changes something it cannot easily undo, and the **Reason** column says which change.  **Back Up Now…** makes one whenever you ask.  **Backups** is under **System** in the left menu of the [Manager](The-Manager).
+You open **Backups** to see what backups VPinFE is keeping, to restore one after a mistake, or to remove them.  VPinFE makes one by itself before it changes something it cannot easily undo, and the **Reason** column says which change.  **Back Up Now…** makes one whenever you ask.  **Backups** is under **System** in the left menu of the [Manager](The-Manager).
 
 You do not have to do anything for the automatic ones.  They are why the answer to "can I restore that?" is nearly always yes.  Most visits here are to look, and to restore when something went wrong.
 
-![the Backups page on Everything with a copy open in the panel](images/backups-page.png)
+![the Backups page on Everything with a backup open in the panel](images/backups-page.png)
 
 ## The list
 
-There is one row per copy, newest first:
+There is one row per backup, newest first:
 
 | Column | What it shows |
 |---|---|
-| **Name** | What the copy is of |
+| **Name** | What the backup is of |
 | **Kind** | What sort of file it holds, such as a game's info, media or a theme, and **Backup** for one you made yourself |
 | **Table** | In the **Tables** view, the table the file belonged to, with its version and authors where known |
 | **Created** | When, in your time, with UTC when you hover the cell |
-| [**Reason**](#reason) | What led to the copy, below |
+| [**Reason**](#reason) | What led to the backup, below |
 | **Note** | What you wrote when you made the backup |
-| **Written by** | The VPinFE version that wrote the file the copy holds, which matters when you are going back from a newer version |
-| **Size** | The disk the copy takes |
-| **Original missing** | Whether what the copy was a copy of is no longer here |
-| **File** | The copy's own file name, with where it is kept when you hover the cell |
+| **Written by** | The VPinFE version that wrote the file the backup holds, which matters when you are going back from a newer version |
+| **Size** | The disk the backup takes |
+| **Original missing** | Whether its original is no longer here |
+| **File** | The backup's own file name, with where it is kept when you hover the cell |
 
-Each view below shows the columns that suit it.  **Search copies** filters the list as you type, and the line under it counts the copies and the disk they take.
+Each view below shows the columns that suit it.  **Search backups** filters the list as you type, and the line under it counts the backups and the disk they take.
 
 Under the toolbar, a line says "Kept in" and the folder where backups go.  It is for reading, and **Backups Folder** under **Settings > VPinFE > Backups** is where you change it.  When something is wrong with the folder, the line says what, in red, and **Change** appears beside it to open that page.  A folder that is missing, on a share that is not connected, not a folder at all or read-only counts as wrong.
 
 While the folder has a problem, **Settings** in the left menu and **Backups** among the pages of Settings carry a red mark, so you see it without opening Backups.
 
-The views narrow the list by what the copy is of:
+The views narrow the list by what the backup is of:
 
 | View | What it shows |
 |---|---|
-| **Everything** | Every copy VPinFE keeps |
+| **Everything** | Every backup VPinFE keeps |
 | **Games** | Each game's info, kept before an upgrade, an import or a restore |
 | **Launchers** | Each launcher's settings file |
 | **Media** | Pictures and videos kept before a rotation, a conversion, a move, a new file or a restore replaced them |
@@ -45,7 +45,7 @@ The views narrow the list by what the copy is of:
 
 ### Reason
 
-**Reason** says what led to the copy.
+**Reason** says what led to the backup.
 
 | Reason | What it means |
 |---|---|
@@ -67,24 +67,24 @@ The views narrow the list by what the copy is of:
 
 A table whose file is swapped for another with **Replace Table File…**, **Update** or **Use Instead** is kept the same way, with the reason **Replace**, and so is a table deleted with **Delete from Disk**, with the reason **Delete**.  A PinMAME file that an import replaces is kept first too.
 
-The copy holds the table's file with its plays, rating and tags, and any of its own files that were not carried to the new table are kept as copies of their own.
+The backup holds the table's file with its plays, rating and tags, and any of its own files that were not carried to the new table are kept as backups of their own.
 
-**Restore…** on the table's copy puts the file back in the game's folder and gives the table its plays, rating and tags again.  Like any restore it is refused while the table is playing.  [Tables](Tables) and [Adding Tables](Adding-Tables#replace-or-keep-both) cover the swap.
+**Restore…** on the table's backup puts the file back in the game's folder and gives the table its plays, rating and tags again.  Like any restore it is refused while the table is playing.  [Tables](Tables) and [Adding Tables](Adding-Tables#replace-or-keep-both) cover the swap.
 
-### How long a copy is kept
+### How long a backup is kept
 
-Select a copy and its panel says how long, under **Kept**.
+Select a backup and its panel says how long, under **Kept**.
 
-- Most automatic copies stay until VPinFE takes the next copy of the same file.
-- A theme's copy stays until the theme's next update.
+- Most automatic backups stay until VPinFE takes the next backup of the same file.
+- A theme's backup stays until the theme's next update.
 - A backup you made stays until you delete it.
-- A copy made by an older VPinFE stays until the file is upgraded again.
+- A backup made by an older VPinFE stays until the file is upgraded again.
 
-The one to remember is the first.  An automatic copy is replaced by the next one of the same file, so it covers the last change and not the one before it.  Make a backup of your own when you want something kept.
+The one to remember is the first.  An automatic backup is replaced by the next one of the same file, so it covers the last change and not the one before it.  Make a backup of your own when you want something kept.
 
 ## The panel
 
-A copy's panel repeats the list's columns and adds a sentence under **Reason** on what led to the copy, the **File** it is kept in and how long it is **Kept**.  **Name** opens the game, launcher or theme the copy is of while that still exists.  **Original missing** means what the copy was a copy of is no longer here, such as a game you have since deleted.
+A backup's panel repeats the list's columns and adds a sentence under **Reason** on what led to the backup, the **File** it is kept in and how long it is **Kept**.  **Name** opens the game, launcher or theme the backup is of while that still exists.  **Original missing** means what the backup was a backup of is no longer here, such as a game you have since deleted.
 
 A backup you made has a **Note** you can edit afterward, and a **Contents** list of the parts it holds, one line each with its own **Restore**.  A backup of all your games holds each game as a part.  Search narrows the list, and it shows the first 100 with "Showing 100 of N - search to find the rest" under them.  A part cannot be deleted on its own: "A file in a backup is not deleted on its own. Delete the whole backup."
 
@@ -102,30 +102,30 @@ Press **Back Up**.  If there is nothing to keep, it tells you so.
 
 ## Restoring
 
-Select a copy and press **Restore…** from its menu.  It restores the copy to where it came from.
+Select a backup and press **Restore…** from its menu.  It restores the backup to where it came from.
 
-- A restore keeps a copy of what it replaces, with the reason **Restore**.  When it replaced something, an **Undo** is offered that restores what was there before.
+- A restore keeps a backup of what it replaces, with the reason **Restore**.  When it replaced something, an **Undo** is offered that restores what was there before.
 - Restoring VPinFE's own records, or a backup that contains them, restarts VPinFE.  It asks first, and the Manager follows it to its address afterward.
-- To restore several, select them and press **Restore…**.  It asks "Restore N copies?" and restores them all.  Anything that could not go back is listed in a warning, with the reason.
+- To restore several, select them and press **Restore…**.  It asks "Restore N backups?" and restores them all.  Anything that could not go back is listed in a warning, with the reason.
 - While a table is playing, a restore is refused until the table has closed.
-- A copy whose original is missing cannot be restored, and the menu says _What it was a copy of is missing_.
+- A backup whose original is missing cannot be restored, and the menu says _Its original is missing_.
 
-To undo a mistake on one game, choose the **Games** view, find the game and **Restore…** its newest copy.  An edit made inside VPinFE leaves one.
+To undo a mistake on one game, choose the **Games** view, find the game and **Restore…** its newest backup.  An edit made inside VPinFE leaves one.
 
-**Copy Path** copies where the copy is kept, for when you want to open it yourself.
+**Copy Path** copies where the backup is kept, for when you want to open it yourself.
 
 ### Going back to the release you came from
 
-When copies from before an upgrade exist, **Go back to 2.x** appears beside **Back Up Now…**.  [Upgrading](Upgrading) covers what it asks and what it restores.
+When backups from before an upgrade exist, **Go Back to 2.x** appears beside **Back Up Now…**.  [Upgrading](Upgrading) covers what it asks and what it restores.
 
 ## Clearing out
 
-**Delete** removes a copy for good.  It asks first and says "A deleted copy cannot be restored."
+**Delete** removes a backup for good.  It asks first and says "A deleted backup cannot be restored."
 
-**Clean up…** counts copies by group and deletes the groups you check.  Each group shows how many copies it holds and the disk they take.  A copy can be in more than one group, and it is deleted once.  To free disk space without losing anything you made yourself, check **Automatic older than**.
+**Clean Up…** counts backups by group and deletes the groups you check.  Each group shows how many backups it holds and the disk they take.  A backup can be in more than one group, and it is deleted once.  To free disk space without losing anything you made yourself, check **Automatic older than**.
 
-- **2.x copies** are the copies an older VPinFE wrote.  The dialog notes that the older VPinFE can no longer restore your library.
-- **Original missing** are copies of things no longer here.
+- **2.x backups** are the backups an older VPinFE wrote.  The dialog notes that the older VPinFE can no longer restore your library.
+- **Original missing** are backups of things no longer here.
 - **Yours older than** a number of months, three to start, up to 120.
 - **Automatic older than** a number of months, three to start, up to 120.
 
@@ -133,24 +133,24 @@ Check the groups you want, read the total at the foot, and press **Delete**.  It
 
 ## Moving the folder
 
-Changing **Backups Folder** asks what to do with the copies already made, if there are any: "Move your N backups to the new folder?" with **Move** or **Leave them**.
+Changing **Backups Folder** asks what to do with the backups already made, if there are any: "Move your N backups to the new folder?" with **Move** or **Leave them**.
 
 - **Move** carries them across as a job you can follow under [Jobs](Jobs).  A backup named like one already in the new folder is skipped and stays where it was.  When it is done, a line says how many moved, how many stayed because of a name clash and how many failed.
-- **Leave them** saves the setting, and the old folder stops being listed, so those copies no longer appear in Backups.  They are still on disk where they were.
+- **Leave them** saves the setting, and the old folder stops being listed, so those backups no longer appear in Backups.  They are still on disk where they were.
 
-If the new folder cannot hold the copies yet, the question says so and offers only **Leave them**.  A file that was not copied whole is kept in the old folder, and the move says "{name} was not copied whole, so the original was kept".
+If the new folder cannot hold the backups yet, the question says so and offers only **Leave them**.  A file that was not copied whole is kept in the old folder, and the move says "{name} was not copied whole, so the original was kept".
 
 ## When something looks wrong
 
-- No copies.  Nothing has been upgraded, restored or reset yet, and you have made none.
+- No backups.  Nothing has been upgraded, restored or reset yet, and you have made none.
 - **Restore…** is unavailable.  The original is missing, or a table is playing.
 - A restore asks to restart.  It includes VPinFE's records, and it restores them as VPinFE closes.
 - Backups are missing after you changed the folder.  You chose **Leave them**, and the old folder is no longer listed.  Change the setting back to see them again.
-- A copy is missing that you expected.  The next copy of the same file replaced it.  See "How long a copy is kept".
+- A backup is missing that you expected.  The next backup of the same file replaced it.  See "How long a backup is kept".
 - The "Kept in" line is red and **Change** is beside it.  The backups folder cannot be written to.  Press **Change**, fix the folder or reconnect the share, and the mark goes.  Until then **Back Up Now…** cannot save, and a picture or video will not replace one that is already there.
 
 ## Less common cases
 
 - A picture added to an empty slot keeps nothing, because nothing was replaced, so it goes in even while the folder has a problem.
-- A game whose info file holds no game id has nothing to file a copy under, and a file replaced in its folder is not kept.
+- A game whose info file holds no game id has nothing to file a backup under, and a file replaced in its folder is not kept.
 - The default folder is fine until it exists, and the first backup makes it.

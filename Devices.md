@@ -49,9 +49,9 @@ Select a row and its panel opens with up to four sections.
 The first section is read down in groups:
 
 - **Identity** holds the **Name** and the **Features**.  You can rename this install here.
-  - Another device's name is plain text with the note "Only that device can change its name", because a device is named in its own settings.
+  - Another device's name is plain text, because a device is named in its own settings.
   - A mobile device also shows its **VPX Version** and its **Profile Name**, the profile Visual Pinball X 10.9 reads on that device, read from the device each time you open it.  A device that is not answering says **Not reported**.  Where the profile is not the one the **Mobile INI Word** names, a note says "This device reads {device}, not {word}, so mobile files replace its settings".  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers what that changes.
-  - **Features** are each device's own switches, colored where the device has one and gray where it does not.  "Turned on in this device's Settings" tells you where to change them.  A device that reported nothing says **Not reported**.
+  - **Features** are each device's own switches, colored where the device has one and gray where it does not.  A device that reported nothing says **Not reported**.
 - **Connection** holds the **State**, **Last seen**, **Address** and **First seen**.  Last seen says how long ago the device was known to be there, and hovering it gives the exact time.
 - **Playing** appears while a table is open on that device, with its name and **Close the Table**.  It only shows for a device that answers and offers to close one.
 - **Settings** holds **Open Its Settings**, which opens that device's own Manager in a new tab.  On the device you are using it reads **Open Settings** and opens in place.  A device running another build keeps its settings in its own Manager, because each version knows its own, so you open them there.
@@ -74,18 +74,14 @@ Some installs cannot update themselves from here, and the page says why instead 
 | What it says | When |
 |---|---|
 | "This version runs from source. Update it with git pull." | VPinFE is running from a copy of its code rather than a release download |
-| "This version was not published as a release, so there is nothing newer to update to." | A build that is not a published release |
+| "This version wasn't published, so it can't be updated" | A build that is not a published release |
 | "No release is published for this device's processor type." | No download matches its hardware |
-| "The latest release is incomplete, so there is nothing to update to yet." | Try again later |
+| "The latest release is incomplete, so there is nothing to update to" | Try again later |
 | "Updating from here is not supported on this operating system." | This operating system updates another way |
 | "Drag VPinFE to Applications and open it from there to update." | A Mac running VPinFE from the disk image or another folder |
 | "VPinFE cannot replace itself here. Move it to Applications to update." | A Mac where VPinFE is in a folder it cannot write to |
 
 **Software** repeats the **Browser** row from the grid.  A device that is not answering shows its state, when it was last seen and **Try Again**.  It does not say "up to date" for something nobody asked.
-
-### Capabilities
-
-**Capabilities** lists what the device offers: Capture, Launch, Launchers, Media Playback, Peripherals, Play and Players.  Each is **Available** or **Not offered**, or **Cannot be determined** when the device is not answering and the page cannot tell.  A device that declares none says "This device declares nothing".  Look here when a command is missing from a device's menu.
 
 ### Logs
 
@@ -97,7 +93,7 @@ Only a device that offers to share its log has this section.  [Logs](Logs) reads
 
 **Forget** removes a device's entry from the list.  It asks first, and nothing on the device changes.  An install that appears on the network again is listed again.  A mobile device you added manually stays out until you add it again.  You cannot forget the device you are using, since it would announce itself at once.  With several selected, it asks about all of them.
 
-The plus button reads **Add VPX Mobile**.  It asks for an **Address** and a **Port**, which VPX Mobile shows once its web server is on.  Turning that on is a setting inside VPX.  A port is a number from 1 to 65535.  If the device does not answer, the dialog says "Check that the device is awake, VPX is open and its web server is on", and **Add anyway** adds a device you know is just off for now.
+The plus button reads **Add VPX Mobile**.  It asks for an **Address** and a **Port**, which VPX Mobile shows once its web server is on.  Turning that on is a setting inside VPX.  A port is a number from 1 to 65535.  If the device does not answer, the dialog says "Check it is awake with VPX open and its web server on", and **Add anyway** adds a device you know is just off for now.
 
 A mobile device has its own panel.  It lists what the device is **Carrying**, with a **Remove** on each, and what you can send to it under **Sending**.  You can change its **Address** and **Port** there.  [Playing on a Mobile Device](Playing-on-a-Mobile-Device) covers both.
 
@@ -107,9 +103,9 @@ The menu for a device, or for several selected, runs a command on it:
 
 - **Open the Frontend**, **Close the Frontend** and **Restart the Frontend** open, close or reopen the frontend's windows, and VPinFE keeps running.  A device with the windows closed offers **Open the Frontend**, and one with them open offers **Close the Frontend** and **Restart the Frontend**.
 - **Restart VPinFE** and **Quit VPinFE**.  After a quit, VPinFE has to be started again on that device.
-- **Reboot** and **Power off** act on the whole device.  [Shutdown and Reboot](Shutdown-and-Reboot) covers them.
+- **Reboot** and **Power Off** act on the whole device.  [Shutdown and Reboot](Shutdown-and-Reboot) covers them.
 
-**Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power off** ask first.  The question says which device it will happen on, and that it happens now.  The three Frontend commands do not ask.  With several devices selected it asks once for all of them, for example "VPinFE quits on 3 devices. It has to be started again on each."  If one fails it is reported by name, and the rest carry on.
+**Restart VPinFE**, **Quit VPinFE**, **Reboot** and **Power Off** ask first.  The question says which device it will happen on, and that it happens now.  The three Frontend commands do not ask.  With several devices selected it asks once for all of them, for example "VPinFE quits on 3 devices. It has to be started again on each."  If one fails it is reported by name, and the rest carry on.
 
 ## When something looks wrong
 
@@ -118,6 +114,6 @@ The menu for a device, or for several selected, runs a command on it:
 - **Certificate changed**.  The device shows a different certificate than when you paired.  Pair again to trust the one it shows now.  [HTTPS](HTTPS) covers certificates.
 - **Cannot Be Asked**.  The entry was made before the device said which port it uses.  It becomes reachable once it appears on the network again.
 - There is no _Update To_ for a device.  Read the note under **Version**.  The install may run from source, or there may be no release for its hardware.
-- A command is missing from the menu.  **Capabilities** shows whether that device offers it.
+- A command is missing from the menu.  That device does not offer it.
 - You want to see why a device misbehaves without going over to it.  Select it and open **Logs**.
 - A table is stuck on another device.  Select that device and press **Close the Table** on its **Playing** row.

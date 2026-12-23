@@ -53,32 +53,32 @@ A collection that lists a game holding several tables uses the table named as th
 - A script that starts VPinFE can name a game folder with `--game`, and `--table` still works.  [Command Line Options](Command-Line-Options) lists them.
 - The log is quieter at its default level.  [Logs](Logs) shows what is there.
 
-## The copies it keeps
+## The backups it keeps
 
-Every copy VPinFE keeps is on **System > Backups**, with the reason it was made.  The copies made by the upgrade have the reason **Upgrade**, and the page says **Made before VPinFE upgraded this file from 2.x**.  Their **Kept** line says **Until this file is upgraded from 2.x again**.  Pick copies and press **Restore…** to restore them.  [Backups](Backups) covers everything else on the page.
+Every backup VPinFE keeps is on **System > Backups**, with the reason it was made.  The backups made by the upgrade have the reason **Upgrade**, and the page says **Made before VPinFE upgraded this file from 2.x**.  Their **Kept** line says **Until this file is upgraded from 2.x again**.  Pick backups and press **Restore…** to restore them.  [Backups](Backups) covers everything else on the page.
 
-![System > Backups with the old copies and the button that goes back](images/upgrading-backups.png)
+![System > Backups with the old backups and the button that goes back](images/upgrading-backups.png)
 
 ## Going back
 
-While copies from the earlier line exist, **Go back to 2.x** appears on the Backups page.  It asks **Go back to 2.x?** and counts what it will restore, such as how many games return to their copies and whether your collections go with them.  It says that VPinFE quits, then restores the copies, and that nothing is deleted.  "Your 3.0 settings stay as they are for a return" is in there too.
+While backups from the earlier line exist, **Go Back to 2.x** appears on the Backups page.  It asks **Go back to 2.x?** and counts what it will restore, such as how many games return to their backups and whether your collections go with them.  It says that VPinFE quits, then restores the backups, and that nothing is deleted.  "Your 3.0 settings stay as they are for a return" is in there too.
 
-1. Open **System > Backups** and press **Go back to 2.x**.
-2. Read the counts, then press **Go back**.  VPinFE quits.
+1. Open **System > Backups** and press **Go Back to 2.x**.
+2. Read the counts, then press **Go Back**.  VPinFE quits.
 3. Start the earlier VPinFE as you did before.
 
 What is restored is each game's metadata and your collections.
 
-If there is nothing to restore, the notice says **There is no 2.x copy to go back to**.  That is the case after the copies are cleaned up.
+If there is nothing to restore, the notice says **There is no 2.x backup to go back to**.  That is the case after the backups are cleaned up.
 
-## Clearing the copies
+## Clearing the backups
 
-Once you are sure you are staying, **Clean up…** on the same page lists **2.x copies** as a group of their own.  Check it and delete them to free the disk.  After that, the earlier VPinFE can no longer restore your library.  The other groups there, such as **Automatic older than**, do not touch them.
+Once you are sure you are staying, **Clean Up…** on the same page lists **2.x backups** as a group of their own.  Check it and delete them to free the disk.  After that, the earlier VPinFE can no longer restore your library.  The other groups there, such as **Automatic older than**, do not touch them.
 
 ## When something looks wrong
 
 - The first start is slow.  It is writing one file for every game, once.
 - A collection that matched games by their first letter shows none.  Save its filter again against `#` if the letter was a digit or symbol.
-- **Go back to 2.x** is missing.  There are no copies from the earlier line to go back to.  They may have been cleaned up.
+- **Go Back to 2.x** is missing.  There are no backups from the earlier line to go back to.  They may have been cleaned up.
 - A game is listed as **Older Format** under **Needs You** on [Overview](Overview).  Its metadata is still on an earlier format.  Press **Upgrade** and confirm "Upgrade every game to the current format?".  Each game's metadata file is copied first, with the reason **Upgrade**.
 - A setting looks different.  Your old settings file is where it was, and **Settings** shows the values VPinFE now uses.

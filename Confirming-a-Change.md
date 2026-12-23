@@ -28,7 +28,7 @@ What hands out access:
 
 What takes the VPinFE device down:
 
-- **Power off**, **Reboot**, **Restart VPinFE** and **Quit VPinFE**
+- **Power Off**, **Reboot**, **Restart VPinFE** and **Quit VPinFE**
 
 None of the rest asks.  Games, tables, media, collections, players, matching, scans and ordinary settings are the work you do in the Manager every day, and they stay as they are.  Pairing another VPinFE asks for its own code, shown on that device.  [Devices](Devices) covers it.
 

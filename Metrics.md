@@ -14,7 +14,7 @@ A tile with no reading shows a dash.
 
 ### Processor
 
-**Processor** is how busy the whole processor is.  The detail line gives its temperature where the device reports one, then the load average for the last one, five and fifteen minutes, written like "load 1.2, 1.1, 0.9".  Temperature is only read on Linux, and only where the device has a sensor.  Windows has no load average, so that part is left out there.
+**Processor** is how busy the whole processor is.  The detail line gives its temperature where the device reports one, then "5 minute average" with the figure, which never reads above 100%.  Temperature is only read on Linux, and only where the device has a sensor.  Where the platform has no reading, the tile is left blank.
 
 ### Memory
 
@@ -46,7 +46,7 @@ Where a tool would fix it, a link beneath the reason goes to its row under **Too
 
 **What's Busy** lists the five programs using the most processor, busiest first, each with its share and the memory it holds.  One app that runs several processes counts once.  VPinFE itself is listed as "VPinFE".
 
-On Linux and macOS a full core counts as 100, so a program using several cores can read well over 100.  On Windows it is a share of the whole device, as in Task Manager.  A process owned by another user that the system will not let VPinFE read is left out.  The tile says "collecting" until it has a second reading to compare.
+On Linux and macOS a full core counts as 100, so a program using several cores can read well over 100.  On Windows it is a share of the whole device, as in Task Manager.  A process owned by another user that the system will not let VPinFE read is left out.
 
 ### Free Space
 
@@ -65,8 +65,6 @@ A thin line through the bars is a _mark_, and it shows where something started. 
 - A job starting, such as a library scan, a media fill, an import or a recording.  [Jobs](Jobs) lists them.
 - A table launching, which reads "Launched {name}" with the game's title.  A private game reads "Table launched" with no name, because whoever has the Manager open is not necessarily meant to see what is being played.
 
-Until there are two readings a tile says "collecting" in place of the bars.
-
 ## Finding things
 
 - _A table stutters._  Open **Metrics** on another device, start the table from there or from [The Remote](The-Remote), and watch **Processor**, **Graphics Processor** and **Memory** while it plays.  A mark shows when it launched.
@@ -80,7 +78,6 @@ A device VPinFE cannot measure shows a note in place of the processor, memory, p
 
 ## When something looks wrong
 
-- Every tile says "collecting".  The page was just opened.  Wait a few readings.
 - The history is short after a restart.  VPinFE starts a new set each time it runs.
 - "Could not read this device".  Open [Logs](Logs) for the reason.
 - The numbers are high with no table running.  Read **What's Busy**.

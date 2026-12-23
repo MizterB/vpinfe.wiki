@@ -127,7 +127,7 @@ A hand-picked collection says it has no rules and holds only the games you add, 
 Under the order bar are the collection's games, each with its picture, name, maker and year, and the table it plays with its version and author.
 
 - A game that is not in the library any more shows **Missing**, and one whose table is hidden shows **Hidden**, because the frontend leaves both out.
-- Once a collection holds more than eight games, a **Find in this collection** box filters the list as you type.
+- Once a collection holds more than eight games, a **Search this collection** box filters the list as you type.
 - A hand-picked collection with two or more games can be arranged by dragging the handle on each row, or by pressing Space on it and using the arrow keys.  **Custom Order** has to be the order in use, and the handle is not shown while a find is filtering the list.
 - **Remove from this collection** is at the end of a row.  On a smart collection it records the game as removed, so its rule does not find it again, and the game moves to **Manually removed**.  **Restore** there returns it.
 - The line with the table is also a menu, **Which Table Plays**.  A game follows **The game's default** table unless you pick _Lock to_ one of its tables, which then stays when the game's default changes and shows **Locked**.
