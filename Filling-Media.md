@@ -129,40 +129,39 @@ Where the device cannot record at all, the button is gray and hovering says why.
 
 Recording runs a real table in real time, so it is the slowest route here.  Allow a minute or two for each game, and start a big batch when you will not be playing.  The dialog's **Estimate** gives the figure for your selection.
 
+<!-- confirm: the Record Media redesign is not merged yet.  Check this wording against what lands. -->
 ### The dialog
 
 The title says what it is about: one game by name, several games, or the missing media of several.
 
 | Section | What it shows |
 |---|---|
-| **Media** | A check box for each kind, a screen at a time: **Playfield** and **Playfield Video**, then **Playfield FSS** and **Playfield FSS Video**, **Backglass** and **Backglass Video**, **Score View** and **Score View Video**, **Topper** and **Topper Video**, and **Table Audio**.  They start ticked as **What to Record** says.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it. |
+| The kinds | A check box for each kind, a screen at a time, with a screen's picture and video side by side: **Playfield** and **Playfield Video**, then **Playfield Full Single Screen** and its video, **Backglass**, **Score View**, **Topper** and **Table Audio**.  They start ticked as **What to Record** says.  For one game each shows what its slot holds now: **Yours**, a source, or **Missing**.  For many games it counts them, how many are missing and how many have one.  A kind this device cannot record is gray, with the reason beside it, and where several kinds have the same reason it is said once above them.  **Table Audio** is left out where the recorder in use records no sound. |
 | **Existing Files** | What to do about files already there, below. |
-| A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces. |
+| A summary line | What the choice will do, such as how many it fills, how many it asks about and how many of yours it replaces.  Nothing is said about replacing where nothing is replaced. |
 | **Estimate** | How long it will take, in minutes |
-| The settings | The Recording settings, for this recording only, below. |
+| **Recording** | Who records and for how long, such as "Visual Pinball, 30 seconds", with **Recording Settings** beside it.  Over many tables it says how many will be recorded from the screen where Visual Pinball cannot record them. |
 
-If a table is already running on the device, a notice says a table is running on this device and **Record** is gray.  When nothing would be recorded, the summary says so.
+If a table is already running on the device, a notice says a table is running on this device and **Record** is gray.  When nothing would be recorded, the summary says so.  **Record** says how many files it will make, such as **Record 6**.
 
 **Existing Files** has four choices:
 
 | Choice | What happens |
 |---|---|
-| **Fill Empty Slots** | Records only what is missing |
+| **Missing Only** | Records only what is missing |
 | **Choose After Recording** | Records everything checked, and you choose which to use |
 | **Replace All** | Records everything checked, and replaces what is there, kept in Backups first |
 | **Replace Downloaded Media** | Also replaces what VPinFE downloaded, and leaves your own files |
 
-Most people leave **Existing Files** on **Fill Empty Slots**.
+Most people leave **Existing Files** on **Missing Only**.
 
-The kinds you check are remembered in this browser.
+The kinds start as **What to Record** in the Recording settings says.  A tick you change here is for this recording only.
 
-When the choice would replace files, **Record** asks first.  The question lists what is replaced, and says each is copied into [Backups](Backups), then replaced when its recording is placed.  The button is **Record and Replace**.
-
-At the foot, **Save as Device Defaults** keeps the settings you changed here as the device's own.  It is gray until you change a setting.
+When the choice would replace files, **Record** asks first.  The question lists what is replaced and says the old files are kept in [Backups](Backups).  The button is **Record and Replace**.
 
 ### The recording settings
 
-The dialog carries the same settings as **Settings > Hardware > Recording**.  Changing one here changes it for this recording only, and a quiet line under a changed setting gives the device's own value.  The defaults suit most setups, and the page shows only the settings the recorder you chose uses.
+**Recording Settings**, beside **Recording**, opens the same settings as **Settings > Hardware > Recording** inside the dialog, and **Back to Record Media** returns to it with your ticks kept.  A change there is the device's own, saved as you make it, so nothing is saved from the dialog itself.  The defaults suit most setups, and the page shows only the settings the recorder you chose uses.
 
 **Record With** chooses who films the screens.
 
