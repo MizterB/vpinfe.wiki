@@ -68,7 +68,7 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 
 | Action | What it does |
 |---|---|
-| **Launch** | Starts the game on its default table.  One game at a time. |
+| **Play** | Starts the game on its default table.  One game at a time. |
 | **Rate…** | Sets a rating for several games at once, so it is offered when two or more are selected.  One game is rated on its own page.  Pick the stars, then press **Apply**, which stays off until you pick.  **Undo** follows. |
 | **Mark Private** and **Mark Not Private** | Keeps a game out of VPinPlay and any other community service, or includes it again.  Each has **Undo**. |
 | **Match to VPS…** | Opens the match picker, below, for one game and then the next. |
@@ -99,7 +99,8 @@ When you pick an entry, VPinFE asks whether to use the new entry's details, and 
 
 ## The panel
 
-The header names the game, or says it is not matched.  Headings show a count, such as how many of the media kinds the game has, and how many are borrowed from another table's file.
+<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
+The panel opens on the game.  The header names the game, or says it is not matched, and has **Play**.  Under it **Media** shows up to four of the game's images in a row, then **Game on VPS**, **Yours**, **Details**, **Tables** and **In the Frontend**.  Where the panel has the whole window, **Game on VPS** and **Yours** are one column and **Details**, **Tables** and **In the Frontend** the other.  Headings show a count, such as how many of the media kinds the game has, and how many are borrowed from another table's file.
 
 A game's tab says each problem once.  A ROM missing from several sets, a folder that is away, a table that cannot be played or a base file gone from several patches is one notice with the tables named under it, not one per table.  A bulk action that fails on several games says so once, with the count and the reasons, rather than a message for each.
 
@@ -109,7 +110,7 @@ Under **VPS Match** the panel says where the game stands: **Not matched**, **Cle
 
 When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the one VPS has.  **Use What VPS Has** takes all of them at once.
 
-**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A value you type is yours and shows over the spreadsheet's.  **Year** takes four digits and refuses more with "A year is four digits".
+**Name**, **Manufacturer**, **Year**, **Type** and **IPDB** are fields you type into.  Press Enter or leave the field to save, and Escape to cancel.  A saved field says **Saved** with **Undo** beside it for a few seconds.  A value you type is yours and shows over the spreadsheet's.  **Year** takes four digits and refuses more with "A year is four digits".
 
 - A small amber mark beside a value means it differs from the spreadsheet's, and pressing it makes the field follow the spreadsheet again.
 - **Themes** are read-only.
@@ -129,7 +130,7 @@ Under **Frontend**, the **DOF event** field names the effect, solenoids and ligh
 
 The block headed **Tables** (**Table** for a game with one) lists each `.vpx` the game holds and marks the one the frontend plays.  [Tables](Tables) covers that block in full.  A game with none says so.
 
-### Play
+### History
 
 **Last played** reads **Never** until the game has been played.  The number of times played reads 0 until then, and the play time says **None**.  Under a table the section is in two groups, **Game** and **Table**.
 
@@ -149,7 +150,12 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 ### Media and Assets
 
-**Media** is a tile for each kind, playing or showing its picture.  **Assets** lists the supporting files.  [Media](Media) and [Assets](Assets) cover what to do in each.
+**Media** is a tile for each kind, playing or showing its picture.
+
+<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
+Under the header it is one row of up to four of the game's images.  Each has an enlarge button for a closer look, and pressing the tile itself opens the file's own card.  An empty tile has a plus mark.  The count follows adding, removing, changing a kind and **Undo** without a reload.
+
+**Media** and **Assets** open as one card with back and next buttons, so you can step through a game's files.  **Assets** lists the supporting files.  [Media](Media) and [Assets](Assets) cover what to do in each.
 
 **Assets** has a section for each kind of file the library collects, in alphabetical order, with **Add** in its heading and a row for each file the game holds.  A game can hold several of any kind: more than one ROM, or more than one PUP pack.  A file's card has **Add**, **Replace** and **Remove**, says whether the file is **This Game**'s or **This Table**'s, and for a ROM names the tables that read it.  [Assets](Assets) says how each works.
 

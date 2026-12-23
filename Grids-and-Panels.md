@@ -52,7 +52,7 @@ Three places hold the same actions, so use whichever is nearest:
 - _The menu above the grid._  The bar above the grid is one row where it fits: **View**, **Search**, the count, **Columns**, **Reload** and the page's own Add button, which says what it adds.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  Beside an open panel the bar takes two or three rows, and **Columns** and **Reload** become icons that show their words when you hover.
 - _The menu in the panel._  The three dots at the top of the panel.
 
-An action that can only act on one row, such as **Launch**, is gray with "One at a time" while several are selected.  The actions come with the page, so [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags) and [Discovery](Discovery) each list theirs.
+An action that can only act on one row, such as **Play**, is gray with "One at a time" while several are selected.  The actions come with the page, so [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags) and [Discovery](Discovery) each list theirs.
 
 The panel also carries buttons for the actions its page uses most, beside the menu, and each does what the same entry in the menu does.
 
@@ -64,8 +64,9 @@ A search or filter that hides part of a selection still counts it, and says so.
 
 ## The panel
 
-- The arrows at the top step to the previous or next row, in the order the grid shows.
-- The expand button gives the panel the whole window, and shrinks the left menu until you leave.
+<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
+- The arrows at the top step to the previous or next row, in the order the grid shows.  They are gone while the panel is about ticked rows, which have no next row to step to.
+- The expand button gives the panel the whole window, and shrinks the left menu until you leave.  Double-clicking a row does the same, and double-clicking the panel's header gives the window back.  The choice is remembered, and a game's panel shows two columns while it has the window.  On a mobile device the panel is one column.
 - The button beside it hides the panel.  The icon for the workbench shows it again.
 - The panel's sections run down its left side, such as **Game**, **Media** and **Guides**.  The address carries the section, so a reload or a bookmark comes back to the same one.
 
