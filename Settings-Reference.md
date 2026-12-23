@@ -76,9 +76,9 @@ Every setting the Manager offers, grouped the way **Settings** groups them. Each
 | **Mounting** | `windows.playfield.orientation` | `landscape` | Tells themes the screen's shape, and rotates nothing. Choices: `landscape` (Landscape), `portrait` (Portrait). |
 | **Rotation** | `windows.playfield.rotation` | `0` | On top of any turn your operating system makes. Choices: `0` (0°), `90` (90°), `180` (180°), `270` (270°). |
 | **Screen** | `windows.backglass.screen_id` | empty |  |
-| **Window Override** | `windows.backglass.override` | empty | As x, y, width, height, or empty for none. |
+| **Theme Window Bounds** | `windows.backglass.override` | empty | The window's real position and size, as x, y, width, height, passed to the theme.  Does not move the window.  Empty means the theme measures it. |
 | **Screen** | `windows.scoreview.screen_id` | empty |  |
-| **Window Override** | `windows.scoreview.override` | empty | As x, y, width, height, or empty for none. |
+| **Theme Window Bounds** | `windows.scoreview.override` | empty | The window's real position and size, as x, y, width, height, passed to the theme.  Does not move the window.  Empty means the theme measures it. |
 | **Screen** | `windows.topper.screen_id` | empty |  |
 | **Enable Real DMD** | `real_dmd.enabled` | `false` |  |
 | **Enable PIN2DMD** | `real_dmd.pin2dmd_enabled` | `false` |  |

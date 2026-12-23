@@ -47,8 +47,8 @@ This step has up to three pages:
 1. **Which Visual Pinball?** when VPinFE finds several, **Where is Visual Pinball?** for one or none.
    - VPinFE looks in the usual places for your system and says where it looked.  On macOS that is Applications and the PATH, on Linux `/opt/vpinball` and the PATH, and on Windows PinballX, Popper, `C:\Visual Pinball`, `\vPinball` on each drive and the PATH.
    - It also reads the settings of PinballX and PinUP Popper if they are installed.
-   - Each program it finds is listed with where it was found, such as **In Applications**, **On the PATH** or **From PinballX's settings**, and with the date it was last updated.
-   - Pick one, choose **Somewhere else** to browse for it, or **Not installed yet** if you have none.
+   - Each program it finds is listed by its own name with its folder underneath, and with the date it was last updated.  One it read from PinballX or PinUP Popper says so.
+   - Pick one, choose **Somewhere else** to browse for it, or **Not installed yet** if you have none.  You can add it later in **Launchers**.
    - Nothing plays until you have it, and **Where to Download It** opens the download.
    - **Get the 10.9 Preview** opens the 10.9 preview builds, and downloading one asks you to sign in to GitHub.
    - The rest of this step waits for it.  You can finish it later on the **Launchers** page, under Visual Pinball X.

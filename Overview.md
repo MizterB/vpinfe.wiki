@@ -39,7 +39,7 @@ Inside a heading the rows come in the order of what leaving them costs, and the 
 |---|---|---|
 | **Missing ROM** | Tables that declare a ROM which is not installed | [Tables](Tables), on the tables whose **ROM State** is **Not installed** |
 | **Visual Pinball Cannot Find the ROM** | Games whose own empty `pinmame` folder hides the shared PinMAME Folder from Visual Pinball, which reads that folder instead on this device.  The table will not start.  Its button, **Move to the PinMAME Folder**, moves each game's files into the shared folder | [Games](Games), on the games it names |
-| **No Working Launcher** | No count.  Shows when this device runs the frontend and the launcher it would use has no program set, or none that can start a table | [Launchers](Launchers) |
+| **No Working Launcher** | No count.  Shows when this device runs the frontend and the launcher it would use has no program set, or none that can start a table | [Launchers](Launchers), on the launcher that has no program  <!-- confirm: opening that launcher is in the launchers and Setup change (258), which is not merged yet.  Check this wording against what lands. --> |
 | **Unreadable Folder** | Game folders whose metadata file cannot be read | A list of the folders and why each failed, headed **Unreadable Folders** |
 | **Could Not Save** | Games whose metadata file could not be written, so what you changed lasts only until VPinFE restarts | A list of the folders and why each failed |
 | **Settings Left Behind** | Settings an upgrade left where their program no longer reads them | [Launchers](Launchers#settings-left-behind), on the first launcher that has some |

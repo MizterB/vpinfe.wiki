@@ -69,7 +69,7 @@ The turn sets **Rotation** and **Mounting** for you.  Everything VPinFE itself d
 
 ## A window's place
 
-**Backglass** and **Score View** each have a **Window Override**: the position and size as `x,y,width,height`.  Empty means no override, and the window fills its screen.  Use it when the picture should fill only part of a screen, such as a DMD in a corner of a larger display.  It takes effect when the windows reopen.
+**Backglass** and **Score View** each have **Theme Window Bounds**: the window's position and size as **Left**, **Top**, **Width** and **Height**.  Empty means the theme measures the window itself.  Use it on a high-DPI screen when a theme draws the picture at the wrong size.  It tells the theme and does not move or resize the window, which always fills its screen.  Nothing is saved until all four boxes are filled or all are cleared, and **Width** and **Height** must be 1 or more.  It takes effect when the windows reopen.
 
 ## Visual Pinball's screens
 
@@ -116,7 +116,6 @@ On X11, Windows, macOS and VPinOS this section is not shown.
 | Swap the backglass and the score view | Drag one onto the other. |
 | Use a screen for something else | Drag it onto the part.  The one that was there swaps to where it came from. |
 | Take a topper out of use | Click its box and pick **No screen**. |
-| Put the DMD in a corner of a screen | Set **Score View** to that screen and give it a **Window Override**. |
 | Match Visual Pinball to VPinFE | Press **Match VPinFE** under **Visual Pinball is using other screens** on VPinFE's Displays page, or on the launcher's own **Displays** page. |
 
 ## When a screen is wrong
