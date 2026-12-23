@@ -53,7 +53,7 @@ The views narrow the list by what the backup is of:
 | **Before first change** | Made before the first change VPinFE made to this file |
 | **Edit** | Made before you edited the file in VPinFE |
 | **Import** | Made before an import replaced the file |
-| **Move** | Made before **Move to a Table** or **Move to Game** replaced a file |
+| **Move** | Made before **Move to a Table…** or **Move to Game** replaced a file |
 | **Delete** | Made before a table was deleted from disk with **Delete from Disk** |
 | **Replace** | Made before a new file replaced this one |
 | **Reset** | Made before a reset replaced it |

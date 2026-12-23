@@ -153,7 +153,7 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 **Assets** has a section for each kind of file the library collects, in alphabetical order, with **Add** in its heading and a row for each file the game holds.  A game can hold several of any kind: more than one ROM, or more than one PUP pack.  A file's card has **Add**, **Replace** and **Remove**, says whether the file is **This Game**'s or **This Table**'s, and for a ROM names the tables that read it.  [Assets](Assets) says how each works.
 
-Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables…** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
+Select a file and its card has **Replace**, **Remove** and, for a game with more than one table, a button that moves the file between the game and its tables.  **Move to Game** is on a file named for one table.  **Choose Tables…** is on a file every table shares, and opens a list of the tables with what each will end up with.  **Move to a Table…** is the same button where the game has only one table to choose, and moves the file at once.  The notice that follows has **Undo**.  [Media](Media) describes the dialog.
 
 ### Guides
 

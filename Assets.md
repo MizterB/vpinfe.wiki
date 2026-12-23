@@ -126,7 +126,7 @@ A file nothing reads, an orphan or an unused one, can be removed and cannot be r
 A backglass, a table INI or a Score View Layout is the game's when it is named for the folder and one table's when it is named for that table.  The move buttons change which, without renaming anything yourself.
 
 - **Move to Game** is on a file named for one table.  It becomes the game's, so every table without a file of its own uses it.  Where the game already had one of that kind, the new one takes its place and the old is kept in [Backups](Backups).
-- **Choose Tables…** is on a file the game shares.  It asks which tables are to have the file, and each table's line says what it ends with.  **Move to a Table** is the same button where the game has just one table to choose, and it moves the file at once.
+- **Choose Tables…** is on a file the game shares.  It asks which tables are to have the file, and each table's line says what it ends with.  **Move to a Table…** is the same button where the game has just one table to choose, and it moves the file at once.
 - Both end in a notice with **Undo**.
 
 A **Table Script** and a **Point of View** have no **Move to Game**.  **Choose Tables…** on one named for the folder gives it to the tables you choose.  [Media](Media) describes the dialog in full, and it is the same for assets.
@@ -170,7 +170,7 @@ Check rows and the menu "Actions for the selected files" acts on all of them.  R
 | **Add…**, **Replace…** or **Add or Replace…** | Opens one dialog for each file, one after another, with the position "{index} of {total}", **Skip** and **Stop**.  The name is **Add or Replace…** when the selection holds both. |
 | **Match to VPS…** | Opens a dialog for each file of a matched game, one after another, with the position "{index} of {total}", **Skip** and **Stop**.  The dialog is titled with the game, such as Match "Bad Cats" to a File on VPS, and names your file under it.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until one of the files belongs to a matched game, and the hint says to match the game first.  Files of a game that is not matched are left out, and so are kinds VPS lists no files for, such as a **Table INI**. |
 | **Remove** | Asks once, "Remove {count} files?", lists the first few by name and says tables that used them go to the next file they can find, or without one.  A row with no file is left out. |
-| **Move to a Table**, **Choose Tables…** or **Move to Game** | On the files of one game.  Several files of a game open one dialog, and files of two games are not moved together. |
+| **Move to a Table…**, **Choose Tables…** or **Move to Game** | On the files of one game.  Several files of a game open one dialog, and files of two games are not moved together. |
 | **Delete** | On the table scripts in the selection.  Asks "Delete the scripts beside {count} tables?" and then says the tables run their own scripts.  On a selection where no table has a script of its own it says there is nothing to remove at this level. |
 
 A row of a kind without these actions has no menu.

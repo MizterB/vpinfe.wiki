@@ -201,7 +201,7 @@ The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons
 | **Match to VPS…** | Matches the file to its file on the Virtual Pinball Spreadsheet, so a later update can tell which one it is.  With several rows it goes through them one at a time, each numbered and titled with the game, with **Skip** and **Stop**.  A file that is matched already shows its match chosen, **Skip** keeps it, and **Clear Match** takes it back.  Gray until the game itself is matched, and the hint says to match the game first. |
 | **Change Kind…** | Files the media under another kind that holds the same sort of file, such as a Score View picture as a Full DMD one.  Choose **Move**, which renames the file for the new kind, or **Copy**, which makes a second file and leaves the first.  Where the game already has a file of the new kind, it asks once whether to **Replace It**, **Swap Them** or skip, and a replaced file goes to [Backups](Backups) first.  **Undo** puts everything back.  You can also drag a file to another kind's slot on the game's page. |
 | [**Rotate**](#rotate) | Offered on pictures and videos.  See below. |
-| **Move to a Table** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
+| **Move to a Table…** or **Choose Tables…** | Offered on a file the whole game shares.  Gives the file to the tables you choose, so each plays it as its own.  See below. |
 | **Move to Game** | Offered on a file named for one table.  Makes it the game's, so every table without a file of its own plays it.  See below. |
 | [**Remove**](#remove) | Deletes the file after asking.  See below. |
 
@@ -224,7 +224,7 @@ A picture, video or sound belongs to the game or to one table by its name.  Thes
   - A table that already has a file of its own says _Replaces its own_ with its size and date, and that the old one is kept in Backups.
   - A table that would be left with none says _Will have no_ and the kind, in a warning color.
   - **Save** stays gray until the choice changes, and while the choice would leave no table with the file, which is what **Remove** is for.
-- **Move to a Table** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
+- **Move to a Table…** is the same button where the game has only one table to choose, since there is nothing to ask.  It moves the file at once and says where.
 
 A table the game folder is named for is in the list, with a box you cannot change, because it plays the game's file under its own name.  Where there is no table to choose, the button is gray and says why when you hover it.  While a table of the game is playing, a notice says so and nothing moves.
 
