@@ -112,7 +112,7 @@ Sorting, filtering, the columns menu and the row menus work as [Grids and Panels
 
 ## The All Games grid
 
-Two views come with **All Games**, picked with **View**.  A shelf's **See All** on **Home** opens a third, named for the shelf and already filtered.  **Save As…** in the columns menu keeps it.
+Two views come with **All Games**, picked with **View**.  A shelf's **See All** on **Home** opens a third, named for the shelf and already filtered.  **Save** beside the picker keeps it.
 
 | View | What it shows |
 |---|---|

@@ -29,16 +29,19 @@ The conditions a filter offers depend on what the column holds:
 
 **Year** sorts and filters as a number in every grid, with games that have no year shown blank and last.
 
-The count above the grid says how many rows there are and how many are selected.  A filter on a column shows as a chip beside the count, worded from the column, and pressing it clears the filter.  A row that is missing may be filtered or searched out, and the count tells you so.
+The count above the grid says how many rows there are and how many are selected.  A filter on a column is shown in that column's header.  Where the header is out of reach, as on a phone or in a list squeezed beside a panel, and for a filter that a link or a saved view brought, it also shows as a chip beside the count, worded from the column, and pressing it clears the filter.  A row that is missing may be filtered or searched out, and the count tells you so.  When a filter or a search leaves nothing, the grid says **Nothing matches** and offers **Clear Filters**.
 
 ## Views
 
-**View**, above the grid, picks a set of columns.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  A view holds columns and nothing else, so a filter you set never marks it as changed.
+<!-- confirm: filters saved in views is not merged yet (its thread is still building).  Check this wording against what lands. -->
+**View**, above the grid, picks a set of columns, a sort and filters.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  Change any of the three and the view shows as changed, with **Save** and **Revert** beside the picker.
 
-The button beside **View** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds what you do to a view:
+- **Save** keeps the columns, sort and filters as they are now.  On a view of your own it asks for a name with the view's own name already in the box, so Enter keeps it under that name and a new name makes a second view.  On a built-in view it asks for the name of a new one.
+- **Revert** returns to the saved view.
+- Pick another view while this one is changed and a notice says "Dropped the changes to" and its name, with **Undo** to bring them back.
 
-- **Save As…** keeps the result of your changes as a view of your own.
-- **Revert** returns to the saved view once you have changed away from it.
+The button beside **Save** and **Revert** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds the rest of what you do to a view:
+
 - **Name and Description…** and **Delete View** change a view of yours.  The built-in views can be neither renamed nor deleted.
 - **Thumbnail Settings…** opens the Manager setting that decides how the picture in the first column looks.
 
