@@ -28,6 +28,8 @@ These settings choose what the frontend shows on each screen.  A theme may not o
   - **Nothing** plays no score view media and leaves the files as they are.
   - It changes what plays and no file.  [Media](Media#the-kinds) describes the kinds.
 - **Real DMD Media Priority** chooses **Color** or **Standard** media for the Real DMD.  The default is **Color**.  If the game has only the other kind, that is used.
+- **Other Screens While Choosing Collections** chooses what the topper, backglass and score view show while the collections are up: **The Theme's Backgrounds**, the default, **The Selected Game, Dimmed**, **The Selected Game** or **Black Screen**.  The playfield is the theme's own page and follows neither this nor the next setting.  A theme that draws its own screens, or one made before VPinFE 3.0, is left alone.
+- **When the Theme Has No Background** is what a screen shows when the first setting says **The Theme's Backgrounds** and the theme has none for it: **The Selected Game, Dimmed**, the default, **The Selected Game** or **Black Screen**.
 
 ## Behaviors
 
