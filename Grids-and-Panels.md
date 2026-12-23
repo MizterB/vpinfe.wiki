@@ -16,7 +16,7 @@ The grid has one row per thing.  The panel shows the row you selected, and what 
   - A blank cell means the question does not apply to that row.
   - Hover a header to read what each state means, and open the funnel to check the states you want, each with how many rows hold it and a last row for the blanks, such as **No ROM** or **Not Set**.
   - Rows sort from most in place to least.
-- _Search_ above the grid narrows the rows by the words their columns show, across every column.
+- _Search_ above the grid narrows the rows by the words their columns show, across every column.  A name that starts with the words you typed comes before one that only contains them, and the maker and year under a name are searched too.
 - _Pin_ a column so it stays on screen while you scroll sideways.  Right-click a header for **Pin Left**, or **Unpin** when it is already pinned, and for **Hide Column**.
 - _Move and resize_ by dragging a header, or its edge.
 
@@ -29,11 +29,11 @@ The conditions a filter offers depend on what the column holds:
 
 **Year** sorts and filters as a number in every grid, with games that have no year shown blank and last.
 
-The count above the grid says how many rows there are and how many are selected.  A row that is missing may be filtered or searched out, and the count tells you so.
+The count above the grid says how many rows there are and how many are selected.  A filter on a column shows as a chip beside the count, worded from the column, and pressing it clears the filter.  A row that is missing may be filtered or searched out, and the count tells you so.
 
 ## Views
 
-**View**, above the grid, picks a set of columns and often a filter with it.  Each view carries a one-line description under the picker.  Each page offers views of its own, and the page says what they are.
+**View**, above the grid, picks a set of columns.  Each page offers views of its own, and the page says what they are.  A view holds columns and nothing else, so a filter you set never marks it as changed.
 
 The button beside **View** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds what you do to a view:
 
@@ -49,7 +49,7 @@ Your arrangement is remembered for each view.  A view saved with a column your l
 Three places hold the same actions, so use whichever is nearest:
 
 - _Right-click a row._  The row is selected and a menu opens, headed with its name.  Right-click inside a selection and the action applies to every selected row.
-- _The menu in the foot._  The foot is the line under **View**.  It shows the count and a reload button, and once you check rows it shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.
+- _The menu above the grid._  The bar above the grid is one row where it fits: **View**, **Search**, the count, **Columns**, **Reload** and the page's own Add button, which says what it adds.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  Beside an open panel the bar takes two or three rows, and **Columns** and **Reload** become icons that show their words when you hover.
 - _The menu in the panel._  The three dots at the top of the panel.
 
 An action that can only act on one row, such as **Launch**, is gray with "One at a time" while several are selected.  The actions come with the page, so [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags) and [Discovery](Discovery) each list theirs.

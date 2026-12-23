@@ -146,7 +146,7 @@ At the VPinFE device nothing asks for a code.  Open the Manager there, then swit
 Check in this order.
 
 1. Clear the search and the filters.  The count above the grid says how many games there are.
-2. Press **Reload from Disk** on [Games](Games).  A game you copied in yourself is not seen until the library is read again.
+2. Press **Reload** on [Games](Games).  A game you copied in yourself is not seen until the library is read again.
 3. Check the library folders under **Settings > Library > Folders**.  A folder that shows **Not connected** or **Not answering** is a drive or a share that dropped, and its games return when it does.
 4. A game folder whose name begins with a dot is not read.  Rename it.
 5. If a folder you meant to add is not in the folder picker, check **Show hidden**.  A folder whose name begins with a dot is left out until you do, and the picker never shows folders that hold passwords, keys or browser profiles.  It says so beside the check box.

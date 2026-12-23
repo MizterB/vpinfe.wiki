@@ -2,7 +2,7 @@
 
 You want to know whether a game you have heard about is in your library, and which files you hold for it and which you are missing.  Discovery lists every game the Virtual Pinball Spreadsheet (VPS) knows, and every release of every file kind it lists, and sets your library against them.
 
-It is in the left menu after **Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
+It is in the left menu after **Collections & Tags**, under Library.  It opens on **Home**, where each shelf answers one question, such as which of your games has a newer version and which games you do not have yet.
 
 | You want to... | Go to |
 |---|---|

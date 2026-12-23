@@ -72,7 +72,7 @@ What **Detail** says depends on the outcome.  A running job shows the step it is
 A library scan started by something specific can carry a name of its own, and **Job** shows that name in place of "Library scan":
 
 - "Startup Library Read", when VPinFE reads the library as it starts.
-- "Reload from Disk".
+- "Reload".
 - "Auto-Match".
 - "Upgrade Game Metadata" and "Restore Game Metadata".
 - "Restore a Backup".

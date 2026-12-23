@@ -7,7 +7,7 @@ Media is every picture, video and sound a game shows or plays in the frontend.  
 - Where a backglass, the picture behind the playfield, came from
 - Which games still need a playfield video
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling Media](Filling-Media) covers adding more of it.
+It is the first tab of **Media & Assets**, under **Library** in the left menu of the [Manager](The-Manager).  [Games](Games) shows the same media one game at a time, and [Filling Media](Filling-Media) covers adding more of it.
 
 | You want to... | Go to |
 |---|---|

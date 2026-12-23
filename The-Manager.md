@@ -26,11 +26,12 @@ The left menu holds every place, in groups:
 | Group | Places |
 |---|---|
 | (no heading) | [Overview](Overview), when it is switched on, which a new install has |
-| **Library** | [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags), [Discovery](Discovery) |
+| **Library** | [Games](Games), [Tables](Tables), **Media & Assets**, **Collections & Tags**, [Discovery](Discovery) |
 | **Frontend** | [Players](Players), [Launchers](Launchers), [Themes](Themes) |
-| **System** | [Settings](Settings), [Devices](Devices), [Metrics](Metrics), [Logs](Logs), [Jobs](Jobs), [Backups](Backups), [About](About) |
+| **Community** | A place an extension adds, such as VPinPlay.  The group is there only when an extension adds one |
+| **System** | [Settings](Settings), [Devices](Devices), [Extensions](Extensions), [Backups](Backups), [Jobs](Jobs), **Logs & Metrics**, [About](About) |
 
-A **Community** group appears when an extension adds a place, such as VPinPlay.  Close a group with its arrow and the left menu remembers.
+**Media & Assets**, **Collections & Tags** and **Logs & Metrics** are one entry each, with their pages as tabs along the top: [Media](Media), [Assets](Assets) and [Pictures](Pictures); [Collections](Collections) and [Tags](Tags); [Logs](Logs) and [Metrics](Metrics).  An entry opens on the tab you used last.  The page you are on has a bar along its left edge, and the group headings are tinted so they read apart from the pages.  Close a group with its arrow and the left menu remembers.  On a narrow screen the menu is a drawer.
 
 Start on [Overview](Overview).  It lists what stands between you and a library that just works, one row per problem, cheapest to ignore last.  A row you do not want a notice about can be dismissed, and it returns only if something new is added to what it counted.  Dismissed rows, and checks you turned off, wait in a Dismissed block under the list, so you can always restore one.
 
@@ -85,7 +86,7 @@ Use the picker even when you know the path, because it answers for the right dev
 
 ## Reading the library again
 
-VPinFE reads the library when it starts and notices what it changes itself.  After you add, remove or rename folders yourself, press **Reload from Disk** on [Games](Games).  The scan is a job, so [Jobs](Jobs) lists it with its outcome, and when it ends the Manager says one of:
+VPinFE reads the library when it starts and notices what it changes itself.  After you add, remove or rename folders yourself, press **Reload** on [Games](Games).  The scan is a job, so [Jobs](Jobs) lists it with its outcome, and when it ends the Manager says one of:
 
 - "The library is up to date", when nothing differed.
 - "Matched 1 new game", or the count, when the new games were identified.  A second line says how many earlier games that needed a match were matched as well.

@@ -1,6 +1,6 @@
 # Tags
 
-A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.  **Tags** is under **Library** in the left menu of the [Manager](The-Manager).
+A _tag_ is your own word for grouping games, such as "Needs a rebuild" or "Kids".  Open **Tags** when you want to rename a tag everywhere at once, join two spellings of the same word, give a tag a color and a description, or clear out the ones nobody uses.  The list shows every word you have used and how many games carry each.  **Tags** is the second tab of **Collections & Tags**, under **Library** in the left menu of the [Manager](The-Manager).
 
 You tag a game from the **Yours** group of the **Game** section of its panel on [Games](Games), or a table from [Tables](Tables).  A smart collection can match on tags with the **Tags** rule, and [Collections](Collections) covers it.  A tag is a label on a game, and a collection is a list you browse.
 

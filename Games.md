@@ -8,7 +8,7 @@ A game can be matched to its entry on the Virtual Pinball Spreadsheet (VPS), the
 
 ![the Games page with a game selected and its panel open](images/games-page.png)
 
-The grid opens on **Details**, with **Game** pinned as the first column so a row never loses its name when you scroll right.  A library with no games says to add a folder under **Settings > Library > Folders**, with **Reload from Disk** beside it.
+The grid opens on **Details**, with **Game** pinned as the first column so a row never loses its name when you scroll right.  A library with no folder yet says to choose the one your tables are in, with **Add a Folder…** beside it.  A library with a folder and no games says "No games yet", with the page's add button and **Reload** beside it.
 
 ## Views
 
@@ -53,12 +53,12 @@ In **Assets**, a cell is checked where the game holds the file and blank where i
 
 A line above the grid appears when VPinFE could not read or write a game's folder, or a game is on an older format.  It says how many, such as "2 games are on an older format", and it goes away when none is left.  **Show** opens [Overview](Overview), where the same games are listed under **Needs You**, and the line counts only what Overview lists, so a check you turned off under **Choose Checks** is not in it.
 
-The foot has the count, the selection's menu and **Reload from Disk**.
+The bar above the grid has **View**, **Search**, the count, **Columns**, **Reload** and the add button.
 
 - The count shows how many games you have, or how many a search or filter leaves showing, and how many rows you have selected.
 - With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing Many Tables](Changing-Many-Tables) covers that.
 - The menu beside the count acts on whatever is selected.
-- **Reload from Disk** reads the library folders again.  Press it after you change files yourself.
+- **Reload** reads the library folders again.  Press it after you change files yourself.
 
 ## What you can do to a game
 
@@ -165,7 +165,7 @@ A matched game lists the guides the spreadsheet knows, with yours beside them an
 
 ## Questions that come up
 
-- _A game is missing from the list._  Press **Reload from Disk**, then check the library folders under [Setup](Setup).
+- _A game is missing from the list._  Press **Reload**, then check the library folders under [Setup](Setup).
 - _The year or maker is blank._  The game is probably unmatched.  Open **Unmatched** and match it.
 - _Auto-Match skipped some._  Their folders cannot be written to, so VPinFE could not record a match there.
 - _Auto-Match left some unmatched._  Their folder names did not match anything.  Search by name with **Match to VPS…**.

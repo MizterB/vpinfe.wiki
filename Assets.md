@@ -1,6 +1,6 @@
 # Assets
 
-**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when an unexpected file appears in a game folder, or when you want to change the script a table runs.  It is under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
+**Assets** lists the supporting files that sit beside each table's `.vpx` file: the backglass, the settings file, the script, the sounds and the rest it needs to play as its author intended.  It shows one row for each file or gap, and you open it when a table is missing something, when an unexpected file appears in a game folder, or when you want to change the script a table runs.  It is the **Assets** tab of **Media & Assets**, under **Library** in the left menu of the [Manager](The-Manager).  Pictures and video are Media, and [Media](Media) covers them.
 
 ![the Assets page on the Have view with a backglass open in the panel](images/assets-page.png)
 

@@ -1,6 +1,6 @@
 # Metrics
 
-Open **Metrics** when a table stutters, the device feels slow or a disk is filling up.  It shows what this device is doing right now: how busy the processor and graphics card are, how much memory is in use, which programs use the most, and how full your disks are.  It also tells you whether a scan, a media fill or a launch is what made the load climb.  **Metrics** is under **System** in the left menu of the [Manager](The-Manager).
+Open **Metrics** when a table stutters, the device feels slow or a disk is filling up.  It shows what this device is doing right now: how busy the processor and graphics card are, how much memory is in use, which programs use the most, and how full your disks are.  It also tells you whether a scan, a media fill or a launch is what made the load climb.  **Metrics** is the second tab of **Logs & Metrics**, under **System** in the left menu of the [Manager](The-Manager).
 
 ![the Metrics page](images/metrics-page.png)
 

@@ -87,7 +87,7 @@ Drop the `.vpx`, or the zip it came in, on the Manager.  Dropped on the empty sp
 
 ### Can I put a table in the folder myself?
 
-Yes.  Copy the game folder into your library folder and VPinFE finds it on its next read.  **Reload from Disk** reads it at once.
+Yes.  Copy the game folder into your library folder and VPinFE finds it on its next read.  **Reload** reads it at once.
 
 ### Does VPinFE change my files?
 

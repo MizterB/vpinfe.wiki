@@ -149,7 +149,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Reload from Disk** | **Never** | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own.  The choices are **Never**, **Hourly**, **Every 6 Hours** and **Daily**. |
+| **Reload** | **Never** | Reloads every game folder on this schedule, so games added or removed outside VPinFE show up on their own.  The choices are **Never**, **Hourly**, **Every 6 Hours** and **Daily**. |
 | **Match New Games** | on | When you add a game, finds it on the Virtual Pinball Spreadsheet by its folder name and fills in its title, maker, year, type and themes. |
 | **Update Game Details** | off | When a newer spreadsheet downloads, copies its changes to the title, maker, year, type, themes and guides of your matched games. |
 | **Download Media for New Games** | on | When you add a game, downloads the media it is missing once it is matched, and takes its backglass picture from its backglass file.  Never replaces your media. |
@@ -160,7 +160,7 @@ VPinFE does not repair a folder that cannot be read, since it would have to gues
 
 ### Reading the library
 
-**Reload from Disk** is how often the library is read from disk again.  It also reads media and assets, not just tables.  The library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Scan the Library** under [Jobs](Jobs).
+**Reload** is how often the library is read from disk again.  It also reads media and assets, not just tables.  The library is read at startup either way.  A read walks every game folder, so a short interval is slow over a network share.  It takes effect after VPinFE restarts.  Each read shows as a **Scan the Library** under [Jobs](Jobs).
 
 ### Matching and media
 

@@ -1,6 +1,6 @@
 # Logs
 
-Open **Logs** when something did not work and you want to know why, or when a bug report asks for the log.  It shows what VPinFE has been doing, in order, and it is under **System** in the left menu of the [Manager](The-Manager), on every install.
+Open **Logs** when something did not work and you want to know why, or when a bug report asks for the log.  It shows what VPinFE has been doing, in order, and it is the first tab of **Logs & Metrics**, under **System** in the left menu of the [Manager](The-Manager), on every install.
 
 ![the Logs page on Stream, with the file, view and level selectors, Find and the follow button along the top](images/logs-page.png)
 

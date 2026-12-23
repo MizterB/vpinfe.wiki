@@ -4,7 +4,7 @@ Collections are how you get a Williams list or a kids' list onto the wheel, the 
 
 A _collection_ is a named group of games that the frontend offers as a list to browse.  **Collections** is where you make one, from the games of one maker, the ones your family likes or the ones you have not tried yet.
 
-It is under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
+It is the first tab of **Collections & Tags**, under **Library** in the left menu of the [Manager](The-Manager).  Which collections the frontend offers, in what order, and which one it opens on is yours to say.
 
 ![the Collections page with a smart collection open on its Games section](images/collections-page.png)
 

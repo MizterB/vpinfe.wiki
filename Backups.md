@@ -8,14 +8,15 @@ You do not have to do anything for the automatic ones.  They are why the answer 
 
 ## The list
 
-There is one row per backup, newest first:
+There is one row per backup, newest first.  **Restore…** is the first button in a backup's panel, and **Clean Up…** is a button on the page.
+
 
 | Column | What it shows |
 |---|---|
 | **Name** | What the backup is of |
 | **Kind** | What sort of file it holds, such as a game's info, media or a theme, and **Backup** for one you made yourself |
 | **Table** | In the **Tables** view, the table the file belonged to, with its version and authors where known |
-| **Created** | When, in your time, with UTC when you hover the cell |
+| **Created** | When, in your time, without the seconds, with the seconds and UTC when you hover the cell |
 | [**Reason**](#reason) | What led to the backup, below |
 | **Note** | What you wrote when you made the backup |
 | **Written by** | The VPinFE version that wrote the file the backup holds, which matters when you are going back from a newer version |

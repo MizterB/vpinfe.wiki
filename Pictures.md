@@ -1,6 +1,6 @@
 # Pictures
 
-**Pictures** lists the pictures you took of a table while it was playing, for every game.  You open it to look at them, save the ones you want, keep the ones you do not want cleared out and delete the rest.  It is under **Library** in the left menu of the [Manager](The-Manager), below [Assets](Assets).  A picture is not [Media](Media): it is yours alone, so nothing downloads it, fills it or replaces it.
+**Pictures** lists the pictures you took of a table while it was playing, for every game.  You open it to look at them, save the ones you want, keep the ones you do not want cleared out and delete the rest.  It is the **Pictures** tab of **Media & Assets**, under **Library** in the left menu of the [Manager](The-Manager), after [Assets](Assets).  A picture is not [Media](Media): it is yours alone, so nothing downloads it, fills it or replaces it.
 
 ![the Pictures page with a picture selected and its panel open](images/pictures-page.png)
 

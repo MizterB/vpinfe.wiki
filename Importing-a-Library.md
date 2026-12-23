@@ -166,4 +166,4 @@ You can run an import again.  Games already in VPinFE are left alone unless you 
 - Matching games to the Virtual Pinball Spreadsheet needs the spreadsheet.  Without it the import still runs and every game comes in unmatched, which [Games](Games) shows how to fix.
 - A folder that does not look like the source you chose gets "That does not look like {source}", and you cannot go on.  A folder that cannot be reached says "That folder is not reachable from here".
 - When a device has no folders yet, **Import a Library** is in the notice that says so.
-- A [Games](Games) or [Tables](Tables) list with something open in the panel, a row selected or text in the search box keeps what you are doing when the import ends, and **Reload from Disk** shows the new games.
+- A [Games](Games) or [Tables](Tables) list with something open in the panel, a row selected or text in the search box keeps what you are doing when the import ends, and **Reload** shows the new games.

@@ -89,7 +89,7 @@ You found the game on [Discovery](Discovery), a game VPS lists that you may not 
 
 ## Put it in the folder yourself
 
-Copy a game folder into your library folder, named Name (Maker Year).  A folder holding only a `.vpx` is enough.  VPinFE finds it when it next reads the library.  **Reload from Disk** on [Games](Games) does that at once, and the **Reload from Disk** schedule under **Settings > Library > Automatic** does it every hour, every 6 hours or daily.
+Copy a game folder into your library folder, named Name (Maker Year).  A folder holding only a `.vpx` is enough.  VPinFE finds it when it next reads the library.  **Reload** on [Games](Games) does that at once, and the **Reload** schedule under **Settings > Library > Automatic** does it every hour, every 6 hours or daily.
 
 A library that lives somewhere else can stay there.  **Add a Folder** under **Settings > Library > Folders** points VPinFE at it, and its games appear as the others do.
 
@@ -113,7 +113,7 @@ A game that could not be matched is **Unmatched**, and [Games](Games) is where y
 - The dialog asks **Where should this game go?** every time.  Check **Always use this one, do not ask again**.
 - "There is nowhere to put a new game".  No library folder can take one.  **Add a Folder** under **Settings > Library > Folders**.
 - The game is there but has no media.  It is probably **Unmatched**, and the sources under **Settings > Library > Discovery** need the game's VPS ID.  See [Filling Media](Filling-Media).
-- A table you copied into the folder is not in the grid.  Press **Reload from Disk** on [Games](Games).
+- A table you copied into the folder is not in the grid.  Press **Reload** on [Games](Games).
 
 ## Less common cases
 

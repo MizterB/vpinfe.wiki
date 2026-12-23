@@ -38,7 +38,7 @@ Each game can be matched to its entry on the Virtual Pinball Spreadsheet, which 
 
 ## Media and assets
 
-_Media_ is what a game looks and sounds like in the frontend: its playfield, backglass, wheel, DMD, videos, flyers and the rest.  Each of those is a _kind_, and a game needs none of them.  **Media** in the left menu lists one row for each file.  [Media](Media) covers it, with a table of every kind, the files it accepts and where it shows, and [Filling Media](Filling-Media) covers filling it in.
+_Media_ is what a game looks and sounds like in the frontend: its playfield, backglass, wheel, DMD, videos, flyers and the rest.  Each of those is a _kind_, and a game needs none of them.  **Media & Assets** in the left menu lists one row for each file, on its **Media** tab.  [Media](Media) covers it, with a table of every kind, the files it accepts and where it shows, and [Filling Media](Filling-Media) covers filling it in.
 
 _Assets_ are the supporting files a table needs to play as its author intended:
 
@@ -46,7 +46,7 @@ _Assets_ are the supporting files a table needs to play as its author intended:
 - A score view layout and a Nixie layout
 - The folders that hold a PUP-Pack, DMD content, colorized DMD files, sounds and music
 
-**Assets** in the left menu lists them.  [Assets](Assets) covers it, with a table of each type, the files it takes and what uses it.
+The **Assets** tab of **Media & Assets** lists them.  [Assets](Assets) covers it, with a table of each type, the files it takes and what uses it.
 
 Every media slot has an owner, and four words say whose it is.  They are the same on [Games](Games), [Tables](Tables), [Media](Media) and [Assets](Assets).
 
@@ -67,9 +67,9 @@ A _launcher_ is the program that plays a table, together with the settings it st
 
 ## Collections and tags
 
-A _collection_ is a named group of games that the frontend offers as a list to browse, such as Williams or Favorites.  There are two kinds.  A **Smart** collection fills by rules, so a new game joins on its own.  A **Hand-picked** collection holds only the games you add.  **All Games** is always there and is the whole library.  **Collections** in the left menu is where you make them.  [Collections](Collections) covers it.
+A _collection_ is a named group of games that the frontend offers as a list to browse, such as Williams or Favorites.  There are two kinds.  A **Smart** collection fills by rules, so a new game joins on its own.  A **Hand-picked** collection holds only the games you add.  **All Games** is always there and is the whole library.  **Collections & Tags** in the left menu is where you make them.  [Collections](Collections) covers it.
 
-A _tag_ is your own word for a game, such as "Kids" or "Needs a rebuild".  You tag a game in the **Yours** group of its panel, and **Tags** in the left menu lists every word you have used and how many games carry it.  The difference between the two: a tag is a label on a game, and a collection is a list you browse.  A smart collection can match on tags.  [Tags](Tags) covers it.
+A _tag_ is your own word for a game, such as "Kids" or "Needs a rebuild".  You tag a game in the **Yours** group of its panel, and the **Tags** tab of **Collections & Tags** lists every word you have used and how many games carry it.  The difference between the two: a tag is a label on a game, and a collection is a list you browse.  A smart collection can match on tags.  [Tags](Tags) covers it.
 
 ## Players
 
