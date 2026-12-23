@@ -89,7 +89,7 @@ Right-click a row, or open the menu in the foot or the panel.  Right-click insid
 A match is what fills the maker, year, type, themes and a game's online media, so the unmatched games are the first ones to fix.
 
 1. Filter to **Unmatched**, or open that view.
-2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.
+2. Select the lot and choose **Auto-Match**.  A folder named like "Name (Maker Year)" matches on its own, and most of a library does.  The maker may leave off its company word, so "Spooky" finds a game VPS lists under Spooky Pinball, and "Williams" one under Williams Electronics.
 3. For each one left over, choose **Match to VPS…**.
 4. When the games are matched, open [Tables](Tables), choose the **No VPS Release Matched** view, select the tables and choose **Match to VPS…** to match each table to its release.  [Tables](Tables) says what matches on its own.
 
@@ -105,7 +105,7 @@ A game's tab says each problem once.  A ROM missing from several sets, a folder 
 
 ### Game
 
-Under **VPS Match** the panel says where the game stands: **Not matched**, **Cleared** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows the entry with a link and a chip for who matched it.  **Change Match** opens the picker.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
+Under **VPS Match** the panel says where the game stands: **Not matched**, **Cleared** (you cleared it), **Not in VPS** or Unknown, and a line explaining which.  A matched game shows its entry as a card with the picture, the title, a link to it on VPS and a gray line of what tells it apart from other entries.  Under the card one row holds how the match was made and **Change Match…**.  On a game whose match you changed, **Go back to the auto-match** or **Go back to your earlier match** undoes it.
 
 When the spreadsheet says something different from what the game holds, an amber block lists each field with your value and the one VPS has.  **Use What VPS Has** takes all of them at once.
 

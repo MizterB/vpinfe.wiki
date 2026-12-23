@@ -177,7 +177,7 @@ Where Visual Pinball cannot record a table, such as one a launcher other than Vi
 
 | Setting | What it does |
 |---|---|
-| **Sound** | Record the table's sound as a file of its own, with Screen Recording |
+| **Sound** | Record the table's sound as a file of its own, with Screen Recording.  Where this device cannot record sound, **Sound** and **Sound From** are switched off and a line under **Sound** says why |
 | **Sound From** | A sound source by name, otherwise this device's own sound |
 | **Save As** | What a Score View recording is saved as: **Score View**, **Full DMD** or **Real DMD**.  [Media](Media#the-kinds) describes each |
 | **Wait** | Seconds after the table has started before recording begins.  The default is 30 |

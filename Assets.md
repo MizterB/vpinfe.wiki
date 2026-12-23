@@ -135,6 +135,8 @@ A **Table Script** and a **Point of View** have no **Move to Game**.  **Choose T
 
 A **B2S Pro Backglass** sits beside a **Backglass**, and a game can hold either or both.  Its panel shows the facts a backglass file's does, and **Replace** and **Remove** work as they do there.  A game with either file counts as having a backglass, in the **B2S** column and in its **Missing** state.  The DMD box is edited only in a `.directb2s`.  **Games With No Backglass** on [Settings Library](Settings-Library#checks) looks for the backglass picture, so a game with only a `.b2spro` stays on that check until it has one, and **Download Media** or the **Backglass Asset** tab can make it.  VPinFE keeps and lists the file, and whether a program plays it is up to that program.
 
+A B2S Pro backglass keeps where its screens sit in a `.B2SPro.displays.xml` beside it.  That file goes with the backglass: it is renamed with it, replaced and undone with it, and deleted with it.
+
 A file in the game's **Media** takes its picture from either file, as [Media](Media) describes.
 
 ### A backglass
