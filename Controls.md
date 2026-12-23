@@ -32,7 +32,7 @@ Changes take effect when the frontend windows reopen.  Nothing needs a restart.
 - A _hold_ is a key kept down.  Keep the key down while you bind and the row keeps it as a hold.
   - The chip shows its length, and clicking the chip opens a menu to change it: **No hold**, 0.5s, 1s, 1.5s, 2s or 3s.
   - **No hold** turns it back into an ordinary press.  A binding has one hold length, whatever else it does.
-- Holds exist for actions where a short press would be an accident.  **Quit** is the shipped example: Esc held for 1.5 seconds, so a press of Esc alone only goes **Back**.
+- Holds exist for actions where a short press would be an accident.  **Quit** is the shipped example: Esc held for 1.5 seconds, so a press of Esc alone only goes **Back**, which closes a menu or goes up to your collections.
 
 ### When a key already does something
 

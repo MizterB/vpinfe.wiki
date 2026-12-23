@@ -11,11 +11,11 @@ The frontend needs the **Frontend** feature, which is switched on under **Featur
 - **Previous** and **Next** move one game along the wheel.  Keep one down and the wheel keeps going, and while it travels it shows the letter, year or rating it is passing, whichever the wheel is sorted by, and its place in the list, such as "12 of 340".  A theme can restyle that marker or turn it off.
 - **Page Previous** and **Page Next** jump.  **Behaviors** under **Frontend** in Settings decides how far, with **Page By** and **Games per Page**.
 - **Select** starts the game on the wheel.
-- **Back** closes a menu, and **Quit** closes VPinFE.
+- **Back** closes a menu.  On the wheel, a tap of **Back** opens your collections: **All Games** first, then the others in the order you set.  **Select** goes into one, and **Back** returns to where you were.  The other screens dim while the collections are up.  **Quit** closes VPinFE, and so does holding **Back**.
 
 **Page By** has two answers.  **Letter, Year or Rating** jumps to the next letter, year or rating, following however the wheel is sorted.  **Number of Games** moves by **Games per Page** games.  Some orders have no letters, years or ratings to jump between: Date Added, Last Played, Play Count, Play Time and a collection's own order.  On those the wheel moves by **Games per Page** whichever you chose.  A collection can set its own **Page By** on [Collections](Collections).
 
-**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
+**Open On** and **Select the Last Table Played** in the same page decide where the wheel starts.  **Open On** names the collection the wheel opens on, **All Games** when it is blank, **Collections** to start on the list of collections, or **Last Collection** for the one you were on when you last used it, and it takes effect when VPinFE restarts.  **Select the Last Table Played** is on at first and puts the wheel on the table you last played.  Where that table is not in the collection the wheel opens on, it starts at the first game.
 
 ## Starting a game
 

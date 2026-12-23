@@ -34,10 +34,10 @@ While the frontend is up on the device you are driving, the mobile device and th
 
 ## Wheel
 
-**Frontend** is the frontend's wheel in your hand.
+The **Frontend** tab is the frontend's wheel in your hand.
 
 - The game on the wheel is a picture with its name over it, a heart for the owner's favorites, the star rating and a filled **Launch**.  Tap the picture to open the game's sheet.
-- Under it are the keys.  **Page Back** and **Page Forward**, then **Previous**, a round **Select** and **Next**, then **Back**, **Menu** and **Collections**.  Each does what the matching key does, whatever you have set on [Controls](Controls).
+- Under it are the keys.  **Page Back** and **Page Forward**, then **Previous**, a round **Select** and **Next**, then **Back**, **Menu** and **Collection Menu**.  Each does what the matching key does, whatever you have set on [Controls](Controls).
 - A held key keeps sending for as long as a finger stays on it, with the same speed-up a held key has.  Lift the finger, or let the screen lock, and the wheel stops.
 
 The keys drive the frontend only.  Inside a game, the keys belong to Visual Pinball, and the wheel waits.  While a table is up, **Frontend** says "The frontend is not listening while a table is running", and the table's own card is on **Now**.

@@ -43,7 +43,7 @@ The settings are in six groups.
 
 ### Startup
 
-- **Open On** is the collection shown first.  Its choices are **Last Collection**, **All Games** and each collection by name.  It takes effect after VPinFE restarts.
+- **Open On** is the collection shown first.  Its choices are **Last Collection**, **Collections**, **All Games** and each collection by name.  **Collections** starts the frontend on the list of collections.  It takes effect after VPinFE restarts.
 - **Select the Last Table Played** reopens on the table you last launched.  It is on by default, and it takes effect when the windows reopen.  Each device remembers its own.
 - **Splash Screen** plays the VPinFE intro while the theme loads.  It is off by default and takes effect when the windows reopen.
 
