@@ -66,7 +66,7 @@ The views narrow the list by what the backup is of:
 
 **Replace** is the one you meet most when you work on media.  A picture or video you drop on a game, import, choose from a source, download or record over one already there is kept first, so the one it replaced is a **Restore…** away.  A slot with nothing in it keeps nothing.  When the backups folder cannot be written to, the new file is refused and the old one stays where it is.
 
-A table whose file is swapped for another with **Replace Table File…**, **Update** or **Use Instead** is kept the same way, with the reason **Replace**, and so is a table deleted with **Delete from Disk**, with the reason **Delete**.  A PinMAME file that an import replaces is kept first too.
+A table whose file is swapped for another with **Replace Table File…**, **Update** or **Use Instead** is kept the same way, with the reason **Replace**, and so is a table deleted with **Delete from Disk**, with the reason **Delete**.  A PinMAME file that an import replaces is kept first too, and so is the game's own scores file when **Use the shared scores** swaps it for the shared one.
 
 The backup holds the table's file with its plays, rating and tags, and any of its own files that were not carried to the new table are kept as backups of their own.
 

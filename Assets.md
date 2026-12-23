@@ -116,7 +116,7 @@ Select a row and the panel shows the file.  Use the arrows at the top to move to
 ### Add, Replace, Remove and Delete
 
 - **Add** appears on a row with no file and **Replace** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
-- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.
+- **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.  On a ROM, it also says how many other games will not start without it.
 - **Delete** replaces **Remove** on a table's own script.  The table reverts to the script inside its `.vpx`, and a patch or edit that file held is deleted with it.  The notice says the table runs its own script.  This is the way to restore a table's script to how the author made it.
 
 A file nothing reads, an orphan or an unused one, can be removed and cannot be replaced, since there is nothing in its place to put a file into.

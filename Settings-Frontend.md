@@ -74,7 +74,7 @@ With nobody playing, the wheel moves on its own, and the first button press only
 These settings shape the moment between choosing a table and seeing it.
 
 - **Loading Screen** chooses what the frontend shows while a table starts.  The choices are **The Table's Loading Video**, **The Table's Loading Image**, **The Table's Playfield Image**, **The Theme's Loading Video**, **The Theme's Loading Image**, **A Video You Choose**, **An Image You Choose**, **Spinner** and **Off**.  The default is **The Table's Loading Video**.
-  - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.
+  - The three table choices read each table's own media, and the two theme choices read the theme in use.  The two "You Choose" choices show the same file on every table.  A video or image you choose is kept in VPinFE's settings folder, and the page lists what you have added.  On a portrait playfield the table's playfield picture turns to fill the screen, the way a theme turns it.  A table's own loading video and picture, and files you added, are shown as they were made.
   - **When the Table Has No Loading Video** is what a table without one shows instead.  The default is **The Table's Loading Image**.  A table with neither shows its playfield picture, and then the spinner.  The page says which on the line under the setting.
   - A theme can draw its own loading screen.  The page then says so, and these settings do not apply to it.
 - **When the Loading Video Ends** is **Stop on the Last Frame** or **Repeat**.  The default is **Stop on the Last Frame**.
