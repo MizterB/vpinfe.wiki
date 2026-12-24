@@ -191,7 +191,7 @@ A kind with pages shows its pages as a strip once it has two.  Each page is a ca
 
 ## Changing files
 
-The panel's buttons are **Replace**, **Record** and **Remove**, with the buttons that move a file between the game and its tables beside them, and the menu beside the header buttons holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
+The panel's buttons are **Replace…**, **Record** and **Remove**, with the buttons that move a file between the game and its tables beside them, and the menu beside the header buttons holds the rest.  The same menu is on a right-click on a row, and in the foot.  It acts on every checked row.
 
 | Action | What it does |
 |---|---|

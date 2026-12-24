@@ -104,7 +104,7 @@ Beside each switch is the name VPinFE gives a new file of that kind, such as `(W
 | **Instruction Card** | **(GameHelp)** | Visual Pinball's name, so other frontends find the file.  This is the one to begin with, and the one we recommend |
 | **Instruction Card** | **(InstructionCard)** | VPinFE's name.  Clearer in a folder, but other frontends may miss it |
 
-The choice names only new files.  A file already in a place keeps its own name when you **Replace** it or add a page, and VPinFE reads either name, so nothing you have stops showing.  Media downloaded from the online source is named the same way, and one already there is refreshed under the name it has.
+The choice names only new files.  A file already in a place keeps its own name when you **Replace…** it or add a page, and VPinFE reads either name, so nothing you have stops showing.  Media downloaded from the online source is named the same way, and one already there is refreshed under the name it has.
 
 ### Wheels
 

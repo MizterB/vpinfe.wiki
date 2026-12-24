@@ -34,11 +34,11 @@ The other five belong to the folder as a whole and have no name to match, so a r
 
 Folder kinds can be added, replaced and removed.  A **PUP Pack** or **Music** added as a folder keeps it, as `pupvideos/<name>` or `music/<name>`.  Files that arrive without a folder take the name the table's script gives, and are refused where it gives none or several.  The text files that open in the editor are a **Table INI**, a **Table Script**, a **Point of View**, a **Score View Layout** and a **Nixie Layout**.
 
-A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.
+A game's own panel in [Games](Games) lists its **Assets** the same way, as a section for each kind the library collects, in alphabetical order, with **Add…** in the heading and a row for each file under it.  A game can hold several files of any kind.  ROM files are one row for each zip in the game's ROM folder, and PUP packs are one row for each pack folder.
 
-A ROM's card lists the tables that read it under **Details**, directly or as the parent set a clone names, and a quiet **Unused** chip marks one that no table reads.  **Add** takes several files at once, **Replace** keeps the new file's own name, because that is how a table finds its ROM, and **Remove** asks first when a table still reads the file.
+A ROM's card lists the tables that read it under **Details**, directly or as the parent set a clone names, and a quiet **Unused** chip marks one that no table reads.  **Add…** takes several files at once, **Replace…** keeps the new file's own name, because that is how a table finds its ROM, and **Remove** asks first when a table still reads the file.
 
-A ROM a table wants and the folder lacks stays under **This Table** as **Not Installed**, with **Add**, and reads **Unknown** where VPinFE could not check.  Files in the folder that are not zips are not listed.
+A ROM a table wants and the folder lacks stays under **This Table** as **Not Installed**, with **Add…**, and reads **Unknown** where VPinFE could not check.  Files in the folder that are not zips are not listed.
 
 Supporting files of other kinds, such as a table patch or the author's notes, belong to a game and not to this list.  A game's own panel in [Games](Games) shows them, and the **Assets** view of the Games grid has a column for each folder kind, checked where a game has one.  Here is what each of those is:
 
@@ -115,7 +115,7 @@ A row you expected can be missing because its kind is switched off under **Setti
 
 ### Add, Replace, Remove and Delete
 
-- **Add** appears on a row with no file and **Replace** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
+- **Add…** appears on a row with no file and **Replace…** on one that has one.  Each opens a dialog for the file, titled for the kind.  Choose a file or, for a whole-folder kind, a folder, or drop one on the dialog.
 - **Remove** deletes the file after asking.  The question says what changes: every table that relied on the file uses the one named for the folder where there is one, or has none.  For a whole-folder kind it says the folder and the files in it go.  On a ROM, it also says how many other games will not start without it.
 - **Delete** replaces **Remove** on a table's own script.  The table reverts to the script inside its `.vpx`, and a patch or edit that file held is deleted with it.  The notice says the table runs its own script.  This is the way to restore a table's script to how the author made it.
 
@@ -133,7 +133,7 @@ A **Table Script** and a **Point of View** have no **Move to Game**.  **Choose T
 
 ### A B2S Pro backglass
 
-A **B2S Pro Backglass** sits beside a **Backglass**, and a game can hold either or both.  Its panel shows the facts a backglass file's does, and **Replace** and **Remove** work as they do there.  A game with either file counts as having a backglass, in the **B2S** column and in its **Missing** state.  The DMD box is edited only in a `.directb2s`.  **Games With No Backglass** on [Settings Library](Settings-Library#checks) looks for the backglass picture, so a game with only a `.b2spro` stays on that check until it has one, and **Download Media** or the **Backglass Asset** tab can make it.  VPinFE keeps and lists the file, and whether a program plays it is up to that program.
+A **B2S Pro Backglass** sits beside a **Backglass**, and a game can hold either or both.  Its panel shows the facts a backglass file's does, and **Replace…** and **Remove** work as they do there.  A game with either file counts as having a backglass, in the **B2S** column and in its **Missing** state.  The DMD box is edited only in a `.directb2s`.  **Games With No Backglass** on [Settings Library](Settings-Library#checks) looks for the backglass picture, so a game with only a `.b2spro` stays on that check until it has one, and **Download Media** or the **Backglass Asset** tab can make it.  VPinFE keeps and lists the file, and whether a program plays it is up to that program.
 
 A B2S Pro backglass keeps where its screens sit in a `.B2SPro.displays.xml` beside it.  That file goes with the backglass: it is renamed with it, replaced and undone with it, and deleted with it.
 
