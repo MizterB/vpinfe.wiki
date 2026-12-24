@@ -98,7 +98,7 @@ A line under a file's name says the same in a sentence, such as that only this t
 
 ## Finding things
 
-**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and the columns button beside **View** shows and hides columns, and **Save** beside it keeps your columns, sort and filters as a view of your own, which [Grids and Panels](Grids-and-Panels) describes.
+**View** switches what the list holds, and the line under it says what the view is for.  **Search media** narrows the list by game name, and **Columns** shows and hides columns.  When you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, which [Grids and Panels](Grids-and-Panels) describes.
 
 Pick the view that answers your question.
 

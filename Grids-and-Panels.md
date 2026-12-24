@@ -29,21 +29,19 @@ The conditions a filter offers depend on what the column holds:
 
 **Year** sorts and filters as a number in every grid, with games that have no year shown blank and last.
 
-The count above the grid says how many rows there are and how many are selected.  A filter on a column is shown in that column's header.  Where the header is out of reach, as on a phone or in a list squeezed beside a panel, and for a filter that a link or a saved view brought, it also shows as a chip beside the count, worded from the column, and pressing it clears the filter.  A row that is missing may be filtered or searched out, and the count tells you so.  When a filter or a search leaves nothing, the grid says **Nothing matches** and offers **Clear Filters**.
+The count above the grid says how many rows there are and how many are selected.  A filter on a column is shown in that column's header, so a chip for it, worded from the column, shows only where no visible header shows that filter: the column is hidden, a link brought the filter, the screen is a mobile device's, or the list is squeezed beside a panel.  Pressing a chip clears the filter.  A row that is missing may be filtered or searched out, and the count tells you so.  When a filter or a search leaves nothing, the grid says **Nothing matches** and offers **Clear Filters**, which also clears the search box.
 
 ## Views
 
-<!-- confirm: filters saved in views is not merged yet (its thread is still building).  Check this wording against what lands. -->
-**View**, above the grid, picks a set of columns, a sort and filters.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  Change any of the three and the view shows as changed, with **Save** and **Revert** beside the picker.
+<!-- confirm: the new toolbar (save filters as part of views) is not merged yet.  Check this wording against what lands. -->
+**View** picks a set of columns, a sort and filters.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  Change the columns, the sort or a filter and the view shows as changed, with a **Save** button and a **Revert** icon beside the picker.  Neither is there while the view is as saved.
 
-- **Save** keeps the columns, sort and filters as they are now.  On a view of your own it asks for a name with the view's own name already in the box, so Enter keeps it under that name and a new name makes a second view.  On a built-in view it asks for the name of a new one.
-- **Revert** returns to the saved view.
-- Pick another view while this one is changed and a notice says "Dropped the changes to" and its name, with **Undo** to bring them back.
+- **Save** keeps the columns, sort and filters as they are now, at once, and says so with **Undo** to take it back.
+- On a built-in view the button reads **Save As…**, because a built-in view can't be written over.  It asks for a name and what the view is for, and a name that one of your own views already has asks before replacing it.
+- **Revert** returns to the saved view, and also offers **Undo**.
+- Pick another view while this one is changed and a notice says "Discarded changes to" and its name, with **Undo** to bring them back.
 
-The button beside **Save** and **Revert** is the columns menu.  It shows and hides columns, grouped as the page groups them, and it holds the rest of what you do to a view:
-
-- **Name and Description…** and **Delete View** change a view of yours.  The built-in views can be neither renamed nor deleted.
-- **Thumbnail Settings…** opens the Manager setting that decides how the picture in the first column looks.
+The three dots beside the view's name open a menu for a view of yours: **Name and Description…** and **Delete View**.  Deleting offers **Undo**.  A built-in view has no such menu, and while one of yours is changed the menu offers **Save As…** in place of **Delete View**.  **Columns**, on the right with **Search**, only shows and hides columns, grouped as the page groups them.  How the picture beside each name looks is set under **Settings**, as [Manager Settings](Settings-Manager) describes.
 
 Your arrangement is remembered for each view.  A view saved with a column your library no longer has leaves the grid unchanged and says so.
 
@@ -52,7 +50,7 @@ Your arrangement is remembered for each view.  A view saved with a column your l
 Three places hold the same actions, so use whichever is nearest:
 
 - _Right-click a row._  The row is selected and a menu opens, headed with its name.  Right-click inside a selection and the action applies to every selected row.
-- _The menu above the grid._  The bar above the grid is one row where it fits: **View**, **Search**, the count, **Columns**, **Reload** and the page's own Add button, which says what it adds.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  Beside an open panel the bar takes two or three rows, and **Columns** and **Reload** become icons that show their words when you hover.
+- _The menu above the grid._  The count, **Reload** and the page's own Add button, which says what it adds, sit in the title row.  The bar under it holds **View** on the left and **Search** and **Columns** on the right.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  **Reload** is an icon that shows its word when you hover, and on a mobile device and beside an open panel **Columns** is an icon too.  <!-- confirm: the new toolbar (save filters as part of views) is not merged yet.  Check this wording against what lands. -->
 - _The menu in the panel._  The three dots at the top of the panel.
 
 An action that can only act on one row, such as **Play**, is gray with "One at a time" while several are selected.  The actions come with the page, so [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags) and [Discovery](Discovery) each list theirs.

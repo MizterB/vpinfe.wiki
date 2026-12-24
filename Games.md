@@ -12,7 +12,7 @@ The grid opens on **Details**, with **Game** pinned as the first column so a row
 
 ## Views
 
-**View** picks the columns.  Each view has a one-line description under the picker.  The columns menu next to it, the sort and filter controls, and your own saved views work the same way on every grid, and [Grids and Panels](Grids-and-Panels) describes them once.
+**View** picks the columns.  Each view has a one-line description under the picker.  **Columns**, the sort and filter controls, and your own saved views work the same way on every grid, and [Grids and Panels](Grids-and-Panels) describes them once.
 
 | View | What it answers | Columns after **Game** |
 |---|---|---|
@@ -55,12 +55,12 @@ In **Assets**, a cell is checked where the game holds the file and blank where i
 
 A line above the grid appears when VPinFE could not read or write a game's folder, or a game is on an older format.  It says how many, such as "2 games are on an older format", and it goes away when none is left.  **Show** opens [Overview](Overview), where the same games are listed under **Needs You**, and the line counts only what Overview lists, so a check you turned off under **Choose Checks** is not in it.
 
-The bar above the grid has **View**, **Search**, the count, **Columns**, **Reload** and the add button.
+The title row has the count, **Reload** and the add button, and the bar under it has **View** on the left, and **Search** and **Columns** on the right.
 
 - The count shows how many games you have, or how many a search or filter leaves showing, and how many rows you have selected.
 - With two or more selected the panel is about the selection, and the count offers **Show the selection in the panel**.  [Changing Many Tables](Changing-Many-Tables) covers that.
 - The menu beside the count acts on whatever is selected.
-- **Reload** reads the library folders again.  Press it after you change files yourself.
+- **Reload**, the arrow icon, reads the library folders again.  Press it after you change files yourself.
 
 ## What you can do to a game
 

@@ -23,7 +23,7 @@ Until you choose a row the panel says "Select a tag".  With no tags at all, the 
 ### The bar
 
 - **View** picks which rows the list shows.
-- The button beside it is the columns menu.  It saves a view of your own, hides and shows columns, and sets how the picture beside each name looks, as [Grids and Panels](Grids-and-Panels) describes.
+- **Columns** hides and shows columns.  When you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, as [Grids and Panels](Grids-and-Panels) describes.
 - **Search tags** narrows any view as you type, across the columns that are showing.
 - The line under the bar gives the view's description and the count.  The count shows how many tags are showing, or how many are selected.
 - The menu beside the count, "Actions for the selected tags", appears once rows are checked and acts on all of them.  Its last entry is **Clear Selection**.

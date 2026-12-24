@@ -49,7 +49,7 @@ The **Assets** view has a column for each kind of file a table can hold of its o
 
 The **Features** view shows what each script uses, the add-ons and libraries a table's author can build in.  A cell reads **In the Script** or **Not Used**, and **Not Read Yet** until the scan reaches that table.
 
-Rearrange the columns and filters and keep the result as a view of your own with **Save**, which [Grids and Panels](Grids-and-Panels) covers.
+Rearrange the columns and filters and keep the result as a view of your own with **Save** (**Save As…** on a built-in view), which [Grids and Panels](Grids-and-Panels) covers.
 
 ## Lines above the grid
 

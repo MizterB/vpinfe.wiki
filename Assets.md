@@ -54,7 +54,7 @@ Supporting files of other kinds, such as a table patch or the author's notes, be
 
 ## Finding what is wrong
 
-**View** picks the rows and the columns, and the line under it carries the view's own description.  The page opens on **Have**.  The columns button beside **View** hides and shows columns and sets how the picture beside each name looks, exactly as [Grids and Panels](Grids-and-Panels) describes, and **Save** beside it keeps your columns, sort and filters as a view of your own.  **Search assets** narrows any view as you type, across every column.
+**View** picks the rows and the columns, and the line under it carries the view's own description.  The page opens on **Have**.  **Columns**, on the right, hides and shows columns, and when you change the columns, the sort or a filter, **Save** appears beside **View** and keeps them as a view of your own, as [Grids and Panels](Grids-and-Panels) describes.  **Search assets** narrows any view as you type, across every column.
 
 | You want | View | What it shows |
 |---|---|---|
