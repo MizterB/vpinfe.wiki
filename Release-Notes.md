@@ -1,9 +1,10 @@
 # Release Notes
 
-The notes for each release of VPinFE 3.0, newest first.  This wiki describes the newest release listed here.
+The notes for each release of VPinFE 3, newest first.  This wiki describes the newest release listed here.
 
 | You want to... | Go to |
 |---|---|
+| See what changed since 3.0 | [Since 3.0](#since-30) |
 | Read a short overview of 3.0 | [3.0](#30) |
 | Prepare to move from an older version | [Before you upgrade](#before-you-upgrade) |
 | See everything 3.0 adds | [What's New](#whats-new) |
@@ -11,6 +12,70 @@ The notes for each release of VPinFE 3.0, newest first.  This wiki describes the
 | See what was fixed | [Fixes](#fixes) |
 | Build a theme or use the API | [For theme and API authors](#for-theme-and-api-authors) |
 | Read the betas that came first | [Earlier betas](#earlier-betas) |
+
+## Since 3.0
+
+The releases after 3.0, newest first.  Their changes are not in the 3.0 notes below.
+
+### New in 3.2
+
+#### Highlights of 3.2
+- **Manager** - VPXMedia brings wheels, logos, flyers and sounds.  Enter a key, choose the media you want on the site, and a sync fetches your choices.
+- **Manager** - Media now comes from sources, and extensions can add more.  VPinMediaDB, VPXMedia and Media Folders come with VPinFE, and Download Missing Media… fills the gaps from all of them, with one Undo.
+- **Frontend** - Back on the game wheel shows your collections as a wheel, so you can switch collection without opening the menu.  (#212)
+- **Manager** - Settings has a search box.
+- **Manager** - The side menu is simpler, grouped under Library, Frontend, Community and System.
+- **Manager** - Many layout and wording tweaks, and a better Manager on a mobile device.
+
+#### What's New in 3.2
+- **Manager** - Media Folders reads media you already keep in folders, including PinUP Popper, PinballX and PinballY folders, and never changes them.
+- **Manager** - Games you add later get their own VPXMedia line, Add N New Games to VPXMedia.
+- **Manager** - Updates for Your Games on Discovery names where each newer file comes from, with Update and Update All.
+- **Manager** - Views keep your filters as well as your columns and sort.
+- **Manager** - The count, Reload and Add sit in the title row, and a search that matches nothing offers Clear Filters.
+- **Manager** - A game's panel opens on the game, with Play in the header and Undo for a change or a Remove.
+- **Manager** - Add games in one dialog, with a card for each game in a drop.
+- **Manager** - Move a game's PinMAME files to the shared PinMAME Folder and back, with Undo.  (#191)
+- **Manager** - Double-click a row to give the panel the whole window.
+- **Manager** - Remove keeps a copy in Backups and offers Undo.
+- **Manager** - All Games works like any other collection.
+- **Manager** - Record Media starts from what the device can record, its settings open inside the dialog, and Sound is dimmed where the device cannot record it.  (#215)
+- **Manager** - A folder VPinFE may not read says so, and the rest of the library still loads.
+- **Frontend** - Open On can start VPinFE on the collections.
+- **Frontend** - Two Presentation settings choose what the topper, backglass and Score View show while the collections are up.
+- **Frontend** - The main, collection, tutorial and sign-in menus share one look, and a theme can restyle them with one stylesheet.  (#130)
+
+#### Changes in 3.2 you may notice
+- **Frontend** - Back on the game wheel used to do nothing.  Holding Back, or Quit in the menu, still leaves VPinFE.
+- **Manager** - The Remote's Collections button is now Collection Menu, and its Back goes up like the cabinet's.
+- **Manager** - VPinFE no longer replaces downloaded media on its own.  A newer file from VPinMediaDB is listed under Updates for Your Games, and you choose whether to take it.  The Update Downloaded Media setting is gone.
+- **Manager** - Download Media for New Games is now Get Media for New Games.
+- **Manager** - The backglass and Score View window setting is now Theme Window Bounds, and it moves nothing.
+- **Frontend** - A collection with no picture of its own is drawn by its name, so a theme that drew a game's wheel there now draws the name.
+- **Manager** - A game's media fill starts without kinds most libraries never use, such as DMDs, Topper and Rule Sheet.  A kind you already have a file of stays on.
+- **Manager** - Renaming and deleting a view moved to a menu beside the view's name.
+
+#### Fixes in 3.2
+- **Core** - The library is read once Setup has added its folder.
+- **Manager** - A game's year must be four digits.
+- **Manager** - A game folder named for its maker, such as Spooky 2017, finds its VPS entry.  (#241)
+- **Core** - The real DMD stays closed until the table exits, so Visual Pinball finds its port free.  (#248)
+- **Core** - A B2S Pro backglass's displays file stays with it when its table is replaced, renamed or deleted.  (#216)
+- **Frontend** - The tutorial opens on the first try.  (#244)
+- **Frontend** - The sign-in card faces the player on a turned playfield.
+- **Frontend** - On a portrait playfield the Playfield picture on the loading screen is no longer sideways.  (#245)  Thanks @francisdb.
+- **Core** - The VPX Displays page no longer reports a difference that is not there on Sway and Hyprland.  (#222)
+- **Manager** - A drop that fails says why when it can.
+
+### New in 3.1
+
+#### What's New in 3.1
+- **Frontend** - An Open Pinball Device board, such as a Pinscape Pico, now works the wheel and menus, on Linux, Mac and Windows.  Its buttons come bound already, and you can change them in Settings > Input.
+- **Manager** - The Visual Pinball Input page can set Open Pinball Device buttons.
+
+#### Changes in 3.1 you may notice
+- **Frontend** - An install that already has a settings file gets the board's bindings added once, so a board's flippers start moving the wheel.  A button you already use for something else is left alone.
+- **Frontend** - Like DOF, the board is handed to Visual Pinball while a table plays, so its buttons do nothing in VPinFE until the table exits.
 
 ## 3.0
 
