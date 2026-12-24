@@ -80,13 +80,13 @@ Neither resolution changes a file that is already there.  They set what a downlo
 
 There is one switch for each kind of media, named as in [The kinds](Media#the-kinds) on the Media page.  Together they are **Media Kinds to Show**.
 
-A library set up from new starts without the kinds most libraries never use: **Playfield FSS** and the desktop playfields, the DMDs, **Topper**, **Loading**, **Audio Launch** and **Rule Sheet**.  A library that already exists keeps every kind it shows today.  Adding a file of a kind that is off turns the kind on, and so does **Add Other Media** when a file is saved.
+A library set up from new starts without the kinds most libraries never use: **Playfield FSS** and the desktop playfields, the DMDs, **Topper**, **Loading**, **Launch Audio** and **Rule Sheet**.  A library that already exists keeps every kind it shows today.  Adding a file of a kind that is off turns the kind on, and so does **Add Other Media** when a file is saved.
 
 Turn a kind off when your setup has no screen for it.  A setup with no topper, for one, has no use for the topper kinds.  With a kind off:
 
 - It leaves the [Media](Media) grid and the media columns on [Games](Games) and [Tables](Tables).
 - It leaves the bars of the Library card on [Overview](Overview), so a library with no toppers does not read as incomplete.  When no game holds a kind, the card offers **Hide These Kinds**, which switches those kinds off here.
-- [Filling Media](Filling-Media) and **Download Media for New Games** stop downloading it.
+- [Filling Media](Filling-Media) and **Get Media for New Games** stop downloading it.
 - The checks about it go quiet.  **Games With No Playfield** and **Games With No Backglass** are not reported once their kind is off, and **Games With No Media** counts only the kinds that are on.
 
 No file is deleted, and the frontend still has them: a theme that asks for one gets it.  Turn the kind back on and everything is counted again.  A file dropped onto a game for a kind that is off is turned away with "Switched off in Settings".
