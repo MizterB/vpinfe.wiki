@@ -67,7 +67,6 @@ A search or filter that hides part of a selection still counts it, and says so.
 
 ## The panel
 
-<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
 - The arrows at the top step to the previous or next row, in the order the grid shows.  They are gone while the panel is about ticked rows, which have no next row to step to.
 - The expand button gives the panel the whole window, and shrinks the left menu until you leave.  Double-clicking a row does the same, and double-clicking the panel's header gives the window back.  The choice is remembered, and a game's panel shows two columns while it has the window.  On a mobile device the panel is one column.
 - The button beside it hides the panel.  The icon for the workbench shows it again.

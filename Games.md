@@ -99,7 +99,6 @@ When you pick an entry, VPinFE asks whether to use the new entry's details, and 
 
 ## The panel
 
-<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
 The panel opens on the game.  The header names the game, or says it is not matched, and has **Play**.  Under it **Media** shows up to four of the game's images in a row, then **Game on VPS**, **Yours**, **Details**, **Tables** and **In the Frontend**.  Where the panel has the whole window, **Game on VPS** and **Yours** are one column and **Details**, **Tables** and **In the Frontend** the other.  Headings show a count, such as how many of the media kinds the game has, and how many are borrowed from another table's file.
 
 A game's tab says each problem once.  A ROM missing from several sets, a folder that is away, a table that cannot be played or a base file gone from several patches is one notice with the tables named under it, not one per table.  A bulk action that fails on several games says so once, with the count and the reasons, rather than a message for each.
@@ -152,7 +151,6 @@ Each row is a link to the collection and a chip saying why the game is in it: "M
 
 **Media** is a tile for each kind, playing or showing its picture.
 
-<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
 Under the header it is one row of up to four of the game's images.  Each has an enlarge button for a closer look, and pressing the tile itself opens the file's own card.  An empty tile has a plus mark.  The count follows adding, removing, changing a kind and **Undo** without a reload.
 
 **Media** and **Assets** open as one card with back and next buttons, so you can step through a game's files.  **Assets** lists the supporting files.  [Media](Media) and [Assets](Assets) cover what to do in each.

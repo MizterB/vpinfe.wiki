@@ -104,7 +104,7 @@ A row you expected can be missing because its kind is switched off under **Setti
 
 ## One file
 
-<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->  Select a row and the panel shows the file.  Use the arrows at the top to move to the previous or next row, and the enlarge button to give the panel the whole page.  The file's card has back and next buttons to step through the game's files.  A row with no file says there is no file of that kind for the game, or for the table when you came from a table.
+Select a row and the panel shows the file.  Use the arrows at the top to move to the previous or next row, and the enlarge button to give the panel the whole page.  The file's card has back and next buttons to step through the game's files.  A row with no file says there is no file of that kind for the game, or for the table when you came from a table.
 
 - The file's name, with a copy button for its full path.  Hover for the path on disk.
 - A line under it with the file's format, its size and when it changed, such as "DIRECTB2S · 60.8 MB · 22 Jul 2026".  For a folder it says how many files are in it.

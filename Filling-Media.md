@@ -155,7 +155,6 @@ Where the device cannot record at all, the button is gray and hovering says why.
 
 Recording runs a real table in real time, so it is the slowest route here.  Allow a minute or two for each game, and start a big batch when you will not be playing.  The dialog's **Estimate** gives the figure for your selection.
 
-<!-- confirm: the Record Media redesign is not merged yet.  Check this wording against what lands. -->
 ### The dialog
 
 The title says what it is about: one game by name, several games, or the missing media of several.

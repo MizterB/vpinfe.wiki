@@ -35,7 +35,6 @@ A row that is not **Ready** carries a chip, and hovering it gives the reason.
 
 Open the page again after you plug a drive in or remount a share.
 
-<!-- confirm: unreadable library folders is not merged yet (PR 257).  Check this wording against what lands. -->
 A folder that is there but that VPinFE is not allowed to read, such as a network share or an external drive on a Mac that has not been allowed under Files and Folders, shows **No permission**.  The Manager still opens with the rest of the library, and a line over the page names each folder that cannot be read, once for each cause.  It says, for example, "macOS hasn't allowed VPinFE to read" and the folder's path, with **Open Privacy & Security** on a Mac, or "Library folder" and its path "can't be found", "isn't connected" or "isn't answering" with **Try Again**.  **Try Again** asks the folders once more without reading the whole library again, and the line goes away by itself when the folder answers.  A folder on another device says to allow it on that device.
 
 The **More** menu on a row holds **Put New Games Here**, **Change Folder…**, **Move Up**, **Move Down** and **Remove**.  The chip **New games go here** marks the folder.  Hover it for where a game you add is created.
@@ -81,7 +80,6 @@ Neither resolution changes a file that is already there.  They set what a downlo
 
 There is one switch for each kind of media, named as in [The kinds](Media#the-kinds) on the Media page.  Together they are **Media Kinds to Show**.
 
-<!-- confirm: game panel (lane A) is not merged yet.  Check this wording against what lands. -->
 A library set up from new starts without the kinds most libraries never use: **Playfield FSS** and the desktop playfields, the DMDs, **Topper**, **Loading**, **Audio Launch** and **Rule Sheet**.  A library that already exists keeps every kind it shows today.  Adding a file of a kind that is off turns the kind on, and so does **Add Other Media** when a file is saved.
 
 Turn a kind off when your setup has no screen for it.  A setup with no topper, for one, has no use for the topper kinds.  With a kind off:

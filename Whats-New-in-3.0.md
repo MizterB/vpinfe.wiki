@@ -46,7 +46,7 @@ If you are moving an install across, [Upgrading](Upgrading) covers the move.  [R
 
 - 22 kinds of media.  Instruction cards, toppers and topper videos, loading videos, launch audio, rule sheets and logos are among them.  [Media](Media)
 - Whose file it is.  Each file is this table's, all the game's tables', or missing, and a column says when it was added and who put it there.  [Media](Media)
-- Move a file between a game and its tables.  **Move to a Table…** gives a file the whole game shares to the tables you choose, **Move to Game** makes a table's file the game's, **Change Kind** files it under another kind, and **Undo** puts it back.  [Media](Media)
+- Move a file between a game and its tables.  **Move to a Table…** gives a file the whole game shares to the tables you choose, **Move to Game** makes a table's file the game's, **Change Kind…** files it under another kind, and **Undo** puts it back.  [Media](Media)
 - Views of the gaps.  The files that are here, the ones that are missing, the ones no longer used and the ones nothing loads each have a view of their own.  [Media](Media)
 - Laid out like the machine.  A game's media shows as tiles from the topper at the top down through the backglass, score display, DMDs and playfield.  [Media](Media)
 - Filling the gaps.  Gaps fill from the community library, from a game's backglass file, from a file of your own, or by recording the table running.  [Filling Media](Filling-Media)
