@@ -33,7 +33,6 @@ The count above the grid says how many rows there are and how many are selected.
 
 ## Views
 
-<!-- confirm: the new toolbar (save filters as part of views) is not merged yet.  Check this wording against what lands. -->
 **View** picks a set of columns, a sort and filters.  Each page offers views of its own, and the page says what they are.  A few views, such as **Duplicates**, carry a one-line description under the picker.  Change the columns, the sort or a filter and the view shows as changed, with a **Save** button and a **Revert** icon beside the picker.  Neither is there while the view is as saved.
 
 - **Save** keeps the columns, sort and filters as they are now, at once, and says so with **Undo** to take it back.
@@ -50,7 +49,7 @@ Your arrangement is remembered for each view.  A view saved with a column your l
 Three places hold the same actions, so use whichever is nearest:
 
 - _Right-click a row._  The row is selected and a menu opens, headed with its name.  Right-click inside a selection and the action applies to every selected row.
-- _The menu above the grid._  The count, **Reload** and the page's own Add button, which says what it adds, sit in the title row.  The bar under it holds **View** on the left and **Search** and **Columns** on the right.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  **Reload** is an icon that shows its word when you hover, and on a mobile device and beside an open panel **Columns** is an icon too.  <!-- confirm: the new toolbar (save filters as part of views) is not merged yet.  Check this wording against what lands. -->
+- _The menu above the grid._  The count, **Reload** and the page's own Add button, which says what it adds, sit in the title row.  The bar under it holds **View** on the left and **Search** and **Columns** on the right.  Once you check rows the count shows how many are selected, with a menu for them.  **Clear Selection** is at the bottom of it.  **Reload** is an icon that shows its word when you hover, and on a mobile device and beside an open panel **Columns** is an icon too.
 - _The menu in the panel._  The three dots at the top of the panel.
 
 An action that can only act on one row, such as **Play**, is gray with "One at a time" while several are selected.  The actions come with the page, so [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets), [Collections](Collections), [Tags](Tags) and [Discovery](Discovery) each list theirs.

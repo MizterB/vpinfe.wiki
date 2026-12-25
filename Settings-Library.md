@@ -55,7 +55,6 @@ Under the folders, a **Logos** group holds **Manufacturer Logos Folder**.  Put o
 
 **Media** is where you say where media comes from and which pictures and videos the library holds.  It has four groups.
 
-<!-- confirm: media sources is not merged yet (feature/media-sources-finish).  Check this wording against what lands. -->
 ### Sources
 
 The **Sources** block is first on the page.  It lists every place VPinFE can get media: VPinMediaDB, which is on from the first run, and the sources that extensions add, such as VPXMedia and Media Folders.  A game takes each file from the first source in the list that has it, so drag a source by its handle, or use **Move Up** and **Move Down** in its menu, to change the order.  The switch turns a source off, and media you already hold is untouched.  With every source off no download goes online, and [Filling Media](Filling-Media) says no online sources are switched on, though a backglass picture can still be made from a game's own `.directb2s` file.

@@ -2,7 +2,6 @@
 
 An extension is an add-on for VPinFE: a feature someone wrote that plugs in, so it can be there for the players who want it and out of the way for everyone else.  Rating games alongside other players, for example, needs an online service, and not everyone wants that.  Importing your tables from the program you used before is something most people do once, if at all.
 
-<!-- confirm: the three media extensions come with VPinFE per the media sources plan, but their repositories and Extension List entries are not published yet.  Check this wording against what lands. -->
 Four come with VPinFE, and everything else is something you add.
 
 - Library Importer comes with VPinFE and is on from the start.  It imports your library from PinballX, PinballY or PinUP Popper, or from a plain folder of tables, and shows you what it will do before it does anything.  [Importing a Library](Importing-a-Library) walks through it.
