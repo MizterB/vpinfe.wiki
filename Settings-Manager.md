@@ -21,7 +21,7 @@ The tile in use has an edge around it.  Pick another and the Manager repaints in
 
 ## Thumbnails
 
-These five settings decide the picture beside a name in the Manager's lists, and the disk the small pictures may use: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets) and [Collections](Collections).  [Players](Players) shows a person's picture as a circle at the height set here, whatever the shape says.  **Thumbnail Settings…** in the columns menu of a list opens this group.
+These five settings decide the picture beside a name in the Manager's lists, and the disk the small pictures may use: [Games](Games), [Tables](Tables), [Media](Media), [Assets](Assets) and [Collections](Collections).  [Players](Players) shows a person's picture as a circle at the height set here, whatever the shape says.
 
 ### Show
 
